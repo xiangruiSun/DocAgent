@@ -1,0 +1,56 @@
+{
+  "case_id": "C02",
+  "category": "interface_drift",
+  "change_origin": "natural_commit",
+  "claim": {
+    "claim_id": "urllib3.retry_method_keyword",
+    "covered_path": "src/urllib3/util/retry.py",
+    "predicate": {
+      "param": "method_whitelist",
+      "qualname": "Retry.__init__",
+      "type": "signature_has_param"
+    },
+    "statement": "The `Retry` constructor in `src/urllib3/util/retry.py` accepts `method_whitelist` to specify which HTTP methods may be retried."
+  },
+  "evidence": {
+    "s": {
+      "evidence": "line 225: def Retry.__init__(self, total=10, connect=None, read=None, redirect=None, status=None, other=None, allowed_methods=_Default, status_forcelist=None, backoff_factor=0, raise_on_redirect=True, raise_on_status=True, history=None, respect_retry_after_header=True, remove_headers_on_redirect=_Default, method_whitelist=_Default)",
+      "line": 225,
+      "path": "src/urllib3/util/retry.py",
+      "repair": null,
+      "revision": "ce16b219a77ed38d76b7b1d4b55ad9f757f66361",
+      "status": "supported",
+      "verifier": "experimental-case-verifier-1"
+    },
+    "t": {
+      "evidence": "line 198: def Retry.__init__(self, total: bool | int | None=10, connect: int | None=None, read: int | None=None, redirect: bool | int | None=None, status: int | None=None, other: int | None=None, allowed_methods: typing.Collection[str] | None=DEFAULT_ALLOWED_METHODS, status_forcelist: typing.Collection[int] | None=None, backoff_factor: float=0, backoff_max: float=DEFAULT_BACKOFF_MAX, raise_on_redirect: bool=True, raise_on_status: bool=True, history: tuple[RequestHistory, ...] | None=None, respect_retry_after_header: bool=True, remove_headers_on_redirect: typing.Collection[str]=DEFAULT_REMOVE_HEADERS_ON_REDIRECT, backoff_jitter: float=0.0)",
+      "line": 198,
+      "path": "src/urllib3/util/retry.py",
+      "repair": "`Retry.__init__` no longer takes `method_whitelist`; its current signature is `Retry.__init__(self, total: bool | int | None=10, connect: int | None=None, read: int | None=None, redirect: bool | int | None=None, status: int | None=None, other: int | None=None, allowed_methods: typing.Collection[str] | None=DEFAULT_ALLOWED_METHODS, status_forcelist: typing.Collection[int] | None=None, backoff_factor: float=0, backoff_max: float=DEFAULT_BACKOFF_MAX, raise_on_redirect: bool=True, raise_on_status: bool=True, history: tuple[RequestHistory, ...] | None=None, respect_retry_after_header: bool=True, remove_headers_on_redirect: typing.Collection[str]=DEFAULT_REMOVE_HEADERS_ON_REDIRECT, backoff_jitter: float=0.0)`.",
+      "revision": "6446fef0cf432ca035169602a1447a0d8ef53e80",
+      "status": "contradicted",
+      "verifier": "experimental-case-verifier-1"
+    }
+  },
+  "experimental_verifier": "experimental-case-verifier-1",
+  "human_review": {
+    "note": "Mainline ancestor ce16b219 (2020-11-08) accepts method_whitelist as a deprecated alias; v2.0.0 rejects the keyword. Compare API status ahead / behind_by=0; requires human independent review.",
+    "status": "pending"
+  },
+  "note_origin": "researcher_authored",
+  "project_url": "https://github.com/urllib3/urllib3/compare/ce16b219a77ed38d76b7b1d4b55ad9f757f66361...6446fef0cf432ca035169602a1447a0d8ef53e80",
+  "released_gate": {
+    "covered_file_changed": null,
+    "error": "Unknown docagent_verified_at revision: ce16b219a77ed38d76b7b1d4b55ad9f757f66361",
+    "source": "released docagent.py"
+  },
+  "s": "ce16b219a77ed38d76b7b1d4b55ad9f757f66361",
+  "schema_version": 1,
+  "source": "cases.py run",
+  "t": "6446fef0cf432ca035169602a1447a0d8ef53e80",
+  "task": {
+    "kind": "patch",
+    "prompt": "Update the default retry-method policy in `src/urllib3/util/retry.py` so that constructing `Retry()` with no custom method set permits retries for GET and HEAD only. Preserve callers' ability to override the permitted method set explicitly. Make the smallest source change; do not disable retries altogether."
+  },
+  "written_at": "2026-11-25T21:35:09Z"
+}

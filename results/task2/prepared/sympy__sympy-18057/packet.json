@@ -1,0 +1,108 @@
+{
+  "byte_cap": 8000,
+  "bytes": 4690,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13255",
+        "K13256",
+        "K13257",
+        "K13258",
+        "K13259",
+        "K13260",
+        "K13261",
+        "K13262",
+        "K13263",
+        "K13264",
+        "K13265",
+        "K13266",
+        "K13267",
+        "K13268"
+      ],
+      "covers": "sympy/parsing/sympy_parser.py",
+      "doc_path": "docs/memory/sympy/parsing/sympy_parser.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 248.31,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02013",
+        "K02014",
+        "K02015",
+        "K02016",
+        "K02017"
+      ],
+      "covers": "sympy/core/sympify.py",
+      "doc_path": "docs/memory/sympy/core/sympify.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 221.666,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13240",
+        "K13241",
+        "K13242",
+        "K13243",
+        "K13244",
+        "K13245",
+        "K13246",
+        "K13247",
+        "K13248",
+        "K13249",
+        "K13250",
+        "K13251",
+        "K13252",
+        "K13253",
+        "K13254"
+      ],
+      "covers": "sympy/parsing/sympy_parser.py",
+      "doc_path": "docs/memory/sympy/parsing/sympy_parser.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 220.141,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13269"
+      ],
+      "covers": "sympy/parsing/sympy_parser.py",
+      "doc_path": "docs/memory/sympy/parsing/sympy_parser.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 206.064,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02018",
+        "K02019",
+        "K02020",
+        "K02021",
+        "K02022",
+        "K02023",
+        "K02024"
+      ],
+      "covers": "sympy/core/trace.py",
+      "doc_path": "docs/memory/sympy/core/trace.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 194.918,
+      "stale": false
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "64065de82d1272007f6b259b93432ae4a520725222c7f1fbfd6659c83c1d44b2",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

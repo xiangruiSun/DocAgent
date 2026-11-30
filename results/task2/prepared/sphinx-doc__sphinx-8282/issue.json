@@ -1,0 +1,43 @@
+{
+  "age_days": 30.3,
+  "environment_setup_commit": "3b85187ffa3401e88582073c23188c147857a8a3",
+  "exposed_claims": 64,
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8282:latest",
+  "instance_id": "sphinx-doc__sphinx-8282",
+  "inventory_sha256": "a4885b480f5503def46c66337789fbce60a0dfce50750ae8db7f10431858d33c",
+  "issue_sha256": "f28cd01e578358941b1d9bc5539c0bad941b354b4a2a4fe0f23991cddad85849",
+  "packet_bytes": 7617,
+  "packet_sha256": "a272e17a3152050f040920a2b1f60cd6060c87b1251f80d046dfbcc1b1e4ba03",
+  "prepared_at": "2026-11-28T21:34:07Z",
+  "repo": "sphinx-doc/sphinx",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sphinx/ext/autodoc/typehints.part01.md",
+    "docs/memory/sphinx/ext/autodoc/__init__.part02.md",
+    "docs/memory/sphinx/ext/autodoc/__init__.part01.md",
+    "docs/memory/sphinx/ext/autodoc/__init__.part04.md",
+    "docs/memory/sphinx/ext/autodoc/__init__.part05.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 137,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "33ad6147fe2ca0f8e58fd02dd1a8193d03036f4f569942e6ed71ecfc75f7164a",
+  "s": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+  "s_date": "2020-09-27T06:59:34Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-8282/s-054dc5d5df73.tar",
+  "snapshot_s_sha256": "8d8eede23dc65447619da994b218ba2b07b6f712c9fd65cc7341a4218fc4bdec",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-8282/t-2c2335bbb8af.tar",
+  "snapshot_t_sha256": "d3600472813e1c7bf27361f61fc4ff9300ddbf485636e62705cb5ba0627fbf84",
+  "t": "2c2335bbb8af99fa132e1573bbf45dc91584d5a2",
+  "t_date": "2020-10-27T15:04:10Z",
+  "timing_ms": {
+    "build_memory": 568,
+    "prepare_total": 47485,
+    "route_and_check_freshness": 4906
+  },
+  "tree_t_sha256": "5f603323ba864a3915f959a0f6578448ac39dce3408dcb44c5eef668d8b5754c",
+  "truncated_claims": 0
+}

@@ -1,0 +1,199 @@
+{
+  "actions_used": 12,
+  "arm": "static_stale",
+  "attempt_id": "sphinx-doc__sphinx-8801__static_stale__seed20261119__a01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "location": "local",
+    "model": "qwen3-coder:30b",
+    "name": "qwen3-coder-30b-task2",
+    "parameter_size": "30.5B",
+    "quantization": "Q4_K_M",
+    "version": "ollama 0.40.19"
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "checks": null,
+  "counters": {
+    "checks": 0,
+    "implementer_actions": 10,
+    "planner_actions": 2
+  },
+  "finished_at": "2026-11-28T21:52:25Z",
+  "generated_documents_in_workspace": 0,
+  "handoff": {
+    "byte_cap": 600,
+    "bytes": 600,
+    "truncated": true
+  },
+  "instance_id": "sphinx-doc__sphinx-8801",
+  "is_live": true,
+  "key": {
+    "arm": "static_stale",
+    "attempt": 1,
+    "instance_id": "sphinx-doc__sphinx-8801",
+    "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+    "seed": 20261119,
+    "solver_config_hash": "1e098d1d08d198dac59479ab5eaaa425ce154f60c4a5447967e938626bf41f2c"
+  },
+  "limits": {
+    "max_actions": 12,
+    "time_s": 360
+  },
+  "packet": {
+    "exposed_claim_ids": [
+      "K01746",
+      "K01747",
+      "K01748",
+      "K01749",
+      "K01750",
+      "K01641",
+      "K01642",
+      "K01643",
+      "K01644",
+      "K01645",
+      "K01646",
+      "K01647",
+      "K01648",
+      "K01649",
+      "K01650",
+      "K01651",
+      "K01652",
+      "K01653",
+      "K01654",
+      "K01655",
+      "K01656",
+      "K01957",
+      "K01958",
+      "K01959",
+      "K01960",
+      "K01961",
+      "K01962",
+      "K01963",
+      "K01964",
+      "K01965",
+      "K01966",
+      "K01967",
+      "K01968",
+      "K01969",
+      "K01970",
+      "K01971",
+      "K01972",
+      "K01973",
+      "K01974",
+      "K01975",
+      "K01976",
+      "K01977",
+      "K01978",
+      "K01979",
+      "K01980",
+      "K01981",
+      "K01982",
+      "K01983",
+      "K01984",
+      "K01985",
+      "K01986",
+      "K01987",
+      "K01988",
+      "K01989",
+      "K01990",
+      "K01991",
+      "K01992",
+      "K01993",
+      "K01994"
+    ],
+    "final_bytes": 7696,
+    "final_sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524",
+    "initial_bytes": 7696,
+    "initial_sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524"
+  },
+  "patch": {
+    "bytes": 0,
+    "file": "patch.diff",
+    "generation_status": "empty",
+    "human_edited": false,
+    "local_apply_check": {
+      "detail": "no patch",
+      "ok": null
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "resources": {
+    "host_min_available_mb": 421978,
+    "host_peak_used_mb": 93620,
+    "process_peak_mb": null,
+    "process_peak_note": "unavailable: no per-process sampler in the standard library",
+    "remote_memory": null,
+    "vram_peak_used_mb": 19623
+  },
+  "roles": {
+    "implementer": {
+      "actions": 10,
+      "elapsed_ms": 12782,
+      "error": null,
+      "exit_code": 0,
+      "exit_reason": "action_limit",
+      "refused_after_limit": 2,
+      "status": "action_limit",
+      "usage": {
+        "cache_read_tokens": null,
+        "input_tokens": 84353,
+        "output_tokens": 827,
+        "source": "provider_reported"
+      },
+      "wall_ms": 12897
+    },
+    "planner": {
+      "actions": 2,
+      "elapsed_ms": 5635,
+      "error": null,
+      "exit_code": 0,
+      "exit_reason": "finished_after_action_limit",
+      "refused_after_limit": 1,
+      "status": "completed",
+      "usage": {
+        "cache_read_tokens": null,
+        "input_tokens": 16599,
+        "output_tokens": 431,
+        "source": "provider_reported"
+      },
+      "wall_ms": 5718
+    }
+  },
+  "status": "action_limit",
+  "timing": {
+    "over_deadline": false,
+    "solve_ms": 18646
+  },
+  "trace": {
+    "cap_bytes": 65536,
+    "counts": {
+      "claim_exposure": 1,
+      "handoff": 1,
+      "patch": 1,
+      "refused": 3,
+      "role_terminal": 2,
+      "tool_call": 12
+    },
+    "events_total": 20,
+    "events_truncated": 0,
+    "events_written": 20,
+    "ledger": "ledger.jsonl",
+    "truncated": false
+  },
+  "usage": {
+    "cache_read_tokens": null,
+    "input_tokens": 100952,
+    "output_tokens": 1258,
+    "source": "provider_reported"
+  },
+  "workspace_tree_sha256": "a77c95d6b550f519f16779668711a1c8e52e6936efdd47509ba1f6fbc7c8d169"
+}

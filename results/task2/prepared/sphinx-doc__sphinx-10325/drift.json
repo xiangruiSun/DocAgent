@@ -1,0 +1,74 @@
+[
+  {
+    "claim_id": "K01192",
+    "evidence": "line 3315: def ASTClass.__init__(self, name: ASTNestedName, final: bool, bases: List[ASTBaseClass], attrs: List[ASTAttribute])",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.domains.cpp.ASTClass.__init__(self, name: ASTNestedName, final: bool, bases: List[ASTBaseClass])`",
+    "path": "sphinx/domains/cpp.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.domains.cpp.ASTClass.__init__"
+  },
+  {
+    "claim_id": "K01196",
+    "evidence": "line 3365: def ASTUnion.__init__(self, name: ASTNestedName, attrs: List[ASTAttribute])",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.domains.cpp.ASTUnion.__init__(self, name: ASTNestedName)`",
+    "path": "sphinx/domains/cpp.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.domains.cpp.ASTUnion.__init__"
+  },
+  {
+    "claim_id": "K01200",
+    "evidence": "line 3391: def ASTEnum.__init__(self, name: ASTNestedName, scoped: str, underlyingType: ASTType, attrs: List[ASTAttribute])",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.domains.cpp.ASTEnum.__init__(self, name: ASTNestedName, scoped: str, underlyingType: ASTType)`",
+    "path": "sphinx/domains/cpp.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.domains.cpp.ASTEnum.__init__"
+  },
+  {
+    "claim_id": "K03987",
+    "evidence": "recorded file is absent at the current revision; a missing file does not show where the symbol went",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `utils.checks.flake8ext(_func)`",
+    "path": "utils/checks.py",
+    "repairable": false,
+    "routed": false,
+    "status": "unresolved",
+    "symbol": "utils.checks.flake8ext"
+  },
+  {
+    "claim_id": "K03988",
+    "evidence": "recorded file is absent at the current revision; a missing file does not show where the symbol went",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `utils.checks.sphinx_has_header(physical_line, filename, lines, line_number)`",
+    "path": "utils/checks.py",
+    "repairable": false,
+    "routed": false,
+    "status": "unresolved",
+    "symbol": "utils.checks.sphinx_has_header"
+  },
+  {
+    "claim_id": "K03992",
+    "evidence": "recorded file is absent at the current revision; a missing file does not show where the symbol went",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `utils.jssplitter_generator.fold(jsonData, splitter)`",
+    "path": "utils/jssplitter_generator.py",
+    "repairable": false,
+    "routed": false,
+    "status": "unresolved",
+    "symbol": "utils.jssplitter_generator.fold"
+  }
+]

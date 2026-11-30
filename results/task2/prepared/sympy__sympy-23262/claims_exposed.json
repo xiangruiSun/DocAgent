@@ -1,0 +1,812 @@
+[
+  {
+    "claim_id": "K22853",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 119,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "module, reload=False",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_import",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._import",
+    "text": "signature `sympy.utilities.lambdify._import(module, reload=False)`"
+  },
+  {
+    "claim_id": "K22854",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 182,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "args: tUnion[Iterable, 'sympy.core.expr.Expr'], expr: 'sympy.core.expr.Expr', modules=None, printer=None, use_imps=True, dummify=False, cse=False",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "lambdify",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify.lambdify",
+    "text": "signature `sympy.utilities.lambdify.lambdify(args: tUnion[Iterable, 'sympy.core.expr.Expr'], expr: 'sympy.core.expr.Expr', modules=None, printer=None, use_imps=True, dummify=False, cse=False)`"
+  },
+  {
+    "claim_id": "K22855",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 925,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "modname, modlist",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_module_present",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._module_present",
+    "text": "signature `sympy.utilities.lambdify._module_present(modname, modlist)`"
+  },
+  {
+    "claim_id": "K22856",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 933,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "m",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_get_namespace",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._get_namespace",
+    "text": "signature `sympy.utilities.lambdify._get_namespace(m)`"
+  },
+  {
+    "claim_id": "K22857",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 948,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "doprint, arg",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_recursive_to_string",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._recursive_to_string",
+    "text": "signature `sympy.utilities.lambdify._recursive_to_string(doprint, arg)`"
+  },
+  {
+    "claim_id": "K22858",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 971,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "args, expr, printer=None, dummify=None",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "lambdastr",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify.lambdastr",
+    "text": "signature `sympy.utilities.lambdify.lambdastr(args, expr, printer=None, dummify=None)`"
+  },
+  {
+    "claim_id": "K22859",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1089,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, printer=None, dummify=False",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter.__init__",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter.__init__(self, printer=None, dummify=False)`"
+  },
+  {
+    "claim_id": "K22860",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1115,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, funcname, args, expr, *, cses=()",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter.doprint",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter.doprint",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter.doprint(self, funcname, args, expr, *, cses=())`"
+  },
+  {
+    "claim_id": "K22861",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1165,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "cls, ident",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter._is_safe_ident",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter._is_safe_ident",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter._is_safe_ident(cls, ident)`"
+  },
+  {
+    "claim_id": "K22862",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1169,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, args, expr",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter._preprocess",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter._preprocess",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter._preprocess(self, args, expr)`"
+  },
+  {
+    "claim_id": "K22863",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1212,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, expr, dummies_dict",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter._subexpr",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter._subexpr",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter._subexpr(self, expr, dummies_dict)`"
+  },
+  {
+    "claim_id": "K22864",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1233,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, args",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter._print_funcargwrapping",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter._print_funcargwrapping",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter._print_funcargwrapping(self, args)`"
+  },
+  {
+    "claim_id": "K22865",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1243,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, unpackto, arg",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_EvaluatorPrinter._print_unpacking",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._EvaluatorPrinter._print_unpacking",
+    "text": "signature `sympy.utilities.lambdify._EvaluatorPrinter._print_unpacking(self, unpackto, arg)`"
+  },
+  {
+    "claim_id": "K22866",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1257,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "self, lvalues, rvalue",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_TensorflowEvaluatorPrinter._print_unpacking",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._TensorflowEvaluatorPrinter._print_unpacking",
+    "text": "signature `sympy.utilities.lambdify._TensorflowEvaluatorPrinter._print_unpacking(self, lvalues, rvalue)`"
+  },
+  {
+    "claim_id": "K22867",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1281,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "expr, namespace=None",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "_imp_namespace",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify._imp_namespace",
+    "text": "signature `sympy.utilities.lambdify._imp_namespace(expr, namespace=None)`"
+  },
+  {
+    "claim_id": "K22868",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1349,
+    "path": "sympy/utilities/lambdify.py",
+    "predicate": {
+      "args": "symfunc, implementation",
+      "path": "sympy/utilities/lambdify.py",
+      "qualname": "implemented_function",
+      "type": "signature"
+    },
+    "symbol": "sympy.utilities.lambdify.implemented_function",
+    "text": "signature `sympy.utilities.lambdify.implemented_function(symfunc, implementation)`"
+  },
+  {
+    "claim_id": "K19660",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 226,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "printer, **kwargs",
+      "path": "sympy/printing/printer.py",
+      "qualname": "printer_context",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.printer_context",
+    "text": "signature `sympy.printing.printer.printer_context(printer, **kwargs)`"
+  },
+  {
+    "claim_id": "K19661",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 251,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "cls",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer._get_initial_settings",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer._get_initial_settings",
+    "text": "signature `sympy.printing.printer.Printer._get_initial_settings(cls)`"
+  },
+  {
+    "claim_id": "K19662",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 258,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self, settings=None",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer.__init__",
+    "text": "signature `sympy.printing.printer.Printer.__init__(self, settings=None)`"
+  },
+  {
+    "claim_id": "K19663",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 277,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "cls, **settings",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer.set_global_settings",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer.set_global_settings",
+    "text": "signature `sympy.printing.printer.Printer.set_global_settings(cls, **settings)`"
+  },
+  {
+    "claim_id": "K19664",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 284,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer.order",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer.order",
+    "text": "signature `sympy.printing.printer.Printer.order(self)`"
+  },
+  {
+    "claim_id": "K19665",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 290,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer.doprint",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer.doprint",
+    "text": "signature `sympy.printing.printer.Printer.doprint(self, expr)`"
+  },
+  {
+    "claim_id": "K19666",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 294,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self, expr, **kwargs",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer._print",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer._print",
+    "text": "signature `sympy.printing.printer.Printer._print(self, expr, **kwargs)`"
+  },
+  {
+    "claim_id": "K19667",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 337,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer.emptyPrinter",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer.emptyPrinter",
+    "text": "signature `sympy.printing.printer.Printer.emptyPrinter(self, expr)`"
+  },
+  {
+    "claim_id": "K19668",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 340,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self, expr, order=None",
+      "path": "sympy/printing/printer.py",
+      "qualname": "Printer._as_ordered_terms",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.Printer._as_ordered_terms",
+    "text": "signature `sympy.printing.printer.Printer._as_ordered_terms(self, expr, order=None)`"
+  },
+  {
+    "claim_id": "K19669",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 356,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "self, f, print_cls: Type[Printer]",
+      "path": "sympy/printing/printer.py",
+      "qualname": "_PrintFunction.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer._PrintFunction.__init__",
+    "text": "signature `sympy.printing.printer._PrintFunction.__init__(self, f, print_cls: Type[Printer])`"
+  },
+  {
+    "claim_id": "K19670",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 386,
+    "path": "sympy/printing/printer.py",
+    "predicate": {
+      "args": "print_cls",
+      "path": "sympy/printing/printer.py",
+      "qualname": "print_function",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.printer.print_function",
+    "text": "signature `sympy.printing.printer.print_function(print_cls)`"
+  },
+  {
+    "claim_id": "K22197",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1483,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "ArrayContraction.as_explicit",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions.ArrayContraction.as_explicit",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions.ArrayContraction.as_explicit(self)`"
+  },
+  {
+    "claim_id": "K22198",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1522,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "Reshape.shape",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions.Reshape.shape",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions.Reshape.shape(self)`"
+  },
+  {
+    "claim_id": "K22199",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1526,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "Reshape.expr",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions.Reshape.expr",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions.Reshape.expr(self)`"
+  },
+  {
+    "claim_id": "K22200",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1529,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self, *args, **kwargs",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "Reshape.doit",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions.Reshape.doit",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions.Reshape.doit(self, *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K22201",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1538,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "Reshape.as_explicit",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions.Reshape.as_explicit",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions.Reshape.as_explicit(self)`"
+  },
+  {
+    "claim_id": "K22202",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1566,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self, element, indices: Optional[List[Optional[int]]]=None",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_ArgE.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._ArgE.__init__",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._ArgE.__init__(self, element, indices: Optional[List[Optional[int]]]=None)`"
+  },
+  {
+    "claim_id": "K22203",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1586,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self, arg: int, rel: int",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_IndPos.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._IndPos.__init__",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._IndPos.__init__(self, arg: int, rel: int)`"
+  },
+  {
+    "claim_id": "K22204",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1614,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self, base_array: typing.Union[ArrayContraction, ArrayDiagonal, ArrayTensorProduct]",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_EditArrayContraction.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._EditArrayContraction.__init__",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._EditArrayContraction.__init__(self, base_array: typing.Union[ArrayContraction, ArrayDiagonal, ArrayTensorProduct])`"
+  },
+  {
+    "claim_id": "K22205",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1671,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self, arg: _ArgE, new_arg: _ArgE",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_EditArrayContraction.insert_after",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._EditArrayContraction.insert_after",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._EditArrayContraction.insert_after(self, arg: _ArgE, new_arg: _ArgE)`"
+  },
+  {
+    "claim_id": "K22206",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1675,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_EditArrayContraction.get_new_contraction_index",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._EditArrayContraction.get_new_contraction_index",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._EditArrayContraction.get_new_contraction_index(self)`"
+  },
+  {
+    "claim_id": "K22207",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1679,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_EditArrayContraction.refresh_indices",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._EditArrayContraction.refresh_indices",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._EditArrayContraction.refresh_indices(self)`"
+  },
+  {
+    "claim_id": "K22208",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1689,
+    "path": "sympy/tensor/array/expressions/array_expressions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/tensor/array/expressions/array_expressions.py",
+      "qualname": "_EditArrayContraction.merge_scalars",
+      "type": "signature"
+    },
+    "symbol": "sympy.tensor.array.expressions.array_expressions._EditArrayContraction.merge_scalars",
+    "text": "signature `sympy.tensor.array.expressions.array_expressions._EditArrayContraction.merge_scalars(self)`"
+  },
+  {
+    "claim_id": "K14882",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1334,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "JzBra.coupled_class",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.JzBra.coupled_class",
+    "text": "signature `sympy.physics.quantum.spin.JzBra.coupled_class(self)`"
+  },
+  {
+    "claim_id": "K14883",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1342,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "jcoupling, length",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "_build_coupled",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin._build_coupled",
+    "text": "signature `sympy.physics.quantum.spin._build_coupled(jcoupling, length)`"
+  },
+  {
+    "claim_id": "K14884",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1423,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, printer, *args",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._print_label",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._print_label",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._print_label(self, printer, *args)`"
+  },
+  {
+    "claim_id": "K14885",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1435,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, printer, *args",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._print_label_pretty",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._print_label_pretty",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._print_label_pretty(self, printer, *args)`"
+  },
+  {
+    "claim_id": "K14886",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1452,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, printer, *args",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._print_label_latex",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._print_label_latex",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._print_label_latex(self, printer, *args)`"
+  },
+  {
+    "claim_id": "K14887",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1465,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState.jn",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState.jn",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState.jn(self)`"
+  },
+  {
+    "claim_id": "K14888",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1469,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState.coupling",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState.coupling",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState.coupling(self)`"
+  },
+  {
+    "claim_id": "K14889",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1473,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState.coupled_jn",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState.coupled_jn",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState.coupled_jn(self)`"
+  },
+  {
+    "claim_id": "K14890",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1477,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState.coupled_n",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState.coupled_n",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState.coupled_n(self)`"
+  },
+  {
+    "claim_id": "K14891",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1481,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "cls, label",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._eval_hilbert_space",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._eval_hilbert_space",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._eval_hilbert_space(cls, label)`"
+  },
+  {
+    "claim_id": "K14892",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1493,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, **options",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._represent_coupled_base",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._represent_coupled_base",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._represent_coupled_base(self, **options)`"
+  },
+  {
+    "claim_id": "K14893",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1510,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, *args, **options",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._eval_rewrite_as_Jx",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._eval_rewrite_as_Jx",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._eval_rewrite_as_Jx(self, *args, **options)`"
+  },
+  {
+    "claim_id": "K14894",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1515,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, *args, **options",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._eval_rewrite_as_Jy",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._eval_rewrite_as_Jy",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._eval_rewrite_as_Jy(self, *args, **options)`"
+  },
+  {
+    "claim_id": "K14895",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1520,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self, *args, **options",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "CoupledSpinState._eval_rewrite_as_Jz",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.CoupledSpinState._eval_rewrite_as_Jz",
+    "text": "signature `sympy.physics.quantum.spin.CoupledSpinState._eval_rewrite_as_Jz(self, *args, **options)`"
+  },
+  {
+    "claim_id": "K14896",
+    "evidence_revision": "1c20bad333ffd26e58da0d739349bab628e78afe",
+    "kind": "signature",
+    "line": 1539,
+    "path": "sympy/physics/quantum/spin.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/quantum/spin.py",
+      "qualname": "JxKetCoupled.dual_class",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.spin.JxKetCoupled.dual_class",
+    "text": "signature `sympy.physics.quantum.spin.JxKetCoupled.dual_class(self)`"
+  }
+]

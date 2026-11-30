@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "pytest-dev__pytest-7432__static_stale__seed20261119__a01:planner",
+  "role": "planner",
+  "status": "completed",
+  "exit_reason": "finished",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3-coder:30b",
+    "version": "ollama 0.40.19",
+    "quantization": "Q4_K_M",
+    "location": "local",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "parameter_size": "30.5B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 9501,
+  "actions": 2,
+  "refused_after_limit": 0,
+  "usage": {
+    "input_tokens": 13186,
+    "output_tokens": 809,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "The issue is in `src/_pytest/skipping.py` in the `pytest_runtest_makereport` hook (lines 294-305). When `--runxfail` is used, the code should not modify skip location reporting for regular `@pytest.mark.skip` decorators. \n\nThe problem occurs because lines 294-305 execute regardless of whether `--runxfail` is active, and they attempt to change the location of skip reports from where the skip exception was raised (in skipping.py) to the item definition. This interferes with normal skip reporting.\n\nThe fix is to add a condition to check if `--runxfail` is enabled before executing lines 294-305, so that regular skip locations are preserved when using `--runxfail`.\n\nSpecifically, change line 294 from:\n```python\nelif (\n    item._store.get(skipped_by_mark_key, True)\n    and rep.skipped\n    and type(rep.longrepr) is tuple\n):\n```\n\nto:\n```python\nelif (\n    not item.config.option.runxfail\n    and item._store.get(skipped_by_mark_key, True)\n    and rep.skipped\n    and type(rep.longrepr) is tuple\n):\n```",
+  "no_patch": null
+}

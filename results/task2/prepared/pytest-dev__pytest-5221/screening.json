@@ -1,0 +1,17 @@
+{
+  "claims_at_s": 1223,
+  "claims_not_supported_at_t": 14,
+  "contradicted": 14,
+  "contradicted_exposed": [],
+  "contradicted_mentioned": [
+    "K00046"
+  ],
+  "contradicted_mentioned_exposed": [],
+  "documents_at_s": 94,
+  "instance_id": "pytest-dev__pytest-5221",
+  "router_miss": true,
+  "scope_files_changed_s_to_t": 25,
+  "skipped_ambiguous": 43,
+  "skipped_files": [],
+  "stale_documents_routed": 4
+}

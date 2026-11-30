@@ -1,0 +1,135 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7179,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01718",
+        "K01719",
+        "K01720",
+        "K01721",
+        "K01722",
+        "K01723",
+        "K01724",
+        "K01725",
+        "K01726",
+        "K01727",
+        "K01728",
+        "K01729",
+        "K01730",
+        "K01731",
+        "K01732"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part05.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 145.242,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01660",
+        "K01661",
+        "K01662",
+        "K01663",
+        "K01664",
+        "K01665",
+        "K01666",
+        "K01667",
+        "K01668",
+        "K01669",
+        "K01670",
+        "K01671",
+        "K01672",
+        "K01673",
+        "K01674",
+        "K01675"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 144.696,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02154",
+        "K02155",
+        "K02156"
+      ],
+      "covers": "sphinx/extension.py",
+      "doc_path": "docs/memory/sphinx/extension.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 144.335,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01761",
+        "K01762",
+        "K01763",
+        "K01764",
+        "K01765",
+        "K01766",
+        "K01767",
+        "K01768",
+        "K01769",
+        "K01770",
+        "K01771",
+        "K01772",
+        "K01773",
+        "K01774"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part08.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 141.754,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01692",
+        "K01693",
+        "K01694",
+        "K01695",
+        "K01696",
+        "K01697",
+        "K01698",
+        "K01699",
+        "K01700",
+        "K01701",
+        "K01702",
+        "K01703",
+        "K01704"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 141.084,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "5e60b866da0cc39c871440905d4f4f54903c98164db2a765d41419fd5903728c",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

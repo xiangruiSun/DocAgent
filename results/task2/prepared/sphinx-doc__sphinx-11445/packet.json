@@ -1,0 +1,103 @@
+{
+  "byte_cap": 8000,
+  "bytes": 5299,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01630",
+        "K01631",
+        "K01632",
+        "K01633",
+        "K01634",
+        "K01635",
+        "K01636",
+        "K01637"
+      ],
+      "covers": "sphinx/environment/collectors/toctree.py",
+      "doc_path": "docs/memory/sphinx/environment/collectors/toctree.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 172.566,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01596",
+        "K01597",
+        "K01598",
+        "K01599",
+        "K01600",
+        "K01601",
+        "K01602"
+      ],
+      "covers": "sphinx/environment/adapters/toctree.py",
+      "doc_path": "docs/memory/sphinx/environment/adapters/toctree.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 170.741,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02851",
+        "K02852",
+        "K02853",
+        "K02854",
+        "K02855",
+        "K02856"
+      ],
+      "covers": "sphinx/util/rst.py",
+      "doc_path": "docs/memory/sphinx/util/rst.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 151.525,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02627",
+        "K02628",
+        "K02629",
+        "K02630",
+        "K02631",
+        "K02632",
+        "K02633",
+        "K02634",
+        "K02635",
+        "K02636",
+        "K02637",
+        "K02638",
+        "K02639"
+      ],
+      "covers": "sphinx/util/docutils.py",
+      "doc_path": "docs/memory/sphinx/util/docutils.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 143.987,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02590",
+        "K02591",
+        "K02592"
+      ],
+      "covers": "sphinx/util/display.py",
+      "doc_path": "docs/memory/sphinx/util/display.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 141.171,
+      "stale": false
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "b8370b8c0a46534c5f902e1ab1f6c529be566bc2e119b7663ad2e62b781b3390",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

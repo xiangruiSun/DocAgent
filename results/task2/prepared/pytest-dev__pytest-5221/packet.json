@@ -1,0 +1,141 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7119,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00078",
+        "K00079",
+        "K00080",
+        "K00081",
+        "K00082",
+        "K00083",
+        "K00084",
+        "K00085",
+        "K00086",
+        "K00087",
+        "K00088",
+        "K00089",
+        "K00090",
+        "K00091",
+        "K00092",
+        "K00093"
+      ],
+      "covers": "src/_pytest/_code/source.py",
+      "doc_path": "docs/memory/src/_pytest/_code/source.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 99.33,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "src/_pytest/deprecated.py"
+      ],
+      "claim_ids": [
+        "K00407",
+        "K00408"
+      ],
+      "covers": "src/_pytest/deprecated.py",
+      "doc_path": "docs/memory/src/_pytest/deprecated.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 72.112,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "claim_ids": [
+        "K00122",
+        "K00123",
+        "K00124",
+        "K00125",
+        "K00126",
+        "K00127",
+        "K00128",
+        "K00129",
+        "K00130",
+        "K00131",
+        "K00132",
+        "K00133",
+        "K00134",
+        "K00135",
+        "K00136",
+        "K00137",
+        "K00138"
+      ],
+      "covers": "src/_pytest/assertion/rewrite.py",
+      "doc_path": "docs/memory/src/_pytest/assertion/rewrite.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 71.552,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/fixtures.py"
+      ],
+      "claim_ids": [
+        "K00498",
+        "K00499",
+        "K00500",
+        "K00501",
+        "K00502",
+        "K00503",
+        "K00504",
+        "K00505",
+        "K00506",
+        "K00507",
+        "K00508",
+        "K00509",
+        "K00510",
+        "K00511",
+        "K00512",
+        "K00513"
+      ],
+      "covers": "src/_pytest/fixtures.py",
+      "doc_path": "docs/memory/src/_pytest/fixtures.part04.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 71.552,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/fixtures.py"
+      ],
+      "claim_ids": [
+        "K00482",
+        "K00483",
+        "K00484",
+        "K00485",
+        "K00486",
+        "K00487",
+        "K00488",
+        "K00489",
+        "K00490",
+        "K00491",
+        "K00492",
+        "K00493",
+        "K00494",
+        "K00495",
+        "K00496",
+        "K00497"
+      ],
+      "covers": "src/_pytest/fixtures.py",
+      "doc_path": "docs/memory/src/_pytest/fixtures.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 70.859,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "deff561b42b481314e57d40076b0e2dcd5b08d1d7b254791e3ec3db40aeb7457",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

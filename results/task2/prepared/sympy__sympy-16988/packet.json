@@ -1,0 +1,141 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7204,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01082",
+        "K01083",
+        "K01084",
+        "K01085",
+        "K01086",
+        "K01087"
+      ],
+      "covers": "sympy/concrete/guess.py",
+      "doc_path": "docs/memory/sympy/concrete/guess.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 140.123,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/functions/elementary/piecewise.py"
+      ],
+      "claim_ids": [
+        "K02440",
+        "K02441",
+        "K02442",
+        "K02443",
+        "K02444",
+        "K02445",
+        "K02446",
+        "K02447",
+        "K02448",
+        "K02449",
+        "K02450",
+        "K02451",
+        "K02452",
+        "K02453",
+        "K02454"
+      ],
+      "covers": "sympy/functions/elementary/piecewise.py",
+      "doc_path": "docs/memory/sympy/functions/elementary/piecewise.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 129.137,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/functions/elementary/piecewise.py"
+      ],
+      "claim_ids": [
+        "K02455",
+        "K02456",
+        "K02457",
+        "K02458",
+        "K02459",
+        "K02460",
+        "K02461",
+        "K02462",
+        "K02463",
+        "K02464",
+        "K02465"
+      ],
+      "covers": "sympy/functions/elementary/piecewise.py",
+      "doc_path": "docs/memory/sympy/functions/elementary/piecewise.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 129.137,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K11478",
+        "K11479",
+        "K11480",
+        "K11481",
+        "K11482",
+        "K11483",
+        "K11484",
+        "K11485",
+        "K11486",
+        "K11487",
+        "K11488",
+        "K11489",
+        "K11490",
+        "K11491",
+        "K11492",
+        "K11493"
+      ],
+      "covers": "sympy/simplify/cse_main.py",
+      "doc_path": "docs/memory/sympy/simplify/cse_main.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 77.277,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/sets/sets.py"
+      ],
+      "claim_ids": [
+        "K11425",
+        "K11426",
+        "K11427",
+        "K11428",
+        "K11429",
+        "K11430",
+        "K11431",
+        "K11432",
+        "K11433",
+        "K11434",
+        "K11435",
+        "K11436",
+        "K11437",
+        "K11438",
+        "K11439",
+        "K11440",
+        "K11441",
+        "K11442",
+        "K11443",
+        "K11444",
+        "K11445"
+      ],
+      "covers": "sympy/sets/sets.py",
+      "doc_path": "docs/memory/sympy/sets/sets.part04.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 76.584,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "8fc12825a25a93798becd527b764ef83ff9340f1d17fd511ff2d2563fd6f51bf",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

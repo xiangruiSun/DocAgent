@@ -1,0 +1,62 @@
+[
+  {
+    "claim_id": "K13943",
+    "evidence": "no definition of Medium.intrinsic_impedance in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.physics.optics.medium.Medium.intrinsic_impedance(self)`",
+    "path": "sympy/physics/optics/medium.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.physics.optics.medium.Medium.intrinsic_impedance"
+  },
+  {
+    "claim_id": "K13946",
+    "evidence": "no definition of Medium.permittivity in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.physics.optics.medium.Medium.permittivity(self)`",
+    "path": "sympy/physics/optics/medium.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.physics.optics.medium.Medium.permittivity"
+  },
+  {
+    "claim_id": "K13947",
+    "evidence": "no definition of Medium.permeability in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.physics.optics.medium.Medium.permeability(self)`",
+    "path": "sympy/physics/optics/medium.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.physics.optics.medium.Medium.permeability"
+  },
+  {
+    "claim_id": "K19456",
+    "evidence": "line 1555: def PrettyPrinter._print_Function(self, e, sort=False, func_name=None, left='(', right=')')",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.printing.pretty.pretty.PrettyPrinter._print_Function(self, e, sort=False, func_name=None)`",
+    "path": "sympy/printing/pretty/pretty.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.printing.pretty.pretty.PrettyPrinter._print_Function"
+  },
+  {
+    "claim_id": "K19461",
+    "evidence": "line 1573: def PrettyPrinter._helper_print_function(self, func, args, sort=False, func_name=None, delimiter=', ', elementwise=False, left='(', right=')')",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.printing.pretty.pretty.PrettyPrinter._helper_print_function(self, func, args, sort=False, func_name=None, delimiter=', ', elementwise=False)`",
+    "path": "sympy/printing/pretty/pretty.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.printing.pretty.pretty.PrettyPrinter._helper_print_function"
+  }
+]

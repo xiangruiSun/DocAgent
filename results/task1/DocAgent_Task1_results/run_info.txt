@@ -1,0 +1,3 @@
+batch_id=20261125T210910Z-943
+model=qwen3:8b
+workdir=/workspace/docagent-task1

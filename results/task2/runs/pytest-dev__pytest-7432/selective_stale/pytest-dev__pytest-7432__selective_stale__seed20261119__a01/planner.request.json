@@ -1,0 +1,34 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "location": "local",
+    "model": "qwen3-coder:30b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261119,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "/workspace/docagent-task2/runs/pytest-dev__pytest-7432/selective_stale/pytest-dev__pytest-7432__selective_stale__seed20261119__a01/packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "skipping: --runxfail breaks pytest.mark.skip location reporting\npytest versions: 5.4.x, current master\n\nWhen `@pytest.mark.skip`/`skipif` marks are used to skip a test, for example\n\n```py\nimport pytest\n@pytest.mark.skip\ndef test_skip_location() -> None:\n    assert 0\n```\n\nthe expected skip location reported should point to the item itself, and this is indeed what happens when running with `pytest -rs`:\n\n```\nSKIPPED [1] test_it.py:3: unconditional skip\n```\n\nHowever, adding `pytest -rs --runxfail` breaks this:\n\n```\nSKIPPED [1] src/_pytest/skipping.py:238: unconditional skip\n```\n\nThe `--runxfail` is only about xfail and should not affect this at all.\n\n---\n\nHint: the bug is in `src/_pytest/skipping.py`, the `pytest_runtest_makereport` hook.\n",
+  "limits": {
+    "max_actions": 2,
+    "time_s": 120.0
+  },
+  "out": {
+    "events": "/workspace/docagent-task2/runs/pytest-dev__pytest-7432/selective_stale/pytest-dev__pytest-7432__selective_stale__seed20261119__a01/planner.events.jsonl",
+    "result": "/workspace/docagent-task2/runs/pytest-dev__pytest-7432/selective_stale/pytest-dev__pytest-7432__selective_stale__seed20261119__a01/planner.result.json"
+  },
+  "prompt_path": "/workspace/docagent-task2/runs/pytest-dev__pytest-7432/selective_stale/pytest-dev__pytest-7432__selective_stale__seed20261119__a01/planner.prompt.txt",
+  "read_only": true,
+  "role": "planner",
+  "run_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01:planner",
+  "schema_version": 1,
+  "seed": 20261119,
+  "workspace": "/tmp/docagent-bench-work/pytest-dev__pytest-7432__selective_stale__seed20261119__a01/ws"
+}

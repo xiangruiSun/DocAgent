@@ -1,0 +1,138 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6548,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "src/_pytest/reports.py"
+      ],
+      "claim_ids": [
+        "K01042",
+        "K01043",
+        "K01044",
+        "K01045",
+        "K01046"
+      ],
+      "covers": "src/_pytest/reports.py",
+      "doc_path": "docs/memory/src/_pytest/reports.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 115.648,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/reports.py"
+      ],
+      "claim_ids": [
+        "K01024",
+        "K01025",
+        "K01026",
+        "K01027",
+        "K01028",
+        "K01029",
+        "K01030",
+        "K01031",
+        "K01032",
+        "K01033",
+        "K01034",
+        "K01035",
+        "K01036",
+        "K01037",
+        "K01038",
+        "K01039",
+        "K01040",
+        "K01041"
+      ],
+      "covers": "src/_pytest/reports.py",
+      "doc_path": "docs/memory/src/_pytest/reports.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 112.907,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "claim_ids": [
+        "K00122",
+        "K00123",
+        "K00124",
+        "K00125",
+        "K00126",
+        "K00127",
+        "K00128",
+        "K00129",
+        "K00130",
+        "K00131",
+        "K00132",
+        "K00133",
+        "K00134",
+        "K00135",
+        "K00136",
+        "K00137",
+        "K00138"
+      ],
+      "covers": "src/_pytest/assertion/rewrite.py",
+      "doc_path": "docs/memory/src/_pytest/assertion/rewrite.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 106.802,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "claim_ids": [
+        "K00139",
+        "K00140",
+        "K00141",
+        "K00142",
+        "K00143",
+        "K00144",
+        "K00145",
+        "K00146",
+        "K00147",
+        "K00148",
+        "K00149",
+        "K00150",
+        "K00151",
+        "K00152",
+        "K00153"
+      ],
+      "covers": "src/_pytest/assertion/rewrite.py",
+      "doc_path": "docs/memory/src/_pytest/assertion/rewrite.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 106.802,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00099",
+        "K00100",
+        "K00101",
+        "K00102",
+        "K00103",
+        "K00104",
+        "K00105",
+        "K00106",
+        "K00107"
+      ],
+      "covers": "src/_pytest/assertion/__init__.py",
+      "doc_path": "docs/memory/src/_pytest/assertion/__init__.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 101.921,
+      "stale": false
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "a337a1b600648e235cf2d11efad1d29f1e4aa6ea9b2f6854107e6335ec7738eb",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

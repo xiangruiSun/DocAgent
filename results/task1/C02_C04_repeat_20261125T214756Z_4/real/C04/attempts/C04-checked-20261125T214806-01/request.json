@@ -1,0 +1,33 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "runpod",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261119,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "/workspace/docagent-task1/C02_C04_repeat_20261125T214756Z_4/real/C04/attempts/C04-checked-20261125T214806-01/packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "Add a small function named `add_two(number)` in `src/sample/simple.py` that returns its numeric argument plus two. Preserve the existing `add_one(number)` behavior and the module's public simplicity. Keep the change minimal.",
+  "limits": {
+    "max_actions": 7,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "/workspace/docagent-task1/C02_C04_repeat_20261125T214756Z_4/real/C04/attempts/C04-checked-20261125T214806-01/agent.events.jsonl",
+    "result": "/workspace/docagent-task1/C02_C04_repeat_20261125T214756Z_4/real/C04/attempts/C04-checked-20261125T214806-01/agent.result.json"
+  },
+  "prompt_path": "/workspace/docagent-task1/C02_C04_repeat_20261125T214756Z_4/real/C04/attempts/C04-checked-20261125T214806-01/prompt.txt",
+  "read_only": false,
+  "role": "solver",
+  "run_id": "C04-checked-20261125T214806-01",
+  "schema_version": 1,
+  "workspace": "/tmp/case-ws-687113np/ws"
+}

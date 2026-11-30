@@ -1,0 +1,43 @@
+{
+  "age_days": 30.2,
+  "environment_setup_commit": "fd40404e72921b9e52a5f9582246e4a6cd96c431",
+  "exposed_claims": 61,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-22840:latest",
+  "instance_id": "sympy__sympy-22840",
+  "inventory_sha256": "2fa60ceeb6680815533555af8a11fbcbf52c1a068c8cf9f677b9a1ce05bacb01",
+  "issue_sha256": "6722c7125fa55203303dc7fb4bf053d1626adadccd5eb32bc782345f881f2aa3",
+  "packet_bytes": 6665,
+  "packet_sha256": "2caa06eefb66903ed0a962df97b359f593ec952c13387a880a79a72ee54ebb4a",
+  "prepared_at": "2026-11-28T21:38:16Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/matrices/expressions/matexpr.part03.md",
+    "docs/memory/sympy/matrices/expressions/transpose.part01.md",
+    "docs/memory/sympy/matrices/expressions/matexpr.part04.md",
+    "docs/memory/sympy/matrices/expressions/sets.part01.md",
+    "docs/memory/sympy/matrices/expressions/hadamard.part01.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 223,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "395e3e2a69a38f2daed8f31a3cdb77b1c65eeebb125edf63da9e7caa78129dcc",
+  "s": "81cd2630631e315586f796646a7f9268e71bf484",
+  "s_date": "2021-12-11T18:48:46Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-22840/s-81cd2630631e.tar",
+  "snapshot_s_sha256": "bac396b62b9cda99857f1c8206accc16dc4bbe3885029274ac1005ec37cdf196",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-22840/t-d822fcba1811.tar",
+  "snapshot_t_sha256": "b6b00281632585d9183441a2588f2fe68ba9729ad5d28b9bd29dd1e72d13e735",
+  "t": "d822fcba181155b85ff2b29fe525adbafb22b448",
+  "t_date": "2022-01-10T23:36:03Z",
+  "timing_ms": {
+    "build_memory": 5491,
+    "prepare_total": 114185,
+    "route_and_check_freshness": 32540
+  },
+  "tree_t_sha256": "83acbf566f3cbbe9e46323a2d9de03e8c78d42b8080ee5d4ecd5eaf551648418",
+  "truncated_claims": 0
+}

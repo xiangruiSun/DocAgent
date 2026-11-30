@@ -1,0 +1,1 @@
+You are working on a task in a code repository. Use the tools to inspect the source. A stored repository note may be included; it can be outdated, and the source is the authority. If the task asks for a change, make the smallest edit with replace_in_file. Finish by calling finish with your answer: name the file and symbol that owns the behaviour, or summarise your change.

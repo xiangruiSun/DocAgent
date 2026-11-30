@@ -1,0 +1,396 @@
+{
+  "check_ms": 32,
+  "checker": "experimental-claim-checker-1",
+  "checks": 3,
+  "decisions": [
+    {
+      "check_ms": 13,
+      "claim_id": "K03529",
+      "evidence": "line 278: def DenseMatrix.equals(self, other, failing_expression=False)",
+      "line": 278,
+      "old_text": "signature `sympy.matrices.dense.DenseMatrix.equals(self, other, failing_expression=False)`",
+      "path": "sympy/matrices/dense.py",
+      "policy_action": "reuse",
+      "repair_text": null,
+      "status": "supported",
+      "symbol": "sympy.matrices.dense.DenseMatrix.equals"
+    },
+    {
+      "check_ms": 9,
+      "claim_id": "K03530",
+      "evidence": "line 323: def DenseMatrix.eye(cls, n)",
+      "line": 323,
+      "old_text": "signature `sympy.matrices.dense.DenseMatrix.eye(cls, n)`",
+      "path": "sympy/matrices/dense.py",
+      "policy_action": "reuse",
+      "repair_text": null,
+      "status": "supported",
+      "symbol": "sympy.matrices.dense.DenseMatrix.eye"
+    },
+    {
+      "check_ms": 9,
+      "claim_id": "K03531",
+      "evidence": "no definition of DenseMatrix.is_Identity in the current file; new location unknown",
+      "line": null,
+      "old_text": "signature `sympy.matrices.dense.DenseMatrix.is_Identity(self)`",
+      "path": "sympy/matrices/dense.py",
+      "policy_action": "omit",
+      "repair_text": null,
+      "status": "contradicted",
+      "symbol": "sympy.matrices.dense.DenseMatrix.is_Identity"
+    }
+  ],
+  "skipped": [
+    {
+      "claim_id": "K03532",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03533",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03534",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03535",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03536",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03537",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03538",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03539",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03540",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03541",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03542",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03543",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03544",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03545",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03546",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03566",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03511",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03512",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03513",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03514",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03515",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03516",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03517",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03518",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03519",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03520",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03521",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03522",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03523",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03524",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03525",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03526",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03527",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03528",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03547",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03548",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03549",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03550",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03551",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03552",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03553",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03554",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03555",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03556",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03557",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03558",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03559",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03560",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03561",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03562",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03563",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03564",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03565",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03793",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03794",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03795",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03796",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03797",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03798",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03799",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03800",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03801",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03802",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03803",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03804",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03805",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03806",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03807",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03808",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K03809",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    }
+  ],
+  "suspect_claims": 73
+}

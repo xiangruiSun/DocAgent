@@ -1,0 +1,43 @@
+{
+  "age_days": 31.5,
+  "environment_setup_commit": "3f560cd67239f75840cc7a439ab54d8509c855f6",
+  "exposed_claims": 36,
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8506:latest",
+  "instance_id": "sphinx-doc__sphinx-8506",
+  "inventory_sha256": "169c143b0a7b984599e93ed840130e202b8c73ccfa88ea07e6f61ef48c25ac6e",
+  "issue_sha256": "8ccc58a78f4c95e014b980473d1c0bff54567f19e06e1731a3c5a2f8858fa42c",
+  "packet_bytes": 4610,
+  "packet_sha256": "b55262dc260fc0e617948f6277f9be6699a69ec1fd1f2b4ab83294a7aeb533d9",
+  "prepared_at": "2026-11-28T21:28:49Z",
+  "repo": "sphinx-doc/sphinx",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sphinx/util/matching.part01.md",
+    "docs/memory/sphinx/events.part01.md",
+    "docs/memory/sphinx/search/it.part01.md",
+    "docs/memory/sphinx/domains/rst.part02.md",
+    "docs/memory/sphinx/domains/rst.part01.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 333,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "35c23fed77bfc4204c49759451f13119117d997ef5ea3022cf622a2a41f7b128",
+  "s": "293dced4d4213d924310160a112d0907e02f8059",
+  "s_date": "2020-10-28T02:02:25Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-8506/s-293dced4d421.tar",
+  "snapshot_s_sha256": "e99c2478ecd0d9b0294c9b5752279648926d1dd64d53f22ec9e5c291a9924ca4",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-8506/t-e4bd3bd3ddd4.tar",
+  "snapshot_t_sha256": "b5ee1ecb730a4050e87d025bf96c1579dc90bdf26d8d8ade52d11e8b454a5e07",
+  "t": "e4bd3bd3ddd42c6642ff779a4f7381f219655c2c",
+  "t_date": "2020-11-28T13:56:12Z",
+  "timing_ms": {
+    "build_memory": 574,
+    "prepare_total": 57254,
+    "route_and_check_freshness": 4965
+  },
+  "tree_t_sha256": "a601030c48c394fc77009a677a707426ad36f9e7c2c0654036b40663efa052dd",
+  "truncated_claims": 0
+}

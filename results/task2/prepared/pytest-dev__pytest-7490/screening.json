@@ -1,0 +1,41 @@
+{
+  "claims_at_s": 1314,
+  "claims_not_supported_at_t": 144,
+  "contradicted": 133,
+  "contradicted_exposed": [
+    "K00787"
+  ],
+  "contradicted_mentioned": [
+    "K01005",
+    "K01007",
+    "K01012",
+    "K01014",
+    "K01015",
+    "K01016",
+    "K01017",
+    "K01018",
+    "K01019",
+    "K01021",
+    "K01022",
+    "K01034",
+    "K01042",
+    "K01043",
+    "K01049",
+    "K01053",
+    "K01057",
+    "K01059",
+    "K01060",
+    "K01061",
+    "K01063",
+    "K01067",
+    "K01077"
+  ],
+  "contradicted_mentioned_exposed": [],
+  "documents_at_s": 112,
+  "instance_id": "pytest-dev__pytest-7490",
+  "router_miss": true,
+  "scope_files_changed_s_to_t": 41,
+  "skipped_ambiguous": 65,
+  "skipped_files": [],
+  "stale_documents_routed": 3
+}

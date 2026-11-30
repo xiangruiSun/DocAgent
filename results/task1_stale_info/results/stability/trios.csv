@@ -1,0 +1,10 @@
+round,case,source_only,blind,checked,pair_outcome,hashes_match,control_has_no_note
+1,S01,fail,fail,pass,improved,True,True
+1,S02,pass,fail,pass,improved,True,True
+1,S03,fail,fail,fail,both_fail,True,True
+2,S01,fail,fail,pass,improved,True,True
+2,S02,pass,fail,pass,improved,True,True
+2,S03,fail,fail,fail,both_fail,True,True
+3,S01,fail,fail,pass,improved,True,True
+3,S02,pass,fail,pass,improved,True,True
+3,S03,fail,fail,fail,both_fail,True,True

@@ -1,0 +1,111 @@
+{
+  "byte_cap": 8000,
+  "bytes": 4872,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sphinx/ext/viewcode.py"
+      ],
+      "claim_ids": [
+        "K02119",
+        "K02120",
+        "K02121",
+        "K02122",
+        "K02123",
+        "K02124"
+      ],
+      "covers": "sphinx/ext/viewcode.py",
+      "doc_path": "docs/memory/sphinx/ext/viewcode.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 168.357,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/search/no.py"
+      ],
+      "claim_ids": [
+        "K02380",
+        "K02381"
+      ],
+      "covers": "sphinx/search/no.py",
+      "doc_path": "docs/memory/sphinx/search/no.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 138.658,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/project.py"
+      ],
+      "claim_ids": [
+        "K02179",
+        "K02180",
+        "K02181",
+        "K02182",
+        "K02183"
+      ],
+      "covers": "sphinx/project.py",
+      "doc_path": "docs/memory/sphinx/project.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 129.496,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autosummary/generate.py"
+      ],
+      "claim_ids": [
+        "K01883",
+        "K01884",
+        "K01885",
+        "K01886",
+        "K01887",
+        "K01888",
+        "K01889"
+      ],
+      "covers": "sphinx/ext/autosummary/generate.py",
+      "doc_path": "docs/memory/sphinx/ext/autosummary/generate.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 124.498,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/builders/html/__init__.py"
+      ],
+      "claim_ids": [
+        "K00219",
+        "K00220",
+        "K00221",
+        "K00222",
+        "K00223",
+        "K00224",
+        "K00225",
+        "K00226",
+        "K00227",
+        "K00228",
+        "K00229",
+        "K00230",
+        "K00231",
+        "K00232",
+        "K00233"
+      ],
+      "covers": "sphinx/builders/html/__init__.py",
+      "doc_path": "docs/memory/sphinx/builders/html/__init__.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 120.601,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "480ee3ccc14c12a08fb22c819db9663894b679bb50b05741fa65c1670fe11fab",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

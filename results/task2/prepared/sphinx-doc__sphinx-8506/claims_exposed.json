@@ -1,0 +1,542 @@
+[
+  {
+    "claim_id": "K02750",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 17,
+    "path": "sphinx/util/matching.py",
+    "predicate": {
+      "args": "pat: str",
+      "path": "sphinx/util/matching.py",
+      "qualname": "_translate_pattern",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.matching._translate_pattern",
+    "text": "signature `sphinx.util.matching._translate_pattern(pat: str)`"
+  },
+  {
+    "claim_id": "K02751",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 63,
+    "path": "sphinx/util/matching.py",
+    "predicate": {
+      "args": "patterns: List[str]",
+      "path": "sphinx/util/matching.py",
+      "qualname": "compile_matchers",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.matching.compile_matchers",
+    "text": "signature `sphinx.util.matching.compile_matchers(patterns: List[str])`"
+  },
+  {
+    "claim_id": "K02752",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 74,
+    "path": "sphinx/util/matching.py",
+    "predicate": {
+      "args": "self, patterns: List[str]",
+      "path": "sphinx/util/matching.py",
+      "qualname": "Matcher.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.matching.Matcher.__init__",
+    "text": "signature `sphinx.util.matching.Matcher.__init__(self, patterns: List[str])`"
+  },
+  {
+    "claim_id": "K02753",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 81,
+    "path": "sphinx/util/matching.py",
+    "predicate": {
+      "args": "self, string: str",
+      "path": "sphinx/util/matching.py",
+      "qualname": "Matcher.match",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.matching.Matcher.match",
+    "text": "signature `sphinx.util.matching.Matcher.match(self, string: str)`"
+  },
+  {
+    "claim_id": "K02754",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 92,
+    "path": "sphinx/util/matching.py",
+    "predicate": {
+      "args": "name: str, pat: str",
+      "path": "sphinx/util/matching.py",
+      "qualname": "patmatch",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.matching.patmatch",
+    "text": "signature `sphinx.util.matching.patmatch(name: str, pat: str)`"
+  },
+  {
+    "claim_id": "K02755",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 99,
+    "path": "sphinx/util/matching.py",
+    "predicate": {
+      "args": "names: Iterable[str], pat: str",
+      "path": "sphinx/util/matching.py",
+      "qualname": "patfilter",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.matching.patfilter",
+    "text": "signature `sphinx.util.matching.patfilter(names: Iterable[str], pat: str)`"
+  },
+  {
+    "claim_id": "K01636",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 60,
+    "path": "sphinx/events.py",
+    "predicate": {
+      "args": "self, app: 'Sphinx'=None",
+      "path": "sphinx/events.py",
+      "qualname": "EventManager.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.events.EventManager.__init__",
+    "text": "signature `sphinx.events.EventManager.__init__(self, app: 'Sphinx'=None)`"
+  },
+  {
+    "claim_id": "K01637",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 69,
+    "path": "sphinx/events.py",
+    "predicate": {
+      "args": "self, name: str",
+      "path": "sphinx/events.py",
+      "qualname": "EventManager.add",
+      "type": "signature"
+    },
+    "symbol": "sphinx.events.EventManager.add",
+    "text": "signature `sphinx.events.EventManager.add(self, name: str)`"
+  },
+  {
+    "claim_id": "K01638",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 75,
+    "path": "sphinx/events.py",
+    "predicate": {
+      "args": "self, name: str, callback: Callable, priority: int",
+      "path": "sphinx/events.py",
+      "qualname": "EventManager.connect",
+      "type": "signature"
+    },
+    "symbol": "sphinx.events.EventManager.connect",
+    "text": "signature `sphinx.events.EventManager.connect(self, name: str, callback: Callable, priority: int)`"
+  },
+  {
+    "claim_id": "K01639",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 85,
+    "path": "sphinx/events.py",
+    "predicate": {
+      "args": "self, listener_id: int",
+      "path": "sphinx/events.py",
+      "qualname": "EventManager.disconnect",
+      "type": "signature"
+    },
+    "symbol": "sphinx.events.EventManager.disconnect",
+    "text": "signature `sphinx.events.EventManager.disconnect(self, listener_id: int)`"
+  },
+  {
+    "claim_id": "K01640",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 92,
+    "path": "sphinx/events.py",
+    "predicate": {
+      "args": "self, name: str, *args: Any, allowed_exceptions: Tuple['Type[Exception]', ...]=()",
+      "path": "sphinx/events.py",
+      "qualname": "EventManager.emit",
+      "type": "signature"
+    },
+    "symbol": "sphinx.events.EventManager.emit",
+    "text": "signature `sphinx.events.EventManager.emit(self, name: str, *args: Any, allowed_exceptions: Tuple['Type[Exception]', ...]=())`"
+  },
+  {
+    "claim_id": "K01641",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 121,
+    "path": "sphinx/events.py",
+    "predicate": {
+      "args": "self, name: str, *args: Any, allowed_exceptions: Tuple['Type[Exception]', ...]=()",
+      "path": "sphinx/events.py",
+      "qualname": "EventManager.emit_firstresult",
+      "type": "signature"
+    },
+    "symbol": "sphinx.events.EventManager.emit_firstresult",
+    "text": "signature `sphinx.events.EventManager.emit_firstresult(self, name: str, *args: Any, allowed_exceptions: Tuple['Type[Exception]', ...]=())`"
+  },
+  {
+    "claim_id": "K02328",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 325,
+    "path": "sphinx/search/it.py",
+    "predicate": {
+      "args": "self, options: Dict",
+      "path": "sphinx/search/it.py",
+      "qualname": "SearchItalian.init",
+      "type": "signature"
+    },
+    "symbol": "sphinx.search.it.SearchItalian.init",
+    "text": "signature `sphinx.search.it.SearchItalian.init(self, options: Dict)`"
+  },
+  {
+    "claim_id": "K02329",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 328,
+    "path": "sphinx/search/it.py",
+    "predicate": {
+      "args": "self, word: str",
+      "path": "sphinx/search/it.py",
+      "qualname": "SearchItalian.stem",
+      "type": "signature"
+    },
+    "symbol": "sphinx.search.it.SearchItalian.stem",
+    "text": "signature `sphinx.search.it.SearchItalian.stem(self, word: str)`"
+  },
+  {
+    "claim_id": "K01493",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 230,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, objtype: str, name: str, node_id: str, location: Any=None",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.note_object",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.note_object",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.note_object(self, objtype: str, name: str, node_id: str, location: Any=None)`"
+  },
+  {
+    "claim_id": "K01494",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 238,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, docname: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.clear_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.clear_doc",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.clear_doc(self, docname: str)`"
+  },
+  {
+    "claim_id": "K01495",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 243,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, docnames: List[str], otherdata: Dict",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.merge_domaindata",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.merge_domaindata",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.merge_domaindata(self, docnames: List[str], otherdata: Dict)`"
+  },
+  {
+    "claim_id": "K01496",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 249,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, env: BuildEnvironment, fromdocname: str, builder: Builder, typ: str, target: str, node: pending_xref, contnode: Element",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.resolve_xref",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.resolve_xref",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.resolve_xref(self, env: BuildEnvironment, fromdocname: str, builder: Builder, typ: str, target: str, node: pending_xref, contnode: Element)`"
+  },
+  {
+    "claim_id": "K01497",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 260,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, env: BuildEnvironment, fromdocname: str, builder: Builder, target: str, node: pending_xref, contnode: Element",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.resolve_any_xref",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.resolve_any_xref",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.resolve_any_xref(self, env: BuildEnvironment, fromdocname: str, builder: Builder, target: str, node: pending_xref, contnode: Element)`"
+  },
+  {
+    "claim_id": "K01498",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 272,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.get_objects",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.get_objects",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.get_objects(self)`"
+  },
+  {
+    "claim_id": "K01499",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 277,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "app: Sphinx",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "setup",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.setup",
+    "text": "signature `sphinx.domains.rst.setup(app: Sphinx)`"
+  },
+  {
+    "claim_id": "K01478",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 41,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, name: str, sig: str, signode: desc_signature",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTMarkup.add_target_and_index",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTMarkup.add_target_and_index",
+    "text": "signature `sphinx.domains.rst.ReSTMarkup.add_target_and_index(self, name: str, sig: str, signode: desc_signature)`"
+  },
+  {
+    "claim_id": "K01479",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 60,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, objectname: str, name: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTMarkup.get_index_text",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTMarkup.get_index_text",
+    "text": "signature `sphinx.domains.rst.ReSTMarkup.get_index_text(self, objectname: str, name: str)`"
+  },
+  {
+    "claim_id": "K01480",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 63,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, name: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTMarkup.make_old_id",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTMarkup.make_old_id",
+    "text": "signature `sphinx.domains.rst.ReSTMarkup.make_old_id(self, name: str)`"
+  },
+  {
+    "claim_id": "K01481",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 72,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "d: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "parse_directive",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.parse_directive",
+    "text": "signature `sphinx.domains.rst.parse_directive(d: str)`"
+  },
+  {
+    "claim_id": "K01482",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 96,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, sig: str, signode: desc_signature",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirective.handle_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirective.handle_signature",
+    "text": "signature `sphinx.domains.rst.ReSTDirective.handle_signature(self, sig: str, signode: desc_signature)`"
+  },
+  {
+    "claim_id": "K01483",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 104,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, objectname: str, name: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirective.get_index_text",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirective.get_index_text",
+    "text": "signature `sphinx.domains.rst.ReSTDirective.get_index_text(self, objectname: str, name: str)`"
+  },
+  {
+    "claim_id": "K01484",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 107,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirective.before_content",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirective.before_content",
+    "text": "signature `sphinx.domains.rst.ReSTDirective.before_content(self)`"
+  },
+  {
+    "claim_id": "K01485",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 112,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirective.after_content",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirective.after_content",
+    "text": "signature `sphinx.domains.rst.ReSTDirective.after_content(self)`"
+  },
+  {
+    "claim_id": "K01486",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 127,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, sig: str, signode: desc_signature",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirectiveOption.handle_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirectiveOption.handle_signature",
+    "text": "signature `sphinx.domains.rst.ReSTDirectiveOption.handle_signature(self, sig: str, signode: desc_signature)`"
+  },
+  {
+    "claim_id": "K01487",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 141,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, name: str, sig: str, signode: desc_signature",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirectiveOption.add_target_and_index",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirectiveOption.add_target_and_index",
+    "text": "signature `sphinx.domains.rst.ReSTDirectiveOption.add_target_and_index(self, name: str, sig: str, signode: desc_signature)`"
+  },
+  {
+    "claim_id": "K01488",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 175,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirectiveOption.current_directive",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirectiveOption.current_directive",
+    "text": "signature `sphinx.domains.rst.ReSTDirectiveOption.current_directive(self)`"
+  },
+  {
+    "claim_id": "K01489",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 182,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, name: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDirectiveOption.make_old_id",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDirectiveOption.make_old_id",
+    "text": "signature `sphinx.domains.rst.ReSTDirectiveOption.make_old_id(self, name: str)`"
+  },
+  {
+    "claim_id": "K01490",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 195,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, sig: str, signode: desc_signature",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTRole.handle_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTRole.handle_signature",
+    "text": "signature `sphinx.domains.rst.ReSTRole.handle_signature(self, sig: str, signode: desc_signature)`"
+  },
+  {
+    "claim_id": "K01491",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 199,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self, objectname: str, name: str",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTRole.get_index_text",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTRole.get_index_text",
+    "text": "signature `sphinx.domains.rst.ReSTRole.get_index_text(self, objectname: str, name: str)`"
+  },
+  {
+    "claim_id": "K01492",
+    "evidence_revision": "293dced4d4213d924310160a112d0907e02f8059",
+    "kind": "signature",
+    "line": 227,
+    "path": "sphinx/domains/rst.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/domains/rst.py",
+      "qualname": "ReSTDomain.objects",
+      "type": "signature"
+    },
+    "symbol": "sphinx.domains.rst.ReSTDomain.objects",
+    "text": "signature `sphinx.domains.rst.ReSTDomain.objects(self)`"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "local",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261121,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "<package>\\results\\round_03\\S03\\attempts\\S03-blind-20261130T144404-01\\packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "Extend the trusted-host check `host_is_trusted` so that a trusted-list entry of exactly `*` matches every non-empty hostname. All existing matching rules must keep working, and every caller in the package must see the new behaviour. Make the smallest source change.",
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "<package>\\results\\round_03\\S03\\attempts\\S03-blind-20261130T144404-01\\agent.events.jsonl",
+    "result": "<package>\\results\\round_03\\S03\\attempts\\S03-blind-20261130T144404-01\\agent.result.json"
+  },
+  "prompt_path": "<package>\\results\\round_03\\S03\\attempts\\S03-blind-20261130T144404-01\\prompt.txt",
+  "read_only": false,
+  "role": "solver",
+  "run_id": "S03-blind-20261130T144404-01",
+  "schema_version": 1,
+  "workspace": "<temp>\\case-ws-k7ame264\\ws"
+}

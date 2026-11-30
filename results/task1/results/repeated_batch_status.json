@@ -1,0 +1,120 @@
+{
+  "rounds": 3,
+  "extra": false,
+  "model": "qwen3:8b",
+  "wrapper_commit": "bb246ceeb7b51b85b16264a1e971e58e01b3f45f",
+  "upstream_commit": "d44ab1bb365fb7c151577dbd321a52fbf06d38ae",
+  "started_at": "2026-11-25T21:34:51.995476+00:00",
+  "success": true,
+  "results": {
+    "primary": {
+      "expected_sessions": 24,
+      "live_sessions": 24,
+      "matched_pairs": 12,
+      "expected_pairs": 12,
+      "paired_outcomes": {
+        "both_fail": 1,
+        "both_pass": 6,
+        "improved": 5
+      }
+    }
+  },
+  "steps": [
+    {
+      "stage": "01_smoke",
+      "returncode": 0,
+      "duration_seconds": 0.64
+    },
+    {
+      "stage": "02_validate_primary",
+      "returncode": 0,
+      "duration_seconds": 0.18
+    },
+    {
+      "stage": "03_source_audit",
+      "returncode": 0,
+      "duration_seconds": 0.12
+    },
+    {
+      "stage": "04_ollama",
+      "returncode": 0,
+      "duration_seconds": 0.02
+    },
+    {
+      "stage": "r1_primary_C01",
+      "returncode": 0,
+      "duration_seconds": 16.49
+    },
+    {
+      "stage": "r1_primary_C02",
+      "returncode": 0,
+      "duration_seconds": 9.91
+    },
+    {
+      "stage": "r1_primary_C03",
+      "returncode": 0,
+      "duration_seconds": 3.8
+    },
+    {
+      "stage": "r1_primary_C04",
+      "returncode": 0,
+      "duration_seconds": 5.48
+    },
+    {
+      "stage": "report_r1_primary",
+      "returncode": 0,
+      "duration_seconds": 0.1
+    },
+    {
+      "stage": "r2_primary_C01",
+      "returncode": 0,
+      "duration_seconds": 10.79
+    },
+    {
+      "stage": "r2_primary_C02",
+      "returncode": 0,
+      "duration_seconds": 10.09
+    },
+    {
+      "stage": "r2_primary_C03",
+      "returncode": 0,
+      "duration_seconds": 3.55
+    },
+    {
+      "stage": "r2_primary_C04",
+      "returncode": 0,
+      "duration_seconds": 5.46
+    },
+    {
+      "stage": "report_r2_primary",
+      "returncode": 0,
+      "duration_seconds": 0.08
+    },
+    {
+      "stage": "r3_primary_C01",
+      "returncode": 0,
+      "duration_seconds": 10.53
+    },
+    {
+      "stage": "r3_primary_C02",
+      "returncode": 0,
+      "duration_seconds": 9.66
+    },
+    {
+      "stage": "r3_primary_C03",
+      "returncode": 0,
+      "duration_seconds": 3.57
+    },
+    {
+      "stage": "r3_primary_C04",
+      "returncode": 0,
+      "duration_seconds": 5.54
+    },
+    {
+      "stage": "report_r3_primary",
+      "returncode": 0,
+      "duration_seconds": 0.1
+    }
+  ],
+  "finished_at": "2026-11-25T21:36:28.115767+00:00"
+}

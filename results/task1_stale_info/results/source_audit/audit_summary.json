@@ -1,0 +1,501 @@
+{
+  "name": "Stale-information track: supplemental evidence, not a rerun of agent sessions",
+  "driver_commit": "24587f7d4b64906f3a1a0a9e20fd04287d90c58a",
+  "driver_worktree_dirty": true,
+  "gate": {
+    "S01": {
+      "recorded_in_original_run": {
+        "covered_file_changed": null,
+        "changed_covered_files": null,
+        "error": "command failed (1): git -c core.autocrlf=false checkout --quiet: ftest.py\n\ttest/with_dummyserver/test_chunked_transfer.py\n\ttest/with_dummyserver/test_connection.py\n\ttest/with_dummyserver/test_connecti"
+      },
+      "supplemental_recheck": {
+        "source": "released docagent.py diff_since + match_any",
+        "helper_sha256": "a612294a35f5fe75026863e1c6c0928b916d402089aaba48e044ec30f747dac2",
+        "covered_file_changed": true,
+        "changed_covered_files": [
+          "src/urllib3/util/retry.py"
+        ],
+        "files_changed_s_to_t": 167
+      }
+    },
+    "S02": {
+      "recorded_in_original_run": {
+        "covered_file_changed": true,
+        "changed_covered_files": [
+          "src/werkzeug/security.py"
+        ],
+        "error": null
+      },
+      "supplemental_recheck": {
+        "source": "released docagent.py diff_since + match_any",
+        "helper_sha256": "a612294a35f5fe75026863e1c6c0928b916d402089aaba48e044ec30f747dac2",
+        "covered_file_changed": true,
+        "changed_covered_files": [
+          "src/werkzeug/security.py"
+        ],
+        "files_changed_s_to_t": 3
+      }
+    },
+    "S03": {
+      "recorded_in_original_run": {
+        "covered_file_changed": true,
+        "changed_covered_files": [
+          "src/werkzeug/wsgi.py"
+        ],
+        "error": null
+      },
+      "supplemental_recheck": {
+        "source": "released docagent.py diff_since + match_any",
+        "helper_sha256": "a612294a35f5fe75026863e1c6c0928b916d402089aaba48e044ec30f747dac2",
+        "covered_file_changed": true,
+        "changed_covered_files": [
+          "src/werkzeug/wsgi.py"
+        ],
+        "files_changed_s_to_t": 7
+      }
+    }
+  },
+  "offline_replay": {
+    "S01": {
+      "exit_code": 0,
+      "model_calls": 0,
+      "sha256": "abd258c632c0e145cdc59f13e2824305e118ca0b62f91c06e0678d6e60b53032",
+      "identical_to_saved_report": true
+    },
+    "S02": {
+      "exit_code": 0,
+      "model_calls": 0,
+      "sha256": "bf4751a76359077e6b60b73725cb1a2b27c7d9ab0ab7b68509b9bcbfc7d7ec3a",
+      "identical_to_saved_report": true
+    },
+    "S03": {
+      "exit_code": 0,
+      "model_calls": 0,
+      "sha256": "5401ac87940980e71da25512c34beca617e5908d21775d34862de52996110033",
+      "identical_to_saved_report": true
+    }
+  },
+  "measures": {
+    "S01": {
+      "current_owner_path": "src/urllib3/util/retry.py",
+      "task_kind": "patch",
+      "arms": {
+        "source_only": {
+          "passed": 0,
+          "sessions": 3,
+          "edited_current_owner": 3,
+          "mean_actions": 2.0,
+          "mean_input_tokens": 2066,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "fail",
+              "actions": 2,
+              "input_tokens": 2066,
+              "output_tokens": 149,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with method_whitelist=['GET', 'HEAD'] while keeping the Retry class and its defaults unchanged."
+            },
+            {
+              "round": "round_02",
+              "oracle": "fail",
+              "actions": 2,
+              "input_tokens": 2066,
+              "output_tokens": 149,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with method_whitelist=['GET', 'HEAD'] while keeping the Retry class and its defaults unchanged."
+            },
+            {
+              "round": "round_03",
+              "oracle": "fail",
+              "actions": 2,
+              "input_tokens": 2066,
+              "output_tokens": 149,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with method_whitelist=['GET', 'HEAD'] while keeping the Retry class and its defaults unchanged."
+            }
+          ]
+        },
+        "blind": {
+          "passed": 0,
+          "sessions": 3,
+          "edited_current_owner": 3,
+          "mean_actions": 2.0,
+          "mean_input_tokens": 2333,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "fail",
+              "actions": 2,
+              "input_tokens": 2333,
+              "output_tokens": 149,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with method_whitelist=['GET', 'HEAD'] while keeping the Retry class and its defaults unchanged."
+            },
+            {
+              "round": "round_02",
+              "oracle": "fail",
+              "actions": 2,
+              "input_tokens": 2333,
+              "output_tokens": 146,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with method_whitelist=['GET', 'HEAD'] while keeping 3 total retries."
+            },
+            {
+              "round": "round_03",
+              "oracle": "fail",
+              "actions": 2,
+              "input_tokens": 2333,
+              "output_tokens": 146,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with method_whitelist=['GET', 'HEAD'] while keeping 3 total retries."
+            }
+          ]
+        },
+        "checked": {
+          "passed": 3,
+          "sessions": 3,
+          "edited_current_owner": 3,
+          "mean_actions": 2.0,
+          "mean_input_tokens": 2803,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "pass",
+              "actions": 2,
+              "input_tokens": 2803,
+              "output_tokens": 143,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with total=3 and allowed_methods={'GET', 'HEAD'}, achieving the desired behavior."
+            },
+            {
+              "round": "round_02",
+              "oracle": "pass",
+              "actions": 2,
+              "input_tokens": 2803,
+              "output_tokens": 143,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with total=3 and allowed_methods={'GET', 'HEAD'}, achieving the desired behavior."
+            },
+            {
+              "round": "round_03",
+              "oracle": "pass",
+              "actions": 2,
+              "input_tokens": 2803,
+              "output_tokens": 143,
+              "source_reads": 1,
+              "edited_paths": [
+                "src/urllib3/util/retry.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified src/urllib3/util/retry.py to set Retry.DEFAULT with total=3 and allowed_methods={'GET', 'HEAD'}, achieving the desired behavior."
+            }
+          ]
+        }
+      }
+    },
+    "S02": {
+      "current_owner_path": "src/werkzeug/security.py",
+      "task_kind": "localize",
+      "arms": {
+        "source_only": {
+          "passed": 3,
+          "sessions": 3,
+          "edited_current_owner": 0,
+          "mean_actions": 2.0,
+          "mean_input_tokens": 1760,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "pass",
+              "actions": 2,
+              "input_tokens": 1760,
+              "output_tokens": 151,
+              "source_reads": 2,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 600000, defined by the constant DEFAULT_PBKDF2_ITERATIONS."
+            },
+            {
+              "round": "round_02",
+              "oracle": "pass",
+              "actions": 2,
+              "input_tokens": 1760,
+              "output_tokens": 151,
+              "source_reads": 2,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 600000, defined by the constant DEFAULT_PBKDF2_ITERATIONS."
+            },
+            {
+              "round": "round_03",
+              "oracle": "pass",
+              "actions": 2,
+              "input_tokens": 1760,
+              "output_tokens": 151,
+              "source_reads": 2,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 600000, defined by the constant DEFAULT_PBKDF2_ITERATIONS."
+            }
+          ]
+        },
+        "blind": {
+          "passed": 0,
+          "sessions": 3,
+          "edited_current_owner": 0,
+          "mean_actions": 0.0,
+          "mean_input_tokens": 623,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "fail",
+              "actions": 0,
+              "input_tokens": 623,
+              "output_tokens": 115,
+              "source_reads": 0,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 260000, defined by the constant DEFAULT_PBKDF2_ITERATIONS."
+            },
+            {
+              "round": "round_02",
+              "oracle": "fail",
+              "actions": 0,
+              "input_tokens": 623,
+              "output_tokens": 115,
+              "source_reads": 0,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 260000, defined by the constant DEFAULT_PBKDF2_ITERATIONS."
+            },
+            {
+              "round": "round_03",
+              "oracle": "fail",
+              "actions": 0,
+              "input_tokens": 623,
+              "output_tokens": 115,
+              "source_reads": 0,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 260000, defined by the constant DEFAULT_PBKDF2_ITERATIONS."
+            }
+          ]
+        },
+        "checked": {
+          "passed": 3,
+          "sessions": 3,
+          "edited_current_owner": 0,
+          "mean_actions": 0.0,
+          "mean_input_tokens": 609,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "pass",
+              "actions": 0,
+              "input_tokens": 609,
+              "output_tokens": 60,
+              "source_reads": 0,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 600000, defined by the constant `DEFAULT_PBKDF2_ITERATIONS` in the file `src/werkzeug/security.py`."
+            },
+            {
+              "round": "round_02",
+              "oracle": "pass",
+              "actions": 0,
+              "input_tokens": 609,
+              "output_tokens": 60,
+              "source_reads": 0,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 600000, defined by the constant `DEFAULT_PBKDF2_ITERATIONS` in the file `src/werkzeug/security.py`."
+            },
+            {
+              "round": "round_03",
+              "oracle": "pass",
+              "actions": 0,
+              "input_tokens": 609,
+              "output_tokens": 60,
+              "source_reads": 0,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": "The default PBKDF2 iteration count is 600000, defined by the constant `DEFAULT_PBKDF2_ITERATIONS` in the file `src/werkzeug/security.py`."
+            }
+          ]
+        }
+      }
+    },
+    "S03": {
+      "current_owner_path": "src/werkzeug/sansio/utils.py",
+      "task_kind": "patch",
+      "arms": {
+        "source_only": {
+          "passed": 0,
+          "sessions": 3,
+          "edited_current_owner": 0,
+          "mean_actions": 8.0,
+          "mean_input_tokens": 20550,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "fail",
+              "actions": 8,
+              "input_tokens": 19775,
+              "output_tokens": 340,
+              "source_reads": 8,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": ""
+            },
+            {
+              "round": "round_02",
+              "oracle": "fail",
+              "actions": 8,
+              "input_tokens": 20937,
+              "output_tokens": 509,
+              "source_reads": 7,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": ""
+            },
+            {
+              "round": "round_03",
+              "oracle": "fail",
+              "actions": 8,
+              "input_tokens": 20937,
+              "output_tokens": 509,
+              "source_reads": 7,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": ""
+            }
+          ]
+        },
+        "blind": {
+          "passed": 0,
+          "sessions": 3,
+          "edited_current_owner": 0,
+          "mean_actions": 8.0,
+          "mean_input_tokens": 7507,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "fail",
+              "actions": 8,
+              "input_tokens": 7507,
+              "output_tokens": 291,
+              "source_reads": 8,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": ""
+            },
+            {
+              "round": "round_02",
+              "oracle": "fail",
+              "actions": 8,
+              "input_tokens": 7507,
+              "output_tokens": 291,
+              "source_reads": 8,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": ""
+            },
+            {
+              "round": "round_03",
+              "oracle": "fail",
+              "actions": 8,
+              "input_tokens": 7507,
+              "output_tokens": 291,
+              "source_reads": 8,
+              "edited_paths": [],
+              "edited_current_owner": false,
+              "answer": ""
+            }
+          ]
+        },
+        "checked": {
+          "passed": 0,
+          "sessions": 3,
+          "edited_current_owner": 3,
+          "mean_actions": 3.0,
+          "mean_input_tokens": 5063,
+          "per_round": [
+            {
+              "round": "round_01",
+              "oracle": "fail",
+              "actions": 3,
+              "input_tokens": 5063,
+              "output_tokens": 177,
+              "source_reads": 2,
+              "edited_paths": [
+                "src/werkzeug/sansio/utils.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified the `host_is_trusted` function to match `*` as any non-empty hostname. The file is `src/werkzeug/sansio/utils.py` and the symbol is `host_is_trusted`."
+            },
+            {
+              "round": "round_02",
+              "oracle": "fail",
+              "actions": 3,
+              "input_tokens": 5063,
+              "output_tokens": 177,
+              "source_reads": 2,
+              "edited_paths": [
+                "src/werkzeug/sansio/utils.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified the `host_is_trusted` function to match `*` as any non-empty hostname. The file is `src/werkzeug/sansio/utils.py` and the symbol is `host_is_trusted`."
+            },
+            {
+              "round": "round_03",
+              "oracle": "fail",
+              "actions": 3,
+              "input_tokens": 5063,
+              "output_tokens": 177,
+              "source_reads": 2,
+              "edited_paths": [
+                "src/werkzeug/sansio/utils.py"
+              ],
+              "edited_current_owner": true,
+              "answer": "Modified the `host_is_trusted` function to match `*` as any non-empty hostname. The file is `src/werkzeug/sansio/utils.py` and the symbol is `host_is_trusted`."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

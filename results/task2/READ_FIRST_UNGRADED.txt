@@ -1,0 +1,1 @@
+Real Qwen Agent patches are included. Official SWE-bench scores are not. Base/gold controls were intentionally deferred; this diverges from the Task 2 required experiment order. Report any such deviation and do not claim resolution before official grading.

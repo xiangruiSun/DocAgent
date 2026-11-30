@@ -1,0 +1,127 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6665,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K12665",
+        "K12666",
+        "K12667",
+        "K12668",
+        "K12669",
+        "K12670",
+        "K12671",
+        "K12672",
+        "K12673",
+        "K12674",
+        "K12675",
+        "K12676",
+        "K12677",
+        "K12678",
+        "K12679"
+      ],
+      "covers": "sympy/matrices/expressions/matexpr.py",
+      "doc_path": "docs/memory/sympy/matrices/expressions/matexpr.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 181.032,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K12796",
+        "K12797",
+        "K12798",
+        "K12799",
+        "K12800",
+        "K12801",
+        "K12802",
+        "K12803",
+        "K12804",
+        "K12805",
+        "K12806",
+        "K12807",
+        "K12808"
+      ],
+      "covers": "sympy/matrices/expressions/transpose.py",
+      "doc_path": "docs/memory/sympy/matrices/expressions/transpose.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 169.758,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K12680",
+        "K12681",
+        "K12682",
+        "K12683",
+        "K12684",
+        "K12685",
+        "K12686",
+        "K12687",
+        "K12688",
+        "K12689",
+        "K12690",
+        "K12691",
+        "K12692"
+      ],
+      "covers": "sympy/matrices/expressions/matexpr.py",
+      "doc_path": "docs/memory/sympy/matrices/expressions/matexpr.part04.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 169.728,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K12740",
+        "K12741",
+        "K12742",
+        "K12743"
+      ],
+      "covers": "sympy/matrices/expressions/sets.py",
+      "doc_path": "docs/memory/sympy/matrices/expressions/sets.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 169.232,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K12573",
+        "K12574",
+        "K12575",
+        "K12576",
+        "K12577",
+        "K12578",
+        "K12579",
+        "K12580",
+        "K12581",
+        "K12582",
+        "K12583",
+        "K12584",
+        "K12585",
+        "K12586",
+        "K12587",
+        "K12588"
+      ],
+      "covers": "sympy/matrices/expressions/hadamard.py",
+      "doc_path": "docs/memory/sympy/matrices/expressions/hadamard.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 168.952,
+      "stale": false
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "2caa06eefb66903ed0a962df97b359f593ec952c13387a880a79a72ee54ebb4a",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

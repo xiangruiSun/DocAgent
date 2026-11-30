@@ -1,0 +1,3 @@
+The issue is in `src/_pytest/assertion/rewrite.py` at line 760 in the `is_rewrite_disabled` method. The error occurs because when a Python file starts with a number (like `1`), the AST parser treats it as a statement rather than a docstring, and this integer value gets passed to the `is_rewrite_disabled` function where it's checked for membership with `"PYTEST_DONT_REWRITE"` using the `in` operator. Since integers are not iterable, this causes a TypeError.
+
+The fix needs to ensure that the `docstring` parameter is properly checked to be a string before attempting the `in` operation. The method

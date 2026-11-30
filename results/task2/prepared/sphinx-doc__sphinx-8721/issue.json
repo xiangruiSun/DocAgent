@@ -1,0 +1,43 @@
+{
+  "age_days": 31.0,
+  "environment_setup_commit": "4f8cb861e3b29186b38248fe81e4944fd987fcce",
+  "exposed_claims": 35,
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8721:latest",
+  "instance_id": "sphinx-doc__sphinx-8721",
+  "inventory_sha256": "deeb8a2bed74bc65dfa1465621af4e2eb5fb32675879bf02ec8074da2ae615a1",
+  "issue_sha256": "684041d7ab737dd04914a0017b92d238cd8dae72182457e3f3a21f494e7acb3e",
+  "packet_bytes": 4872,
+  "packet_sha256": "480ee3ccc14c12a08fb22c819db9663894b679bb50b05741fa65c1670fe11fab",
+  "prepared_at": "2026-11-28T21:36:21Z",
+  "repo": "sphinx-doc/sphinx",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sphinx/ext/viewcode.part01.md",
+    "docs/memory/sphinx/search/no.part01.md",
+    "docs/memory/sphinx/project.part01.md",
+    "docs/memory/sphinx/ext/autosummary/generate.part02.md",
+    "docs/memory/sphinx/builders/html/__init__.part03.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 371,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "89596e8d6be144e28097ab733624832707d396ee2fa77ae5442e413a212214f5",
+  "s": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+  "s_date": "2020-12-20T12:29:23Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-8721/s-a7e10c1d3600.tar",
+  "snapshot_s_sha256": "ca76f4e5d886b79d8f51e0b106c5654ec134f505acaeaf4e9ced409c615ff2b4",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-8721/t-82ef497a8c88.tar",
+  "snapshot_t_sha256": "d187e029f35e40ba9bd554125eabd383bcc0c5668566734d045d050cb997fcae",
+  "t": "82ef497a8c88f0f6e50d84520e7276bfbf65025d",
+  "t_date": "2021-01-20T12:12:22Z",
+  "timing_ms": {
+    "build_memory": 604,
+    "prepare_total": 61762,
+    "route_and_check_freshness": 5703
+  },
+  "tree_t_sha256": "c7229e34d318cc3fe171a35de8723075341f3639c6cd413ce81807fa074364d2",
+  "truncated_claims": 0
+}

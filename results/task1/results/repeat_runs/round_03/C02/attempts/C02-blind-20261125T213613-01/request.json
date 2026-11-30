@@ -1,0 +1,33 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "runpod",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261121,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_03/C02/attempts/C02-blind-20261125T213613-01/packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "Update the default retry-method policy in `src/urllib3/util/retry.py` so that constructing `Retry()` with no custom method set permits retries for GET and HEAD only. Preserve callers' ability to override the permitted method set explicitly. Make the smallest source change; do not disable retries altogether.",
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_03/C02/attempts/C02-blind-20261125T213613-01/agent.events.jsonl",
+    "result": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_03/C02/attempts/C02-blind-20261125T213613-01/agent.result.json"
+  },
+  "prompt_path": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_03/C02/attempts/C02-blind-20261125T213613-01/prompt.txt",
+  "read_only": false,
+  "role": "solver",
+  "run_id": "C02-blind-20261125T213613-01",
+  "schema_version": 1,
+  "workspace": "/tmp/case-ws-rdmj1jp5/ws"
+}

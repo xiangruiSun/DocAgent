@@ -1,0 +1,917 @@
+[
+  {
+    "claim_id": "K12665",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 396,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixExpr.canonicalize",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixExpr.canonicalize",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixExpr.canonicalize(self)`"
+  },
+  {
+    "claim_id": "K12666",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 399,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixExpr.as_coeff_mmul",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixExpr.as_coeff_mmul",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixExpr.as_coeff_mmul(self)`"
+  },
+  {
+    "claim_id": "K12667",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 403,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "expr, first_index=None, last_index=None, dimensions=None",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixExpr.from_index_summation",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixExpr.from_index_summation",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixExpr.from_index_summation(expr, first_index=None, last_index=None, dimensions=None)`"
+  },
+  {
+    "claim_id": "K12668",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 454,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, func",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixExpr.applyfunc",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixExpr.applyfunc",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixExpr.applyfunc(self, func)`"
+  },
+  {
+    "claim_id": "K12669",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 470,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "cls",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "get_postprocessor",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.get_postprocessor",
+    "text": "signature `sympy.matrices.expressions.matexpr.get_postprocessor(cls)`"
+  },
+  {
+    "claim_id": "K12670",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 515,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "expr, x, old_algorithm=False",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_matrix_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._matrix_derivative",
+    "text": "signature `sympy.matrices.expressions.matexpr._matrix_derivative(expr, x, old_algorithm=False)`"
+  },
+  {
+    "claim_id": "K12671",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 534,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "expr, x",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_matrix_derivative_old_algorithm",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._matrix_derivative_old_algorithm",
+    "text": "signature `sympy.matrices.expressions.matexpr._matrix_derivative_old_algorithm(expr, x)`"
+  },
+  {
+    "claim_id": "K12672",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 604,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, **kwargs",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixElement.doit",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixElement.doit",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixElement.doit(self, **kwargs)`"
+  },
+  {
+    "claim_id": "K12673",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 613,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixElement.indices",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixElement.indices",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixElement.indices(self)`"
+  },
+  {
+    "claim_id": "K12674",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 616,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, v",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixElement._eval_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixElement._eval_derivative",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixElement._eval_derivative(self, v)`"
+  },
+  {
+    "claim_id": "K12675",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 679,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol.shape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol.shape",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol.shape(self)`"
+  },
+  {
+    "claim_id": "K12676",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 683,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol.name",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol.name",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol.name(self)`"
+  },
+  {
+    "claim_id": "K12677",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 686,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, i, j, **kwargs",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol._entry",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol._entry",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol._entry(self, i, j, **kwargs)`"
+  },
+  {
+    "claim_id": "K12678",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 690,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol.free_symbols",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol.free_symbols",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol.free_symbols(self)`"
+  },
+  {
+    "claim_id": "K12679",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 693,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, **kwargs",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol._eval_simplify",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol._eval_simplify",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol._eval_simplify(self, **kwargs)`"
+  },
+  {
+    "claim_id": "K12796",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 34,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self, **hints",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose.doit",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose.doit",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose.doit(self, **hints)`"
+  },
+  {
+    "claim_id": "K12797",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 46,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose.arg",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose.arg",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose.arg(self)`"
+  },
+  {
+    "claim_id": "K12798",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 50,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose.shape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose.shape",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose.shape(self)`"
+  },
+  {
+    "claim_id": "K12799",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 53,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self, i, j, expand=False, **kwargs",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._entry",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._entry",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._entry(self, i, j, expand=False, **kwargs)`"
+  },
+  {
+    "claim_id": "K12800",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 56,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_adjoint",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_adjoint",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_adjoint(self)`"
+  },
+  {
+    "claim_id": "K12801",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 59,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_conjugate",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_conjugate",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_conjugate(self)`"
+  },
+  {
+    "claim_id": "K12802",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 62,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_transpose",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_transpose(self)`"
+  },
+  {
+    "claim_id": "K12803",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 65,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_trace",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_trace",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_trace(self)`"
+  },
+  {
+    "claim_id": "K12804",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 69,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_determinant",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_determinant",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_determinant(self)`"
+  },
+  {
+    "claim_id": "K12805",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 73,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_derivative",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_derivative(self, x)`"
+  },
+  {
+    "claim_id": "K12806",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 77,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "Transpose._eval_derivative_matrix_lines",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.Transpose._eval_derivative_matrix_lines",
+    "text": "signature `sympy.matrices.expressions.transpose.Transpose._eval_derivative_matrix_lines(self, x)`"
+  },
+  {
+    "claim_id": "K12807",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 82,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "expr",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.transpose",
+    "text": "signature `sympy.matrices.expressions.transpose.transpose(expr)`"
+  },
+  {
+    "claim_id": "K12808",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 91,
+    "path": "sympy/matrices/expressions/transpose.py",
+    "predicate": {
+      "args": "expr, assumptions",
+      "path": "sympy/matrices/expressions/transpose.py",
+      "qualname": "refine_Transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.transpose.refine_Transpose",
+    "text": "signature `sympy.matrices.expressions.transpose.refine_Transpose(expr, assumptions)`"
+  },
+  {
+    "claim_id": "K12680",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 696,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol._eval_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol._eval_derivative",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol._eval_derivative(self, x)`"
+  },
+  {
+    "claim_id": "K12681",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 700,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "MatrixSymbol._eval_derivative_matrix_lines",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.MatrixSymbol._eval_derivative_matrix_lines",
+    "text": "signature `sympy.matrices.expressions.matexpr.MatrixSymbol._eval_derivative_matrix_lines(self, x)`"
+  },
+  {
+    "claim_id": "K12682",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 715,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "expr",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "matrix_symbols",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr.matrix_symbols",
+    "text": "signature `sympy.matrices.expressions.matexpr.matrix_symbols(expr)`"
+  },
+  {
+    "claim_id": "K12683",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 733,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, lines, higher=S.One",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.__init__",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.__init__(self, lines, higher=S.One)`"
+  },
+  {
+    "claim_id": "K12684",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 766,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.transpose",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.transpose(self)`"
+  },
+  {
+    "claim_id": "K12685",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 773,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "expr",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs._build",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs._build",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs._build(expr)`"
+  },
+  {
+    "claim_id": "K12686",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 784,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.build",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.build",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.build(self)`"
+  },
+  {
+    "claim_id": "K12687",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 791,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.matrix_form",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.matrix_form",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.matrix_form(self)`"
+  },
+  {
+    "claim_id": "K12688",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 813,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.rank",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.rank",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.rank(self)`"
+  },
+  {
+    "claim_id": "K12689",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 827,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, pointer, other",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs._multiply_pointer",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs._multiply_pointer",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs._multiply_pointer(self, pointer, other)`"
+  },
+  {
+    "claim_id": "K12690",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 848,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.append_first",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.append_first",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.append_first(self, other)`"
+  },
+  {
+    "claim_id": "K12691",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 851,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_LeftRightArgs.append_second",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._LeftRightArgs.append_second",
+    "text": "signature `sympy.matrices.expressions.matexpr._LeftRightArgs.append_second(self, other)`"
+  },
+  {
+    "claim_id": "K12692",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 855,
+    "path": "sympy/matrices/expressions/matexpr.py",
+    "predicate": {
+      "args": "x",
+      "path": "sympy/matrices/expressions/matexpr.py",
+      "qualname": "_make_matrix",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.matexpr._make_matrix",
+    "text": "signature `sympy.matrices.expressions.matexpr._make_matrix(x)`"
+  },
+  {
+    "claim_id": "K12740",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 38,
+    "path": "sympy/matrices/expressions/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/sets.py",
+      "qualname": "MatrixSet.shape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.sets.MatrixSet.shape",
+    "text": "signature `sympy.matrices.expressions.sets.MatrixSet.shape(self)`"
+  },
+  {
+    "claim_id": "K12741",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 42,
+    "path": "sympy/matrices/expressions/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/sets.py",
+      "qualname": "MatrixSet.set",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.sets.MatrixSet.set",
+    "text": "signature `sympy.matrices.expressions.sets.MatrixSet.set(self)`"
+  },
+  {
+    "claim_id": "K12742",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 45,
+    "path": "sympy/matrices/expressions/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/matrices/expressions/sets.py",
+      "qualname": "MatrixSet._contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.sets.MatrixSet._contains",
+    "text": "signature `sympy.matrices.expressions.sets.MatrixSet._contains(self, other)`"
+  },
+  {
+    "claim_id": "K12743",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 56,
+    "path": "sympy/matrices/expressions/sets.py",
+    "predicate": {
+      "args": "cls, dim",
+      "path": "sympy/matrices/expressions/sets.py",
+      "qualname": "MatrixSet._check_dim",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.sets.MatrixSet._check_dim",
+    "text": "signature `sympy.matrices.expressions.sets.MatrixSet._check_dim(cls, dim)`"
+  },
+  {
+    "claim_id": "K12573",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 13,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "*matrices",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "hadamard_product",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.hadamard_product",
+    "text": "signature `sympy.matrices.expressions.hadamard.hadamard_product(*matrices)`"
+  },
+  {
+    "claim_id": "K12574",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 75,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardProduct.shape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardProduct.shape",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardProduct.shape(self)`"
+  },
+  {
+    "claim_id": "K12575",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 78,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self, i, j, **kwargs",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardProduct._entry",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardProduct._entry",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardProduct._entry(self, i, j, **kwargs)`"
+  },
+  {
+    "claim_id": "K12576",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 81,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardProduct._eval_transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardProduct._eval_transpose",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardProduct._eval_transpose(self)`"
+  },
+  {
+    "claim_id": "K12577",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 85,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self, **ignored",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardProduct.doit",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardProduct.doit",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardProduct.doit(self, **ignored)`"
+  },
+  {
+    "claim_id": "K12578",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 100,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardProduct._eval_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardProduct._eval_derivative",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardProduct._eval_derivative(self, x)`"
+  },
+  {
+    "claim_id": "K12579",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 108,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardProduct._eval_derivative_matrix_lines",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardProduct._eval_derivative_matrix_lines",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardProduct._eval_derivative_matrix_lines(self, x)`"
+  },
+  {
+    "claim_id": "K12580",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 150,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "*args",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "validate",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.validate",
+    "text": "signature `sympy.matrices.expressions.hadamard.validate(*args)`"
+  },
+  {
+    "claim_id": "K12581",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 161,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "x",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "canonicalize",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.canonicalize",
+    "text": "signature `sympy.matrices.expressions.hadamard.canonicalize(x)`"
+  },
+  {
+    "claim_id": "K12582",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 296,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "base, exp",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "hadamard_power",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.hadamard_power",
+    "text": "signature `sympy.matrices.expressions.hadamard.hadamard_power(base, exp)`"
+  },
+  {
+    "claim_id": "K12583",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 382,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardPower.base",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardPower.base",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardPower.base(self)`"
+  },
+  {
+    "claim_id": "K12584",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 386,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardPower.exp",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardPower.exp",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardPower.exp(self)`"
+  },
+  {
+    "claim_id": "K12585",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 390,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardPower.shape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardPower.shape",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardPower.shape(self)`"
+  },
+  {
+    "claim_id": "K12586",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 395,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self, i, j, **kwargs",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardPower._entry",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardPower._entry",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardPower._entry(self, i, j, **kwargs)`"
+  },
+  {
+    "claim_id": "K12587",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 417,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardPower._eval_transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardPower._eval_transpose",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardPower._eval_transpose(self)`"
+  },
+  {
+    "claim_id": "K12588",
+    "evidence_revision": "81cd2630631e315586f796646a7f9268e71bf484",
+    "kind": "signature",
+    "line": 421,
+    "path": "sympy/matrices/expressions/hadamard.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/matrices/expressions/hadamard.py",
+      "qualname": "HadamardPower._eval_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.expressions.hadamard.HadamardPower._eval_derivative",
+    "text": "signature `sympy.matrices.expressions.hadamard.HadamardPower._eval_derivative(self, x)`"
+  }
+]

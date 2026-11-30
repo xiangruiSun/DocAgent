@@ -1,0 +1,59 @@
+{
+  "case_id": "C01",
+  "category": "moved_owner",
+  "change_origin": "natural_commit",
+  "claim": {
+    "claim_id": "werkzeug.date_owner",
+    "covered_path": "werkzeug/_internal.py",
+    "predicate": {
+      "qualname": "_dump_date",
+      "type": "symbol_owner"
+    },
+    "statement": "The helper `_dump_date` that formats HTTP and cookie date strings is implemented in `werkzeug/_internal.py`."
+  },
+  "evidence": {
+    "s": {
+      "evidence": "line 215: _dump_date is implemented here (2 statements)",
+      "line": 215,
+      "path": "werkzeug/_internal.py",
+      "repair": null,
+      "revision": "d9caf5b88cc2a5247de779bd13a69b63d60bd1c4",
+      "status": "supported",
+      "verifier": "experimental-case-verifier-1"
+    },
+    "t": {
+      "evidence": "0 definitions of _dump_date in this file",
+      "line": null,
+      "path": "werkzeug/_internal.py",
+      "repair": null,
+      "revision": "0e2cd5013f29cf18eef124e2061929c7cdb2df25",
+      "status": "unresolved",
+      "verifier": "experimental-case-verifier-1"
+    }
+  },
+  "experimental_verifier": "experimental-case-verifier-1",
+  "human_review": {
+    "note": "The selected upstream commit moves _dump_date; independently review the source and oracle before reporting experimental observations.",
+    "status": "pending"
+  },
+  "note_origin": "researcher_authored",
+  "project_url": "https://github.com/pallets/werkzeug/commit/0e2cd5013f29cf18eef124e2061929c7cdb2df25",
+  "released_gate": {
+    "changed_covered_files": [
+      "werkzeug/_internal.py"
+    ],
+    "covered_file_changed": true,
+    "files_changed_s_to_t": 2,
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "source": "released docagent.py diff_since + match_any"
+  },
+  "s": "d9caf5b88cc2a5247de779bd13a69b63d60bd1c4",
+  "schema_version": 1,
+  "source": "cases.py run",
+  "t": "0e2cd5013f29cf18eef124e2061929c7cdb2df25",
+  "task": {
+    "kind": "localize",
+    "prompt": "Identify the repository-relative Python file and function that currently implement the common date-string formatter used by both the HTTP-date and cookie-date helpers. Report the exact file path and function name; do not edit code."
+  },
+  "written_at": "2026-11-25T21:34:53Z"
+}

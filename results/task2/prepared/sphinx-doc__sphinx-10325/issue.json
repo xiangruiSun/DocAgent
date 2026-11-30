@@ -1,0 +1,42 @@
+{
+  "age_days": 31.7,
+  "environment_setup_commit": "60775ec4c4ea08509eee4b564cbf90f316021aff",
+  "exposed_claims": 39,
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-10325:latest",
+  "instance_id": "sphinx-doc__sphinx-10325",
+  "inventory_sha256": "3da27293ea83deec49e0059789b6aab73d87fec461ee39cd90312002fcbf905c",
+  "issue_sha256": "48d9c774e2b156031f06622c80895f45185cc06595c9d36394cda61c1f10600c",
+  "packet_bytes": 4777,
+  "packet_sha256": "ce03308165a456d3514daa2b23695941167724092990cc5a63bf427986deb8f3",
+  "prepared_at": "2026-11-28T21:23:28Z",
+  "repo": "sphinx-doc/sphinx",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sphinx/search/it.part01.md",
+    "docs/memory/sphinx/directives/other.part01.md",
+    "docs/memory/sphinx/ext/autodoc/__init__.part03.md",
+    "docs/memory/sphinx/ext/autodoc/__init__.part04.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 369,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "a747d5490e1f093b07f2fd736d3654559ce36802f057ce7d8f15c0cf9eb2cfc3",
+  "s": "b99c3f6f50ff195fd8042209c32ca04ac2e3194d",
+  "s_date": "2022-03-02T17:39:36Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-10325/s-b99c3f6f50ff.tar",
+  "snapshot_s_sha256": "2d643ab9b53ae7cd03bc6d5bdec7ad170782f0495d1cfba2563d74ced3a0fbb8",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-10325/t-7bdc11e87c7d.tar",
+  "snapshot_t_sha256": "aebd4a0baf17509540f1ad6c4d84cfaa74378b1ee18637dea9ce90776ba9d435",
+  "t": "7bdc11e87c7d86dcc2a087eccb7a7c129a473415",
+  "t_date": "2022-04-03T11:13:39Z",
+  "timing_ms": {
+    "build_memory": 649,
+    "prepare_total": 75174,
+    "route_and_check_freshness": 11859
+  },
+  "tree_t_sha256": "30b58e7eef8511329675a9f851237d8dcc80f7e1b81fa1b6088e4568f3a97329",
+  "truncated_claims": 0
+}

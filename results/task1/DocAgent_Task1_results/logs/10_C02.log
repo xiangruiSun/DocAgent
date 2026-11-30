@@ -1,0 +1,12 @@
+Backend config: /workspace/docagent-task1/backend.runpod.json model: qwen3:8b
+NAME        ID              SIZE      MODIFIED      
+qwen3:8b    500a1f067a9f    5.2 GB    7 minutes ago    
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+{"attempt_id": "C02-checked-20261125T211339-01", "arm": "checked", "status": "completed", "live": true, "oracle": "pass"}
+{"attempt_id": "C02-blind-20261125T211430-01", "arm": "blind", "status": "completed", "live": true, "oracle": "pass"}
+Run artifacts: /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/C02
+{"index": "/workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/reports/index.md", "cases": 2, "model_calls": 0}
+Wrote /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/summary/task1_summary.csv and /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/summary/task1_summary.md

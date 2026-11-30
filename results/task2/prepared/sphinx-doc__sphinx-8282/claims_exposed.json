@@ -1,0 +1,962 @@
+[
+  {
+    "claim_id": "K01798",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 24,
+    "path": "sphinx/ext/autodoc/typehints.py",
+    "predicate": {
+      "args": "app: Sphinx, objtype: str, name: str, obj: Any, options: Dict, args: str, retann: str",
+      "path": "sphinx/ext/autodoc/typehints.py",
+      "qualname": "record_typehints",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.typehints.record_typehints",
+    "text": "signature `sphinx.ext.autodoc.typehints.record_typehints(app: Sphinx, objtype: str, name: str, obj: Any, options: Dict, args: str, retann: str)`"
+  },
+  {
+    "claim_id": "K01799",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 41,
+    "path": "sphinx/ext/autodoc/typehints.py",
+    "predicate": {
+      "args": "app: Sphinx, domain: str, objtype: str, contentnode: Element",
+      "path": "sphinx/ext/autodoc/typehints.py",
+      "qualname": "merge_typehints",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.typehints.merge_typehints",
+    "text": "signature `sphinx.ext.autodoc.typehints.merge_typehints(app: Sphinx, domain: str, objtype: str, contentnode: Element)`"
+  },
+  {
+    "claim_id": "K01800",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 70,
+    "path": "sphinx/ext/autodoc/typehints.py",
+    "predicate": {
+      "args": "node: Element",
+      "path": "sphinx/ext/autodoc/typehints.py",
+      "qualname": "insert_field_list",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.typehints.insert_field_list",
+    "text": "signature `sphinx.ext.autodoc.typehints.insert_field_list(node: Element)`"
+  },
+  {
+    "claim_id": "K01801",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 83,
+    "path": "sphinx/ext/autodoc/typehints.py",
+    "predicate": {
+      "args": "node: nodes.field_list, annotations: Dict[str, str]",
+      "path": "sphinx/ext/autodoc/typehints.py",
+      "qualname": "modify_field_list",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.typehints.modify_field_list",
+    "text": "signature `sphinx.ext.autodoc.typehints.modify_field_list(node: nodes.field_list, annotations: Dict[str, str])`"
+  },
+  {
+    "claim_id": "K01802",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 130,
+    "path": "sphinx/ext/autodoc/typehints.py",
+    "predicate": {
+      "args": "app: Sphinx",
+      "path": "sphinx/ext/autodoc/typehints.py",
+      "qualname": "setup",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.typehints.setup",
+    "text": "signature `sphinx.ext.autodoc.typehints.setup(app: Sphinx)`"
+  },
+  {
+    "claim_id": "K01673",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 336,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, modname: str, parents: Any, path: str, base: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.resolve_name",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.resolve_name",
+    "text": "signature `sphinx.ext.autodoc.Documenter.resolve_name(self, modname: str, parents: Any, path: str, base: Any)`"
+  },
+  {
+    "claim_id": "K01674",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 347,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.parse_name",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.parse_name",
+    "text": "signature `sphinx.ext.autodoc.Documenter.parse_name(self)`"
+  },
+  {
+    "claim_id": "K01675",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 384,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, raiseerror: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.import_object",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.import_object",
+    "text": "signature `sphinx.ext.autodoc.Documenter.import_object(self, raiseerror: bool=False)`"
+  },
+  {
+    "claim_id": "K01676",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 405,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.get_real_modname",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.get_real_modname",
+    "text": "signature `sphinx.ext.autodoc.Documenter.get_real_modname(self)`"
+  },
+  {
+    "claim_id": "K01677",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 413,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.check_module",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.check_module",
+    "text": "signature `sphinx.ext.autodoc.Documenter.check_module(self)`"
+  },
+  {
+    "claim_id": "K01678",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 426,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.format_args",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.format_args",
+    "text": "signature `sphinx.ext.autodoc.Documenter.format_args(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01679",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 433,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.format_name",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.format_name",
+    "text": "signature `sphinx.ext.autodoc.Documenter.format_name(self)`"
+  },
+  {
+    "claim_id": "K01680",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 444,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter._call_format_args",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter._call_format_args",
+    "text": "signature `sphinx.ext.autodoc.Documenter._call_format_args(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01681",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 455,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.format_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.format_signature",
+    "text": "signature `sphinx.ext.autodoc.Documenter.format_signature(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01682",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 490,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, sig: str",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.add_directive_header",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.add_directive_header",
+    "text": "signature `sphinx.ext.autodoc.Documenter.add_directive_header(self, sig: str)`"
+  },
+  {
+    "claim_id": "K01683",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 512,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, encoding: str=None, ignore: int=None",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.get_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.get_doc",
+    "text": "signature `sphinx.ext.autodoc.Documenter.get_doc(self, encoding: str=None, ignore: int=None)`"
+  },
+  {
+    "claim_id": "K01684",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 530,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, docstrings: List[List[str]]",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.process_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.process_doc",
+    "text": "signature `sphinx.ext.autodoc.Documenter.process_doc(self, docstrings: List[List[str]])`"
+  },
+  {
+    "claim_id": "K01685",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 545,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.get_sourcename",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.get_sourcename",
+    "text": "signature `sphinx.ext.autodoc.Documenter.get_sourcename(self)`"
+  },
+  {
+    "claim_id": "K01686",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 550,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, more_content: Any, no_docstring: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.add_content",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.add_content",
+    "text": "signature `sphinx.ext.autodoc.Documenter.add_content(self, more_content: Any, no_docstring: bool=False)`"
+  },
+  {
+    "claim_id": "K01687",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 583,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, want_all: bool",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.get_object_members",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.get_object_members",
+    "text": "signature `sphinx.ext.autodoc.Documenter.get_object_members(self, want_all: bool)`"
+  },
+  {
+    "claim_id": "K01688",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 609,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, members: List[Tuple[str, Any]], want_all: bool",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.filter_members",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.filter_members",
+    "text": "signature `sphinx.ext.autodoc.Documenter.filter_members(self, members: List[Tuple[str, Any]], want_all: bool)`"
+  },
+  {
+    "claim_id": "K01656",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 68,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "x: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "identity",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.identity",
+    "text": "signature `sphinx.ext.autodoc.identity(x: Any)`"
+  },
+  {
+    "claim_id": "K01657",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 93,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "members_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.members_option",
+    "text": "signature `sphinx.ext.autodoc.members_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01658",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 103,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "members_set_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.members_set_option",
+    "text": "signature `sphinx.ext.autodoc.members_set_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01659",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 112,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "exclude_members_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.exclude_members_option",
+    "text": "signature `sphinx.ext.autodoc.exclude_members_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01660",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 119,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "inherited_members_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.inherited_members_option",
+    "text": "signature `sphinx.ext.autodoc.inherited_members_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01661",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 127,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "member_order_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.member_order_option",
+    "text": "signature `sphinx.ext.autodoc.member_order_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01662",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 140,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "annotation_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.annotation_option",
+    "text": "signature `sphinx.ext.autodoc.annotation_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01663",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 148,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "arg: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "bool_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.bool_option",
+    "text": "signature `sphinx.ext.autodoc.bool_option(arg: Any)`"
+  },
+  {
+    "claim_id": "K01664",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 155,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "options: Dict",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "merge_special_members_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.merge_special_members_option",
+    "text": "signature `sphinx.ext.autodoc.merge_special_members_option(options: Dict)`"
+  },
+  {
+    "claim_id": "K01665",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 170,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "options: Dict",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "merge_members_option",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.merge_members_option",
+    "text": "signature `sphinx.ext.autodoc.merge_members_option(options: Dict)`"
+  },
+  {
+    "claim_id": "K01666",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 186,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "pre: int, post: int=0, what: str=None",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "cut_lines",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.cut_lines",
+    "text": "signature `sphinx.ext.autodoc.cut_lines(pre: int, post: int=0, what: str=None)`"
+  },
+  {
+    "claim_id": "K01667",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 214,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "marker: str, what: Sequence[str]=None, keepempty: bool=False, exclude: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "between",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.between",
+    "text": "signature `sphinx.ext.autodoc.between(marker: str, what: Sequence[str]=None, keepempty: bool=False, exclude: bool=False)`"
+  },
+  {
+    "claim_id": "K01668",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 290,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, obj: Any, name: str, *defargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.get_attr",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.get_attr",
+    "text": "signature `sphinx.ext.autodoc.Documenter.get_attr(self, obj: Any, name: str, *defargs: Any)`"
+  },
+  {
+    "claim_id": "K01669",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 295,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "cls, member: Any, membername: str, isattr: bool, parent: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.can_document_member",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.can_document_member",
+    "text": "signature `sphinx.ext.autodoc.Documenter.can_document_member(cls, member: Any, membername: str, isattr: bool, parent: Any)`"
+  },
+  {
+    "claim_id": "K01670",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 300,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, directive: 'DocumenterBridge', name: str, indent: str=''",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.__init__",
+    "text": "signature `sphinx.ext.autodoc.Documenter.__init__(self, directive: 'DocumenterBridge', name: str, indent: str='')`"
+  },
+  {
+    "claim_id": "K01671",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 325,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.documenters",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.documenters",
+    "text": "signature `sphinx.ext.autodoc.Documenter.documenters(self)`"
+  },
+  {
+    "claim_id": "K01672",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 329,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, line: str, source: str, *lineno: int",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "Documenter.add_line",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.Documenter.add_line",
+    "text": "signature `sphinx.ext.autodoc.Documenter.add_line(self, line: str, source: str, *lineno: int)`"
+  },
+  {
+    "claim_id": "K01701",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1055,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, modname: str, parents: Any, path: str, base: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassLevelDocumenter.resolve_name",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassLevelDocumenter.resolve_name",
+    "text": "signature `sphinx.ext.autodoc.ClassLevelDocumenter.resolve_name(self, modname: str, parents: Any, path: str, base: Any)`"
+  },
+  {
+    "claim_id": "K01702",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1091,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, encoding: str=None",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DocstringSignatureMixin._find_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DocstringSignatureMixin._find_signature",
+    "text": "signature `sphinx.ext.autodoc.DocstringSignatureMixin._find_signature(self, encoding: str=None)`"
+  },
+  {
+    "claim_id": "K01703",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1155,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, encoding: str=None, ignore: int=None",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DocstringSignatureMixin.get_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DocstringSignatureMixin.get_doc",
+    "text": "signature `sphinx.ext.autodoc.DocstringSignatureMixin.get_doc(self, encoding: str=None, ignore: int=None)`"
+  },
+  {
+    "claim_id": "K01704",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1164,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DocstringSignatureMixin.format_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DocstringSignatureMixin.format_signature",
+    "text": "signature `sphinx.ext.autodoc.DocstringSignatureMixin.format_signature(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01705",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1183,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DocstringStripSignatureMixin.format_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DocstringStripSignatureMixin.format_signature",
+    "text": "signature `sphinx.ext.autodoc.DocstringStripSignatureMixin.format_signature(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01706",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1204,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "cls, member: Any, membername: str, isattr: bool, parent: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "FunctionDocumenter.can_document_member",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.FunctionDocumenter.can_document_member",
+    "text": "signature `sphinx.ext.autodoc.FunctionDocumenter.can_document_member(cls, member: Any, membername: str, isattr: bool, parent: Any)`"
+  },
+  {
+    "claim_id": "K01707",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1210,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "FunctionDocumenter.format_args",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.FunctionDocumenter.format_args",
+    "text": "signature `sphinx.ext.autodoc.FunctionDocumenter.format_args(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01708",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1230,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, all_members: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "FunctionDocumenter.document_members",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.FunctionDocumenter.document_members",
+    "text": "signature `sphinx.ext.autodoc.FunctionDocumenter.document_members(self, all_members: bool=False)`"
+  },
+  {
+    "claim_id": "K01709",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1233,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, sig: str",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "FunctionDocumenter.add_directive_header",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.FunctionDocumenter.add_directive_header",
+    "text": "signature `sphinx.ext.autodoc.FunctionDocumenter.add_directive_header(self, sig: str)`"
+  },
+  {
+    "claim_id": "K01710",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1240,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "FunctionDocumenter.format_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.FunctionDocumenter.format_signature",
+    "text": "signature `sphinx.ext.autodoc.FunctionDocumenter.format_signature(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01711",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1271,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, func: Callable, typ: Type",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "FunctionDocumenter.annotate_to_first_argument",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.FunctionDocumenter.annotate_to_first_argument",
+    "text": "signature `sphinx.ext.autodoc.FunctionDocumenter.annotate_to_first_argument(self, func: Callable, typ: Type)`"
+  },
+  {
+    "claim_id": "K01712",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1312,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DecoratorDocumenter.format_args",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DecoratorDocumenter.format_args",
+    "text": "signature `sphinx.ext.autodoc.DecoratorDocumenter.format_args(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01713",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1345,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, *args: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.__init__",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.__init__(self, *args: Any)`"
+  },
+  {
+    "claim_id": "K01714",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1350,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "cls, member: Any, membername: str, isattr: bool, parent: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.can_document_member",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.can_document_member",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.can_document_member(cls, member: Any, membername: str, isattr: bool, parent: Any)`"
+  },
+  {
+    "claim_id": "K01715",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1354,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, raiseerror: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.import_object",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.import_object",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.import_object(self, raiseerror: bool=False)`"
+  },
+  {
+    "claim_id": "K01716",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1365,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter._get_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter._get_signature",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter._get_signature(self)`"
+  },
+  {
+    "claim_id": "K01717",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1429,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.format_args",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.format_args",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.format_args(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01718",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1446,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.format_signature",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.format_signature",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.format_signature(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K01719",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1479,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, sig: str",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.add_directive_header",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.add_directive_header",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.add_directive_header(self, sig: str)`"
+  },
+  {
+    "claim_id": "K01720",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1501,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, encoding: str=None, ignore: int=None",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.get_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.get_doc",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.get_doc(self, encoding: str=None, ignore: int=None)`"
+  },
+  {
+    "claim_id": "K01721",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1549,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, more_content: Any, no_docstring: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.add_content",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.add_content",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.add_content(self, more_content: Any, no_docstring: bool=False)`"
+  },
+  {
+    "claim_id": "K01722",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1564,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, all_members: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.document_members",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.document_members",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.document_members(self, all_members: bool=False)`"
+  },
+  {
+    "claim_id": "K01723",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1569,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, more_content: Any=None, real_modname: str=None, check_module: bool=False, all_members: bool=False",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ClassDocumenter.generate",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ClassDocumenter.generate",
+    "text": "signature `sphinx.ext.autodoc.ClassDocumenter.generate(self, more_content: Any=None, real_modname: str=None, check_module: bool=False, all_members: bool=False)`"
+  },
+  {
+    "claim_id": "K01724",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1592,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "cls, member: Any, membername: str, isattr: bool, parent: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "ExceptionDocumenter.can_document_member",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.ExceptionDocumenter.can_document_member",
+    "text": "signature `sphinx.ext.autodoc.ExceptionDocumenter.can_document_member(cls, member: Any, membername: str, isattr: bool, parent: Any)`"
+  },
+  {
+    "claim_id": "K01725",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1608,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "cls, member: Any, membername: str, isattr: bool, parent: Any",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DataDocumenter.can_document_member",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DataDocumenter.can_document_member",
+    "text": "signature `sphinx.ext.autodoc.DataDocumenter.can_document_member(cls, member: Any, membername: str, isattr: bool, parent: Any)`"
+  },
+  {
+    "claim_id": "K01726",
+    "evidence_revision": "054dc5d5df73ac21f1af105aa84ba16797ebba1e",
+    "kind": "signature",
+    "line": 1612,
+    "path": "sphinx/ext/autodoc/__init__.py",
+    "predicate": {
+      "args": "self, sig: str",
+      "path": "sphinx/ext/autodoc/__init__.py",
+      "qualname": "DataDocumenter.add_directive_header",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autodoc.DataDocumenter.add_directive_header",
+    "text": "signature `sphinx.ext.autodoc.DataDocumenter.add_directive_header(self, sig: str)`"
+  }
+]

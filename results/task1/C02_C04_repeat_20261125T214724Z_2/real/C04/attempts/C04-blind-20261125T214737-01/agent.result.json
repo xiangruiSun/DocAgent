@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "C04-blind-20261125T214737-01",
+  "role": "solver",
+  "status": "completed",
+  "exit_reason": "finished",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3:8b",
+    "version": "ollama 0.40.18",
+    "quantization": "Q4_K_M",
+    "location": "runpod",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "parameter_size": "8.2B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 1887,
+  "actions": 3,
+  "refused_after_limit": 0,
+  "usage": {
+    "input_tokens": 3042,
+    "output_tokens": 164,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "Modified src/sample/simple.py to add the function add_two(number) while preserving add_one(number).",
+  "no_patch": null
+}

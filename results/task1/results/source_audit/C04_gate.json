@@ -1,0 +1,60 @@
+{
+  "case": "C04",
+  "mode": "released helper in shared-object worktree",
+  "direct_git_diff": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C04",
+      "diff",
+      "--name-only",
+      "--diff-filter=ACMRD",
+      "00bed2f909a40aee9a7b3d2a13dd37f8054d3928",
+      "c54b977c7ebf379f957db1cf7ce776608c67a521"
+    ],
+    "exit_code": 0,
+    "stdout": "src/sample/simple.py\n",
+    "stderr": ""
+  },
+  "covered_path_exists_at_s": true,
+  "covered_path_exists_at_t": true,
+  "worktree_command": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C04",
+      "worktree",
+      "add",
+      "--detach",
+      "--quiet",
+      "/tmp/task1-gate-d_rbxxec/worktree",
+      "c54b977c7ebf379f957db1cf7ce776608c67a521"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "released_helper_success": true,
+  "changed_files": [
+    "src/sample/simple.py"
+  ],
+  "covered_file_changed": true,
+  "changed_covered_files": [
+    "src/sample/simple.py"
+  ],
+  "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+  "cleanup": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C04",
+      "worktree",
+      "remove",
+      "--force",
+      "/tmp/task1-gate-d_rbxxec/worktree"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

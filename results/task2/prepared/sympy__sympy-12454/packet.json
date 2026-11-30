@@ -1,0 +1,149 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7016,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sympy/matrices/dense.py"
+      ],
+      "claim_ids": [
+        "K03529",
+        "K03530",
+        "K03531",
+        "K03532",
+        "K03533",
+        "K03534",
+        "K03535",
+        "K03536",
+        "K03537",
+        "K03538",
+        "K03539",
+        "K03540",
+        "K03541",
+        "K03542",
+        "K03543",
+        "K03544",
+        "K03545",
+        "K03546"
+      ],
+      "covers": "sympy/matrices/dense.py",
+      "doc_path": "docs/memory/sympy/matrices/dense.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 196.087,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/matrices/dense.py"
+      ],
+      "claim_ids": [
+        "K03566"
+      ],
+      "covers": "sympy/matrices/dense.py",
+      "doc_path": "docs/memory/sympy/matrices/dense.part04.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 183.008,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/matrices/dense.py"
+      ],
+      "claim_ids": [
+        "K03511",
+        "K03512",
+        "K03513",
+        "K03514",
+        "K03515",
+        "K03516",
+        "K03517",
+        "K03518",
+        "K03519",
+        "K03520",
+        "K03521",
+        "K03522",
+        "K03523",
+        "K03524",
+        "K03525",
+        "K03526",
+        "K03527",
+        "K03528"
+      ],
+      "covers": "sympy/matrices/dense.py",
+      "doc_path": "docs/memory/sympy/matrices/dense.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 178.651,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/matrices/dense.py"
+      ],
+      "claim_ids": [
+        "K03547",
+        "K03548",
+        "K03549",
+        "K03550",
+        "K03551",
+        "K03552",
+        "K03553",
+        "K03554",
+        "K03555",
+        "K03556",
+        "K03557",
+        "K03558",
+        "K03559",
+        "K03560",
+        "K03561",
+        "K03562",
+        "K03563",
+        "K03564",
+        "K03565"
+      ],
+      "covers": "sympy/matrices/dense.py",
+      "doc_path": "docs/memory/sympy/matrices/dense.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 178.651,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/matrices/matrices.py"
+      ],
+      "claim_ids": [
+        "K03793",
+        "K03794",
+        "K03795",
+        "K03796",
+        "K03797",
+        "K03798",
+        "K03799",
+        "K03800",
+        "K03801",
+        "K03802",
+        "K03803",
+        "K03804",
+        "K03805",
+        "K03806",
+        "K03807",
+        "K03808",
+        "K03809"
+      ],
+      "covers": "sympy/matrices/matrices.py",
+      "doc_path": "docs/memory/sympy/matrices/matrices.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 141.842,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

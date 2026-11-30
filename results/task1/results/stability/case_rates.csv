@@ -1,0 +1,9 @@
+track,case,arm,expected,live,passed,rate_live
+primary,C01,blind,3,3,0,0.0
+primary,C01,checked,3,3,2,0.667
+primary,C02,blind,3,3,3,1.0
+primary,C02,checked,3,3,3,1.0
+primary,C03,blind,3,3,0,0.0
+primary,C03,checked,3,3,3,1.0
+primary,C04,blind,3,3,3,1.0
+primary,C04,checked,3,3,3,1.0

@@ -1,0 +1,131 @@
+{
+  "byte_cap": 8000,
+  "bytes": 5809,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "src/_pytest/skipping.py"
+      ],
+      "claim_ids": [
+        "K01157",
+        "K01158",
+        "K01159",
+        "K01160",
+        "K01161",
+        "K01162",
+        "K01163",
+        "K01164"
+      ],
+      "covers": "src/_pytest/skipping.py",
+      "doc_path": "docs/memory/src/_pytest/skipping.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 149.072,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/mark/structures.py"
+      ],
+      "claim_ids": [
+        "K00771",
+        "K00772",
+        "K00773",
+        "K00774",
+        "K00775",
+        "K00776",
+        "K00777",
+        "K00778",
+        "K00779",
+        "K00780",
+        "K00781",
+        "K00782",
+        "K00783",
+        "K00784",
+        "K00785",
+        "K00786"
+      ],
+      "covers": "src/_pytest/mark/structures.py",
+      "doc_path": "docs/memory/src/_pytest/mark/structures.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 136.399,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/mark/expression.py"
+      ],
+      "claim_ids": [
+        "K00758",
+        "K00759",
+        "K00760",
+        "K00761",
+        "K00762",
+        "K00763",
+        "K00764",
+        "K00765",
+        "K00766",
+        "K00767",
+        "K00768",
+        "K00769",
+        "K00770"
+      ],
+      "covers": "src/_pytest/mark/expression.py",
+      "doc_path": "docs/memory/src/_pytest/mark/expression.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 134.659,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00748",
+        "K00749",
+        "K00750",
+        "K00751",
+        "K00752",
+        "K00753",
+        "K00754",
+        "K00755",
+        "K00756",
+        "K00757"
+      ],
+      "covers": "src/_pytest/mark/evaluate.py",
+      "doc_path": "docs/memory/src/_pytest/mark/evaluate.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 134.202,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "src/_pytest/mark/__init__.py"
+      ],
+      "claim_ids": [
+        "K00738",
+        "K00739",
+        "K00740",
+        "K00741",
+        "K00742",
+        "K00743",
+        "K00744",
+        "K00745",
+        "K00746",
+        "K00747"
+      ],
+      "covers": "src/_pytest/mark/__init__.py",
+      "doc_path": "docs/memory/src/_pytest/mark/__init__.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 132.462,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "2d11b732e31614231a7d0d2b30d75f41bdda8d8c8a15001c861d37e40a3436d5",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

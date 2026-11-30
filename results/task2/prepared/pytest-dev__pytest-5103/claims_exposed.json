@@ -1,0 +1,962 @@
+[
+  {
+    "claim_id": "K01042",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 400,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "CollectReport.location",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.CollectReport.location",
+    "text": "signature `_pytest.reports.CollectReport.location(self)`"
+  },
+  {
+    "claim_id": "K01043",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 412,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, msg",
+      "path": "src/_pytest/reports.py",
+      "qualname": "CollectErrorRepr.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.CollectErrorRepr.__init__",
+    "text": "signature `_pytest.reports.CollectErrorRepr.__init__(self, msg)`"
+  },
+  {
+    "claim_id": "K01044",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 415,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, out",
+      "path": "src/_pytest/reports.py",
+      "qualname": "CollectErrorRepr.toterminal",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.CollectErrorRepr.toterminal",
+    "text": "signature `_pytest.reports.CollectErrorRepr.toterminal(self, out)`"
+  },
+  {
+    "claim_id": "K01045",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 419,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "report",
+      "path": "src/_pytest/reports.py",
+      "qualname": "pytest_report_to_serializable",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.pytest_report_to_serializable",
+    "text": "signature `_pytest.reports.pytest_report_to_serializable(report)`"
+  },
+  {
+    "claim_id": "K01046",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 426,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "data",
+      "path": "src/_pytest/reports.py",
+      "qualname": "pytest_report_from_serializable",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.pytest_report_from_serializable",
+    "text": "signature `_pytest.reports.pytest_report_from_serializable(data)`"
+  },
+  {
+    "claim_id": "K01024",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 19,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "node",
+      "path": "src/_pytest/reports.py",
+      "qualname": "getslaveinfoline",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.getslaveinfoline",
+    "text": "signature `_pytest.reports.getslaveinfoline(node)`"
+  },
+  {
+    "claim_id": "K01025",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 38,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, **kw",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.__init__",
+    "text": "signature `_pytest.reports.BaseReport.__init__(self, **kw)`"
+  },
+  {
+    "claim_id": "K01026",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 41,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, out",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.toterminal",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.toterminal",
+    "text": "signature `_pytest.reports.BaseReport.toterminal(self, out)`"
+  },
+  {
+    "claim_id": "K01027",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 57,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, prefix",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.get_sections",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.get_sections",
+    "text": "signature `_pytest.reports.BaseReport.get_sections(self, prefix)`"
+  },
+  {
+    "claim_id": "K01028",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 63,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.longreprtext",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.longreprtext",
+    "text": "signature `_pytest.reports.BaseReport.longreprtext(self)`"
+  },
+  {
+    "claim_id": "K01029",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 77,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.caplog",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.caplog",
+    "text": "signature `_pytest.reports.BaseReport.caplog(self)`"
+  },
+  {
+    "claim_id": "K01030",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 87,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.capstdout",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.capstdout",
+    "text": "signature `_pytest.reports.BaseReport.capstdout(self)`"
+  },
+  {
+    "claim_id": "K01031",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 97,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.capstderr",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.capstderr",
+    "text": "signature `_pytest.reports.BaseReport.capstderr(self)`"
+  },
+  {
+    "claim_id": "K01032",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 111,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.fspath",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.fspath",
+    "text": "signature `_pytest.reports.BaseReport.fspath(self)`"
+  },
+  {
+    "claim_id": "K01033",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 115,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.count_towards_summary",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.count_towards_summary",
+    "text": "signature `_pytest.reports.BaseReport.count_towards_summary(self)`"
+  },
+  {
+    "claim_id": "K01034",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 130,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport.head_line",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport.head_line",
+    "text": "signature `_pytest.reports.BaseReport.head_line(self)`"
+  },
+  {
+    "claim_id": "K01035",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 151,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, config",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport._get_verbose_word",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport._get_verbose_word",
+    "text": "signature `_pytest.reports.BaseReport._get_verbose_word(self, config)`"
+  },
+  {
+    "claim_id": "K01036",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 157,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport._to_json",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport._to_json",
+    "text": "signature `_pytest.reports.BaseReport._to_json(self)`"
+  },
+  {
+    "claim_id": "K01037",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 208,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "cls, reportdict",
+      "path": "src/_pytest/reports.py",
+      "qualname": "BaseReport._from_json",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.BaseReport._from_json",
+    "text": "signature `_pytest.reports.BaseReport._from_json(cls, reportdict)`"
+  },
+  {
+    "claim_id": "K01038",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 268,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "type_name, report_class, reportdict",
+      "path": "src/_pytest/reports.py",
+      "qualname": "_report_unserialization_failure",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports._report_unserialization_failure",
+    "text": "signature `_pytest.reports._report_unserialization_failure(type_name, report_class, reportdict)`"
+  },
+  {
+    "claim_id": "K01039",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 287,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, nodeid, location, keywords, outcome, longrepr, when, sections=(), duration=0, user_properties=None, **extra",
+      "path": "src/_pytest/reports.py",
+      "qualname": "TestReport.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.TestReport.__init__",
+    "text": "signature `_pytest.reports.TestReport.__init__(self, nodeid, location, keywords, outcome, longrepr, when, sections=(), duration=0, user_properties=None, **extra)`"
+  },
+  {
+    "claim_id": "K01040",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 345,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "cls, item, call",
+      "path": "src/_pytest/reports.py",
+      "qualname": "TestReport.from_item_and_call",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.TestReport.from_item_and_call",
+    "text": "signature `_pytest.reports.TestReport.from_item_and_call(cls, item, call)`"
+  },
+  {
+    "claim_id": "K01041",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 391,
+    "path": "src/_pytest/reports.py",
+    "predicate": {
+      "args": "self, nodeid, outcome, longrepr, result, sections=(), **extra",
+      "path": "src/_pytest/reports.py",
+      "qualname": "CollectReport.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.reports.CollectReport.__init__",
+    "text": "signature `_pytest.reports.CollectReport.__init__(self, nodeid, outcome, longrepr, result, sections=(), **extra)`"
+  },
+  {
+    "claim_id": "K00122",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "literal",
+    "line": 369,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "name": "BOM_UTF8",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "type": "literal",
+      "value": "'ï»¿'"
+    },
+    "symbol": "_pytest.assertion.rewrite.BOM_UTF8",
+    "text": "default `_pytest.assertion.rewrite.BOM_UTF8 = 'ï»¿'`"
+  },
+  {
+    "claim_id": "K00123",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 372,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "config, fn",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_rewrite_test",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._rewrite_test",
+    "text": "signature `_pytest.assertion.rewrite._rewrite_test(config, fn)`"
+  },
+  {
+    "claim_id": "K00124",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 428,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "source, pyc, trace=lambda x: None",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_read_pyc",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._read_pyc",
+    "text": "signature `_pytest.assertion.rewrite._read_pyc(source, pyc, trace=lambda x: None)`"
+  },
+  {
+    "claim_id": "K00125",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 464,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "mod, module_path=None, config=None",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "rewrite_asserts",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.rewrite_asserts",
+    "text": "signature `_pytest.assertion.rewrite.rewrite_asserts(mod, module_path=None, config=None)`"
+  },
+  {
+    "claim_id": "K00126",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 469,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "obj",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_saferepr",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._saferepr",
+    "text": "signature `_pytest.assertion.rewrite._saferepr(obj)`"
+  },
+  {
+    "claim_id": "K00127",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 491,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "obj",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_format_assertmsg",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._format_assertmsg",
+    "text": "signature `_pytest.assertion.rewrite._format_assertmsg(obj)`"
+  },
+  {
+    "claim_id": "K00128",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 517,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "obj",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_should_repr_global_name",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._should_repr_global_name",
+    "text": "signature `_pytest.assertion.rewrite._should_repr_global_name(obj)`"
+  },
+  {
+    "claim_id": "K00129",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 527,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "explanations, is_or",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_format_boolop",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._format_boolop",
+    "text": "signature `_pytest.assertion.rewrite._format_boolop(explanations, is_or)`"
+  },
+  {
+    "claim_id": "K00130",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 535,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "ops, results, expls, each_obj",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "_call_reprcompare",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite._call_reprcompare",
+    "text": "signature `_pytest.assertion.rewrite._call_reprcompare(ops, results, expls, each_obj)`"
+  },
+  {
+    "claim_id": "K00131",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 591,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "node, lineno, col_offset",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "set_location",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.set_location",
+    "text": "signature `_pytest.assertion.rewrite.set_location(node, lineno, col_offset)`"
+  },
+  {
+    "claim_id": "K00132",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 658,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, module_path, config",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.__init__",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.__init__(self, module_path, config)`"
+  },
+  {
+    "claim_id": "K00133",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 663,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, mod",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.run",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.run",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.run(self, mod)`"
+  },
+  {
+    "claim_id": "K00134",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 729,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "docstring",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.is_rewrite_disabled",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.is_rewrite_disabled",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.is_rewrite_disabled(docstring)`"
+  },
+  {
+    "claim_id": "K00135",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 732,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.variable",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.variable",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.variable(self)`"
+  },
+  {
+    "claim_id": "K00136",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 739,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.assign",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.assign",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.assign(self, expr)`"
+  },
+  {
+    "claim_id": "K00137",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 745,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.display",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.display",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.display(self, expr)`"
+  },
+  {
+    "claim_id": "K00138",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 749,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, name, *args",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.helper",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.helper",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.helper(self, name, *args)`"
+  },
+  {
+    "claim_id": "K00139",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 755,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, name",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.builtin",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.builtin",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.builtin(self, name)`"
+  },
+  {
+    "claim_id": "K00140",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 760,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.explanation_param",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.explanation_param",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.explanation_param(self, expr)`"
+  },
+  {
+    "claim_id": "K00141",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 773,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.push_format_context",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.push_format_context",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.push_format_context(self)`"
+  },
+  {
+    "claim_id": "K00142",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 787,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, expl_expr",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.pop_format_context",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.pop_format_context",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.pop_format_context(self, expl_expr)`"
+  },
+  {
+    "claim_id": "K00143",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 806,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, node",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.generic_visit",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.generic_visit",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.generic_visit(self, node)`"
+  },
+  {
+    "claim_id": "K00144",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 812,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, assert_",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_Assert",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_Assert",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_Assert(self, assert_)`"
+  },
+  {
+    "claim_id": "K00145",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 877,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, node, module_path, lineno",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.warn_about_none_ast",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.warn_about_none_ast",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.warn_about_none_ast(self, node, module_path, lineno)`"
+  },
+  {
+    "claim_id": "K00146",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 904,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, name",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_Name",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_Name",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_Name(self, name)`"
+  },
+  {
+    "claim_id": "K00147",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 914,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, boolop",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_BoolOp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_BoolOp",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_BoolOp(self, boolop)`"
+  },
+  {
+    "claim_id": "K00148",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 949,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, unary",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_UnaryOp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_UnaryOp",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_UnaryOp(self, unary)`"
+  },
+  {
+    "claim_id": "K00149",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 955,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, binop",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_BinOp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_BinOp",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_BinOp(self, binop)`"
+  },
+  {
+    "claim_id": "K00150",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 963,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, call",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_Call_35",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_Call_35",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_Call_35(self, call)`"
+  },
+  {
+    "claim_id": "K00151",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 990,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, starred",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_Starred",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_Starred",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_Starred(self, starred)`"
+  },
+  {
+    "claim_id": "K00152",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 996,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, call",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_Call_legacy",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_Call_legacy",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_Call_legacy(self, call)`"
+  },
+  {
+    "claim_id": "K00153",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 1034,
+    "path": "src/_pytest/assertion/rewrite.py",
+    "predicate": {
+      "args": "self, attr",
+      "path": "src/_pytest/assertion/rewrite.py",
+      "qualname": "AssertionRewriter.visit_Attribute",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.rewrite.AssertionRewriter.visit_Attribute",
+    "text": "signature `_pytest.assertion.rewrite.AssertionRewriter.visit_Attribute(self, attr)`"
+  },
+  {
+    "claim_id": "K00099",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 17,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "parser",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "pytest_addoption",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.pytest_addoption",
+    "text": "signature `_pytest.assertion.pytest_addoption(parser)`"
+  },
+  {
+    "claim_id": "K00100",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 34,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "*names",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "register_assert_rewrite",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.register_assert_rewrite",
+    "text": "signature `_pytest.assertion.register_assert_rewrite(*names)`"
+  },
+  {
+    "claim_id": "K00101",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 61,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "self, *names",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "DummyRewriteHook.mark_rewrite",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.DummyRewriteHook.mark_rewrite",
+    "text": "signature `_pytest.assertion.DummyRewriteHook.mark_rewrite(self, *names)`"
+  },
+  {
+    "claim_id": "K00102",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 68,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "self, config, mode",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "AssertionState.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.AssertionState.__init__",
+    "text": "signature `_pytest.assertion.AssertionState.__init__(self, config, mode)`"
+  },
+  {
+    "claim_id": "K00103",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 74,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "config",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "install_importhook",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.install_importhook",
+    "text": "signature `_pytest.assertion.install_importhook(config)`"
+  },
+  {
+    "claim_id": "K00104",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 94,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "session",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "pytest_collection",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.pytest_collection",
+    "text": "signature `_pytest.assertion.pytest_collection(session)`"
+  },
+  {
+    "claim_id": "K00105",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 104,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "item",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "pytest_runtest_setup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.pytest_runtest_setup",
+    "text": "signature `_pytest.assertion.pytest_runtest_setup(item)`"
+  },
+  {
+    "claim_id": "K00106",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 143,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "item",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "pytest_runtest_teardown",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.pytest_runtest_teardown",
+    "text": "signature `_pytest.assertion.pytest_runtest_teardown(item)`"
+  },
+  {
+    "claim_id": "K00107",
+    "evidence_revision": "e3e57a755b03f8cd9219c4db490c180fa0543785",
+    "kind": "signature",
+    "line": 147,
+    "path": "src/_pytest/assertion/__init__.py",
+    "predicate": {
+      "args": "session",
+      "path": "src/_pytest/assertion/__init__.py",
+      "qualname": "pytest_sessionfinish",
+      "type": "signature"
+    },
+    "symbol": "_pytest.assertion.pytest_sessionfinish",
+    "text": "signature `_pytest.assertion.pytest_sessionfinish(session)`"
+  }
+]

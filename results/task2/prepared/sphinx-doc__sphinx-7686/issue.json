@@ -1,0 +1,43 @@
+{
+  "age_days": 30.1,
+  "environment_setup_commit": "5afc77ee27fc01c57165ab260d3a76751f9ddb35",
+  "exposed_claims": 46,
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7686:latest",
+  "instance_id": "sphinx-doc__sphinx-7686",
+  "inventory_sha256": "99d3e78757534e611774c40382c1f6a83aff543f761700ada9fdd298beb46605",
+  "issue_sha256": "8f4e0c10cbc4e3b45a474a4f07ba0545f9574f82f0789d57e59be474512bf307",
+  "packet_bytes": 6530,
+  "packet_sha256": "b39177c57344902b29df3acfd29538d6922172d007bf3c2dd69295a001dc83be",
+  "prepared_at": "2026-11-28T21:32:04Z",
+  "repo": "sphinx-doc/sphinx",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sphinx/ext/autosummary/generate.part01.md",
+    "docs/memory/sphinx/environment/adapters/toctree.part01.md",
+    "docs/memory/sphinx/environment/collectors/toctree.part01.md",
+    "docs/memory/sphinx/ext/autosummary/__init__.part01.md",
+    "docs/memory/sphinx/ext/autosummary/generate.part02.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 191,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "965b1d5db62c9a72224b781a9bbc3563b77d678b778726a221d29f7c790fa558",
+  "s": "44da84c910cfd84996e17e8d3f5c9e7d170c3462",
+  "s_date": "2020-04-20T14:33:32Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-7686/s-44da84c910cf.tar",
+  "snapshot_s_sha256": "b0af6828a1b3615086361de4d13156f1d5d2fad29a9b7ae56788782c34715e95",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sphinx-doc__sphinx-7686/t-752d3285d250.tar",
+  "snapshot_t_sha256": "9e0364bda760b105b421633eb445998a0e802b20ca54219cf01d1939bc99070a",
+  "t": "752d3285d250bbaf673cff25e83f03f247502021",
+  "t_date": "2020-05-20T15:56:32Z",
+  "timing_ms": {
+    "build_memory": 569,
+    "prepare_total": 47198,
+    "route_and_check_freshness": 4887
+  },
+  "tree_t_sha256": "d087acf9c1f85fb514b41ac338bbda962d980f7925e0fe36038b150960306e93",
+  "truncated_claims": 0
+}

@@ -1,0 +1,112 @@
+{
+  "byte_cap": 8000,
+  "bytes": 5681,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K04064",
+        "K04065",
+        "K04066",
+        "K04067",
+        "K04068",
+        "K04069",
+        "K04070"
+      ],
+      "covers": "sympy/interactive/session.py",
+      "doc_path": "docs/memory/sympy/interactive/session.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 147.476,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K04059"
+      ],
+      "covers": "sympy/interactive/ipythonprinting.py",
+      "doc_path": "docs/memory/sympy/interactive/ipythonprinting.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 140.262,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K04060",
+        "K04061",
+        "K04062",
+        "K04063"
+      ],
+      "covers": "sympy/interactive/printing.py",
+      "doc_path": "docs/memory/sympy/interactive/printing.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 140.262,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K03899",
+        "K03900",
+        "K03901",
+        "K03902",
+        "K03903",
+        "K03904",
+        "K03905",
+        "K03906",
+        "K03907",
+        "K03908",
+        "K03909",
+        "K03910",
+        "K03911",
+        "K03912",
+        "K03913",
+        "K03914",
+        "K03915"
+      ],
+      "covers": "sympy/integrals/rubi/utility_function.py",
+      "doc_path": "docs/memory/sympy/integrals/rubi/utility_function.part21.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 103.906,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/functions/elementary/trigonometric.py"
+      ],
+      "claim_ids": [
+        "K02409",
+        "K02410",
+        "K02411",
+        "K02412",
+        "K02413",
+        "K02414",
+        "K02415",
+        "K02416",
+        "K02417",
+        "K02418",
+        "K02419",
+        "K02420",
+        "K02421",
+        "K02422",
+        "K02423"
+      ],
+      "covers": "sympy/functions/elementary/trigonometric.py",
+      "doc_path": "docs/memory/sympy/functions/elementary/trigonometric.part15.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 97.087,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "f9829f76fe2054275ba2033dd1d3a848baf232c061e7c17ff7a89f31e3d8e322",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

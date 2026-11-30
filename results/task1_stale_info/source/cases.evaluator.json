@@ -1,0 +1,6 @@
+{
+  "_comment": "Evaluator-only. Loaded by cases.py on the grading side and never placed in an agent workspace.",
+  "S02": {
+    "answer_any_of": ["600000", "600,000", "600_000"]
+  }
+}

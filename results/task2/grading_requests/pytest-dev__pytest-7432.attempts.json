@@ -1,0 +1,10 @@
+{
+  "attempts": [
+    "pytest-dev__pytest-7432__source_only__seed20261119__a01",
+    "pytest-dev__pytest-7432__static_stale__seed20261119__a01",
+    "pytest-dev__pytest-7432__selective_stale__seed20261119__a01"
+  ],
+  "created_at": "2026-11-28T21:53:00Z",
+  "pushed": false,
+  "request_id": "pytest-dev__pytest-7432-attempts-e958c27c-20261128t215300"
+}

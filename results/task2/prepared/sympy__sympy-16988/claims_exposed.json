@@ -1,0 +1,1037 @@
+[
+  {
+    "claim_id": "K01082",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 14,
+    "path": "sympy/concrete/guess.py",
+    "predicate": {
+      "args": "l",
+      "path": "sympy/concrete/guess.py",
+      "qualname": "find_simple_recurrence_vector",
+      "type": "signature"
+    },
+    "symbol": "sympy.concrete.guess.find_simple_recurrence_vector",
+    "text": "signature `sympy.concrete.guess.find_simple_recurrence_vector(l)`"
+  },
+  {
+    "claim_id": "K01083",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 76,
+    "path": "sympy/concrete/guess.py",
+    "predicate": {
+      "args": "v, A=Function('a'), N=Symbol('n')",
+      "path": "sympy/concrete/guess.py",
+      "qualname": "find_simple_recurrence",
+      "type": "signature"
+    },
+    "symbol": "sympy.concrete.guess.find_simple_recurrence",
+    "text": "signature `sympy.concrete.guess.find_simple_recurrence(v, A=Function('a'), N=Symbol('n'))`"
+  },
+  {
+    "claim_id": "K01084",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 110,
+    "path": "sympy/concrete/guess.py",
+    "predicate": {
+      "args": "x, maxcoeff=10000",
+      "path": "sympy/concrete/guess.py",
+      "qualname": "rationalize",
+      "type": "signature"
+    },
+    "symbol": "sympy.concrete.guess.rationalize",
+    "text": "signature `sympy.concrete.guess.rationalize(x, maxcoeff=10000)`"
+  },
+  {
+    "claim_id": "K01085",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 171,
+    "path": "sympy/concrete/guess.py",
+    "predicate": {
+      "args": "v, X=Symbol('x')",
+      "path": "sympy/concrete/guess.py",
+      "qualname": "guess_generating_function_rational",
+      "type": "signature"
+    },
+    "symbol": "sympy.concrete.guess.guess_generating_function_rational",
+    "text": "signature `sympy.concrete.guess.guess_generating_function_rational(v, X=Symbol('x'))`"
+  },
+  {
+    "claim_id": "K01086",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 204,
+    "path": "sympy/concrete/guess.py",
+    "predicate": {
+      "args": "v, X=Symbol('x'), types=['all'], maxsqrtn=2",
+      "path": "sympy/concrete/guess.py",
+      "qualname": "guess_generating_function",
+      "type": "signature"
+    },
+    "symbol": "sympy.concrete.guess.guess_generating_function",
+    "text": "signature `sympy.concrete.guess.guess_generating_function(v, X=Symbol('x'), types=['all'], maxsqrtn=2)`"
+  },
+  {
+    "claim_id": "K01087",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 387,
+    "path": "sympy/concrete/guess.py",
+    "predicate": {
+      "args": "l, all=False, evaluate=True, niter=2, variables=None",
+      "path": "sympy/concrete/guess.py",
+      "qualname": "guess",
+      "type": "signature"
+    },
+    "symbol": "sympy.concrete.guess.guess",
+    "text": "signature `sympy.concrete.guess.guess(l, all=False, evaluate=True, niter=2, variables=None)`"
+  },
+  {
+    "claim_id": "K02440",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 39,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "ExprCondPair.expr",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.ExprCondPair.expr",
+    "text": "signature `sympy.functions.elementary.piecewise.ExprCondPair.expr(self)`"
+  },
+  {
+    "claim_id": "K02441",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 46,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "ExprCondPair.cond",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.ExprCondPair.cond",
+    "text": "signature `sympy.functions.elementary.piecewise.ExprCondPair.cond(self)`"
+  },
+  {
+    "claim_id": "K02442",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 53,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "ExprCondPair.is_commutative",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.ExprCondPair.is_commutative",
+    "text": "signature `sympy.functions.elementary.piecewise.ExprCondPair.is_commutative(self)`"
+  },
+  {
+    "claim_id": "K02443",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 60,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, ratio, measure, rational, inverse",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "ExprCondPair._eval_simplify",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.ExprCondPair._eval_simplify",
+    "text": "signature `sympy.functions.elementary.piecewise.ExprCondPair._eval_simplify(self, ratio, measure, rational, inverse)`"
+  },
+  {
+    "claim_id": "K02444",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 153,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "cls, *_args",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise.eval",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise.eval(cls, *_args)`"
+  },
+  {
+    "claim_id": "K02445",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 310,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, **hints",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise.doit",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise.doit",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise.doit(self, **hints)`"
+  },
+  {
+    "claim_id": "K02446",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 324,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, ratio, measure, rational, inverse",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_simplify",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_simplify",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_simplify(self, ratio, measure, rational, inverse)`"
+  },
+  {
+    "claim_id": "K02447",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 389,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_as_leading_term",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_as_leading_term",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_as_leading_term(self, x)`"
+  },
+  {
+    "claim_id": "K02448",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 394,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_adjoint",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_adjoint",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_adjoint(self)`"
+  },
+  {
+    "claim_id": "K02449",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 397,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_conjugate",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_conjugate",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_conjugate(self)`"
+  },
+  {
+    "claim_id": "K02450",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 400,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_derivative",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_derivative(self, x)`"
+  },
+  {
+    "claim_id": "K02451",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 403,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, prec",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_evalf",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_evalf",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_evalf(self, prec)`"
+  },
+  {
+    "claim_id": "K02452",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 406,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, x, **kwargs",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise.piecewise_integrate",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise.piecewise_integrate",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise.piecewise_integrate(self, x, **kwargs)`"
+  },
+  {
+    "claim_id": "K02453",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 443,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, x, handler",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._handle_irel",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._handle_irel",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._handle_irel(self, x, handler)`"
+  },
+  {
+    "claim_id": "K02454",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 523,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, x, _first=True, **kwargs",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_integral",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_integral",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_integral(self, x, _first=True, **kwargs)`"
+  },
+  {
+    "claim_id": "K02455",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 611,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, sym, a, b, _first=True",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_interval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_interval",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_interval(self, sym, a, b, _first=True)`"
+  },
+  {
+    "claim_id": "K02456",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 738,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, sym",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._intervals",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._intervals",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._intervals(self, sym)`"
+  },
+  {
+    "claim_id": "K02457",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 858,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, x, n, logx",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_nseries",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_nseries",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_nseries(self, x, n, logx)`"
+  },
+  {
+    "claim_id": "K02458",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 862,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_power",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_power",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_power(self, s)`"
+  },
+  {
+    "claim_id": "K02459",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 865,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, old, new",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_subs",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_subs",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_subs(self, old, new)`"
+  },
+  {
+    "claim_id": "K02460",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 885,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_transpose",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_transpose(self)`"
+  },
+  {
+    "claim_id": "K02461",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 888,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, is_attr",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_template_is_attr",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_template_is_attr",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_template_is_attr(self, is_attr)`"
+  },
+  {
+    "claim_id": "K02462",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 936,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, domain=S.Reals",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise.as_expr_set_pairs",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise.as_expr_set_pairs",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise.as_expr_set_pairs(self, domain=S.Reals)`"
+  },
+  {
+    "claim_id": "K02463",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 977,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "self, *args, **kwargs",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "Piecewise._eval_rewrite_as_ITE",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.Piecewise._eval_rewrite_as_ITE",
+    "text": "signature `sympy.functions.elementary.piecewise.Piecewise._eval_rewrite_as_ITE(self, *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K02464",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1023,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "expr",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "piecewise_fold",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise.piecewise_fold",
+    "text": "signature `sympy.functions.elementary.piecewise.piecewise_fold(expr)`"
+  },
+  {
+    "claim_id": "K02465",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1120,
+    "path": "sympy/functions/elementary/piecewise.py",
+    "predicate": {
+      "args": "A, B, k",
+      "path": "sympy/functions/elementary/piecewise.py",
+      "qualname": "_clip",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.piecewise._clip",
+    "text": "signature `sympy.functions.elementary.piecewise._clip(A, B, k)`"
+  },
+  {
+    "claim_id": "K11478",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 37,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "r",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "reps_toposort",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.reps_toposort",
+    "text": "signature `sympy.simplify.cse_main.reps_toposort(r)`"
+  },
+  {
+    "claim_id": "K11479",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 66,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "r, e",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "cse_separate",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.cse_separate",
+    "text": "signature `sympy.simplify.cse_main.cse_separate(r, e)`"
+  },
+  {
+    "claim_id": "K11480",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 94,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "expr, optimizations",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "preprocess_for_cse",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.preprocess_for_cse",
+    "text": "signature `sympy.simplify.cse_main.preprocess_for_cse(expr, optimizations)`"
+  },
+  {
+    "claim_id": "K11481",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 118,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "expr, optimizations",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "postprocess_for_cse",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.postprocess_for_cse",
+    "text": "signature `sympy.simplify.cse_main.postprocess_for_cse(expr, optimizations)`"
+  },
+  {
+    "claim_id": "K11482",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 150,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, funcs",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.__init__",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.__init__(self, funcs)`"
+  },
+  {
+    "claim_id": "K11483",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 170,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, argset",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.get_args_in_value_order",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.get_args_in_value_order",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.get_args_in_value_order(self, argset)`"
+  },
+  {
+    "claim_id": "K11484",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 177,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, value",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.get_or_add_value_number",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.get_or_add_value_number",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.get_or_add_value_number(self, value)`"
+  },
+  {
+    "claim_id": "K11485",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 188,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, func_i",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.stop_arg_tracking",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.stop_arg_tracking",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.stop_arg_tracking(self, func_i)`"
+  },
+  {
+    "claim_id": "K11486",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 196,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, argset, min_func_i=0",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.get_common_arg_candidates",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.get_common_arg_candidates",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.get_common_arg_candidates(self, argset, min_func_i=0)`"
+  },
+  {
+    "claim_id": "K11487",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 235,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, argset, restrict_to_funcset=None",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.get_subset_candidates",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.get_subset_candidates",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.get_subset_candidates(self, argset, restrict_to_funcset=None)`"
+  },
+  {
+    "claim_id": "K11488",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 254,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, func_i, new_argset",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "FuncArgTracker.update_func_argset",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.FuncArgTracker.update_func_argset",
+    "text": "signature `sympy.simplify.cse_main.FuncArgTracker.update_func_argset(self, func_i, new_argset)`"
+  },
+  {
+    "claim_id": "K11489",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 272,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self, func, args",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "Unevaluated.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.Unevaluated.__init__",
+    "text": "signature `sympy.simplify.cse_main.Unevaluated.__init__(self, func, args)`"
+  },
+  {
+    "claim_id": "K11490",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 280,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "Unevaluated.as_unevaluated_basic",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.Unevaluated.as_unevaluated_basic",
+    "text": "signature `sympy.simplify.cse_main.Unevaluated.as_unevaluated_basic(self)`"
+  },
+  {
+    "claim_id": "K11491",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 284,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "Unevaluated.free_symbols",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.Unevaluated.free_symbols",
+    "text": "signature `sympy.simplify.cse_main.Unevaluated.free_symbols(self)`"
+  },
+  {
+    "claim_id": "K11492",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 290,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "func_class, funcs, opt_subs",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "match_common_args",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.match_common_args",
+    "text": "signature `sympy.simplify.cse_main.match_common_args(func_class, funcs, opt_subs)`"
+  },
+  {
+    "claim_id": "K11493",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 385,
+    "path": "sympy/simplify/cse_main.py",
+    "predicate": {
+      "args": "exprs, order='canonical'",
+      "path": "sympy/simplify/cse_main.py",
+      "qualname": "opt_cse",
+      "type": "signature"
+    },
+    "symbol": "sympy.simplify.cse_main.opt_cse",
+    "text": "signature `sympy.simplify.cse_main.opt_cse(exprs, order='canonical')`"
+  },
+  {
+    "claim_id": "K11425",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1133,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, prec",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Union._eval_evalf",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Union._eval_evalf",
+    "text": "signature `sympy.sets.sets.Union._eval_evalf(self, prec)`"
+  },
+  {
+    "claim_id": "K11426",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1197,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection.identity",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection.identity",
+    "text": "signature `sympy.sets.sets.Intersection.identity(self)`"
+  },
+  {
+    "claim_id": "K11427",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1201,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection.zero",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection.zero",
+    "text": "signature `sympy.sets.sets.Intersection.zero(self)`"
+  },
+  {
+    "claim_id": "K11428",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1223,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection.args",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection.args",
+    "text": "signature `sympy.sets.sets.Intersection.args(self)`"
+  },
+  {
+    "claim_id": "K11429",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1227,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection.is_iterable",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection.is_iterable",
+    "text": "signature `sympy.sets.sets.Intersection.is_iterable(self)`"
+  },
+  {
+    "claim_id": "K11430",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1231,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection._inf",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection._inf",
+    "text": "signature `sympy.sets.sets.Intersection._inf(self)`"
+  },
+  {
+    "claim_id": "K11431",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1235,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection._sup",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection._sup",
+    "text": "signature `sympy.sets.sets.Intersection._sup(self)`"
+  },
+  {
+    "claim_id": "K11432",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1238,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection._contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection._contains",
+    "text": "signature `sympy.sets.sets.Intersection._contains(self, other)`"
+  },
+  {
+    "claim_id": "K11433",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1261,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "args",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection._handle_finite_sets",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection._handle_finite_sets",
+    "text": "signature `sympy.sets.sets.Intersection._handle_finite_sets(args)`"
+  },
+  {
+    "claim_id": "K11434",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1327,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, symbol",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Intersection.as_relational",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Intersection.as_relational",
+    "text": "signature `sympy.sets.sets.Intersection.as_relational(self, symbol)`"
+  },
+  {
+    "claim_id": "K11435",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1366,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "A, B",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Complement.reduce",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Complement.reduce",
+    "text": "signature `sympy.sets.sets.Complement.reduce(A, B)`"
+  },
+  {
+    "claim_id": "K11436",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1383,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "Complement._contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.Complement._contains",
+    "text": "signature `sympy.sets.sets.Complement._contains(self, other)`"
+  },
+  {
+    "claim_id": "K11437",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1418,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet._measure",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet._measure",
+    "text": "signature `sympy.sets.sets.EmptySet._measure(self)`"
+  },
+  {
+    "claim_id": "K11438",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1421,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet._contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet._contains",
+    "text": "signature `sympy.sets.sets.EmptySet._contains(self, other)`"
+  },
+  {
+    "claim_id": "K11439",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1424,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, symbol",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet.as_relational",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet.as_relational",
+    "text": "signature `sympy.sets.sets.EmptySet.as_relational(self, symbol)`"
+  },
+  {
+    "claim_id": "K11440",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1433,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet._eval_powerset",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet._eval_powerset",
+    "text": "signature `sympy.sets.sets.EmptySet._eval_powerset(self)`"
+  },
+  {
+    "claim_id": "K11441",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1437,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet._boundary",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet._boundary",
+    "text": "signature `sympy.sets.sets.EmptySet._boundary(self)`"
+  },
+  {
+    "claim_id": "K11442",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1440,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet._complement",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet._complement",
+    "text": "signature `sympy.sets.sets.EmptySet._complement(self, other)`"
+  },
+  {
+    "claim_id": "K11443",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1443,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "EmptySet._symmetric_difference",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.EmptySet._symmetric_difference",
+    "text": "signature `sympy.sets.sets.EmptySet._symmetric_difference(self, other)`"
+  },
+  {
+    "claim_id": "K11444",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1475,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "UniversalSet._complement",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.UniversalSet._complement",
+    "text": "signature `sympy.sets.sets.UniversalSet._complement(self, other)`"
+  },
+  {
+    "claim_id": "K11445",
+    "evidence_revision": "8dcb72f6abe5c7edf94ea722429c0bb9f7eef54d",
+    "kind": "signature",
+    "line": 1478,
+    "path": "sympy/sets/sets.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/sets/sets.py",
+      "qualname": "UniversalSet._symmetric_difference",
+      "type": "signature"
+    },
+    "symbol": "sympy.sets.sets.UniversalSet._symmetric_difference",
+    "text": "signature `sympy.sets.sets.UniversalSet._symmetric_difference(self, other)`"
+  }
+]

@@ -1,0 +1,2 @@
+{"attempt_id": "C03-blind-20261125T213619-01", "arm": "blind", "status": "completed", "live": true, "oracle": "fail"}
+{"attempt_id": "C03-checked-20261125T213620-01", "arm": "checked", "status": "completed", "live": true, "oracle": "pass"}

@@ -1,0 +1,5 @@
+Python 3.12.3
+git version 2.43.0
+ollama version is 0.40.18
+DocAgent_commit: d44ab1bb365fb7c151577dbd321a52fbf06d38ae
+Experiment_wrapper_commit: bb926871b1f747455853071fbeb5e013792bf03c

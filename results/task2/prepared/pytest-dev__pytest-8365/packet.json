@@ -1,0 +1,133 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6670,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01327",
+        "K01328",
+        "K01329",
+        "K01330",
+        "K01331",
+        "K01332",
+        "K01333",
+        "K01334",
+        "K01335",
+        "K01336",
+        "K01337",
+        "K01338",
+        "K01339",
+        "K01340",
+        "K01341"
+      ],
+      "covers": "src/_pytest/tmpdir.py",
+      "doc_path": "docs/memory/src/_pytest/tmpdir.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 145.916,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00896",
+        "K00897",
+        "K00898",
+        "K00899",
+        "K00900",
+        "K00901",
+        "K00902",
+        "K00903",
+        "K00904",
+        "K00905",
+        "K00906",
+        "K00907",
+        "K00908",
+        "K00909"
+      ],
+      "covers": "src/_pytest/pathlib.py",
+      "doc_path": "docs/memory/src/_pytest/pathlib.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 128.508,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00878",
+        "K00879",
+        "K00880",
+        "K00881",
+        "K00882",
+        "K00883",
+        "K00884",
+        "K00885",
+        "K00886",
+        "K00887",
+        "K00888",
+        "K00889",
+        "K00890",
+        "K00891",
+        "K00892",
+        "K00893",
+        "K00894",
+        "K00895"
+      ],
+      "covers": "src/_pytest/pathlib.py",
+      "doc_path": "docs/memory/src/_pytest/pathlib.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 119.757,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01379"
+      ],
+      "covers": "src/pytest/collect.py",
+      "doc_path": "docs/memory/src/pytest/collect.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 115.837,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "src/_pytest/python.py"
+      ],
+      "claim_ids": [
+        "K01069",
+        "K01070",
+        "K01071",
+        "K01072",
+        "K01073",
+        "K01074",
+        "K01075",
+        "K01076",
+        "K01077",
+        "K01078",
+        "K01079",
+        "K01080",
+        "K01081",
+        "K01082",
+        "K01083",
+        "K01084",
+        "K01085"
+      ],
+      "covers": "src/_pytest/python.py",
+      "doc_path": "docs/memory/src/_pytest/python.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 97.942,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "3bd306f2d6c13314da287c2dd68f6a44731b5c36a53af1d2c3ab0a31ace43aa4",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

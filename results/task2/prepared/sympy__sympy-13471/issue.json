@@ -1,0 +1,43 @@
+{
+  "age_days": 31.6,
+  "environment_setup_commit": "ec9e3c0436fbff934fa84e22bf07f1b3ef5bfac3",
+  "exposed_claims": 94,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-13471:latest",
+  "instance_id": "sympy__sympy-13471",
+  "inventory_sha256": "ab00f837c5ee50b272e2fcf04f3f53ef080e0a68e3a8cf7fc12b4e8ae5a917b2",
+  "issue_sha256": "fe7215ee31180abe3764b506afc7d7886c0cad7bb8309d4facff25204ebcdd84",
+  "packet_bytes": 7975,
+  "packet_sha256": "f57f8e9541f42d0a769a604fa9ab9832fa19d27c35ca0221f90f0ca6694d475a",
+  "prepared_at": "2026-11-28T21:16:42Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/core/numbers.part02.md",
+    "docs/memory/sympy/core/numbers.part03.md",
+    "docs/memory/sympy/core/numbers.part01.md",
+    "docs/memory/sympy/core/numbers.part05.md",
+    "docs/memory/sympy/core/numbers.part04.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 341,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "7290eca8d0e2e3a2728dc6f70e15b8d2e83c83643e134bd6525f32932bac3cab",
+  "s": "c4620e5c336e24b2030c0cf6f82452ee18e6dd1a",
+  "s_date": "2017-09-15T23:13:36Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-13471/s-c4620e5c336e.tar",
+  "snapshot_s_sha256": "d933493ca608803526da172647a636f4fed39c4a4b8c019e52064c8c4409993b",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-13471/t-3546ac7ed78e.tar",
+  "snapshot_t_sha256": "41fc2321a6b5af875a2aab7ecf1678f58885df49bd9d67ca97056131bc47c992",
+  "t": "3546ac7ed78e1780c1a76929864bb33330055740",
+  "t_date": "2017-10-17T14:44:12Z",
+  "timing_ms": {
+    "build_memory": 6185,
+    "prepare_total": 107922,
+    "route_and_check_freshness": 16644
+  },
+  "tree_t_sha256": "44ed5d1a023e75673d30f63e313517b65e08ca10b6356fdebc62bacf9032e06c",
+  "truncated_claims": 5
+}

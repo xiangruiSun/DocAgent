@@ -1,0 +1,126 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6559,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sympy/utilities/lambdify.py"
+      ],
+      "claim_ids": [
+        "K22853",
+        "K22854",
+        "K22855",
+        "K22856",
+        "K22857",
+        "K22858",
+        "K22859",
+        "K22860",
+        "K22861",
+        "K22862",
+        "K22863",
+        "K22864",
+        "K22865",
+        "K22866"
+      ],
+      "covers": "sympy/utilities/lambdify.py",
+      "doc_path": "docs/memory/sympy/utilities/lambdify.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 149.473,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/utilities/lambdify.py"
+      ],
+      "claim_ids": [
+        "K22867",
+        "K22868"
+      ],
+      "covers": "sympy/utilities/lambdify.py",
+      "doc_path": "docs/memory/sympy/utilities/lambdify.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 145.326,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K19660",
+        "K19661",
+        "K19662",
+        "K19663",
+        "K19664",
+        "K19665",
+        "K19666",
+        "K19667",
+        "K19668",
+        "K19669",
+        "K19670"
+      ],
+      "covers": "sympy/printing/printer.py",
+      "doc_path": "docs/memory/sympy/printing/printer.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 121.814,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/tensor/array/expressions/array_expressions.py"
+      ],
+      "claim_ids": [
+        "K22197",
+        "K22198",
+        "K22199",
+        "K22200",
+        "K22201",
+        "K22202",
+        "K22203",
+        "K22204",
+        "K22205",
+        "K22206",
+        "K22207",
+        "K22208"
+      ],
+      "covers": "sympy/tensor/array/expressions/array_expressions.py",
+      "doc_path": "docs/memory/sympy/tensor/array/expressions/array_expressions.part08.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 97.287,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K14882",
+        "K14883",
+        "K14884",
+        "K14885",
+        "K14886",
+        "K14887",
+        "K14888",
+        "K14889",
+        "K14890",
+        "K14891",
+        "K14892",
+        "K14893",
+        "K14894",
+        "K14895",
+        "K14896"
+      ],
+      "covers": "sympy/physics/quantum/spin.py",
+      "doc_path": "docs/memory/sympy/physics/quantum/spin.part10.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 96.136,
+      "stale": false
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "f534629a5e10d1cc718e1c411b19bf35d76cc2a6745a5ef5803daf2675f4725e",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

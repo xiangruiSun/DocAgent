@@ -1,0 +1,38 @@
+[
+  {
+    "claim_id": "K00046",
+    "evidence": "no definition of FormattedExcinfo._saferepr in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `_pytest._code.code.FormattedExcinfo._saferepr(self, obj)`",
+    "path": "src/_pytest/_code/code.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "_pytest._code.code.FormattedExcinfo._saferepr"
+  },
+  {
+    "claim_id": "K00619",
+    "evidence": "line 18: DEFAULT_LOG_FORMAT = '%(levelname)-8s %(name)s:%(filename)s:%(lineno)d %(message)s'",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "default `_pytest.logging.DEFAULT_LOG_FORMAT = '%(filename)-25s %(lineno)4d %(levelname)-8s %(message)s'`",
+    "path": "src/_pytest/logging.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "_pytest.logging.DEFAULT_LOG_FORMAT"
+  },
+  {
+    "claim_id": "K01145",
+    "evidence": "no definition of TerminalReporter.pytest_collection_modifyitems in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `_pytest.terminal.TerminalReporter.pytest_collection_modifyitems(self)`",
+    "path": "src/_pytest/terminal.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "_pytest.terminal.TerminalReporter.pytest_collection_modifyitems"
+  }
+]

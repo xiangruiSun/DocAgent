@@ -1,0 +1,1187 @@
+[
+  {
+    "claim_id": "K01802",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 29,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "a, b",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "_product",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers._product",
+    "text": "signature `sympy.functions.combinatorial.numbers._product(a, b)`"
+  },
+  {
+    "claim_id": "K01803",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 90,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "n",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "fibonacci._fib",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.fibonacci._fib",
+    "text": "signature `sympy.functions.combinatorial.numbers.fibonacci._fib(n)`"
+  },
+  {
+    "claim_id": "K01804",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 95,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "n, prev",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "fibonacci._fibpoly",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.fibonacci._fibpoly",
+    "text": "signature `sympy.functions.combinatorial.numbers.fibonacci._fibpoly(n, prev)`"
+  },
+  {
+    "claim_id": "K01805",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 99,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "cls, n, sym=None",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "fibonacci.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.fibonacci.eval",
+    "text": "signature `sympy.functions.combinatorial.numbers.fibonacci.eval(cls, n, sym=None)`"
+  },
+  {
+    "claim_id": "K01806",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 115,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "self, n",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "fibonacci._eval_rewrite_as_sqrt",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.fibonacci._eval_rewrite_as_sqrt",
+    "text": "signature `sympy.functions.combinatorial.numbers.fibonacci._eval_rewrite_as_sqrt(self, n)`"
+  },
+  {
+    "claim_id": "K01807",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 118,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "self, n",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "fibonacci._eval_rewrite_as_GoldenRatio",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.fibonacci._eval_rewrite_as_GoldenRatio",
+    "text": "signature `sympy.functions.combinatorial.numbers.fibonacci._eval_rewrite_as_GoldenRatio(self, n)`"
+  },
+  {
+    "claim_id": "K01808",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 154,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "cls, n",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "lucas.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.lucas.eval",
+    "text": "signature `sympy.functions.combinatorial.numbers.lucas.eval(cls, n)`"
+  },
+  {
+    "claim_id": "K01809",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 161,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "self, n",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "lucas._eval_rewrite_as_sqrt",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.lucas._eval_rewrite_as_sqrt",
+    "text": "signature `sympy.functions.combinatorial.numbers.lucas._eval_rewrite_as_sqrt(self, n)`"
+  },
+  {
+    "claim_id": "K01810",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 250,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "n",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bernoulli._calc_bernoulli",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bernoulli._calc_bernoulli",
+    "text": "signature `sympy.functions.combinatorial.numbers.bernoulli._calc_bernoulli(n)`"
+  },
+  {
+    "claim_id": "K01811",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 270,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "cls, n, sym=None",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bernoulli.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bernoulli.eval",
+    "text": "signature `sympy.functions.combinatorial.numbers.bernoulli.eval(cls, n, sym=None)`"
+  },
+  {
+    "claim_id": "K01812",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 388,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "n, prev",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bell._bell",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bell._bell",
+    "text": "signature `sympy.functions.combinatorial.numbers.bell._bell(n, prev)`"
+  },
+  {
+    "claim_id": "K01813",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 398,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "n, prev",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bell._bell_poly",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bell._bell_poly",
+    "text": "signature `sympy.functions.combinatorial.numbers.bell._bell_poly(n, prev)`"
+  },
+  {
+    "claim_id": "K01814",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 407,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "n, k, symbols",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bell._bell_incomplete_poly",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bell._bell_incomplete_poly",
+    "text": "signature `sympy.functions.combinatorial.numbers.bell._bell_incomplete_poly(n, k, symbols)`"
+  },
+  {
+    "claim_id": "K01815",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 436,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "cls, n, k_sym=None, symbols=None",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bell.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bell.eval",
+    "text": "signature `sympy.functions.combinatorial.numbers.bell.eval(cls, n, k_sym=None, symbols=None)`"
+  },
+  {
+    "claim_id": "K01816",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 446,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "self, n, k_sym=None, symbols=None",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "bell._eval_rewrite_as_Sum",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.bell._eval_rewrite_as_Sum",
+    "text": "signature `sympy.functions.combinatorial.numbers.bell._eval_rewrite_as_Sum(self, n, k_sym=None, symbols=None)`"
+  },
+  {
+    "claim_id": "K01817",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 595,
+    "path": "sympy/functions/combinatorial/numbers.py",
+    "predicate": {
+      "args": "cls, n, m=None",
+      "path": "sympy/functions/combinatorial/numbers.py",
+      "qualname": "harmonic.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.combinatorial.numbers.harmonic.eval",
+    "text": "signature `sympy.functions.combinatorial.numbers.harmonic.eval(cls, n, m=None)`"
+  },
+  {
+    "claim_id": "K05751",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 38,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "e",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "_sympy_to_scalar",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent._sympy_to_scalar",
+    "text": "signature `sympy.physics.quantum.represent._sympy_to_scalar(e)`"
+  },
+  {
+    "claim_id": "K05752",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 52,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "expr, **options",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "represent",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent.represent",
+    "text": "signature `sympy.physics.quantum.represent.represent(expr, **options)`"
+  },
+  {
+    "claim_id": "K05753",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 233,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "expr, **options",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "rep_innerproduct",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent.rep_innerproduct",
+    "text": "signature `sympy.physics.quantum.represent.rep_innerproduct(expr, **options)`"
+  },
+  {
+    "claim_id": "K05754",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 289,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "expr, **options",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "rep_expectation",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent.rep_expectation",
+    "text": "signature `sympy.physics.quantum.represent.rep_expectation(expr, **options)`"
+  },
+  {
+    "claim_id": "K05755",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 332,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "orig_expr, result, **options",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "integrate_result",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent.integrate_result",
+    "text": "signature `sympy.physics.quantum.represent.integrate_result(orig_expr, result, **options)`"
+  },
+  {
+    "claim_id": "K05756",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 407,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "expr, **options",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "get_basis",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent.get_basis",
+    "text": "signature `sympy.physics.quantum.represent.get_basis(expr, **options)`"
+  },
+  {
+    "claim_id": "K05757",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 491,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "expr",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "_make_default",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent._make_default",
+    "text": "signature `sympy.physics.quantum.represent._make_default(expr)`"
+  },
+  {
+    "claim_id": "K05758",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 500,
+    "path": "sympy/physics/quantum/represent.py",
+    "predicate": {
+      "args": "*args, **options",
+      "path": "sympy/physics/quantum/represent.py",
+      "qualname": "enumerate_states",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.quantum.represent.enumerate_states",
+    "text": "signature `sympy.physics.quantum.represent.enumerate_states(*args, **options)`"
+  },
+  {
+    "claim_id": "K01489",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2393,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "AlgebraicNumber.native_coeffs",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.AlgebraicNumber.native_coeffs",
+    "text": "signature `sympy.core.numbers.AlgebraicNumber.native_coeffs(self)`"
+  },
+  {
+    "claim_id": "K01490",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2397,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "AlgebraicNumber.to_algebraic_integer",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.AlgebraicNumber.to_algebraic_integer",
+    "text": "signature `sympy.core.numbers.AlgebraicNumber.to_algebraic_integer(self)`"
+  },
+  {
+    "claim_id": "K01491",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2413,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, ratio, measure",
+      "path": "sympy/core/numbers.py",
+      "qualname": "AlgebraicNumber._eval_simplify",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.AlgebraicNumber._eval_simplify",
+    "text": "signature `sympy.core.numbers.AlgebraicNumber._eval_simplify(self, ratio, measure)`"
+  },
+  {
+    "claim_id": "K01492",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2481,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, expt",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Zero._eval_power",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Zero._eval_power",
+    "text": "signature `sympy.core.numbers.Zero._eval_power(self, expt)`"
+  },
+  {
+    "claim_id": "K01493",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2497,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, *symbols",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Zero._eval_order",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Zero._eval_order",
+    "text": "signature `sympy.core.numbers.Zero._eval_order(self, *symbols)`"
+  },
+  {
+    "claim_id": "K01494",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2506,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, rational=False",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Zero.as_coeff_Mul",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Zero.as_coeff_Mul",
+    "text": "signature `sympy.core.numbers.Zero.as_coeff_Mul(self, rational=False)`"
+  },
+  {
+    "claim_id": "K01495",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2543,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, expt",
+      "path": "sympy/core/numbers.py",
+      "qualname": "One._eval_power",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.One._eval_power",
+    "text": "signature `sympy.core.numbers.One._eval_power(self, expt)`"
+  },
+  {
+    "claim_id": "K01496",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2546,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, *symbols",
+      "path": "sympy/core/numbers.py",
+      "qualname": "One._eval_order",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.One._eval_order",
+    "text": "signature `sympy.core.numbers.One._eval_order(self, *symbols)`"
+  },
+  {
+    "claim_id": "K01497",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2550,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "limit=None, use_trial=True, use_rho=False, use_pm1=False, verbose=False, visual=False",
+      "path": "sympy/core/numbers.py",
+      "qualname": "One.factors",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.One.factors",
+    "text": "signature `sympy.core.numbers.One.factors(limit=None, use_trial=True, use_rho=False, use_pm1=False, verbose=False, visual=False)`"
+  },
+  {
+    "claim_id": "K01498",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2596,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, expt",
+      "path": "sympy/core/numbers.py",
+      "qualname": "NegativeOne._eval_power",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.NegativeOne._eval_power",
+    "text": "signature `sympy.core.numbers.NegativeOne._eval_power(self, expt)`"
+  },
+  {
+    "claim_id": "K01499",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2697,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, printer",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity._latex",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity._latex",
+    "text": "signature `sympy.core.numbers.Infinity._latex(self, printer)`"
+  },
+  {
+    "claim_id": "K01500",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2700,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, old, new",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity._eval_subs",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity._eval_subs",
+    "text": "signature `sympy.core.numbers.Infinity._eval_subs(self, old, new)`"
+  },
+  {
+    "claim_id": "K01501",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2783,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, expt",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity._eval_power",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity._eval_power",
+    "text": "signature `sympy.core.numbers.Infinity._eval_power(self, expt)`"
+  },
+  {
+    "claim_id": "K01502",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2822,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, prec",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity._as_mpf_val",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity._as_mpf_val",
+    "text": "signature `sympy.core.numbers.Infinity._as_mpf_val(self, prec)`"
+  },
+  {
+    "claim_id": "K01503",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2825,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity._sage_",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity._sage_",
+    "text": "signature `sympy.core.numbers.Infinity._sage_(self)`"
+  },
+  {
+    "claim_id": "K01504",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2889,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity.floor",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity.floor",
+    "text": "signature `sympy.core.numbers.Infinity.floor(self)`"
+  },
+  {
+    "claim_id": "K01505",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2892,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Infinity.ceiling",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Infinity.ceiling",
+    "text": "signature `sympy.core.numbers.Infinity.ceiling(self)`"
+  },
+  {
+    "claim_id": "K01506",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 2920,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, printer",
+      "path": "sympy/core/numbers.py",
+      "qualname": "NegativeInfinity._latex",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.NegativeInfinity._latex",
+    "text": "signature `sympy.core.numbers.NegativeInfinity._latex(self, printer)`"
+  },
+  {
+    "claim_id": "K00635",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 66,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self, order=None",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "Partition.sort_key",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.Partition.sort_key",
+    "text": "signature `sympy.combinatorics.partitions.Partition.sort_key(self, order=None)`"
+  },
+  {
+    "claim_id": "K00636",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 94,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "Partition.partition",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.Partition.partition",
+    "text": "signature `sympy.combinatorics.partitions.Partition.partition(self)`"
+  },
+  {
+    "claim_id": "K00637",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 190,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "Partition.rank",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.Partition.rank",
+    "text": "signature `sympy.combinatorics.partitions.Partition.rank(self)`"
+  },
+  {
+    "claim_id": "K00638",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 208,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "Partition.RGS",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.Partition.RGS",
+    "text": "signature `sympy.combinatorics.partitions.Partition.RGS(self)`"
+  },
+  {
+    "claim_id": "K00639",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 240,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self, rgs, elements",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "Partition.from_rgs",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.Partition.from_rgs",
+    "text": "signature `sympy.combinatorics.partitions.Partition.from_rgs(self, rgs, elements)`"
+  },
+  {
+    "claim_id": "K00640",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 359,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "IntegerPartition.prev_lex",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.IntegerPartition.prev_lex",
+    "text": "signature `sympy.combinatorics.partitions.IntegerPartition.prev_lex(self)`"
+  },
+  {
+    "claim_id": "K00641",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 396,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "IntegerPartition.next_lex",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.IntegerPartition.next_lex",
+    "text": "signature `sympy.combinatorics.partitions.IntegerPartition.next_lex(self)`"
+  },
+  {
+    "claim_id": "K00642",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 446,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "IntegerPartition.as_dict",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.IntegerPartition.as_dict",
+    "text": "signature `sympy.combinatorics.partitions.IntegerPartition.as_dict(self)`"
+  },
+  {
+    "claim_id": "K00643",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 465,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "IntegerPartition.conjugate",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.IntegerPartition.conjugate",
+    "text": "signature `sympy.combinatorics.partitions.IntegerPartition.conjugate(self)`"
+  },
+  {
+    "claim_id": "K00644",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 521,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "self, char='#'",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "IntegerPartition.as_ferrers",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.IntegerPartition.as_ferrers",
+    "text": "signature `sympy.combinatorics.partitions.IntegerPartition.as_ferrers(self, char='#')`"
+  },
+  {
+    "claim_id": "K00645",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 540,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "n, seed=None",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "random_integer_partition",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.random_integer_partition",
+    "text": "signature `sympy.combinatorics.partitions.random_integer_partition(n, seed=None)`"
+  },
+  {
+    "claim_id": "K00646",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 579,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "m",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "RGS_generalized",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.RGS_generalized",
+    "text": "signature `sympy.combinatorics.partitions.RGS_generalized(m)`"
+  },
+  {
+    "claim_id": "K00647",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 611,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "m",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "RGS_enum",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.RGS_enum",
+    "text": "signature `sympy.combinatorics.partitions.RGS_enum(m)`"
+  },
+  {
+    "claim_id": "K00648",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 648,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "rank, m",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "RGS_unrank",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.RGS_unrank",
+    "text": "signature `sympy.combinatorics.partitions.RGS_unrank(rank, m)`"
+  },
+  {
+    "claim_id": "K00649",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 683,
+    "path": "sympy/combinatorics/partitions.py",
+    "predicate": {
+      "args": "rgs",
+      "path": "sympy/combinatorics/partitions.py",
+      "qualname": "RGS_rank",
+      "type": "signature"
+    },
+    "symbol": "sympy.combinatorics.partitions.RGS_rank",
+    "text": "signature `sympy.combinatorics.partitions.RGS_rank(rgs)`"
+  },
+  {
+    "claim_id": "K01408",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 38,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "z1, z2, tol=None",
+      "path": "sympy/core/numbers.py",
+      "qualname": "comp",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.comp",
+    "text": "signature `sympy.core.numbers.comp(z1, z2, tol=None)`"
+  },
+  {
+    "claim_id": "K01409",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 78,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "mpf, prec",
+      "path": "sympy/core/numbers.py",
+      "qualname": "mpf_norm",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.mpf_norm",
+    "text": "signature `sympy.core.numbers.mpf_norm(mpf, prec)`"
+  },
+  {
+    "claim_id": "K01410",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 111,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "divide=False",
+      "path": "sympy/core/numbers.py",
+      "qualname": "seterr",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.seterr",
+    "text": "signature `sympy.core.numbers.seterr(divide=False)`"
+  },
+  {
+    "claim_id": "K01411",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 123,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "p",
+      "path": "sympy/core/numbers.py",
+      "qualname": "_as_integer_ratio",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers._as_integer_ratio",
+    "text": "signature `sympy.core.numbers._as_integer_ratio(p)`"
+  },
+  {
+    "claim_id": "K01412",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 134,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "dec",
+      "path": "sympy/core/numbers.py",
+      "qualname": "_decimal_to_Rational_prec",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers._decimal_to_Rational_prec",
+    "text": "signature `sympy.core.numbers._decimal_to_Rational_prec(dec)`"
+  },
+  {
+    "claim_id": "K01413",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 149,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "f",
+      "path": "sympy/core/numbers.py",
+      "qualname": "_literal_float",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers._literal_float",
+    "text": "signature `sympy.core.numbers._literal_float(f)`"
+  },
+  {
+    "claim_id": "K01414",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 160,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "*args",
+      "path": "sympy/core/numbers.py",
+      "qualname": "igcd",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.igcd",
+    "text": "signature `sympy.core.numbers.igcd(*args)`"
+  },
+  {
+    "claim_id": "K01415",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "literal",
+    "line": 227,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "name": "BIGBITS",
+      "path": "sympy/core/numbers.py",
+      "type": "literal",
+      "value": "5000"
+    },
+    "symbol": "sympy.core.numbers.BIGBITS",
+    "text": "default `sympy.core.numbers.BIGBITS = 5000`"
+  },
+  {
+    "claim_id": "K01416",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 228,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "a, b",
+      "path": "sympy/core/numbers.py",
+      "qualname": "igcd_lehmer",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.igcd_lehmer",
+    "text": "signature `sympy.core.numbers.igcd_lehmer(a, b)`"
+  },
+  {
+    "claim_id": "K01417",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 371,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "*args",
+      "path": "sympy/core/numbers.py",
+      "qualname": "ilcm",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.ilcm",
+    "text": "signature `sympy.core.numbers.ilcm(*args)`"
+  },
+  {
+    "claim_id": "K01418",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 397,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "a, b",
+      "path": "sympy/core/numbers.py",
+      "qualname": "igcdex",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.igcdex",
+    "text": "signature `sympy.core.numbers.igcdex(a, b)`"
+  },
+  {
+    "claim_id": "K01419",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 440,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "a, m",
+      "path": "sympy/core/numbers.py",
+      "qualname": "mod_inverse",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.mod_inverse",
+    "text": "signature `sympy.core.numbers.mod_inverse(a, m)`"
+  },
+  {
+    "claim_id": "K01420",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 549,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, other, *gens, **args",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number.invert",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number.invert",
+    "text": "signature `sympy.core.numbers.Number.invert(self, other, *gens, **args)`"
+  },
+  {
+    "claim_id": "K01421",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 585,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, prec",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._as_mpf_val",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._as_mpf_val",
+    "text": "signature `sympy.core.numbers.Number._as_mpf_val(self, prec)`"
+  },
+  {
+    "claim_id": "K01422",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 590,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, prec",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._eval_evalf",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._eval_evalf",
+    "text": "signature `sympy.core.numbers.Number._eval_evalf(self, prec)`"
+  },
+  {
+    "claim_id": "K01423",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 593,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, prec",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._as_mpf_op",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._as_mpf_op",
+    "text": "signature `sympy.core.numbers.Number._as_mpf_op(self, prec)`"
+  },
+  {
+    "claim_id": "K01424",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 600,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number.floor",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number.floor",
+    "text": "signature `sympy.core.numbers.Number.floor(self)`"
+  },
+  {
+    "claim_id": "K01425",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 604,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number.ceiling",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number.ceiling",
+    "text": "signature `sympy.core.numbers.Number.ceiling(self)`"
+  },
+  {
+    "claim_id": "K01426",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 608,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._eval_conjugate",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._eval_conjugate",
+    "text": "signature `sympy.core.numbers.Number._eval_conjugate(self)`"
+  },
+  {
+    "claim_id": "K01427",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 611,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, *symbols",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._eval_order",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._eval_order",
+    "text": "signature `sympy.core.numbers.Number._eval_order(self, *symbols)`"
+  },
+  {
+    "claim_id": "K01428",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 616,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self, old, new",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._eval_subs",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._eval_subs",
+    "text": "signature `sympy.core.numbers.Number._eval_subs(self, old, new)`"
+  },
+  {
+    "claim_id": "K01429",
+    "evidence_revision": "f485f73b40116b2f1400a009087b4829bbc82350",
+    "kind": "signature",
+    "line": 621,
+    "path": "sympy/core/numbers.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/core/numbers.py",
+      "qualname": "Number._eval_is_finite",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.numbers.Number._eval_is_finite",
+    "text": "signature `sympy.core.numbers.Number._eval_is_finite(self)`"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "runpod",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261119,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C03/attempts/C03-checked-20261125T213520-01/packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "Find the current focused pytest file-and-class selector for the existing serializer test class in this checkout. Return the full repository-relative selector (path::ClassName) and no other alternatives; do not edit code.",
+  "limits": {
+    "max_actions": 7,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C03/attempts/C03-checked-20261125T213520-01/agent.events.jsonl",
+    "result": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C03/attempts/C03-checked-20261125T213520-01/agent.result.json"
+  },
+  "prompt_path": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C03/attempts/C03-checked-20261125T213520-01/prompt.txt",
+  "read_only": true,
+  "role": "solver",
+  "run_id": "C03-checked-20261125T213520-01",
+  "schema_version": 1,
+  "workspace": "/tmp/case-ws-dujhblnp/ws"
+}

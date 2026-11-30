@@ -1,0 +1,118 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6530,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sphinx/ext/autosummary/generate.py"
+      ],
+      "claim_ids": [
+        "K01770",
+        "K01771",
+        "K01772",
+        "K01773",
+        "K01774",
+        "K01775",
+        "K01776",
+        "K01777",
+        "K01778",
+        "K01779",
+        "K01780"
+      ],
+      "covers": "sphinx/ext/autosummary/generate.py",
+      "doc_path": "docs/memory/sphinx/ext/autosummary/generate.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 192.465,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01545",
+        "K01546",
+        "K01547",
+        "K01548",
+        "K01549",
+        "K01550",
+        "K01551"
+      ],
+      "covers": "sphinx/environment/adapters/toctree.py",
+      "doc_path": "docs/memory/sphinx/environment/adapters/toctree.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 179.872,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01584",
+        "K01585",
+        "K01586",
+        "K01587",
+        "K01588",
+        "K01589",
+        "K01590"
+      ],
+      "covers": "sphinx/environment/collectors/toctree.py",
+      "doc_path": "docs/memory/sphinx/environment/collectors/toctree.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 173.291,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "claim_ids": [
+        "K01745",
+        "K01746",
+        "K01747",
+        "K01748",
+        "K01749",
+        "K01750",
+        "K01751",
+        "K01752",
+        "K01753",
+        "K01754",
+        "K01755",
+        "K01756",
+        "K01757",
+        "K01758",
+        "K01759",
+        "K01760"
+      ],
+      "covers": "sphinx/ext/autosummary/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autosummary/__init__.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 170.058,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autosummary/generate.py"
+      ],
+      "claim_ids": [
+        "K01781",
+        "K01782",
+        "K01783",
+        "K01784",
+        "K01785"
+      ],
+      "covers": "sphinx/ext/autosummary/generate.py",
+      "doc_path": "docs/memory/sphinx/ext/autosummary/generate.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 169.499,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "b39177c57344902b29df3acfd29538d6922172d007bf3c2dd69295a001dc83be",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

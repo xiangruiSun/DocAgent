@@ -1,0 +1,9 @@
+case_id,category,change_origin,note_origin,arm,attempt_id,is_live,model,terminal_status,oracle_verdict,actions,wall_s,input_tokens,output_tokens,check_status,policy_action,patch_bytes,packet_initial_sha256
+C01,moved_owner,natural_commit,researcher_authored,blind,C01-blind-20261125T210913-01,True,qwen3:8b,completed,fail,0,258.723,583,45,,,0,8630149db51d872b296b242a35b52a10f2bafd5b398925c46ca94bbd9378bd5e
+C01,moved_owner,natural_commit,researcher_authored,checked,C01-checked-20261125T211332-01,True,qwen3:8b,completed,fail,7,6.205,12219,237,unresolved,omit,0,8630149db51d872b296b242a35b52a10f2bafd5b398925c46ca94bbd9378bd5e
+C02,interface_drift,natural_commit,researcher_authored,blind,C02-blind-20261125T211430-01,True,qwen3:8b,completed,pass,4,26.243,10228,256,,,559,85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af
+C02,interface_drift,natural_commit,researcher_authored,checked,C02-checked-20261125T211339-01,True,qwen3:8b,completed,pass,2,50.658,2814,159,contradicted,repair,631,85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af
+C03,obsolete_test,natural_commit,researcher_authored,blind,C03-blind-20261125T211458-01,True,qwen3:8b,completed,fail,0,19.303,591,25,,,0,2fcc17ca761d84638c7012e7278b197f27e6937953cd9422a24f097986d0ec58
+C03,obsolete_test,natural_commit,researcher_authored,checked,C03-checked-20261125T211518-01,True,qwen3:8b,completed,pass,2,2.364,3139,129,unresolved,omit,0,2fcc17ca761d84638c7012e7278b197f27e6937953cd9422a24f097986d0ec58
+C04,harmless_change,natural_commit,researcher_authored,blind,C04-blind-20261125T211527-01,True,qwen3:8b,completed,pass,3,2.222,3042,164,,,249,9fd41572e0c7e93bac43c3629726508c1f49f31d3f2158a637bd85c6b3aef4ca
+C04,harmless_change,natural_commit,researcher_authored,checked,C04-checked-20261125T211520-01,True,qwen3:8b,completed,pass,3,6.743,3082,164,supported,reuse,249,9fd41572e0c7e93bac43c3629726508c1f49f31d3f2158a637bd85c6b3aef4ca

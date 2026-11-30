@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "pytest-dev__pytest-7373__static_stale__seed20261119__a01:planner",
+  "role": "planner",
+  "status": "completed",
+  "exit_reason": "finished",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3-coder:30b",
+    "version": "ollama 0.40.19",
+    "quantization": "Q4_K_M",
+    "location": "local",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "parameter_size": "30.5B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 4895,
+  "actions": 2,
+  "refused_after_limit": 0,
+  "usage": {
+    "input_tokens": 9030,
+    "output_tokens": 430,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "The issue is in `src/_pytest/mark/evaluate.py` in the `MarkEvaluator._istrue()` method. The problem occurs at line 101 where `cached_eval()` is called with only the expression string and globals dictionary, but the caching key (line 25) only uses the expression string. This causes incorrect results when the same expression string is evaluated in different contexts with different global variables.\n\nThe fix is to remove the caching as suggested in the issue description. Specifically:\n1. Remove the `cached_eval` function entirely\n2. Inline its functionality directly into `MarkEvaluator._istrue()` \n3. Replace line 101: `result = cached_eval(self.item.config, expr, d)` with direct evaluation: `result = eval(exprcode, d)`\n\nThis will ensure that each evaluation considers the actual globals of the item being tested, rather than returning cached results from different contexts.",
+  "no_patch": null
+}

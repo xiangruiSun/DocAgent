@@ -1,0 +1,26 @@
+[
+  {
+    "claim_id": "K00861",
+    "evidence": "line 553: def FSCollector.__init__(self, fspath: Optional[LEGACY_PATH]=None, path_or_parent: Optional[Union[Path, Node]]=None, path: Optional[Path]=None, name: Optional[str]=None, parent: Optional[Node]=None, config: Optional[Config]=None, session: Optional['Session']=None, nodeid: Optional[str]=None)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `_pytest.nodes.FSCollector.__init__(self, fspath: Optional[LEGACY_PATH], path: Optional[Path], parent=None, config: Optional[Config]=None, session: Optional['Session']=None, nodeid: Optional[str]=None)`",
+    "path": "src/_pytest/nodes.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "_pytest.nodes.FSCollector.__init__"
+  },
+  {
+    "claim_id": "K00865",
+    "evidence": "line 658: def Item.__init__(self, name, parent=None, config: Optional[Config]=None, session: Optional['Session']=None, nodeid: Optional[str]=None, **kw)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `_pytest.nodes.Item.__init__(self, name, parent=None, config: Optional[Config]=None, session: Optional['Session']=None, nodeid: Optional[str]=None)`",
+    "path": "src/_pytest/nodes.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "_pytest.nodes.Item.__init__"
+  }
+]

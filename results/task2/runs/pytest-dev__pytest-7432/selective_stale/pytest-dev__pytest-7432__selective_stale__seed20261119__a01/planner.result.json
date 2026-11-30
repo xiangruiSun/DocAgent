@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01:planner",
+  "role": "planner",
+  "status": "completed",
+  "exit_reason": "finished",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3-coder:30b",
+    "version": "ollama 0.40.19",
+    "quantization": "Q4_K_M",
+    "location": "local",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "parameter_size": "30.5B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 30257,
+  "actions": 2,
+  "refused_after_limit": 0,
+  "usage": {
+    "input_tokens": 13946,
+    "output_tokens": 3338,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "The issue is in `src/_pytest/skipping.py` in the `pytest_runtest_makereport` hook. When `--runxfail` is used, the code hits the condition on line 273-274 which just passes without interfering, but this prevents the skip location reporting logic (lines 294-305) from executing properly.\n\nThe fix is to modify the logic so that skip location reporting still works when `--runxfail` is used. The condition should be changed to ensure that even with `--runxfail`, we still process skip location reporting for regular skip marks, not just xfail handling.\n\nSpecifically, the problem is in lines 273-274 where it just passes when `runxfail` is True, but this prevents the skip location fix from being applied. The fix should ensure that skip location reporting logic (lines 294-305) is executed regardless of the `--runxfail` setting.",
+  "no_patch": null
+}

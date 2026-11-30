@@ -1,0 +1,61 @@
+{
+  "s": {
+    "command": [
+      "/workspace/docagent-task1/audit-venv/bin/python",
+      "-c",
+      "import importlib.util, sys\nclass _LegacySixFinderShim:\n  def find_spec(self, fullname, path=None, target=None):\n    for finder in tuple(sys.meta_path):\n      if type(finder).__name__ == '_SixMetaPathImporter':\n        old = finder.find_module(fullname, path)\n        if old is not None:\n          return importlib.util.spec_from_loader(fullname, old, is_package=old.is_package(fullname))\n    return None\nsys.meta_path.insert(0, _LegacySixFinderShim())\nimport json, warnings, urllib3\nfrom urllib3.util.retry import Retry\nwarnings.simplefilter('ignore', DeprecationWarning)\ndef probe(name, **kw):\n  try:\n    r=Retry(**kw)\n    return {'accepted':True, 'allowed_methods':sorted(r.allowed_methods) if r.allowed_methods else None}\n  except Exception as e:\n    return {'accepted':False, 'exception':type(e).__name__, 'message':str(e)[:240]}\nprint(json.dumps({'module_file':urllib3.__file__,\n  'old_keyword':probe('old',method_whitelist=frozenset(['GET','HEAD'])),\n  'new_keyword':probe('new',allowed_methods=frozenset(['GET','HEAD']))}))\n"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"module_file\": \"/tmp/task1-c02-4q00xioe/s/src/urllib3/__init__.py\", \"old_keyword\": {\"accepted\": true, \"allowed_methods\": [\"GET\", \"HEAD\"]}, \"new_keyword\": {\"accepted\": true, \"allowed_methods\": [\"GET\", \"HEAD\"]}}\n",
+    "stderr": "",
+    "legacy_six_compatibility_shim": true,
+    "compatibility_note": "PEP 302 to 451 importer adapter in subprocess only; the pinned repo and Retry behavior are untouched.",
+    "observed": {
+      "module_file": "/tmp/task1-c02-4q00xioe/s/src/urllib3/__init__.py",
+      "old_keyword": {
+        "accepted": true,
+        "allowed_methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "new_keyword": {
+        "accepted": true,
+        "allowed_methods": [
+          "GET",
+          "HEAD"
+        ]
+      }
+    },
+    "loaded_current_snapshot": true
+  },
+  "t": {
+    "command": [
+      "/workspace/docagent-task1/audit-venv/bin/python",
+      "-c",
+      "import importlib.util, sys\nclass _LegacySixFinderShim:\n  def find_spec(self, fullname, path=None, target=None):\n    for finder in tuple(sys.meta_path):\n      if type(finder).__name__ == '_SixMetaPathImporter':\n        old = finder.find_module(fullname, path)\n        if old is not None:\n          return importlib.util.spec_from_loader(fullname, old, is_package=old.is_package(fullname))\n    return None\nsys.meta_path.insert(0, _LegacySixFinderShim())\nimport json, warnings, urllib3\nfrom urllib3.util.retry import Retry\nwarnings.simplefilter('ignore', DeprecationWarning)\ndef probe(name, **kw):\n  try:\n    r=Retry(**kw)\n    return {'accepted':True, 'allowed_methods':sorted(r.allowed_methods) if r.allowed_methods else None}\n  except Exception as e:\n    return {'accepted':False, 'exception':type(e).__name__, 'message':str(e)[:240]}\nprint(json.dumps({'module_file':urllib3.__file__,\n  'old_keyword':probe('old',method_whitelist=frozenset(['GET','HEAD'])),\n  'new_keyword':probe('new',allowed_methods=frozenset(['GET','HEAD']))}))\n"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"module_file\": \"/tmp/task1-c02-4q00xioe/t/src/urllib3/__init__.py\", \"old_keyword\": {\"accepted\": false, \"exception\": \"TypeError\", \"message\": \"Retry.__init__() got an unexpected keyword argument 'method_whitelist'\"}, \"new_keyword\": {\"accepted\": true, \"allowed_methods\": [\"GET\", \"HEAD\"]}}\n",
+    "stderr": "",
+    "legacy_six_compatibility_shim": true,
+    "compatibility_note": "PEP 302 to 451 importer adapter in subprocess only; the pinned repo and Retry behavior are untouched.",
+    "observed": {
+      "module_file": "/tmp/task1-c02-4q00xioe/t/src/urllib3/__init__.py",
+      "old_keyword": {
+        "accepted": false,
+        "exception": "TypeError",
+        "message": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
+      },
+      "new_keyword": {
+        "accepted": true,
+        "allowed_methods": [
+          "GET",
+          "HEAD"
+        ]
+      }
+    },
+    "loaded_current_snapshot": true
+  },
+  "behavior_verified": true
+}

@@ -1,0 +1,110 @@
+{
+  "byte_cap": 8000,
+  "bytes": 4610,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K02750",
+        "K02751",
+        "K02752",
+        "K02753",
+        "K02754",
+        "K02755"
+      ],
+      "covers": "sphinx/util/matching.py",
+      "doc_path": "docs/memory/sphinx/util/matching.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 146.699,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sphinx/events.py"
+      ],
+      "claim_ids": [
+        "K01636",
+        "K01637",
+        "K01638",
+        "K01639",
+        "K01640",
+        "K01641"
+      ],
+      "covers": "sphinx/events.py",
+      "doc_path": "docs/memory/sphinx/events.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 145.083,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/search/it.py"
+      ],
+      "claim_ids": [
+        "K02328",
+        "K02329"
+      ],
+      "covers": "sphinx/search/it.py",
+      "doc_path": "docs/memory/sphinx/search/it.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 135.975,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/domains/rst.py"
+      ],
+      "claim_ids": [
+        "K01493",
+        "K01494",
+        "K01495",
+        "K01496",
+        "K01497",
+        "K01498",
+        "K01499"
+      ],
+      "covers": "sphinx/domains/rst.py",
+      "doc_path": "docs/memory/sphinx/domains/rst.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 134.804,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/domains/rst.py"
+      ],
+      "claim_ids": [
+        "K01478",
+        "K01479",
+        "K01480",
+        "K01481",
+        "K01482",
+        "K01483",
+        "K01484",
+        "K01485",
+        "K01486",
+        "K01487",
+        "K01488",
+        "K01489",
+        "K01490",
+        "K01491",
+        "K01492"
+      ],
+      "covers": "sphinx/domains/rst.py",
+      "doc_path": "docs/memory/sphinx/domains/rst.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 130.446,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "b55262dc260fc0e617948f6277f9be6699a69ec1fd1f2b4ab83294a7aeb533d9",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

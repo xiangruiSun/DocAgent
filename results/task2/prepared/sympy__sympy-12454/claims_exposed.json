@@ -1,0 +1,1097 @@
+[
+  {
+    "claim_id": "K03529",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 467,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, other, failing_expression=False",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.equals",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.equals",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.equals(self, other, failing_expression=False)`"
+  },
+  {
+    "claim_id": "K03530",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 512,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "cls, n",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.eye",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.eye",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.eye(cls, n)`"
+  },
+  {
+    "claim_id": "K03531",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 520,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.is_Identity",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.is_Identity",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.is_Identity(self)`"
+  },
+  {
+    "claim_id": "K03532",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 531,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, rows, cols",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.reshape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.reshape",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.reshape(self, rows, cols)`"
+  },
+  {
+    "claim_id": "K03533",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 556,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.row",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.row",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.row(self, i)`"
+  },
+  {
+    "claim_id": "K03534",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 578,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.tolist",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.tolist",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.tolist(self)`"
+  },
+  {
+    "claim_id": "K03535",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 611,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "cls, r, c=None",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.zeros",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.zeros",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.zeros(cls, r, c=None)`"
+  },
+  {
+    "claim_id": "K03536",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 623,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "x",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "_force_mutable",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense._force_mutable",
+    "text": "signature `sympy.matrices.dense._force_mutable(x)`"
+  },
+  {
+    "claim_id": "K03537",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 642,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "cls, *args, **kwargs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix._new",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix._new",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix._new(cls, *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K03538",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 695,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.as_mutable",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.as_mutable",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.as_mutable(self)`"
+  },
+  {
+    "claim_id": "K03539",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 698,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.col_del",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.col_del",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.col_del(self, i)`"
+  },
+  {
+    "claim_id": "K03540",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 726,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, j, f",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.col_op",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.col_op",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.col_op(self, j, f)`"
+  },
+  {
+    "claim_id": "K03541",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 748,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i, j",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.col_swap",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.col_swap",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.col_swap(self, i, j)`"
+  },
+  {
+    "claim_id": "K03542",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 775,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, key, value",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.copyin_list",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.copyin_list",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.copyin_list(self, key, value)`"
+  },
+  {
+    "claim_id": "K03543",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 813,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, key, value",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.copyin_matrix",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.copyin_matrix",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.copyin_matrix(self, key, value)`"
+  },
+  {
+    "claim_id": "K03544",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 860,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, value",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.fill",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.fill",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.fill(self, value)`"
+  },
+  {
+    "claim_id": "K03545",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 871,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.row_del",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.row_del",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.row_del(self, i)`"
+  },
+  {
+    "claim_id": "K03546",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 899,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i, f",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.row_op",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.row_op",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.row_op(self, i, f)`"
+  },
+  {
+    "claim_id": "K03566",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1702,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "r, c=None, cls=None",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "zeros",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.zeros",
+    "text": "signature `sympy.matrices.dense.zeros(r, c=None, cls=None)`"
+  },
+  {
+    "claim_id": "K03511",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 24,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "x",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "_iszero",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense._iszero",
+    "text": "signature `sympy.matrices.dense._iszero(x)`"
+  },
+  {
+    "claim_id": "K03512",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 172,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._cholesky",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._cholesky",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._cholesky(self)`"
+  },
+  {
+    "claim_id": "K03513",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 185,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, rhs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._diagonal_solve",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._diagonal_solve",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._diagonal_solve(self, rhs)`"
+  },
+  {
+    "claim_id": "K03514",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 191,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_adjoint",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_adjoint",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_adjoint(self)`"
+  },
+  {
+    "claim_id": "K03515",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 194,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_conjugate",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_conjugate",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_conjugate(self)`"
+  },
+  {
+    "claim_id": "K03516",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 208,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_determinant",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_determinant",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_determinant(self)`"
+  },
+  {
+    "claim_id": "K03517",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 211,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, *args, **kwargs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_diff",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_diff",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_diff(self, *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K03518",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 217,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, **kwargs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_inverse",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_inverse",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_inverse(self, **kwargs)`"
+  },
+  {
+    "claim_id": "K03519",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 280,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_trace",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_trace",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_trace(self)`"
+  },
+  {
+    "claim_id": "K03520",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 296,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._eval_transpose",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._eval_transpose",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._eval_transpose(self)`"
+  },
+  {
+    "claim_id": "K03521",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 325,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.as_real_imag",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.as_real_imag",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.as_real_imag(self)`"
+  },
+  {
+    "claim_id": "K03522",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 353,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._LDLdecomposition",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._LDLdecomposition",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._LDLdecomposition(self)`"
+  },
+  {
+    "claim_id": "K03523",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 368,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, rhs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._lower_triangular_solve",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._lower_triangular_solve",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._lower_triangular_solve(self, rhs)`"
+  },
+  {
+    "claim_id": "K03524",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 382,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, rhs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix._upper_triangular_solve",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix._upper_triangular_solve",
+    "text": "signature `sympy.matrices.dense.DenseMatrix._upper_triangular_solve(self, rhs)`"
+  },
+  {
+    "claim_id": "K03525",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 394,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, f",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.applyfunc",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.applyfunc",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.applyfunc(self, f)`"
+  },
+  {
+    "claim_id": "K03526",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 418,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.as_immutable",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.as_immutable",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.as_immutable(self)`"
+  },
+  {
+    "claim_id": "K03527",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 426,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.as_mutable",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.as_mutable",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.as_mutable(self)`"
+  },
+  {
+    "claim_id": "K03528",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 443,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, j",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "DenseMatrix.col",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.DenseMatrix.col",
+    "text": "signature `sympy.matrices.dense.DenseMatrix.col(self, j)`"
+  },
+  {
+    "claim_id": "K03547",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 925,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i, j",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.row_swap",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.row_swap",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.row_swap(self, i, j)`"
+  },
+  {
+    "claim_id": "K03548",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 952,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, ratio=1.7, measure=count_ops",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.simplify",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.simplify",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.simplify(self, ratio=1.7, measure=count_ops)`"
+  },
+  {
+    "claim_id": "K03549",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 966,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "self, i, k, f",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "MutableDenseMatrix.zip_row_op",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.MutableDenseMatrix.zip_row_op",
+    "text": "signature `sympy.matrices.dense.MutableDenseMatrix.zip_row_op(self, i, k, f)`"
+  },
+  {
+    "claim_id": "K03550",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1006,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "l, dtype=object",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "list2numpy",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.list2numpy",
+    "text": "signature `sympy.matrices.dense.list2numpy(l, dtype=object)`"
+  },
+  {
+    "claim_id": "K03551",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1021,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "m, dtype=object",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "matrix2numpy",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.matrix2numpy",
+    "text": "signature `sympy.matrices.dense.matrix2numpy(m, dtype=object)`"
+  },
+  {
+    "claim_id": "K03552",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1037,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "theta",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "rot_axis3",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.rot_axis3",
+    "text": "signature `sympy.matrices.dense.rot_axis3(theta)`"
+  },
+  {
+    "claim_id": "K03553",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1080,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "theta",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "rot_axis2",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.rot_axis2",
+    "text": "signature `sympy.matrices.dense.rot_axis2(theta)`"
+  },
+  {
+    "claim_id": "K03554",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1123,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "theta",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "rot_axis1",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.rot_axis1",
+    "text": "signature `sympy.matrices.dense.rot_axis1(theta)`"
+  },
+  {
+    "claim_id": "K03555",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1167,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "prefix, shape, **kwargs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "symarray",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.symarray",
+    "text": "signature `sympy.matrices.dense.symarray(prefix, shape, **kwargs)`"
+  },
+  {
+    "claim_id": "K03556",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1243,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "seqs, n, zero=True",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "casoratian",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.casoratian",
+    "text": "signature `sympy.matrices.dense.casoratian(seqs, n, zero=True)`"
+  },
+  {
+    "claim_id": "K03557",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1287,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "n, cls=None",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "eye",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.eye",
+    "text": "signature `sympy.matrices.dense.eye(n, cls=None)`"
+  },
+  {
+    "claim_id": "K03558",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1302,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "*values, **kwargs",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "diag",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.diag",
+    "text": "signature `sympy.matrices.dense.diag(*values, **kwargs)`"
+  },
+  {
+    "claim_id": "K03559",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1428,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "vlist, orthonormal=False",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "GramSchmidt",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.GramSchmidt",
+    "text": "signature `sympy.matrices.dense.GramSchmidt(vlist, orthonormal=False)`"
+  },
+  {
+    "claim_id": "K03560",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1450,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "f, varlist, constraints=[]",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "hessian",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.hessian",
+    "text": "signature `sympy.matrices.dense.hessian(f, varlist, constraints=[])`"
+  },
+  {
+    "claim_id": "K03561",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1527,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "eigenval, n",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "jordan_cell",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.jordan_cell",
+    "text": "signature `sympy.matrices.dense.jordan_cell(eigenval, n)`"
+  },
+  {
+    "claim_id": "K03562",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1552,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "A, B",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "matrix_multiply_elementwise",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.matrix_multiply_elementwise",
+    "text": "signature `sympy.matrices.dense.matrix_multiply_elementwise(A, B)`"
+  },
+  {
+    "claim_id": "K03563",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1576,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "r, c=None",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "ones",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.ones",
+    "text": "signature `sympy.matrices.dense.ones(r, c=None)`"
+  },
+  {
+    "claim_id": "K03564",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1595,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "r, c=None, min=0, max=99, seed=None, symmetric=False, percent=100, prng=None",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "randMatrix",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.randMatrix",
+    "text": "signature `sympy.matrices.dense.randMatrix(r, c=None, min=0, max=99, seed=None, symmetric=False, percent=100, prng=None)`"
+  },
+  {
+    "claim_id": "K03565",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 1669,
+    "path": "sympy/matrices/dense.py",
+    "predicate": {
+      "args": "functions, var, method='bareis'",
+      "path": "sympy/matrices/dense.py",
+      "qualname": "wronskian",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.dense.wronskian",
+    "text": "signature `sympy.matrices.dense.wronskian(functions, var, method='bareis')`"
+  },
+  {
+    "claim_id": "K03793",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 30,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "x",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "_iszero",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices._iszero",
+    "text": "signature `sympy.matrices.matrices._iszero(x)`"
+  },
+  {
+    "claim_id": "K03794",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 88,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "cls, *args, **kwargs",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixRequired._new",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixRequired._new",
+    "text": "signature `sympy.matrices.matrices.MatrixRequired._new(cls, *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K03795",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 112,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, pos, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_col_insert",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_col_insert",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_col_insert(self, pos, other)`"
+  },
+  {
+    "claim_id": "K03796",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 125,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_col_join",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_col_join",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_col_join(self, other)`"
+  },
+  {
+    "claim_id": "K03797",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 136,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, rowsList, colsList",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_extract",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_extract",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_extract(self, rowsList, colsList)`"
+  },
+  {
+    "claim_id": "K03798",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 143,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_get_diag_blocks",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_get_diag_blocks",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_get_diag_blocks(self)`"
+  },
+  {
+    "claim_id": "K03799",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 169,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, pos, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_row_insert",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_row_insert",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_row_insert(self, pos, other)`"
+  },
+  {
+    "claim_id": "K03800",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 175,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_row_join",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_row_join",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_row_join(self, other)`"
+  },
+  {
+    "claim_id": "K03801",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 186,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_tolist",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_tolist",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_tolist(self)`"
+  },
+  {
+    "claim_id": "K03802",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 189,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping._eval_vec",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping._eval_vec",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping._eval_vec(self)`"
+  },
+  {
+    "claim_id": "K03803",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 200,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, pos, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.col_insert",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.col_insert",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.col_insert(self, pos, other)`"
+  },
+  {
+    "claim_id": "K03804",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 238,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.col_join",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.col_join",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.col_join(self, other)`"
+  },
+  {
+    "claim_id": "K03805",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 270,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, j",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.col",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.col",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.col(self, j)`"
+  },
+  {
+    "claim_id": "K03806",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 294,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, rowsList, colsList",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.extract",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.extract",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.extract(self, rowsList, colsList)`"
+  },
+  {
+    "claim_id": "K03807",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 356,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.get_diag_blocks",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.get_diag_blocks",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.get_diag_blocks(self)`"
+  },
+  {
+    "claim_id": "K03808",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 382,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, rows, cols",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.reshape",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.reshape",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.reshape(self, rows, cols)`"
+  },
+  {
+    "claim_id": "K03809",
+    "evidence_revision": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+    "kind": "signature",
+    "line": 407,
+    "path": "sympy/matrices/matrices.py",
+    "predicate": {
+      "args": "self, pos, other",
+      "path": "sympy/matrices/matrices.py",
+      "qualname": "MatrixShaping.row_insert",
+      "type": "signature"
+    },
+    "symbol": "sympy.matrices.matrices.MatrixShaping.row_insert",
+    "text": "signature `sympy.matrices.matrices.MatrixShaping.row_insert(self, pos, other)`"
+  }
+]

@@ -1,0 +1,1 @@
+{"seq": 1, "t_ms": 698, "role": "solver", "type": "terminal", "status": "completed", "exit_reason": "finished", "actions": 0, "answer": "The Python file and function that implement the common date-string formatter are `werkzeug/_internal.py` and `_dump_date`, respectively."}
