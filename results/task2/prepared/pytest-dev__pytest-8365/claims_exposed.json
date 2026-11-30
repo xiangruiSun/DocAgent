@@ -1,0 +1,977 @@
+[
+  {
+    "claim_id": "K01327",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 35,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self, given_basetemp: Optional[Path], trace, basetemp: Optional[Path]=None, *, _ispytest: bool=False",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempPathFactory.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempPathFactory.__init__",
+    "text": "signature `_pytest.tmpdir.TempPathFactory.__init__(self, given_basetemp: Optional[Path], trace, basetemp: Optional[Path]=None, *, _ispytest: bool=False)`"
+  },
+  {
+    "claim_id": "K01328",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 55,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "cls, config: Config, *, _ispytest: bool=False",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempPathFactory.from_config",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempPathFactory.from_config",
+    "text": "signature `_pytest.tmpdir.TempPathFactory.from_config(cls, config: Config, *, _ispytest: bool=False)`"
+  },
+  {
+    "claim_id": "K01329",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 72,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self, basename: str",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempPathFactory._ensure_relative_to_basetemp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempPathFactory._ensure_relative_to_basetemp",
+    "text": "signature `_pytest.tmpdir.TempPathFactory._ensure_relative_to_basetemp(self, basename: str)`"
+  },
+  {
+    "claim_id": "K01330",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 78,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self, basename: str, numbered: bool=True",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempPathFactory.mktemp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempPathFactory.mktemp",
+    "text": "signature `_pytest.tmpdir.TempPathFactory.mktemp(self, basename: str, numbered: bool=True)`"
+  },
+  {
+    "claim_id": "K01331",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 102,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempPathFactory.getbasetemp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempPathFactory.getbasetemp",
+    "text": "signature `_pytest.tmpdir.TempPathFactory.getbasetemp(self)`"
+  },
+  {
+    "claim_id": "K01332",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 136,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self, tmppath_factory: TempPathFactory, *, _ispytest: bool=False",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempdirFactory.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempdirFactory.__init__",
+    "text": "signature `_pytest.tmpdir.TempdirFactory.__init__(self, tmppath_factory: TempPathFactory, *, _ispytest: bool=False)`"
+  },
+  {
+    "claim_id": "K01333",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 142,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self, basename: str, numbered: bool=True",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempdirFactory.mktemp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempdirFactory.mktemp",
+    "text": "signature `_pytest.tmpdir.TempdirFactory.mktemp(self, basename: str, numbered: bool=True)`"
+  },
+  {
+    "claim_id": "K01334",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 146,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "TempdirFactory.getbasetemp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.TempdirFactory.getbasetemp",
+    "text": "signature `_pytest.tmpdir.TempdirFactory.getbasetemp(self)`"
+  },
+  {
+    "claim_id": "K01335",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 151,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "get_user",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.get_user",
+    "text": "signature `_pytest.tmpdir.get_user()`"
+  },
+  {
+    "claim_id": "K01336",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 162,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "config: Config",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "pytest_configure",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.pytest_configure",
+    "text": "signature `_pytest.tmpdir.pytest_configure(config: Config)`"
+  },
+  {
+    "claim_id": "K01337",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 178,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "request: FixtureRequest",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "tmpdir_factory",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.tmpdir_factory",
+    "text": "signature `_pytest.tmpdir.tmpdir_factory(request: FixtureRequest)`"
+  },
+  {
+    "claim_id": "K01338",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 185,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "request: FixtureRequest",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "tmp_path_factory",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.tmp_path_factory",
+    "text": "signature `_pytest.tmpdir.tmp_path_factory(request: FixtureRequest)`"
+  },
+  {
+    "claim_id": "K01339",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 191,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "request: FixtureRequest, factory: TempPathFactory",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "_mk_tmp",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir._mk_tmp",
+    "text": "signature `_pytest.tmpdir._mk_tmp(request: FixtureRequest, factory: TempPathFactory)`"
+  },
+  {
+    "claim_id": "K01340",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 200,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "tmp_path: Path",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "tmpdir",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.tmpdir",
+    "text": "signature `_pytest.tmpdir.tmpdir(tmp_path: Path)`"
+  },
+  {
+    "claim_id": "K01341",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 218,
+    "path": "src/_pytest/tmpdir.py",
+    "predicate": {
+      "args": "request: FixtureRequest, tmp_path_factory: TempPathFactory",
+      "path": "src/_pytest/tmpdir.py",
+      "qualname": "tmp_path",
+      "type": "signature"
+    },
+    "symbol": "_pytest.tmpdir.tmp_path",
+    "text": "signature `_pytest.tmpdir.tmp_path(request: FixtureRequest, tmp_path_factory: TempPathFactory)`"
+  },
+  {
+    "claim_id": "K00896",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 326,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path, consider_lock_dead_if_created_before: float",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "try_cleanup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.try_cleanup",
+    "text": "signature `_pytest.pathlib.try_cleanup(path: Path, consider_lock_dead_if_created_before: float)`"
+  },
+  {
+    "claim_id": "K00897",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 332,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, prefix: str, keep: int",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "cleanup_candidates",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.cleanup_candidates",
+    "text": "signature `_pytest.pathlib.cleanup_candidates(root: Path, prefix: str, keep: int)`"
+  },
+  {
+    "claim_id": "K00898",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 344,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, prefix: str, keep: int, consider_lock_dead_if_created_before: float",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "cleanup_numbered_dir",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.cleanup_numbered_dir",
+    "text": "signature `_pytest.pathlib.cleanup_numbered_dir(root: Path, prefix: str, keep: int, consider_lock_dead_if_created_before: float)`"
+  },
+  {
+    "claim_id": "K00899",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 354,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, prefix: str, keep: int, lock_timeout: float",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "make_numbered_dir_with_cleanup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.make_numbered_dir_with_cleanup",
+    "text": "signature `_pytest.pathlib.make_numbered_dir_with_cleanup(root: Path, prefix: str, keep: int, lock_timeout: float)`"
+  },
+  {
+    "claim_id": "K00900",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 381,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "input: str, rootpath: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "resolve_from_str",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.resolve_from_str",
+    "text": "signature `_pytest.pathlib.resolve_from_str(input: str, rootpath: Path)`"
+  },
+  {
+    "claim_id": "K00901",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 390,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "pattern: str, path: Union[str, 'os.PathLike[str]']",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "fnmatch_ex",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.fnmatch_ex",
+    "text": "signature `_pytest.pathlib.fnmatch_ex(pattern: str, path: Union[str, 'os.PathLike[str]'])`"
+  },
+  {
+    "claim_id": "K00902",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 426,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "s: str",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "parts",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.parts",
+    "text": "signature `_pytest.pathlib.parts(s: str)`"
+  },
+  {
+    "claim_id": "K00903",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 431,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "src, dst, **kwargs",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "symlink_or_skip",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.symlink_or_skip",
+    "text": "signature `_pytest.pathlib.symlink_or_skip(src, dst, **kwargs)`"
+  },
+  {
+    "claim_id": "K00904",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 456,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "p: Union[str, 'os.PathLike[str]'], *, mode: Union[str, ImportMode]=ImportMode.prepend",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "import_path",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.import_path",
+    "text": "signature `_pytest.pathlib.import_path(p: Union[str, 'os.PathLike[str]'], *, mode: Union[str, ImportMode]=ImportMode.prepend)`"
+  },
+  {
+    "claim_id": "K00905",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 568,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "resolve_package_path",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.resolve_package_path",
+    "text": "signature `_pytest.pathlib.resolve_package_path(path: Path)`"
+  },
+  {
+    "claim_id": "K00906",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 585,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: str, recurse: Callable[['os.DirEntry[str]'], bool]",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "visit",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.visit",
+    "text": "signature `_pytest.pathlib.visit(path: str, recurse: Callable[['os.DirEntry[str]'], bool])`"
+  },
+  {
+    "claim_id": "K00907",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 614,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Union[Path, str]",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "absolutepath",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.absolutepath",
+    "text": "signature `_pytest.pathlib.absolutepath(path: Union[Path, str])`"
+  },
+  {
+    "claim_id": "K00908",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 623,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path1: Path, path2: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "commonpath",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.commonpath",
+    "text": "signature `_pytest.pathlib.commonpath(path1: Path, path2: Path)`"
+  },
+  {
+    "claim_id": "K00909",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 635,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "directory: Path, dest: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "bestrelpath",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.bestrelpath",
+    "text": "signature `_pytest.pathlib.bestrelpath(directory: Path, dest: Path)`"
+  },
+  {
+    "claim_id": "K00878",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "literal",
+    "line": 48,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "name": "_IGNORED_WINERRORS",
+      "path": "src/_pytest/pathlib.py",
+      "type": "literal",
+      "value": "(21, 1921)"
+    },
+    "symbol": "_pytest.pathlib._IGNORED_WINERRORS",
+    "text": "default `_pytest.pathlib._IGNORED_WINERRORS = (21, 1921)`"
+  },
+  {
+    "claim_id": "K00879",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 54,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "exception",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "_ignore_error",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib._ignore_error",
+    "text": "signature `_pytest.pathlib._ignore_error(exception)`"
+  },
+  {
+    "claim_id": "K00880",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 61,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: _AnyPurePath",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "get_lock_path",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.get_lock_path",
+    "text": "signature `_pytest.pathlib.get_lock_path(path: _AnyPurePath)`"
+  },
+  {
+    "claim_id": "K00881",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 65,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "ensure_reset_dir",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.ensure_reset_dir",
+    "text": "signature `_pytest.pathlib.ensure_reset_dir(path: Path)`"
+  },
+  {
+    "claim_id": "K00882",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 72,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "func, path: str, exc, *, start_path: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "on_rm_rf_error",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.on_rm_rf_error",
+    "text": "signature `_pytest.pathlib.on_rm_rf_error(func, path: str, exc, *, start_path: Path)`"
+  },
+  {
+    "claim_id": "K00883",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 123,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "ensure_extended_length_path",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.ensure_extended_length_path",
+    "text": "signature `_pytest.pathlib.ensure_extended_length_path(path: Path)`"
+  },
+  {
+    "claim_id": "K00884",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 141,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: str",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "get_extended_length_path_str",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.get_extended_length_path_str",
+    "text": "signature `_pytest.pathlib.get_extended_length_path_str(path: str)`"
+  },
+  {
+    "claim_id": "K00885",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 153,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "rm_rf",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.rm_rf",
+    "text": "signature `_pytest.pathlib.rm_rf(path: Path)`"
+  },
+  {
+    "claim_id": "K00886",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 161,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, prefix: str",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "find_prefixed",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.find_prefixed",
+    "text": "signature `_pytest.pathlib.find_prefixed(root: Path, prefix: str)`"
+  },
+  {
+    "claim_id": "K00887",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 169,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "iter: Iterable[PurePath], prefix: str",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "extract_suffixes",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.extract_suffixes",
+    "text": "signature `_pytest.pathlib.extract_suffixes(iter: Iterable[PurePath], prefix: str)`"
+  },
+  {
+    "claim_id": "K00888",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 180,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, prefix: str",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "find_suffixes",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.find_suffixes",
+    "text": "signature `_pytest.pathlib.find_suffixes(root: Path, prefix: str)`"
+  },
+  {
+    "claim_id": "K00889",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 185,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "maybe_num",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "parse_num",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.parse_num",
+    "text": "signature `_pytest.pathlib.parse_num(maybe_num)`"
+  },
+  {
+    "claim_id": "K00890",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 193,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, target: Union[str, PurePath], link_to: Union[str, Path]",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "_force_symlink",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib._force_symlink",
+    "text": "signature `_pytest.pathlib._force_symlink(root: Path, target: Union[str, PurePath], link_to: Union[str, Path])`"
+  },
+  {
+    "claim_id": "K00891",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 215,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "root: Path, prefix: str",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "make_numbered_dir",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.make_numbered_dir",
+    "text": "signature `_pytest.pathlib.make_numbered_dir(root: Path, prefix: str)`"
+  },
+  {
+    "claim_id": "K00892",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 236,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "p: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "create_cleanup_lock",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.create_cleanup_lock",
+    "text": "signature `_pytest.pathlib.create_cleanup_lock(p: Path)`"
+  },
+  {
+    "claim_id": "K00893",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 253,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "lock_path: Path, register=atexit.register",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "register_cleanup_lock_removal",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.register_cleanup_lock_removal",
+    "text": "signature `_pytest.pathlib.register_cleanup_lock_removal(lock_path: Path, register=atexit.register)`"
+  },
+  {
+    "claim_id": "K00894",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 270,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "maybe_delete_a_numbered_dir",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.maybe_delete_a_numbered_dir",
+    "text": "signature `_pytest.pathlib.maybe_delete_a_numbered_dir(path: Path)`"
+  },
+  {
+    "claim_id": "K00895",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 298,
+    "path": "src/_pytest/pathlib.py",
+    "predicate": {
+      "args": "path: Path, consider_lock_dead_if_created_before: float",
+      "path": "src/_pytest/pathlib.py",
+      "qualname": "ensure_deletable",
+      "type": "signature"
+    },
+    "symbol": "_pytest.pathlib.ensure_deletable",
+    "text": "signature `_pytest.pathlib.ensure_deletable(path: Path, consider_lock_dead_if_created_before: float)`"
+  },
+  {
+    "claim_id": "K01379",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 24,
+    "path": "src/pytest/collect.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/pytest/collect.py",
+      "qualname": "FakeCollectModule.__init__",
+      "type": "signature"
+    },
+    "symbol": "pytest.collect.FakeCollectModule.__init__",
+    "text": "signature `pytest.collect.FakeCollectModule.__init__(self)`"
+  },
+  {
+    "claim_id": "K01069",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 388,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, name: str",
+      "path": "src/_pytest/python.py",
+      "qualname": "PyCollector.classnamefilter",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.PyCollector.classnamefilter",
+    "text": "signature `_pytest.python.PyCollector.classnamefilter(self, name: str)`"
+  },
+  {
+    "claim_id": "K01070",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 391,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, obj: object, name: str",
+      "path": "src/_pytest/python.py",
+      "qualname": "PyCollector.istestfunction",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.PyCollector.istestfunction",
+    "text": "signature `_pytest.python.PyCollector.istestfunction(self, obj: object, name: str)`"
+  },
+  {
+    "claim_id": "K01071",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 403,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, obj: object, name: str",
+      "path": "src/_pytest/python.py",
+      "qualname": "PyCollector.istestclass",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.PyCollector.istestclass",
+    "text": "signature `_pytest.python.PyCollector.istestclass(self, obj: object, name: str)`"
+  },
+  {
+    "claim_id": "K01072",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 406,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, option_name: str, name: str",
+      "path": "src/_pytest/python.py",
+      "qualname": "PyCollector._matches_prefix_or_glob_option",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.PyCollector._matches_prefix_or_glob_option",
+    "text": "signature `_pytest.python.PyCollector._matches_prefix_or_glob_option(self, option_name: str, name: str)`"
+  },
+  {
+    "claim_id": "K01073",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 421,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "PyCollector.collect",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.PyCollector.collect",
+    "text": "signature `_pytest.python.PyCollector.collect(self)`"
+  },
+  {
+    "claim_id": "K01074",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 459,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, name: str, funcobj",
+      "path": "src/_pytest/python.py",
+      "qualname": "PyCollector._genfunctions",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.PyCollector._genfunctions",
+    "text": "signature `_pytest.python.PyCollector._genfunctions(self, name: str, funcobj)`"
+  },
+  {
+    "claim_id": "K01075",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 513,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "Module._getobj",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Module._getobj",
+    "text": "signature `_pytest.python.Module._getobj(self)`"
+  },
+  {
+    "claim_id": "K01076",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 516,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "Module.collect",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Module.collect",
+    "text": "signature `_pytest.python.Module.collect(self)`"
+  },
+  {
+    "claim_id": "K01077",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 522,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "Module._inject_setup_module_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Module._inject_setup_module_fixture",
+    "text": "signature `_pytest.python.Module._inject_setup_module_fixture(self)`"
+  },
+  {
+    "claim_id": "K01078",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 554,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "Module._inject_setup_function_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Module._inject_setup_function_fixture",
+    "text": "signature `_pytest.python.Module._inject_setup_function_fixture(self)`"
+  },
+  {
+    "claim_id": "K01079",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 588,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "Module._importtestmodule",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Module._importtestmodule",
+    "text": "signature `_pytest.python.Module._importtestmodule(self)`"
+  },
+  {
+    "claim_id": "K01080",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 637,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, fspath: py.path.local, parent: nodes.Collector, config=None, session=None, nodeid=None",
+      "path": "src/_pytest/python.py",
+      "qualname": "Package.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Package.__init__",
+    "text": "signature `_pytest.python.Package.__init__(self, fspath: py.path.local, parent: nodes.Collector, config=None, session=None, nodeid=None)`"
+  },
+  {
+    "claim_id": "K01081",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 654,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/python.py",
+      "qualname": "Package.setup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Package.setup",
+    "text": "signature `_pytest.python.Package.setup(self)`"
+  },
+  {
+    "claim_id": "K01082",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 670,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, fspath: 'os.PathLike[str]'",
+      "path": "src/_pytest/python.py",
+      "qualname": "Package.gethookproxy",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Package.gethookproxy",
+    "text": "signature `_pytest.python.Package.gethookproxy(self, fspath: 'os.PathLike[str]')`"
+  },
+  {
+    "claim_id": "K01083",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 674,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, path: Union[str, 'os.PathLike[str]']",
+      "path": "src/_pytest/python.py",
+      "qualname": "Package.isinitpath",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Package.isinitpath",
+    "text": "signature `_pytest.python.Package.isinitpath(self, path: Union[str, 'os.PathLike[str]'])`"
+  },
+  {
+    "claim_id": "K01084",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 678,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, direntry: 'os.DirEntry[str]'",
+      "path": "src/_pytest/python.py",
+      "qualname": "Package._recurse",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Package._recurse",
+    "text": "signature `_pytest.python.Package._recurse(self, direntry: 'os.DirEntry[str]')`"
+  },
+  {
+    "claim_id": "K01085",
+    "evidence_revision": "d4f8e4b40ce481df0f34b2eac5d61aefae4ed2e1",
+    "kind": "signature",
+    "line": 691,
+    "path": "src/_pytest/python.py",
+    "predicate": {
+      "args": "self, fspath: Path, handle_dupes: bool=True",
+      "path": "src/_pytest/python.py",
+      "qualname": "Package._collectfile",
+      "type": "signature"
+    },
+    "symbol": "_pytest.python.Package._collectfile",
+    "text": "signature `_pytest.python.Package._collectfile(self, fspath: Path, handle_dupes: bool=True)`"
+  }
+]

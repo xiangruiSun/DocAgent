@@ -1,0 +1,977 @@
+[
+  {
+    "claim_id": "K13536",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 79,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, length, elastic_modulus, second_moment, area=Symbol('A'), variable=Symbol('x'), base_char='C'",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.__init__",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.__init__(self, length, elastic_modulus, second_moment, area=Symbol('A'), variable=Symbol('x'), base_char='C')`"
+  },
+  {
+    "claim_id": "K13537",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 143,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.reaction_loads",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.reaction_loads",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.reaction_loads(self)`"
+  },
+  {
+    "claim_id": "K13538",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 233,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.boundary_conditions",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.boundary_conditions",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.boundary_conditions(self)`"
+  },
+  {
+    "claim_id": "K13539",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 277,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, beam, via='fixed'",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.join",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.join",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.join(self, beam, via='fixed')`"
+  },
+  {
+    "claim_id": "K13540",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 340,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, loc, type='fixed'",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.apply_support",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.apply_support",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.apply_support(self, loc, type='fixed')`"
+  },
+  {
+    "claim_id": "K13541",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 401,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, value, start, order, end=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.apply_load",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.apply_load",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.apply_load(self, value, start, order, end=None)`"
+  },
+  {
+    "claim_id": "K13542",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 478,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, value, start, order, end=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.remove_load",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.remove_load",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.remove_load(self, value, start, order, end=None)`"
+  },
+  {
+    "claim_id": "K13543",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 555,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.load",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.load",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.load(self)`"
+  },
+  {
+    "claim_id": "K13544",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 582,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.applied_loads",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.applied_loads",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.applied_loads(self)`"
+  },
+  {
+    "claim_id": "K13545",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 609,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, *reactions",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam._solve_hinge_beams",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam._solve_hinge_beams",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam._solve_hinge_beams(self, *reactions)`"
+  },
+  {
+    "claim_id": "K13546",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 744,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, *reactions",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.solve_for_reaction_loads",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.solve_for_reaction_loads",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.solve_for_reaction_loads(self, *reactions)`"
+  },
+  {
+    "claim_id": "K13547",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 811,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.shear_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.shear_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.shear_force(self)`"
+  },
+  {
+    "claim_id": "K13548",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 845,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.max_shear_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.max_shear_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.max_shear_force(self)`"
+  },
+  {
+    "claim_id": "K13549",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 897,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.bending_moment",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.bending_moment",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.bending_moment(self)`"
+  },
+  {
+    "claim_id": "K13565",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1913,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.load_vector",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.load_vector",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.load_vector(self)`"
+  },
+  {
+    "claim_id": "K13566",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1920,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.moment_load_vector",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.moment_load_vector",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.moment_load_vector(self)`"
+  },
+  {
+    "claim_id": "K13567",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1927,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.boundary_conditions",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.boundary_conditions",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.boundary_conditions(self)`"
+  },
+  {
+    "claim_id": "K13568",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1957,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.polar_moment",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.polar_moment",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.polar_moment(self)`"
+  },
+  {
+    "claim_id": "K13569",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1980,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, value, start, order, dir='y'",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.apply_load",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.apply_load",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.apply_load(self, value, start, order, dir='y')`"
+  },
+  {
+    "claim_id": "K13570",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2018,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, value, start, order, dir='y'",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.apply_moment_load",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.apply_moment_load",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.apply_moment_load(self, value, start, order, dir='y')`"
+  },
+  {
+    "claim_id": "K13571",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2054,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, loc, type='fixed'",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.apply_support",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.apply_support",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.apply_support(self, loc, type='fixed')`"
+  },
+  {
+    "claim_id": "K13572",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2066,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, *reaction",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.solve_for_reaction_loads",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.solve_for_reaction_loads",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.solve_for_reaction_loads(self, *reaction)`"
+  },
+  {
+    "claim_id": "K13573",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2114,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.shear_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.shear_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.shear_force(self)`"
+  },
+  {
+    "claim_id": "K13574",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2123,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.axial_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.axial_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.axial_force(self)`"
+  },
+  {
+    "claim_id": "K13575",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2129,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.shear_stress",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.shear_stress",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.shear_stress(self)`"
+  },
+  {
+    "claim_id": "K13576",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2136,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.axial_stress",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.axial_stress",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.axial_stress(self)`"
+  },
+  {
+    "claim_id": "K13577",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2142,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.bending_moment",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.bending_moment",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.bending_moment(self)`"
+  },
+  {
+    "claim_id": "K13578",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2154,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.torsional_moment",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.torsional_moment",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.torsional_moment(self)`"
+  },
+  {
+    "claim_id": "K13579",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2160,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.solve_slope_deflection",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.solve_slope_deflection",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.solve_slope_deflection(self)`"
+  },
+  {
+    "claim_id": "K13550",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 931,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.max_bmoment",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.max_bmoment",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.max_bmoment(self)`"
+  },
+  {
+    "claim_id": "K13551",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 983,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.point_cflexure",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.point_cflexure",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.point_cflexure(self)`"
+  },
+  {
+    "claim_id": "K13552",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1025,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.slope",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.slope",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.slope(self)`"
+  },
+  {
+    "claim_id": "K13553",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1093,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.deflection",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.deflection",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.deflection(self)`"
+  },
+  {
+    "claim_id": "K13554",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1224,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.max_deflection",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.max_deflection",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.max_deflection(self)`"
+  },
+  {
+    "claim_id": "K13555",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1247,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.shear_stress",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.shear_stress",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.shear_stress(self)`"
+  },
+  {
+    "claim_id": "K13556",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1254,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.plot_shear_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.plot_shear_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.plot_shear_force(self, subs=None)`"
+  },
+  {
+    "claim_id": "K13557",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1312,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.plot_bending_moment",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.plot_bending_moment",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.plot_bending_moment(self, subs=None)`"
+  },
+  {
+    "claim_id": "K13558",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1370,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.plot_slope",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.plot_slope",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.plot_slope(self, subs=None)`"
+  },
+  {
+    "claim_id": "K13559",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1428,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.plot_deflection",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.plot_deflection",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.plot_deflection(self, subs=None)`"
+  },
+  {
+    "claim_id": "K13560",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1489,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.plot_loading_results",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.plot_loading_results",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.plot_loading_results(self, subs=None)`"
+  },
+  {
+    "claim_id": "K13561",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1561,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, pictorial=True",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam.draw",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam.draw",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam.draw(self, pictorial=True)`"
+  },
+  {
+    "claim_id": "K13562",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1647,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, pictorial, length, l",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam._draw_load",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam._draw_load",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam._draw_load(self, pictorial, length, l)`"
+  },
+  {
+    "claim_id": "K13563",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1765,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, length, l",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam._draw_supports",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam._draw_supports",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam._draw_supports(self, length, l)`"
+  },
+  {
+    "claim_id": "K13564",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 1846,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, length, elastic_modulus, shear_modulus, second_moment, area, variable=Symbol('x')",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.__init__",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.__init__(self, length, elastic_modulus, shear_modulus, second_moment, area, variable=Symbol('x'))`"
+  },
+  {
+    "claim_id": "K13580",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2229,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.slope",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.slope",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.slope(self)`"
+  },
+  {
+    "claim_id": "K13581",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2236,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.deflection",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.deflection",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.deflection(self)`"
+  },
+  {
+    "claim_id": "K13582",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2243,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, dir, subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D._plot_shear_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D._plot_shear_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D._plot_shear_force(self, dir, subs=None)`"
+  },
+  {
+    "claim_id": "K13583",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 2275,
+    "path": "sympy/physics/continuum_mechanics/beam.py",
+    "predicate": {
+      "args": "self, dir='all', subs=None",
+      "path": "sympy/physics/continuum_mechanics/beam.py",
+      "qualname": "Beam3D.plot_shear_force",
+      "type": "signature"
+    },
+    "symbol": "sympy.physics.continuum_mechanics.beam.Beam3D.plot_shear_force",
+    "text": "signature `sympy.physics.continuum_mechanics.beam.Beam3D.plot_shear_force(self, dir='all', subs=None)`"
+  },
+  {
+    "claim_id": "K18164",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 122,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "s",
+      "path": "sympy/printing/latex.py",
+      "qualname": "latex_escape",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.latex_escape",
+    "text": "signature `sympy.printing.latex.latex_escape(s)`"
+  },
+  {
+    "claim_id": "K18165",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 166,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, settings=None",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter.__init__",
+    "text": "signature `sympy.printing.latex.LatexPrinter.__init__(self, settings=None)`"
+  },
+  {
+    "claim_id": "K18166",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 222,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._add_parens",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._add_parens",
+    "text": "signature `sympy.printing.latex.LatexPrinter._add_parens(self, s)`"
+  },
+  {
+    "claim_id": "K18167",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 226,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._add_parens_lspace",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._add_parens_lspace",
+    "text": "signature `sympy.printing.latex.LatexPrinter._add_parens_lspace(self, s)`"
+  },
+  {
+    "claim_id": "K18168",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 229,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, item, level, is_neg=False, strict=False",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter.parenthesize",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter.parenthesize",
+    "text": "signature `sympy.printing.latex.LatexPrinter.parenthesize(self, item, level, is_neg=False, strict=False)`"
+  },
+  {
+    "claim_id": "K18169",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 239,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter.parenthesize_super",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter.parenthesize_super",
+    "text": "signature `sympy.printing.latex.LatexPrinter.parenthesize_super(self, s)`"
+  },
+  {
+    "claim_id": "K18170",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 253,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter.doprint",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter.doprint",
+    "text": "signature `sympy.printing.latex.LatexPrinter.doprint(self, expr)`"
+  },
+  {
+    "claim_id": "K18171",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 266,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._needs_brackets",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._needs_brackets",
+    "text": "signature `sympy.printing.latex.LatexPrinter._needs_brackets(self, expr)`"
+  },
+  {
+    "claim_id": "K18172",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 276,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._needs_function_brackets",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._needs_function_brackets",
+    "text": "signature `sympy.printing.latex.LatexPrinter._needs_function_brackets(self, expr)`"
+  },
+  {
+    "claim_id": "K18173",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 299,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr, first=False, last=False",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._needs_mul_brackets",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._needs_mul_brackets",
+    "text": "signature `sympy.printing.latex.LatexPrinter._needs_mul_brackets(self, expr, first=False, last=False)`"
+  },
+  {
+    "claim_id": "K18174",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 328,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._needs_add_brackets",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._needs_add_brackets",
+    "text": "signature `sympy.printing.latex.LatexPrinter._needs_add_brackets(self, expr)`"
+  },
+  {
+    "claim_id": "K18175",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 342,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._mul_is_clean",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._mul_is_clean",
+    "text": "signature `sympy.printing.latex.LatexPrinter._mul_is_clean(self, expr)`"
+  },
+  {
+    "claim_id": "K18176",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 348,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._pow_is_clean",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._pow_is_clean",
+    "text": "signature `sympy.printing.latex.LatexPrinter._pow_is_clean(self, expr)`"
+  },
+  {
+    "claim_id": "K18177",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 351,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr, exp",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._do_exponent",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._do_exponent",
+    "text": "signature `sympy.printing.latex.LatexPrinter._do_exponent(self, expr, exp)`"
+  },
+  {
+    "claim_id": "K18178",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 357,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._print_Basic",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._print_Basic",
+    "text": "signature `sympy.printing.latex.LatexPrinter._print_Basic(self, expr)`"
+  },
+  {
+    "claim_id": "K18179",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 362,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, e",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._print_bool",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._print_bool",
+    "text": "signature `sympy.printing.latex.LatexPrinter._print_bool(self, e)`"
+  },
+  {
+    "claim_id": "K18180",
+    "evidence_revision": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+    "kind": "signature",
+    "line": 368,
+    "path": "sympy/printing/latex.py",
+    "predicate": {
+      "args": "self, e",
+      "path": "sympy/printing/latex.py",
+      "qualname": "LatexPrinter._print_NoneType",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.latex.LatexPrinter._print_NoneType",
+    "text": "signature `sympy.printing.latex.LatexPrinter._print_NoneType(self, e)`"
+  }
+]

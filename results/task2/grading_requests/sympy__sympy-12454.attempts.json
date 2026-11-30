@@ -1,0 +1,10 @@
+{
+  "attempts": [
+    "sympy__sympy-12454__source_only__seed20261119__a01",
+    "sympy__sympy-12454__static_stale__seed20261119__a01",
+    "sympy__sympy-12454__selective_stale__seed20261119__a01"
+  ],
+  "created_at": "2026-11-28T21:53:00Z",
+  "pushed": false,
+  "request_id": "sympy__sympy-12454-attempts-e958c27c-20261128t215300"
+}

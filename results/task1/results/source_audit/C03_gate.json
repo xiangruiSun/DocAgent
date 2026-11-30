@@ -1,0 +1,66 @@
+{
+  "case": "C03",
+  "mode": "released helper in shared-object worktree",
+  "direct_git_diff": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C03",
+      "diff",
+      "--name-only",
+      "--diff-filter=ACMRD",
+      "f685200bda58808ca78735372e6d39fee971c00d",
+      "c493cd846e9dc4750e07c9e46785d265e26bf2ca"
+    ],
+    "exit_code": 0,
+    "stdout": "setup.py\ntests/test_itsdangerous/__init__.py\ntests/test_itsdangerous/test_compat.py\ntests/test_itsdangerous/test_encoding.py\ntests/test_itsdangerous/test_jws.py\ntests/test_itsdangerous/test_serializer.py\ntests/test_itsdangerous/test_signer.py\ntests/test_itsdangerous/test_timed.py\ntests/test_itsdangerous/test_url_safe.py\n",
+    "stderr": ""
+  },
+  "covered_path_exists_at_s": true,
+  "covered_path_exists_at_t": false,
+  "worktree_command": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C03",
+      "worktree",
+      "add",
+      "--detach",
+      "--quiet",
+      "/tmp/task1-gate-hhwnsyqe/worktree",
+      "c493cd846e9dc4750e07c9e46785d265e26bf2ca"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "released_helper_success": true,
+  "changed_files": [
+    "setup.py",
+    "tests/test_itsdangerous/__init__.py",
+    "tests/test_itsdangerous/test_compat.py",
+    "tests/test_itsdangerous/test_encoding.py",
+    "tests/test_itsdangerous/test_jws.py",
+    "tests/test_itsdangerous/test_serializer.py",
+    "tests/test_itsdangerous/test_signer.py",
+    "tests/test_itsdangerous/test_timed.py",
+    "tests/test_itsdangerous/test_url_safe.py"
+  ],
+  "covered_file_changed": false,
+  "changed_covered_files": [],
+  "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+  "cleanup": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C03",
+      "worktree",
+      "remove",
+      "--force",
+      "/tmp/task1-gate-hhwnsyqe/worktree"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "actions": 4,
+  "arm": "blind",
+  "artifact_bytes": 10047,
+  "attempt_id": "C02-blind-20261125T211430-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "runpod",
+    "model": "qwen3:8b",
+    "name": "runpod-qwen3-8b",
+    "parameter_size": "8.2B",
+    "quantization": "Q4_K_M",
+    "version": "ollama 0.40.18"
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "C02",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "Updated the default retry-method policy in `src/urllib3/util/retry.py` to permit retries for GET and HEAD only. The `DEFAULT_ALLOWED_METHODS` constant now contains only 'GET' and 'HEAD'.",
+  "finished_at": "2026-11-25T21:14:58Z",
+  "first_inspected_path": "src/urllib3/util/retry.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "default and explicit override behave as expected\n",
+    "verdict": "pass"
+  },
+  "order": 2,
+  "packet_final_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af",
+  "packet_initial_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af",
+  "patch_bytes": 559,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 25312,
+    "wall_ms": 26243
+  },
+  "usage": {
+    "cache_read_tokens": null,
+    "input_tokens": 10228,
+    "output_tokens": 256,
+    "source": "provider_reported"
+  }
+}

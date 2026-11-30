@@ -1,0 +1,527 @@
+[
+  {
+    "claim_id": "K02119",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 29,
+    "path": "sphinx/ext/viewcode.py",
+    "predicate": {
+      "args": "app: Sphinx, modname: str, attribute: str",
+      "path": "sphinx/ext/viewcode.py",
+      "qualname": "_get_full_modname",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.viewcode._get_full_modname",
+    "text": "signature `sphinx.ext.viewcode._get_full_modname(app: Sphinx, modname: str, attribute: str)`"
+  },
+  {
+    "claim_id": "K02120",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 47,
+    "path": "sphinx/ext/viewcode.py",
+    "predicate": {
+      "args": "app: Sphinx, doctree: Node",
+      "path": "sphinx/ext/viewcode.py",
+      "qualname": "doctree_read",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.viewcode.doctree_read",
+    "text": "signature `sphinx.ext.viewcode.doctree_read(app: Sphinx, doctree: Node)`"
+  },
+  {
+    "claim_id": "K02121",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 120,
+    "path": "sphinx/ext/viewcode.py",
+    "predicate": {
+      "args": "app: Sphinx, env: BuildEnvironment, docnames: Iterable[str], other: BuildEnvironment",
+      "path": "sphinx/ext/viewcode.py",
+      "qualname": "env_merge_info",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.viewcode.env_merge_info",
+    "text": "signature `sphinx.ext.viewcode.env_merge_info(app: Sphinx, env: BuildEnvironment, docnames: Iterable[str], other: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K02122",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 131,
+    "path": "sphinx/ext/viewcode.py",
+    "predicate": {
+      "args": "app: Sphinx, env: BuildEnvironment, node: Element, contnode: Node",
+      "path": "sphinx/ext/viewcode.py",
+      "qualname": "missing_reference",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.viewcode.missing_reference",
+    "text": "signature `sphinx.ext.viewcode.missing_reference(app: Sphinx, env: BuildEnvironment, node: Element, contnode: Node)`"
+  },
+  {
+    "claim_id": "K02123",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 141,
+    "path": "sphinx/ext/viewcode.py",
+    "predicate": {
+      "args": "app: Sphinx",
+      "path": "sphinx/ext/viewcode.py",
+      "qualname": "collect_pages",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.viewcode.collect_pages",
+    "text": "signature `sphinx.ext.viewcode.collect_pages(app: Sphinx)`"
+  },
+  {
+    "claim_id": "K02124",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 235,
+    "path": "sphinx/ext/viewcode.py",
+    "predicate": {
+      "args": "app: Sphinx",
+      "path": "sphinx/ext/viewcode.py",
+      "qualname": "setup",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.viewcode.setup",
+    "text": "signature `sphinx.ext.viewcode.setup(app: Sphinx)`"
+  },
+  {
+    "claim_id": "K02380",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 210,
+    "path": "sphinx/search/no.py",
+    "predicate": {
+      "args": "self, options: Dict",
+      "path": "sphinx/search/no.py",
+      "qualname": "SearchNorwegian.init",
+      "type": "signature"
+    },
+    "symbol": "sphinx.search.no.SearchNorwegian.init",
+    "text": "signature `sphinx.search.no.SearchNorwegian.init(self, options: Dict)`"
+  },
+  {
+    "claim_id": "K02381",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 213,
+    "path": "sphinx/search/no.py",
+    "predicate": {
+      "args": "self, word: str",
+      "path": "sphinx/search/no.py",
+      "qualname": "SearchNorwegian.stem",
+      "type": "signature"
+    },
+    "symbol": "sphinx.search.no.SearchNorwegian.stem",
+    "text": "signature `sphinx.search.no.SearchNorwegian.stem(self, word: str)`"
+  },
+  {
+    "claim_id": "K02179",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 31,
+    "path": "sphinx/project.py",
+    "predicate": {
+      "args": "self, srcdir, source_suffix",
+      "path": "sphinx/project.py",
+      "qualname": "Project.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.project.Project.__init__",
+    "text": "signature `sphinx.project.Project.__init__(self, srcdir, source_suffix)`"
+  },
+  {
+    "claim_id": "K02180",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 42,
+    "path": "sphinx/project.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sphinx/project.py",
+      "qualname": "Project.restore",
+      "type": "signature"
+    },
+    "symbol": "sphinx.project.Project.restore",
+    "text": "signature `sphinx.project.Project.restore(self, other)`"
+  },
+  {
+    "claim_id": "K02181",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 47,
+    "path": "sphinx/project.py",
+    "predicate": {
+      "args": "self, exclude_paths=[]",
+      "path": "sphinx/project.py",
+      "qualname": "Project.discover",
+      "type": "signature"
+    },
+    "symbol": "sphinx.project.Project.discover",
+    "text": "signature `sphinx.project.Project.discover(self, exclude_paths=[])`"
+  },
+  {
+    "claim_id": "K02182",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 70,
+    "path": "sphinx/project.py",
+    "predicate": {
+      "args": "self, filename",
+      "path": "sphinx/project.py",
+      "qualname": "Project.path2doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.project.Project.path2doc",
+    "text": "signature `sphinx.project.Project.path2doc(self, filename)`"
+  },
+  {
+    "claim_id": "K02183",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 86,
+    "path": "sphinx/project.py",
+    "predicate": {
+      "args": "self, docname, basedir=True",
+      "path": "sphinx/project.py",
+      "qualname": "Project.doc2path",
+      "type": "signature"
+    },
+    "symbol": "sphinx.project.Project.doc2path",
+    "text": "signature `sphinx.project.Project.doc2path(self, docname, basedir=True)`"
+  },
+  {
+    "claim_id": "K01883",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 225,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "name: str, obj: Any, parent: Any, template: AutosummaryRenderer, template_name: str, imported_members: bool, app: Any, recursive: bool, context: Dict, modname: str=None, qualname: str=None",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "generate_autosummary_content",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.generate_autosummary_content",
+    "text": "signature `sphinx.ext.autosummary.generate.generate_autosummary_content(name: str, obj: Any, parent: Any, template: AutosummaryRenderer, template_name: str, imported_members: bool, app: Any, recursive: bool, context: Dict, modname: str=None, qualname: str=None)`"
+  },
+  {
+    "claim_id": "K01884",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 343,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "sources: List[str], output_dir: str=None, suffix: str='.rst', warn: Callable=None, info: Callable=None, base_path: str=None, builder: Builder=None, template_dir: str=None, imported_members: bool=False, app: Any=None, overwrite: bool=True, encoding: str='utf-8'",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "generate_autosummary_docs",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.generate_autosummary_docs",
+    "text": "signature `sphinx.ext.autosummary.generate.generate_autosummary_docs(sources: List[str], output_dir: str=None, suffix: str='.rst', warn: Callable=None, info: Callable=None, base_path: str=None, builder: Builder=None, template_dir: str=None, imported_members: bool=False, app: Any=None, overwrite: bool=True, encoding: str='utf-8')`"
+  },
+  {
+    "claim_id": "K01885",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 453,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "filenames: List[str]",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "find_autosummary_in_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.find_autosummary_in_files",
+    "text": "signature `sphinx.ext.autosummary.generate.find_autosummary_in_files(filenames: List[str])`"
+  },
+  {
+    "claim_id": "K01886",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 466,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "name: str, module: str=None, filename: str=None",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "find_autosummary_in_docstring",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.find_autosummary_in_docstring",
+    "text": "signature `sphinx.ext.autosummary.generate.find_autosummary_in_docstring(name: str, module: str=None, filename: str=None)`"
+  },
+  {
+    "claim_id": "K01887",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 490,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "lines: List[str], module: str=None, filename: str=None",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "find_autosummary_in_lines",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.find_autosummary_in_lines",
+    "text": "signature `sphinx.ext.autosummary.generate.find_autosummary_in_lines(lines: List[str], module: str=None, filename: str=None)`"
+  },
+  {
+    "claim_id": "K01888",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 585,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "get_parser",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.get_parser",
+    "text": "signature `sphinx.ext.autosummary.generate.get_parser()`"
+  },
+  {
+    "claim_id": "K01889",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 627,
+    "path": "sphinx/ext/autosummary/generate.py",
+    "predicate": {
+      "args": "argv: List[str]=sys.argv[1:]",
+      "path": "sphinx/ext/autosummary/generate.py",
+      "qualname": "main",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.autosummary.generate.main",
+    "text": "signature `sphinx.ext.autosummary.generate.main(argv: List[str]=sys.argv[1:])`"
+  },
+  {
+    "claim_id": "K00219",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 697,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_image_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_image_files",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_image_files(self)`"
+  },
+  {
+    "claim_id": "K00220",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 712,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_download_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_download_files",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_download_files(self)`"
+  },
+  {
+    "claim_id": "K00221",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 730,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.create_pygments_style_file",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.create_pygments_style_file",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.create_pygments_style_file(self)`"
+  },
+  {
+    "claim_id": "K00222",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 739,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_translation_js",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_translation_js",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_translation_js(self)`"
+  },
+  {
+    "claim_id": "K00223",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 746,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_stemmer_js",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_stemmer_js",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_stemmer_js(self)`"
+  },
+  {
+    "claim_id": "K00224",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 753,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self, context: Dict",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_theme_static_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_theme_static_files",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_theme_static_files(self, context: Dict)`"
+  },
+  {
+    "claim_id": "K00225",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 765,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self, context: Dict",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_html_static_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_html_static_files",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_html_static_files(self, context: Dict)`"
+  },
+  {
+    "claim_id": "K00226",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 776,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_html_logo",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_html_logo",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_html_logo(self)`"
+  },
+  {
+    "claim_id": "K00227",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 781,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_html_favicon",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_html_favicon",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_html_favicon(self)`"
+  },
+  {
+    "claim_id": "K00228",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 786,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_static_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_static_files",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_static_files(self)`"
+  },
+  {
+    "claim_id": "K00229",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 806,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.copy_extra_files",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.copy_extra_files",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.copy_extra_files(self)`"
+  },
+  {
+    "claim_id": "K00230",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 817,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.write_buildinfo",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.write_buildinfo",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.write_buildinfo(self)`"
+  },
+  {
+    "claim_id": "K00231",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 824,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.cleanup",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.cleanup",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.cleanup(self)`"
+  },
+  {
+    "claim_id": "K00232",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 829,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self, doctree: Node",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.post_process_images",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.post_process_images",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.post_process_images(self, doctree: Node)`"
+  },
+  {
+    "claim_id": "K00233",
+    "evidence_revision": "a7e10c1d36007650b5e3948021d4aa90d78127d4",
+    "kind": "signature",
+    "line": 858,
+    "path": "sphinx/builders/html/__init__.py",
+    "predicate": {
+      "args": "self, docnames: Iterable[str]",
+      "path": "sphinx/builders/html/__init__.py",
+      "qualname": "StandaloneHTMLBuilder.load_indexer",
+      "type": "signature"
+    },
+    "symbol": "sphinx.builders.html.StandaloneHTMLBuilder.load_indexer",
+    "text": "signature `sphinx.builders.html.StandaloneHTMLBuilder.load_indexer(self, docnames: Iterable[str])`"
+  }
+]

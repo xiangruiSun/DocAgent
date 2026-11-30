@@ -1,0 +1,12 @@
+OK   C00 interface_drift: s=supported t=contradicted change=injected_fixture note=researcher_authored expected_answer=recorded
+manifest schema valid; 1/1 cases have a claim supported at s
+{"attempt_id": "C00-blind-20261125T210910-01", "arm": "blind", "status": "completed", "live": false, "oracle": "fail"}
+{"attempt_id": "C00-checked-20261125T210910-01", "arm": "checked", "status": "completed", "live": false, "oracle": "fail"}
+{"case": "C00", "report": "/tmp/cases-smoke-g712h62y/runs/C00/report.md", "sha256": "3fba396bd8fe0195eb661e5b46fac9cf0f04258bbd819f9b844482416207bfc4", "model_calls": 0, "backend_processes_started": 0}
+{"index": "/tmp/cases-smoke-g712h62y/reports/index.md", "cases": 1, "model_calls": 0}
+PASS  all steps exited 0
+PASS  blind and checked start from the same packet bytes
+PASS  checked arm repaired the drifted claim
+PASS  fake sessions are not counted as observations
+PASS  report cites the constructed provenance
+smoke: 5/5 checks passed

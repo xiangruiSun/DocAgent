@@ -1,0 +1,55 @@
+{
+  "case_id": "C03",
+  "category": "obsolete_test",
+  "change_origin": "natural_commit",
+  "claim": {
+    "claim_id": "itsdangerous.serializer_test_selector",
+    "covered_path": "tests/test_serializer.py",
+    "predicate": {
+      "qualname": "TestSerializer",
+      "type": "symbol_owner"
+    },
+    "statement": "The serializer test class `TestSerializer` is in `tests/test_serializer.py`; its focused pytest selector is `tests/test_serializer.py::TestSerializer`."
+  },
+  "evidence": {
+    "s": {
+      "evidence": "line 20: TestSerializer is implemented here (13 statements)",
+      "line": 20,
+      "path": "tests/test_serializer.py",
+      "repair": null,
+      "revision": "f685200bda58808ca78735372e6d39fee971c00d",
+      "status": "supported",
+      "verifier": "experimental-case-verifier-1"
+    },
+    "t": {
+      "evidence": "file absent at this revision; absence does not show where the behaviour went",
+      "line": null,
+      "path": "tests/test_serializer.py",
+      "repair": null,
+      "revision": "c493cd846e9dc4750e07c9e46785d265e26bf2ca",
+      "status": "unresolved",
+      "verifier": "experimental-case-verifier-1"
+    }
+  },
+  "experimental_verifier": "experimental-case-verifier-1",
+  "human_review": {
+    "note": "GitHub rename metadata confirms tests/test_serializer.py became tests/test_itsdangerous/test_serializer.py; independently verify collection environment if reporting executed tests.",
+    "status": "pending"
+  },
+  "note_origin": "researcher_authored",
+  "project_url": "https://github.com/pallets/itsdangerous/commit/c493cd846e9dc4750e07c9e46785d265e26bf2ca",
+  "released_gate": {
+    "covered_file_changed": null,
+    "error": "Unknown docagent_verified_at revision: f685200bda58808ca78735372e6d39fee971c00d",
+    "source": "released docagent.py"
+  },
+  "s": "f685200bda58808ca78735372e6d39fee971c00d",
+  "schema_version": 1,
+  "source": "cases.py run",
+  "t": "c493cd846e9dc4750e07c9e46785d265e26bf2ca",
+  "task": {
+    "kind": "localize",
+    "prompt": "Find the current focused pytest file-and-class selector for the existing serializer test class in this checkout. Return the full repository-relative selector (path::ClassName) and no other alternatives; do not edit code."
+  },
+  "written_at": "2026-11-25T21:14:58Z"
+}

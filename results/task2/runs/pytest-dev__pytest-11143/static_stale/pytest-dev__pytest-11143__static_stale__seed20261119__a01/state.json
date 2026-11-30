@@ -1,0 +1,14 @@
+{
+  "attempt_id": "pytest-dev__pytest-11143__static_stale__seed20261119__a01",
+  "finished_at": "2026-11-28T21:48:20Z",
+  "key": {
+    "arm": "static_stale",
+    "attempt": 1,
+    "instance_id": "pytest-dev__pytest-11143",
+    "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+    "seed": 20261119,
+    "solver_config_hash": "1e098d1d08d198dac59479ab5eaaa425ce154f60c4a5447967e938626bf41f2c"
+  },
+  "started_at": "2026-11-28T21:46:10Z",
+  "status": "completed_patch"
+}

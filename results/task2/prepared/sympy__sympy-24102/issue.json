@@ -1,0 +1,43 @@
+{
+  "age_days": 31.1,
+  "environment_setup_commit": "c6cb7c5602fa48034ab1bd43c2347a7e8488f12e",
+  "exposed_claims": 62,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-24102:latest",
+  "instance_id": "sympy__sympy-24102",
+  "inventory_sha256": "3fd70e17ebcc26620482c9b0b80d1d3f6ed0ecfd237082f1503499debb533bb9",
+  "issue_sha256": "1c59678bf32d77d45874aa931fa806c5f7f6e599c01ab7f93d144a48a84273ea",
+  "packet_bytes": 6926,
+  "packet_sha256": "3dd6b98f9edabb3bdd9ae42fd116aa32c4510e6c4886450fb2a35b182a6bbab7",
+  "prepared_at": "2026-11-28T21:35:14Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/parsing/mathematica.part01.md",
+    "docs/memory/sympy/parsing/mathematica.part02.md",
+    "docs/memory/sympy/parsing/mathematica.part03.md",
+    "docs/memory/sympy/printing/mathematica.part01.md",
+    "docs/memory/sympy/printing/mathematica.part02.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 179,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "fc0ab24a7e30117bb05fb715bb5eb38fc30cec4be975f0505d92414185edef69",
+  "s": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+  "s_date": "2022-08-30T20:34:39Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-24102/s-c07abcc94e5b.tar",
+  "snapshot_s_sha256": "3b9b555e787bee937b7bf2d9545e856bcfa17063b1ffab68566dba0fb1eb10ae",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-24102/t-58598660a3f6.tar",
+  "snapshot_t_sha256": "c01512463a25b04a65fd710960e6c8dee6bd43de4b2548993d76baa0d5437982",
+  "t": "58598660a3f6ab3d918781c4988c2e4b2bdd9297",
+  "t_date": "2022-09-30T23:29:53Z",
+  "timing_ms": {
+    "build_memory": 4748,
+    "prepare_total": 67571,
+    "route_and_check_freshness": 30951
+  },
+  "tree_t_sha256": "92293fb0458935bd0e281f27113ebbf63927dc21b7c7b4660ccf0505efc481ab",
+  "truncated_claims": 0
+}

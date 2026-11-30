@@ -1,0 +1,13 @@
+diff --git a/src/urllib3/util/retry.py b/src/urllib3/util/retry.py
+index 691f62c..1b135f1 100644
+--- a/src/urllib3/util/retry.py
++++ b/src/urllib3/util/retry.py
+@@ -203,7 +203,7 @@ class Retry:
+         redirect: bool | int | None = None,
+         status: int | None = None,
+         other: int | None = None,
+-        allowed_methods: typing.Collection[str] | None = DEFAULT_ALLOWED_METHODS,
++        allowed_methods: typing.Collection[str] | None = frozenset({'GET', 'HEAD'}),
+         status_forcelist: typing.Collection[int] | None = None,
+         backoff_factor: float = 0,
+         backoff_max: float = DEFAULT_BACKOFF_MAX,

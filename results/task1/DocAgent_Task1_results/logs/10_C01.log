@@ -1,0 +1,22 @@
+Backend config: /workspace/docagent-task1/backend.runpod.json model: qwen3:8b
+NAME        ID              SIZE      MODIFIED      
+qwen3:8b    500a1f067a9f    5.2 GB    3 minutes ago    
+<unknown>:100: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:104: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:112: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:99: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:103: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:111: SyntaxWarning: invalid escape sequence '\s'
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+{"attempt_id": "C01-blind-20261125T210913-01", "arm": "blind", "status": "completed", "live": true, "oracle": "fail"}
+{"attempt_id": "C01-checked-20261125T211332-01", "arm": "checked", "status": "completed", "live": true, "oracle": "fail"}
+Run artifacts: /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/C01
+{"index": "/workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/reports/index.md", "cases": 1, "model_calls": 0}
+Wrote /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/summary/task1_summary.csv and /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/summary/task1_summary.md

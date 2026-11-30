@@ -1,0 +1,98 @@
+[
+  {
+    "claim_id": "K02067",
+    "evidence": "no definition of cosh._eval_is_real in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.functions.elementary.hyperbolic.cosh._eval_is_real(self)`",
+    "path": "sympy/functions/elementary/hyperbolic.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.functions.elementary.hyperbolic.cosh._eval_is_real"
+  },
+  {
+    "claim_id": "K02360",
+    "evidence": "no definition of acos._eval_is_positive in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.functions.elementary.trigonometric.acos._eval_is_positive(self)`",
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.functions.elementary.trigonometric.acos._eval_is_positive"
+  },
+  {
+    "claim_id": "K02396",
+    "evidence": "2 definitions of acot._eval_is_real; call shape is ambiguous",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.functions.elementary.trigonometric.acot._eval_is_real(self)`",
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "repairable": false,
+    "routed": false,
+    "status": "unresolved",
+    "symbol": "sympy.functions.elementary.trigonometric.acot._eval_is_real"
+  },
+  {
+    "claim_id": "K03043",
+    "evidence": "line 982: def LinearEntity.random_point(self, seed=None)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.geometry.line.LinearEntity.random_point(self)`",
+    "path": "sympy/geometry/line.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.geometry.line.LinearEntity.random_point"
+  },
+  {
+    "claim_id": "K03073",
+    "evidence": "line 2422: def Line3D.equation(self, x='x', y='y', z='z', k=None)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.geometry.line.Line3D.equation(self, x='x', y='y', z='z', k='k')`",
+    "path": "sympy/geometry/line.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.geometry.line.Line3D.equation"
+  },
+  {
+    "claim_id": "K03088",
+    "evidence": "line 139: def Plane.arbitrary_point(self, u=None, v=None)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.geometry.plane.Plane.arbitrary_point(self, t=None)`",
+    "path": "sympy/geometry/plane.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.geometry.plane.Plane.arbitrary_point"
+  },
+  {
+    "claim_id": "K05047",
+    "evidence": "line 402: def find_dynamicsymbols(expression, exclude=None, reference_frame=None)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.physics.mechanics.functions.find_dynamicsymbols(expression, exclude=None)`",
+    "path": "sympy/physics/mechanics/functions.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.physics.mechanics.functions.find_dynamicsymbols"
+  },
+  {
+    "claim_id": "K10968",
+    "evidence": "no definition of UniformDistribution.compute_cdf in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.stats.crv_types.UniformDistribution.compute_cdf(self, **kwargs)`",
+    "path": "sympy/stats/crv_types.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.stats.crv_types.UniformDistribution.compute_cdf"
+  }
+]

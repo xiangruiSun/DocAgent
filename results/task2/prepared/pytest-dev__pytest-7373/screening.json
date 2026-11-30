@@ -1,0 +1,35 @@
+{
+  "claims_at_s": 1285,
+  "claims_not_supported_at_t": 498,
+  "contradicted": 493,
+  "contradicted_exposed": [
+    "K00729",
+    "K00730",
+    "K00731",
+    "K00733",
+    "K00735",
+    "K00736",
+    "K00737",
+    "K00738",
+    "K00740",
+    "K00764",
+    "K00765",
+    "K00766",
+    "K00767",
+    "K00768",
+    "K00769"
+  ],
+  "contradicted_mentioned": [
+    "K00740"
+  ],
+  "contradicted_mentioned_exposed": [
+    "K00740"
+  ],
+  "documents_at_s": 104,
+  "instance_id": "pytest-dev__pytest-7373",
+  "router_miss": false,
+  "scope_files_changed_s_to_t": 49,
+  "skipped_ambiguous": 56,
+  "skipped_files": [],
+  "stale_documents_routed": 5
+}

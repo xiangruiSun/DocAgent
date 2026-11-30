@@ -1,0 +1,31 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "local",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261120,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [],
+  "handoff_path": null,
+  "issue_text": "Report the default PBKDF2 iteration count that this checkout uses when `generate_password_hash` is called with a pbkdf2 method and no explicit iteration count. Answer with the integer value and the name of the constant that defines it; do not edit code.",
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "<package>\\results\\round_02\\S02\\attempts\\S02-source_only-20261130T144109-01\\agent.events.jsonl",
+    "result": "<package>\\results\\round_02\\S02\\attempts\\S02-source_only-20261130T144109-01\\agent.result.json"
+  },
+  "prompt_path": "<package>\\results\\round_02\\S02\\attempts\\S02-source_only-20261130T144109-01\\prompt.txt",
+  "read_only": true,
+  "role": "solver",
+  "run_id": "S02-source_only-20261130T144109-01",
+  "schema_version": 1,
+  "workspace": "<temp>\\case-ws-30jm0w47\\ws"
+}

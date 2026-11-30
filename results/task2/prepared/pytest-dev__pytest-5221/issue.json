@@ -1,0 +1,43 @@
+{
+  "age_days": 30.3,
+  "environment_setup_commit": "4ccaa987d47566e3907f2f74167c4ab7997f622f",
+  "exposed_claims": 67,
+  "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5221:latest",
+  "instance_id": "pytest-dev__pytest-5221",
+  "inventory_sha256": "a83f24d728b6835edd4e74d2e6352dd55f15f8e16922d97a82bee4818b5f2419",
+  "issue_sha256": "7757789a50241137ed7228f2ffefc2eb41894ac79ce25871635a53d05a3caf23",
+  "packet_bytes": 7119,
+  "packet_sha256": "deff561b42b481314e57d40076b0e2dcd5b08d1d7b254791e3ec3db40aeb7457",
+  "prepared_at": "2026-11-28T21:45:12Z",
+  "repo": "pytest-dev/pytest",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/src/_pytest/_code/source.part01.md",
+    "docs/memory/src/_pytest/deprecated.part01.md",
+    "docs/memory/src/_pytest/assertion/rewrite.part02.md",
+    "docs/memory/src/_pytest/fixtures.part04.md",
+    "docs/memory/src/_pytest/fixtures.part03.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 61,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "3ea24a73c75ea1d6e18562aa033c5ceab4450025a33ecd025bf8431ed6c28508",
+  "s": "b54943842363c261730b2fce8edbe92d1b9ba84a",
+  "s_date": "2019-04-05T17:28:48Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/pytest-dev__pytest-5221/s-b54943842363.tar",
+  "snapshot_s_sha256": "c483e211216255b0cbcfe3ca68f82e9222ac344f5390f0de7b3c3c0faa791800",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/pytest-dev__pytest-5221/t-4a2fdce62b73.tar",
+  "snapshot_t_sha256": "11bf920b8ad09f6c3de67fe8637d2e9a37d24dfb8875807645bc926b74af4e03",
+  "t": "4a2fdce62b73944030cff9b3e52862868ca9584d",
+  "t_date": "2019-05-06T00:33:31Z",
+  "timing_ms": {
+    "build_memory": 158,
+    "prepare_total": 6291,
+    "route_and_check_freshness": 1430
+  },
+  "tree_t_sha256": "9cd11f556616ce23e7a056526995531ed670f957ccc094fa9827951cde1d933a",
+  "truncated_claims": 0
+}

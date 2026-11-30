@@ -1,0 +1,4 @@
+$ <python> <repo>/experiments/case_studies/cases.py report --runs <package>\results\round_02 --out <package>\results\round_02\reports
+{"index": "<package>\\results\\round_02\\reports\\index.md", "cases": 3, "model_calls": 0}
+
+[exit 0 in 0.2s]

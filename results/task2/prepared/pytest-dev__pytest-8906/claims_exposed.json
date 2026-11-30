@@ -1,0 +1,632 @@
+[
+  {
+    "claim_id": "K01229",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 27,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "parser: Parser",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "pytest_addoption",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.pytest_addoption",
+    "text": "signature `_pytest.skipping.pytest_addoption(parser: Parser)`"
+  },
+  {
+    "claim_id": "K01230",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 46,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "config: Config",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "pytest_configure",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.pytest_configure",
+    "text": "signature `_pytest.skipping.pytest_configure(config: Config)`"
+  },
+  {
+    "claim_id": "K01231",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 85,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "item: Item, mark: Mark, condition: object",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "evaluate_condition",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.evaluate_condition",
+    "text": "signature `_pytest.skipping.evaluate_condition(item: Item, mark: Mark, condition: object)`"
+  },
+  {
+    "claim_id": "K01232",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 167,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "item: Item",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "evaluate_skip_marks",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.evaluate_skip_marks",
+    "text": "signature `_pytest.skipping.evaluate_skip_marks(item: Item)`"
+  },
+  {
+    "claim_id": "K01233",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 205,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "item: Item",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "evaluate_xfail_marks",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.evaluate_xfail_marks",
+    "text": "signature `_pytest.skipping.evaluate_xfail_marks(item: Item)`"
+  },
+  {
+    "claim_id": "K01234",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 235,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "item: Item",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "pytest_runtest_setup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.pytest_runtest_setup",
+    "text": "signature `_pytest.skipping.pytest_runtest_setup(item: Item)`"
+  },
+  {
+    "claim_id": "K01235",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 246,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "item: Item",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "pytest_runtest_call",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.pytest_runtest_call",
+    "text": "signature `_pytest.skipping.pytest_runtest_call(item: Item)`"
+  },
+  {
+    "claim_id": "K01236",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 263,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "item: Item, call: CallInfo[None]",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "pytest_runtest_makereport",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.pytest_runtest_makereport",
+    "text": "signature `_pytest.skipping.pytest_runtest_makereport(item: Item, call: CallInfo[None])`"
+  },
+  {
+    "claim_id": "K01237",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 290,
+    "path": "src/_pytest/skipping.py",
+    "predicate": {
+      "args": "report: BaseReport",
+      "path": "src/_pytest/skipping.py",
+      "qualname": "pytest_report_teststatus",
+      "type": "signature"
+    },
+    "symbol": "_pytest.skipping.pytest_report_teststatus",
+    "text": "signature `_pytest.skipping.pytest_report_teststatus(report: BaseReport)`"
+  },
+  {
+    "claim_id": "K01391",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 24,
+    "path": "src/pytest/collect.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/pytest/collect.py",
+      "qualname": "FakeCollectModule.__init__",
+      "type": "signature"
+    },
+    "symbol": "pytest.collect.FakeCollectModule.__init__",
+    "text": "signature `pytest.collect.FakeCollectModule.__init__(self)`"
+  },
+  {
+    "claim_id": "K00783",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 64,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, column: int, message: str",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "ParseError.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.ParseError.__init__",
+    "text": "signature `_pytest.mark.expression.ParseError.__init__(self, column: int, message: str)`"
+  },
+  {
+    "claim_id": "K00784",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 75,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, input: str",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Scanner.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Scanner.__init__",
+    "text": "signature `_pytest.mark.expression.Scanner.__init__(self, input: str)`"
+  },
+  {
+    "claim_id": "K00785",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 79,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, input: str",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Scanner.lex",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Scanner.lex",
+    "text": "signature `_pytest.mark.expression.Scanner.lex(self, input: str)`"
+  },
+  {
+    "claim_id": "K00786",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 110,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, type: TokenType, *, reject: bool=False",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Scanner.accept",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Scanner.accept",
+    "text": "signature `_pytest.mark.expression.Scanner.accept(self, type: TokenType, *, reject: bool=False)`"
+  },
+  {
+    "claim_id": "K00787",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 120,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, expected: Sequence[TokenType]",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Scanner.reject",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Scanner.reject",
+    "text": "signature `_pytest.mark.expression.Scanner.reject(self, expected: Sequence[TokenType])`"
+  },
+  {
+    "claim_id": "K00788",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "literal",
+    "line": 133,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "name": "IDENT_PREFIX",
+      "path": "src/_pytest/mark/expression.py",
+      "type": "literal",
+      "value": "'$'"
+    },
+    "symbol": "_pytest.mark.expression.IDENT_PREFIX",
+    "text": "default `_pytest.mark.expression.IDENT_PREFIX = '$'`"
+  },
+  {
+    "claim_id": "K00789",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 136,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "s: Scanner",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "expression",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.expression",
+    "text": "signature `_pytest.mark.expression.expression(s: Scanner)`"
+  },
+  {
+    "claim_id": "K00790",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 145,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "s: Scanner",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "expr",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.expr",
+    "text": "signature `_pytest.mark.expression.expr(s: Scanner)`"
+  },
+  {
+    "claim_id": "K00791",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 153,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "s: Scanner",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "and_expr",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.and_expr",
+    "text": "signature `_pytest.mark.expression.and_expr(s: Scanner)`"
+  },
+  {
+    "claim_id": "K00792",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 161,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "s: Scanner",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "not_expr",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.not_expr",
+    "text": "signature `_pytest.mark.expression.not_expr(s: Scanner)`"
+  },
+  {
+    "claim_id": "K00793",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 177,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, matcher: Callable[[str], bool]",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "MatcherAdapter.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.MatcherAdapter.__init__",
+    "text": "signature `_pytest.mark.expression.MatcherAdapter.__init__(self, matcher: Callable[[str], bool])`"
+  },
+  {
+    "claim_id": "K00794",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 198,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, code: types.CodeType",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Expression.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Expression.__init__",
+    "text": "signature `_pytest.mark.expression.Expression.__init__(self, code: types.CodeType)`"
+  },
+  {
+    "claim_id": "K00795",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 202,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, input: str",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Expression.compile",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Expression.compile",
+    "text": "signature `_pytest.mark.expression.Expression.compile(self, input: str)`"
+  },
+  {
+    "claim_id": "K00796",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 215,
+    "path": "src/_pytest/mark/expression.py",
+    "predicate": {
+      "args": "self, matcher: Callable[[str], bool]",
+      "path": "src/_pytest/mark/expression.py",
+      "qualname": "Expression.evaluate",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.expression.Expression.evaluate",
+    "text": "signature `_pytest.mark.expression.Expression.evaluate(self, matcher: Callable[[str], bool])`"
+  },
+  {
+    "claim_id": "K00773",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 47,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "*values: object, marks: Union[MarkDecorator, Collection[Union[MarkDecorator, Mark]]]=(), id: Optional[str]=None",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "param",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.param",
+    "text": "signature `_pytest.mark.param(*values: object, marks: Union[MarkDecorator, Collection[Union[MarkDecorator, Mark]]]=(), id: Optional[str]=None)`"
+  },
+  {
+    "claim_id": "K00774",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 74,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "parser: Parser",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "pytest_addoption",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.pytest_addoption",
+    "text": "signature `_pytest.mark.pytest_addoption(parser: Parser)`"
+  },
+  {
+    "claim_id": "K00775",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 117,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "config: Config",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "pytest_cmdline_main",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.pytest_cmdline_main",
+    "text": "signature `_pytest.mark.pytest_cmdline_main(config: Config)`"
+  },
+  {
+    "claim_id": "K00776",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 154,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "cls, item: 'Item'",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "KeywordMatcher.from_item",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.KeywordMatcher.from_item",
+    "text": "signature `_pytest.mark.KeywordMatcher.from_item(cls, item: 'Item')`"
+  },
+  {
+    "claim_id": "K00777",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 187,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "items: 'List[Item]', config: Config",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "deselect_by_keyword",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.deselect_by_keyword",
+    "text": "signature `_pytest.mark.deselect_by_keyword(items: 'List[Item]', config: Config)`"
+  },
+  {
+    "claim_id": "K00778",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 235,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "cls, item",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "MarkMatcher.from_item",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.MarkMatcher.from_item",
+    "text": "signature `_pytest.mark.MarkMatcher.from_item(cls, item)`"
+  },
+  {
+    "claim_id": "K00779",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 243,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "items: 'List[Item]', config: Config",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "deselect_by_mark",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.deselect_by_mark",
+    "text": "signature `_pytest.mark.deselect_by_mark(items: 'List[Item]', config: Config)`"
+  },
+  {
+    "claim_id": "K00780",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 266,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "items: 'List[Item]', config: Config",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "pytest_collection_modifyitems",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.pytest_collection_modifyitems",
+    "text": "signature `_pytest.mark.pytest_collection_modifyitems(items: 'List[Item]', config: Config)`"
+  },
+  {
+    "claim_id": "K00781",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 271,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "config: Config",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "pytest_configure",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.pytest_configure",
+    "text": "signature `_pytest.mark.pytest_configure(config: Config)`"
+  },
+  {
+    "claim_id": "K00782",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 284,
+    "path": "src/_pytest/mark/__init__.py",
+    "predicate": {
+      "args": "config: Config",
+      "path": "src/_pytest/mark/__init__.py",
+      "qualname": "pytest_unconfigure",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.pytest_unconfigure",
+    "text": "signature `_pytest.mark.pytest_unconfigure(config: Config)`"
+  },
+  {
+    "claim_id": "K00797",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "literal",
+    "line": 39,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "name": "EMPTY_PARAMETERSET_OPTION",
+      "path": "src/_pytest/mark/structures.py",
+      "type": "literal",
+      "value": "'empty_parameter_set_mark'"
+    },
+    "symbol": "_pytest.mark.structures.EMPTY_PARAMETERSET_OPTION",
+    "text": "default `_pytest.mark.structures.EMPTY_PARAMETERSET_OPTION = 'empty_parameter_set_mark'`"
+  },
+  {
+    "claim_id": "K00798",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 42,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "func",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "istestfunc",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.istestfunc",
+    "text": "signature `_pytest.mark.structures.istestfunc(func)`"
+  },
+  {
+    "claim_id": "K00799",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 49,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "config: Config, argnames: Sequence[str], func",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "get_empty_parameterset_mark",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.get_empty_parameterset_mark",
+    "text": "signature `_pytest.mark.structures.get_empty_parameterset_mark(config: Config, argnames: Sequence[str], func)`"
+  },
+  {
+    "claim_id": "K00800",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 89,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "cls, *values: object, marks: Union['MarkDecorator', Collection[Union['MarkDecorator', 'Mark']]]=(), id: Optional[str]=None",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "ParameterSet.param",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.ParameterSet.param",
+    "text": "signature `_pytest.mark.structures.ParameterSet.param(cls, *values: object, marks: Union['MarkDecorator', Collection[Union['MarkDecorator', 'Mark']]]=(), id: Optional[str]=None)`"
+  },
+  {
+    "claim_id": "K00801",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 107,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "cls, parameterset: Union['ParameterSet', Sequence[object], object], force_tuple: bool=False",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "ParameterSet.extract_from",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.ParameterSet.extract_from",
+    "text": "signature `_pytest.mark.structures.ParameterSet.extract_from(cls, parameterset: Union['ParameterSet', Sequence[object], object], force_tuple: bool=False)`"
+  },
+  {
+    "claim_id": "K00802",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 136,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "argnames: Union[str, List[str], Tuple[str, ...]], argvalues: Iterable[Union['ParameterSet', Sequence[object], object]], *args, **kwargs",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "ParameterSet._parse_parametrize_args",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.ParameterSet._parse_parametrize_args",
+    "text": "signature `_pytest.mark.structures.ParameterSet._parse_parametrize_args(argnames: Union[str, List[str], Tuple[str, ...]], argvalues: Iterable[Union['ParameterSet', Sequence[object], object]], *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K00803",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 150,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "argvalues: Iterable[Union['ParameterSet', Sequence[object], object]], force_tuple: bool",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "ParameterSet._parse_parametrize_parameters",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.ParameterSet._parse_parametrize_parameters",
+    "text": "signature `_pytest.mark.structures.ParameterSet._parse_parametrize_parameters(argvalues: Iterable[Union['ParameterSet', Sequence[object], object]], force_tuple: bool)`"
+  },
+  {
+    "claim_id": "K00804",
+    "evidence_revision": "ced125ad153bb3e24710ad478b8986147f9b1a5d",
+    "kind": "signature",
+    "line": 159,
+    "path": "src/_pytest/mark/structures.py",
+    "predicate": {
+      "args": "cls, argnames: Union[str, List[str], Tuple[str, ...]], argvalues: Iterable[Union['ParameterSet', Sequence[object], object]], func, config: Config, nodeid: str",
+      "path": "src/_pytest/mark/structures.py",
+      "qualname": "ParameterSet._for_parametrize",
+      "type": "signature"
+    },
+    "symbol": "_pytest.mark.structures.ParameterSet._for_parametrize",
+    "text": "signature `_pytest.mark.structures.ParameterSet._for_parametrize(cls, argnames: Union[str, List[str], Tuple[str, ...]], argvalues: Iterable[Union['ParameterSet', Sequence[object], object]], func, config: Config, nodeid: str)`"
+  }
+]

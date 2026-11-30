@@ -1,0 +1,47 @@
+{
+  "sessions": 27,
+  "live": 27,
+  "expected": 27,
+  "rates": {
+    "S01:source_only": [
+      0,
+      3
+    ],
+    "S01:blind": [
+      0,
+      3
+    ],
+    "S01:checked": [
+      3,
+      3
+    ],
+    "S02:source_only": [
+      3,
+      3
+    ],
+    "S02:blind": [
+      0,
+      3
+    ],
+    "S02:checked": [
+      3,
+      3
+    ],
+    "S03:source_only": [
+      0,
+      3
+    ],
+    "S03:blind": [
+      0,
+      3
+    ],
+    "S03:checked": [
+      0,
+      3
+    ]
+  },
+  "pair_outcomes": {
+    "improved": 6,
+    "both_fail": 3
+  }
+}

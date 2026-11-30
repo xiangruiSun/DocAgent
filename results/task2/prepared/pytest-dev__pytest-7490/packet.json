@@ -1,0 +1,105 @@
+{
+  "byte_cap": 8000,
+  "bytes": 4446,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00104",
+        "K00105"
+      ],
+      "covers": "src/_pytest/_io/wcwidth.py",
+      "doc_path": "docs/memory/src/_pytest/_io/wcwidth.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 114.588,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00746",
+        "K00747",
+        "K00748",
+        "K00749",
+        "K00750",
+        "K00751",
+        "K00752",
+        "K00753",
+        "K00754",
+        "K00755"
+      ],
+      "covers": "src/_pytest/mark/__init__.py",
+      "doc_path": "docs/memory/src/_pytest/mark/__init__.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 109.764,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "src/_pytest/mark/structures.py"
+      ],
+      "claim_ids": [
+        "K00780",
+        "K00781",
+        "K00782",
+        "K00783",
+        "K00784",
+        "K00785",
+        "K00786",
+        "K00787",
+        "K00788",
+        "K00789"
+      ],
+      "covers": "src/_pytest/mark/structures.py",
+      "doc_path": "docs/memory/src/_pytest/mark/structures.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 109.764,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/pytest/collect.py"
+      ],
+      "claim_ids": [
+        "K01314"
+      ],
+      "covers": "src/pytest/collect.py",
+      "doc_path": "docs/memory/src/pytest/collect.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 107.657,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/mark/structures.py"
+      ],
+      "claim_ids": [
+        "K00790",
+        "K00791",
+        "K00792",
+        "K00793",
+        "K00794",
+        "K00795",
+        "K00796",
+        "K00797",
+        "K00798",
+        "K00799"
+      ],
+      "covers": "src/_pytest/mark/structures.py",
+      "doc_path": "docs/memory/src/_pytest/mark/structures.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 106.075,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "7a56e626deeef376cfa904e29ee160a2384f9c8766179376a3f9e2a0dee36f8b",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

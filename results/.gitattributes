@@ -1,0 +1,2 @@
+* -text
+task2/prepared/*/claim_index.json filter=lfs diff=lfs merge=lfs -text

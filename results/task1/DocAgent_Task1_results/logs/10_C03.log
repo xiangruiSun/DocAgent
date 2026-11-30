@@ -1,0 +1,8 @@
+Backend config: /workspace/docagent-task1/backend.runpod.json model: qwen3:8b
+NAME        ID              SIZE      MODIFIED      
+qwen3:8b    500a1f067a9f    5.2 GB    8 minutes ago    
+{"attempt_id": "C03-blind-20261125T211458-01", "arm": "blind", "status": "completed", "live": true, "oracle": "fail"}
+{"attempt_id": "C03-checked-20261125T211518-01", "arm": "checked", "status": "completed", "live": true, "oracle": "pass"}
+Run artifacts: /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/C03
+{"index": "/workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/reports/index.md", "cases": 3, "model_calls": 0}
+Wrote /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/summary/task1_summary.csv and /workspace/docagent-task1/batches/20261125T210910Z-943/runs/real/summary/task1_summary.md

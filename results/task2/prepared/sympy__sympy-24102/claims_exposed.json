@@ -1,0 +1,932 @@
+[
+  {
+    "claim_id": "K13581",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 18,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "s, additional_translations=None",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "mathematica",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.mathematica",
+    "text": "signature `sympy.parsing.mathematica.mathematica(s, additional_translations=None)`"
+  },
+  {
+    "claim_id": "K13582",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 31,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "s",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "parse_mathematica",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.parse_mathematica",
+    "text": "signature `sympy.parsing.mathematica.parse_mathematica(s)`"
+  },
+  {
+    "claim_id": "K13583",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 85,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "*args",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "_parse_Function",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica._parse_Function",
+    "text": "signature `sympy.parsing.mathematica._parse_Function(*args)`"
+  },
+  {
+    "claim_id": "K13584",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 104,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "_deco",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica._deco",
+    "text": "signature `sympy.parsing.mathematica._deco(cls)`"
+  },
+  {
+    "claim_id": "K13585",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 246,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._initialize_class",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._initialize_class",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._initialize_class(cls)`"
+  },
+  {
+    "claim_id": "K13586",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 251,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, additional_translations=None",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser.__init__",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser.__init__(self, additional_translations=None)`"
+  },
+  {
+    "claim_id": "K13587",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 276,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, dic",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._compile_dictionary",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._compile_dictionary",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._compile_dictionary(cls, dic)`"
+  },
+  {
+    "claim_id": "K13588",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 339,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._convert_function",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._convert_function",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._convert_function(self, s)`"
+  },
+  {
+    "claim_id": "K13589",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 378,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, s, fm, args, bgn, end",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._convert_one_function",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._convert_one_function",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._convert_one_function(self, s, fm, args, bgn, end)`"
+  },
+  {
+    "claim_id": "K13590",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 445,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, m",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._get_args",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._get_args",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._get_args(cls, m)`"
+  },
+  {
+    "claim_id": "K13591",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 483,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, s, bef",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._replace",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._replace",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._replace(cls, s, bef)`"
+  },
+  {
+    "claim_id": "K13592",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 489,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, s, bef",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._apply_rules",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._apply_rules",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._apply_rules(cls, s, bef)`"
+  },
+  {
+    "claim_id": "K13593",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 494,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, s",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._check_input",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._check_input",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._check_input(cls, s)`"
+  },
+  {
+    "claim_id": "K13594",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 504,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._parse_old",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._parse_old",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._parse_old(self, s)`"
+  },
+  {
+    "claim_id": "K13595",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 533,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, s",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser.parse",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser.parse",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser.parse(self, s)`"
+  },
+  {
+    "claim_id": "K13596",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 596,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, x",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._get_neg",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._get_neg",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._get_neg(cls, x)`"
+  },
+  {
+    "claim_id": "K13597",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 600,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "cls, x",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._get_inv",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._get_inv",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._get_inv(cls, x)`"
+  },
+  {
+    "claim_id": "K13598",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 605,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._get_tokenizer",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._get_tokenizer",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._get_tokenizer(self)`"
+  },
+  {
+    "claim_id": "K13599",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 622,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, code: str",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._from_mathematica_to_tokens",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._from_mathematica_to_tokens",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._from_mathematica_to_tokens(self, code: str)`"
+  },
+  {
+    "claim_id": "K13600",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 669,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, token: tUnion[str, list]",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._is_op",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._is_op",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._is_op(self, token: tUnion[str, list])`"
+  },
+  {
+    "claim_id": "K13601",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 678,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, token: tUnion[str, list]",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._is_valid_star1",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._is_valid_star1",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._is_valid_star1(self, token: tUnion[str, list])`"
+  },
+  {
+    "claim_id": "K13602",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 683,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, token: tUnion[str, list]",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._is_valid_star2",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._is_valid_star2",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._is_valid_star2(self, token: tUnion[str, list])`"
+  },
+  {
+    "claim_id": "K13603",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 688,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, tokens: list",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._from_tokens_to_fullformlist",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._from_tokens_to_fullformlist",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._from_tokens_to_fullformlist(self, tokens: list)`"
+  },
+  {
+    "claim_id": "K13604",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 742,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, lines: list, tokens: list, inside_enclosure: bool",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._util_remove_newlines",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._util_remove_newlines",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._util_remove_newlines(self, lines: list, tokens: list, inside_enclosure: bool)`"
+  },
+  {
+    "claim_id": "K13605",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 777,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, tokens: list",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._util_add_missing_asterisks",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._util_add_missing_asterisks",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._util_add_missing_asterisks(self, tokens: list)`"
+  },
+  {
+    "claim_id": "K13606",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 798,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, tokens: list, inside_enclosure: bool=False",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._parse_after_braces",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._parse_after_braces",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._parse_after_braces(self, tokens: list, inside_enclosure: bool=False)`"
+  },
+  {
+    "claim_id": "K13607",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 917,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, op1: str, op2: str",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._check_op_compatible",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._check_op_compatible",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._check_op_compatible(self, op1: str, op2: str)`"
+  },
+  {
+    "claim_id": "K13608",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 928,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, wmexpr: str",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._from_fullform_to_fullformlist",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._from_fullform_to_fullformlist",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._from_fullform_to_fullformlist(self, wmexpr: str)`"
+  },
+  {
+    "claim_id": "K13609",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 955,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, pylist: list",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._from_fullformlist_to_fullformsympy",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._from_fullformlist_to_fullformsympy",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._from_fullformlist_to_fullformsympy(self, pylist: list)`"
+  },
+  {
+    "claim_id": "K13610",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 1060,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, full_form_list",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._from_fullformlist_to_sympy",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._from_fullformlist_to_sympy",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._from_fullformlist_to_sympy(self, full_form_list)`"
+  },
+  {
+    "claim_id": "K13611",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 1074,
+    "path": "sympy/parsing/mathematica.py",
+    "predicate": {
+      "args": "self, mform",
+      "path": "sympy/parsing/mathematica.py",
+      "qualname": "MathematicaParser._from_fullformsympy_to_sympy",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.mathematica.MathematicaParser._from_fullformsympy_to_sympy",
+    "text": "signature `sympy.parsing.mathematica.MathematicaParser._from_fullformsympy_to_sympy(self, mform)`"
+  },
+  {
+    "claim_id": "K19220",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 141,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, settings={}",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter.__init__",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter.__init__(self, settings={})`"
+  },
+  {
+    "claim_id": "K19221",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 151,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, lines",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._format_code",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._format_code",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._format_code(self, lines)`"
+  },
+  {
+    "claim_id": "K19222",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 154,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Pow",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Pow",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Pow(self, expr)`"
+  },
+  {
+    "claim_id": "K19223",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 159,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Mul",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Mul",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Mul(self, expr)`"
+  },
+  {
+    "claim_id": "K19224",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 168,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Relational",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Relational",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Relational(self, expr)`"
+  },
+  {
+    "claim_id": "K19225",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 175,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Zero",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Zero",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Zero(self, expr)`"
+  },
+  {
+    "claim_id": "K19226",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 178,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_One",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_One",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_One(self, expr)`"
+  },
+  {
+    "claim_id": "K19227",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 181,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_NegativeOne",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_NegativeOne",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_NegativeOne(self, expr)`"
+  },
+  {
+    "claim_id": "K19228",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 184,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Half",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Half",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Half(self, expr)`"
+  },
+  {
+    "claim_id": "K19229",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 187,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_ImaginaryUnit",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_ImaginaryUnit",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_ImaginaryUnit(self, expr)`"
+  },
+  {
+    "claim_id": "K19230",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 192,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Infinity",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Infinity",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Infinity(self, expr)`"
+  },
+  {
+    "claim_id": "K19231",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 195,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_NegativeInfinity",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_NegativeInfinity",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_NegativeInfinity(self, expr)`"
+  },
+  {
+    "claim_id": "K19232",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 198,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_ComplexInfinity",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_ComplexInfinity",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_ComplexInfinity(self, expr)`"
+  },
+  {
+    "claim_id": "K19233",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 201,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_NaN",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_NaN",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_NaN(self, expr)`"
+  },
+  {
+    "claim_id": "K19234",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 206,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Exp1",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Exp1",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Exp1(self, expr)`"
+  },
+  {
+    "claim_id": "K19235",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 209,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Pi",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Pi",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Pi(self, expr)`"
+  },
+  {
+    "claim_id": "K19236",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 212,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_GoldenRatio",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_GoldenRatio",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_GoldenRatio(self, expr)`"
+  },
+  {
+    "claim_id": "K19237",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 215,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_TribonacciConstant",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_TribonacciConstant",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_TribonacciConstant(self, expr)`"
+  },
+  {
+    "claim_id": "K19238",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 220,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_EulerGamma",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_EulerGamma",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_EulerGamma(self, expr)`"
+  },
+  {
+    "claim_id": "K19239",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 223,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Catalan",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Catalan",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Catalan(self, expr)`"
+  },
+  {
+    "claim_id": "K19240",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 227,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_list",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_list",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_list(self, expr)`"
+  },
+  {
+    "claim_id": "K19241",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 232,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_ImmutableDenseMatrix",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_ImmutableDenseMatrix",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_ImmutableDenseMatrix(self, expr)`"
+  },
+  {
+    "claim_id": "K19242",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 235,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_ImmutableSparseMatrix",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_ImmutableSparseMatrix",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_ImmutableSparseMatrix(self, expr)`"
+  },
+  {
+    "claim_id": "K19243",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 252,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_ImmutableDenseNDimArray",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_ImmutableDenseNDimArray",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_ImmutableDenseNDimArray(self, expr)`"
+  },
+  {
+    "claim_id": "K19244",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 255,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_ImmutableSparseNDimArray",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_ImmutableSparseNDimArray",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_ImmutableSparseNDimArray(self, expr)`"
+  },
+  {
+    "claim_id": "K19245",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 301,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Function",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Function",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Function(self, expr)`"
+  },
+  {
+    "claim_id": "K19246",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 316,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_LambertW",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_LambertW",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_LambertW(self, expr)`"
+  },
+  {
+    "claim_id": "K19247",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 322,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Integral",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Integral",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Integral(self, expr)`"
+  },
+  {
+    "claim_id": "K19248",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 329,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Sum",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Sum",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Sum(self, expr)`"
+  },
+  {
+    "claim_id": "K19249",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 332,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, expr",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._print_Derivative",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._print_Derivative",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._print_Derivative(self, expr)`"
+  },
+  {
+    "claim_id": "K19250",
+    "evidence_revision": "c07abcc94e5b1521062c84d6d0a21b96dedfe07a",
+    "kind": "signature",
+    "line": 338,
+    "path": "sympy/printing/mathematica.py",
+    "predicate": {
+      "args": "self, text",
+      "path": "sympy/printing/mathematica.py",
+      "qualname": "MCodePrinter._get_comment",
+      "type": "signature"
+    },
+    "symbol": "sympy.printing.mathematica.MCodePrinter._get_comment",
+    "text": "signature `sympy.printing.mathematica.MCodePrinter._get_comment(self, text)`"
+  }
+]

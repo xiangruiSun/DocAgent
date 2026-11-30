@@ -1,0 +1,15 @@
+{
+  "claims_at_s": 1379,
+  "claims_not_supported_at_t": 23,
+  "contradicted": 23,
+  "contradicted_exposed": [],
+  "contradicted_mentioned": [],
+  "contradicted_mentioned_exposed": [],
+  "documents_at_s": 121,
+  "instance_id": "pytest-dev__pytest-8365",
+  "router_miss": false,
+  "scope_files_changed_s_to_t": 12,
+  "skipped_ambiguous": 61,
+  "skipped_files": [],
+  "stale_documents_routed": 1
+}

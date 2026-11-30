@@ -1,0 +1,193 @@
+{
+  "status": "SOLVER_FINISHED_UNGRADED",
+  "official_controls_verified": false,
+  "protocol_deviation": "Deferred official base/gold controls; Task 2 normally requires controls before solver; preserve this limitation in the final report.",
+  "stage_last_completed": "heldout",
+  "official_patch_scores_available": false,
+  "attempts": {
+    "sympy__sympy-12454": {
+      "source_only": {
+        "status": "completed_patch",
+        "patch_bytes": 443,
+        "attempt_id": "sympy__sympy-12454__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 443,
+        "attempt_id": "sympy__sympy-12454__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 438,
+        "attempt_id": "sympy__sympy-12454__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "pytest-dev__pytest-7373": {
+      "source_only": {
+        "status": "action_limit",
+        "patch_bytes": 1005,
+        "attempt_id": "pytest-dev__pytest-7373__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 1424,
+        "attempt_id": "pytest-dev__pytest-7373__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 1368,
+        "attempt_id": "pytest-dev__pytest-7373__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "pytest-dev__pytest-7432": {
+      "source_only": {
+        "status": "completed_empty",
+        "patch_bytes": 0,
+        "attempt_id": "pytest-dev__pytest-7432__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 549,
+        "attempt_id": "pytest-dev__pytest-7432__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 593,
+        "attempt_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "sphinx-doc__sphinx-8801": {
+      "source_only": {
+        "status": "action_limit",
+        "patch_bytes": 0,
+        "attempt_id": "sphinx-doc__sphinx-8801__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "action_limit",
+        "patch_bytes": 0,
+        "attempt_id": "sphinx-doc__sphinx-8801__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "action_limit",
+        "patch_bytes": 0,
+        "attempt_id": "sphinx-doc__sphinx-8801__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    }
+  },
+  "ready_for_future_official_grading": true,
+  "issues": {
+    "pytest-dev__pytest-11143": {
+      "source_only": {
+        "status": "completed_patch",
+        "patch_bytes": 481,
+        "attempt_id": "pytest-dev__pytest-11143__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 1090,
+        "attempt_id": "pytest-dev__pytest-11143__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 582,
+        "attempt_id": "pytest-dev__pytest-11143__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "sympy__sympy-12454": {
+      "source_only": {
+        "status": "completed_patch",
+        "patch_bytes": 443,
+        "attempt_id": "sympy__sympy-12454__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 443,
+        "attempt_id": "sympy__sympy-12454__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 438,
+        "attempt_id": "sympy__sympy-12454__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "pytest-dev__pytest-7373": {
+      "source_only": {
+        "status": "action_limit",
+        "patch_bytes": 1005,
+        "attempt_id": "pytest-dev__pytest-7373__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 1424,
+        "attempt_id": "pytest-dev__pytest-7373__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 1368,
+        "attempt_id": "pytest-dev__pytest-7373__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "pytest-dev__pytest-7432": {
+      "source_only": {
+        "status": "completed_empty",
+        "patch_bytes": 0,
+        "attempt_id": "pytest-dev__pytest-7432__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 549,
+        "attempt_id": "pytest-dev__pytest-7432__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "completed_patch",
+        "patch_bytes": 593,
+        "attempt_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    },
+    "sphinx-doc__sphinx-8801": {
+      "source_only": {
+        "status": "action_limit",
+        "patch_bytes": 0,
+        "attempt_id": "sphinx-doc__sphinx-8801__source_only__seed20261119__a01",
+        "is_live": true
+      },
+      "static_stale": {
+        "status": "action_limit",
+        "patch_bytes": 0,
+        "attempt_id": "sphinx-doc__sphinx-8801__static_stale__seed20261119__a01",
+        "is_live": true
+      },
+      "selective_stale": {
+        "status": "action_limit",
+        "patch_bytes": 0,
+        "attempt_id": "sphinx-doc__sphinx-8801__selective_stale__seed20261119__a01",
+        "is_live": true
+      }
+    }
+  },
+  "what_to_do_later": "Run official base/gold controls and prediction grading on a compatible Docker Linux host; import harness outcomes and rerun offline report. Do not claim resolved yet."
+}

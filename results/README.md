@@ -1,0 +1,37 @@
+# Experiment results
+
+Result packages from the DocAgent staleness experiments, as handed in. The code that produced them
+is under `experiments/`; the requirements are under `docs/requirements/`.
+
+| Folder | What it is | Status |
+|---|---|---|
+| `task1/` | Task 1: four staleness case studies (C01 to C04) on `qwen3:8b`, three rounds, blind and checked arms, with source audit. Start at `README_FOR_XIANGRUI.md`. | Second-human review pending. No source-only arm. |
+| `task1_stale_info/` | Task 1 stale-information track: three repair cases (S01 to S03) on `qwen3:8b`, three rounds, source-only, blind and checked arms. Start at `README.md`. | Second-human review pending. |
+| `task2/` | Task 2: one pilot and four held-out SWE-bench Lite issues on `qwen3-coder:30b`, three arms, 15 live sessions. Start at `READ_FIRST_UNGRADED.txt`. | **Not graded.** Evaluator controls were deferred and relevance annotations are empty. |
+
+The one-issue pipeline validation is separate, under `experiments/pilot_results/`. Figures for three
+representative cases are under `docs/figures/`.
+
+## How these files are stored
+
+- **Bytes are kept as handed in.** `.gitattributes` turns off line-ending conversion for this folder,
+  so the checksum files inside the packages still verify (`sha256sum -c SHA256SUMS.txt` in `task1/`
+  and `task1_stale_info/`).
+- **Large files use Git LFS.** The 38 `task2/prepared/*/claim_index.json` files (about 130 MB in
+  total) are LFS objects. Install Git LFS and run `git lfs pull` to fetch them; without it they
+  appear as small pointer files. Nothing else in Task 2 needs them to be read.
+- **`task1/` and `task2/` are unmodified copies** of the teammates' packages.
+- **`task1_stale_info/` has machine-specific values replaced** with `<package>`, `<repo>`,
+  `<python>`, `<temp>`, `<home>` and `<host>`, and its checksum file was regenerated after that.
+  The clone cache it was run from is not included.
+
+## Reading across the packages
+
+- All agent sessions used temperature 0. Rounds with different seeds gave the same outcome in almost
+  every cell, so repeated rounds are close to one observation each.
+- Every stored note in the Task 1 packages was written for the study. The code changes are real
+  upstream commits.
+- Task 1 gains come from the experimental claim checker. The released DocAgent helper contributes
+  only its file-level change signal.
+- `task1/` was run at DocAgent `d44ab1b`; replaying its reports with a later `cases.py` adds one
+  line per report (the per-arm result line introduced with the source-only arm).

@@ -1,0 +1,135 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7696,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/directive.py"
+      ],
+      "claim_ids": [
+        "K01746",
+        "K01747",
+        "K01748",
+        "K01749",
+        "K01750"
+      ],
+      "covers": "sphinx/ext/autodoc/directive.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/directive.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 201.463,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01641",
+        "K01642",
+        "K01643",
+        "K01644",
+        "K01645",
+        "K01646",
+        "K01647",
+        "K01648",
+        "K01649",
+        "K01650",
+        "K01651",
+        "K01652",
+        "K01653",
+        "K01654",
+        "K01655",
+        "K01656"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 166.333,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/napoleon/docstring.py"
+      ],
+      "claim_ids": [
+        "K01957",
+        "K01958",
+        "K01959",
+        "K01960",
+        "K01961",
+        "K01962",
+        "K01963",
+        "K01964",
+        "K01965",
+        "K01966",
+        "K01967",
+        "K01968",
+        "K01969"
+      ],
+      "covers": "sphinx/ext/napoleon/docstring.py",
+      "doc_path": "docs/memory/sphinx/ext/napoleon/docstring.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 165.516,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/napoleon/docstring.py"
+      ],
+      "claim_ids": [
+        "K01970",
+        "K01971",
+        "K01972",
+        "K01973",
+        "K01974",
+        "K01975",
+        "K01976",
+        "K01977",
+        "K01978",
+        "K01979",
+        "K01980"
+      ],
+      "covers": "sphinx/ext/napoleon/docstring.py",
+      "doc_path": "docs/memory/sphinx/ext/napoleon/docstring.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 165.516,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/napoleon/docstring.py"
+      ],
+      "claim_ids": [
+        "K01981",
+        "K01982",
+        "K01983",
+        "K01984",
+        "K01985",
+        "K01986",
+        "K01987",
+        "K01988",
+        "K01989",
+        "K01990",
+        "K01991",
+        "K01992",
+        "K01993",
+        "K01994"
+      ],
+      "covers": "sphinx/ext/napoleon/docstring.py",
+      "doc_path": "docs/memory/sphinx/ext/napoleon/docstring.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 165.516,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

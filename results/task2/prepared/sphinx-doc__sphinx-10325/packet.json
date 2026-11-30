@@ -1,0 +1,102 @@
+{
+  "byte_cap": 8000,
+  "bytes": 4777,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sphinx/search/it.py"
+      ],
+      "claim_ids": [
+        "K02395",
+        "K02396"
+      ],
+      "covers": "sphinx/search/it.py",
+      "doc_path": "docs/memory/sphinx/search/it.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 117.412,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/directives/other.py"
+      ],
+      "claim_ids": [
+        "K00502",
+        "K00503",
+        "K00504",
+        "K00505",
+        "K00506",
+        "K00507",
+        "K00508",
+        "K00509",
+        "K00510",
+        "K00511",
+        "K00512"
+      ],
+      "covers": "sphinx/directives/other.py",
+      "doc_path": "docs/memory/sphinx/directives/other.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 108.199,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01688",
+        "K01689",
+        "K01690",
+        "K01691",
+        "K01692",
+        "K01693",
+        "K01694",
+        "K01695",
+        "K01696",
+        "K01697",
+        "K01698",
+        "K01699",
+        "K01700"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 81.085,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "claim_ids": [
+        "K01701",
+        "K01702",
+        "K01703",
+        "K01704",
+        "K01705",
+        "K01706",
+        "K01707",
+        "K01708",
+        "K01709",
+        "K01710",
+        "K01711",
+        "K01712",
+        "K01713"
+      ],
+      "covers": "sphinx/ext/autodoc/__init__.py",
+      "doc_path": "docs/memory/sphinx/ext/autodoc/__init__.part04.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 79.581,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "ce03308165a456d3514daa2b23695941167724092990cc5a63bf427986deb8f3",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

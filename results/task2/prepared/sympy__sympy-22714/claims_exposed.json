@@ -1,0 +1,872 @@
+[
+  {
+    "claim_id": "K13523",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 540,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "auto_symbol",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.auto_symbol",
+    "text": "signature `sympy.parsing.sympy_parser.auto_symbol(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13524",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 591,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "lambda_notation",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.lambda_notation",
+    "text": "signature `sympy.parsing.sympy_parser.lambda_notation(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13525",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 631,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "factorial_notation",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.factorial_notation",
+    "text": "signature `sympy.parsing.sympy_parser.factorial_notation(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13526",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 655,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "convert_xor",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.convert_xor",
+    "text": "signature `sympy.parsing.sympy_parser.convert_xor(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13527",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 670,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "repeated_decimals",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.repeated_decimals",
+    "text": "signature `sympy.parsing.sympy_parser.repeated_decimals(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13528",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 761,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "auto_number",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.auto_number",
+    "text": "signature `sympy.parsing.sympy_parser.auto_number(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13529",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 795,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "rationalize",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.rationalize",
+    "text": "signature `sympy.parsing.sympy_parser.rationalize(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13530",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 814,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_transform_equals_sign",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._transform_equals_sign",
+    "text": "signature `sympy.parsing.sympy_parser._transform_equals_sign(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13531",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 843,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "result, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "convert_equals_signs",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.convert_equals_signs",
+    "text": "signature `sympy.parsing.sympy_parser.convert_equals_signs(result, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13532",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 887,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "s, local_dict, global_dict, transformations",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "stringify_expr",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.stringify_expr",
+    "text": "signature `sympy.parsing.sympy_parser.stringify_expr(s, local_dict, global_dict, transformations)`"
+  },
+  {
+    "claim_id": "K13533",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 905,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "code, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "eval_expr",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.eval_expr",
+    "text": "signature `sympy.parsing.sympy_parser.eval_expr(code, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13534",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 916,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "s, local_dict=None, transformations=standard_transformations, global_dict=None, evaluate=True",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "parse_expr",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.parse_expr",
+    "text": "signature `sympy.parsing.sympy_parser.parse_expr(s, local_dict=None, transformations=standard_transformations, global_dict=None, evaluate=True)`"
+  },
+  {
+    "claim_id": "K13535",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1093,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "s",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "evaluateFalse",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.evaluateFalse",
+    "text": "signature `sympy.parsing.sympy_parser.evaluateFalse(s)`"
+  },
+  {
+    "claim_id": "K13536",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1125,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "self, args, func",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "EvaluateFalseTransformer.flatten",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.EvaluateFalseTransformer.flatten",
+    "text": "signature `sympy.parsing.sympy_parser.EvaluateFalseTransformer.flatten(self, args, func)`"
+  },
+  {
+    "claim_id": "K01900",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 18,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "self, expr, base_exc=None",
+      "path": "sympy/core/sympify.py",
+      "qualname": "SympifyError.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify.SympifyError.__init__",
+    "text": "signature `sympy.core.sympify.SympifyError.__init__(self, expr, base_exc=None)`"
+  },
+  {
+    "claim_id": "K01901",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 63,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a",
+      "path": "sympy/core/sympify.py",
+      "qualname": "_is_numpy_instance",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify._is_numpy_instance",
+    "text": "signature `sympy.core.sympify._is_numpy_instance(a)`"
+  },
+  {
+    "claim_id": "K01902",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 73,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a, **sympify_args",
+      "path": "sympy/core/sympify.py",
+      "qualname": "_convert_numpy_types",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify._convert_numpy_types",
+    "text": "signature `sympy.core.sympify._convert_numpy_types(a, **sympify_args)`"
+  },
+  {
+    "claim_id": "K01903",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 97,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a, locals=None, convert_xor=True, strict=False, rational=False, evaluate=None",
+      "path": "sympy/core/sympify.py",
+      "qualname": "sympify",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify.sympify",
+    "text": "signature `sympy.core.sympify.sympify(a, locals=None, convert_xor=True, strict=False, rational=False, evaluate=None)`"
+  },
+  {
+    "claim_id": "K01904",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 483,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a",
+      "path": "sympy/core/sympify.py",
+      "qualname": "_sympify",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify._sympify",
+    "text": "signature `sympy.core.sympify._sympify(a)`"
+  },
+  {
+    "claim_id": "K01905",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 512,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "s",
+      "path": "sympy/core/sympify.py",
+      "qualname": "kernS",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify.kernS",
+    "text": "signature `sympy.core.sympify.kernS(s)`"
+  },
+  {
+    "claim_id": "K13508",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 21,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "token",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_token_splittable",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._token_splittable",
+    "text": "signature `sympy.parsing.sympy_parser._token_splittable(token)`"
+  },
+  {
+    "claim_id": "K13509",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 41,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "token, local_dict, global_dict, nextToken=None",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_token_callable",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._token_callable",
+    "text": "signature `sympy.parsing.sympy_parser._token_callable(token, local_dict, global_dict, nextToken=None)`"
+  },
+  {
+    "claim_id": "K13510",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 54,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "name, result",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_add_factorial_tokens",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._add_factorial_tokens",
+    "text": "signature `sympy.parsing.sympy_parser._add_factorial_tokens(name, result)`"
+  },
+  {
+    "claim_id": "K13511",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 88,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "self, function, args, exponent=None",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "AppliedFunction.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.AppliedFunction.__init__",
+    "text": "signature `sympy.parsing.sympy_parser.AppliedFunction.__init__(self, function, args, exponent=None)`"
+  },
+  {
+    "claim_id": "K13512",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 96,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "AppliedFunction.expand",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.AppliedFunction.expand",
+    "text": "signature `sympy.parsing.sympy_parser.AppliedFunction.expand(self)`"
+  },
+  {
+    "claim_id": "K13513",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 116,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "result",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_flatten",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._flatten",
+    "text": "signature `sympy.parsing.sympy_parser._flatten(result)`"
+  },
+  {
+    "claim_id": "K13514",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 126,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "recursor",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_group_parentheses",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._group_parentheses",
+    "text": "signature `sympy.parsing.sympy_parser._group_parentheses(recursor)`"
+  },
+  {
+    "claim_id": "K13515",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 170,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_apply_functions",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._apply_functions",
+    "text": "signature `sympy.parsing.sympy_parser._apply_functions(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13516",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 195,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_implicit_multiplication",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._implicit_multiplication",
+    "text": "signature `sympy.parsing.sympy_parser._implicit_multiplication(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13517",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 267,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_implicit_application",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._implicit_application",
+    "text": "signature `sympy.parsing.sympy_parser._implicit_application(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13518",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 318,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "tokens, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "function_exponentiation",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.function_exponentiation",
+    "text": "signature `sympy.parsing.sympy_parser.function_exponentiation(tokens, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13519",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 370,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "predicate",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "split_symbols_custom",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.split_symbols_custom",
+    "text": "signature `sympy.parsing.sympy_parser.split_symbols_custom(predicate)`"
+  },
+  {
+    "claim_id": "K13520",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 460,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "result, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "implicit_multiplication",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.implicit_multiplication",
+    "text": "signature `sympy.parsing.sympy_parser.implicit_multiplication(result, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13521",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 485,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "result, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "implicit_application",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.implicit_application",
+    "text": "signature `sympy.parsing.sympy_parser.implicit_application(result, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K13522",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 510,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "result, local_dict, global_dict",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "implicit_multiplication_application",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.implicit_multiplication_application",
+    "text": "signature `sympy.parsing.sympy_parser.implicit_multiplication_application(result, local_dict, global_dict)`"
+  },
+  {
+    "claim_id": "K03630",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 807,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.canberra_distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.canberra_distance",
+    "text": "signature `sympy.geometry.point.Point.canberra_distance(self, p)`"
+  },
+  {
+    "claim_id": "K03631",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 854,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.unit",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.unit",
+    "text": "signature `sympy.geometry.point.Point.unit(self)`"
+  },
+  {
+    "claim_id": "K03632",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 922,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.bounds",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.bounds",
+    "text": "signature `sympy.geometry.point.Point2D.bounds(self)`"
+  },
+  {
+    "claim_id": "K03633",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 930,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, angle, pt=None",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.rotate",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.rotate",
+    "text": "signature `sympy.geometry.point.Point2D.rotate(self, angle, pt=None)`"
+  },
+  {
+    "claim_id": "K03634",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 962,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=1, y=1, pt=None",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.scale",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.scale",
+    "text": "signature `sympy.geometry.point.Point2D.scale(self, x=1, y=1, pt=None)`"
+  },
+  {
+    "claim_id": "K03635",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 989,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, matrix",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.transform",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.transform",
+    "text": "signature `sympy.geometry.point.Point2D.transform(self, matrix)`"
+  },
+  {
+    "claim_id": "K03636",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1004,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=0, y=0",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.translate",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.translate",
+    "text": "signature `sympy.geometry.point.Point2D.translate(self, x=0, y=0)`"
+  },
+  {
+    "claim_id": "K03637",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1028,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.coordinates",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.coordinates",
+    "text": "signature `sympy.geometry.point.Point2D.coordinates(self)`"
+  },
+  {
+    "claim_id": "K03638",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1043,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.x",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.x",
+    "text": "signature `sympy.geometry.point.Point2D.x(self)`"
+  },
+  {
+    "claim_id": "K03639",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1058,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.y",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.y",
+    "text": "signature `sympy.geometry.point.Point2D.y(self)`"
+  },
+  {
+    "claim_id": "K03640",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1129,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "*points",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.are_collinear",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.are_collinear",
+    "text": "signature `sympy.geometry.point.Point3D.are_collinear(*points)`"
+  },
+  {
+    "claim_id": "K03641",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1164,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, point",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.direction_cosine",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.direction_cosine",
+    "text": "signature `sympy.geometry.point.Point3D.direction_cosine(self, point)`"
+  },
+  {
+    "claim_id": "K03642",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1191,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, point",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.direction_ratio",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.direction_ratio",
+    "text": "signature `sympy.geometry.point.Point3D.direction_ratio(self, point)`"
+  },
+  {
+    "claim_id": "K03643",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1215,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.intersection",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.intersection",
+    "text": "signature `sympy.geometry.point.Point3D.intersection(self, other)`"
+  },
+  {
+    "claim_id": "K03644",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1253,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=1, y=1, z=1, pt=None",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.scale",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.scale",
+    "text": "signature `sympy.geometry.point.Point3D.scale(self, x=1, y=1, z=1, pt=None)`"
+  },
+  {
+    "claim_id": "K03645",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1280,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, matrix",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.transform",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.transform",
+    "text": "signature `sympy.geometry.point.Point3D.transform(self, matrix)`"
+  },
+  {
+    "claim_id": "K03646",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1295,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=0, y=0, z=0",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.translate",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.translate",
+    "text": "signature `sympy.geometry.point.Point3D.translate(self, x=0, y=0, z=0)`"
+  },
+  {
+    "claim_id": "K03647",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1319,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.coordinates",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.coordinates",
+    "text": "signature `sympy.geometry.point.Point3D.coordinates(self)`"
+  },
+  {
+    "claim_id": "K03648",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1334,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.x",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.x",
+    "text": "signature `sympy.geometry.point.Point3D.x(self)`"
+  },
+  {
+    "claim_id": "K03649",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1349,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.y",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.y",
+    "text": "signature `sympy.geometry.point.Point3D.y(self)`"
+  },
+  {
+    "claim_id": "K13537",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1140,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "self, node",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "EvaluateFalseTransformer.visit_BinOp",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.EvaluateFalseTransformer.visit_BinOp",
+    "text": "signature `sympy.parsing.sympy_parser.EvaluateFalseTransformer.visit_BinOp(self, node)`"
+  },
+  {
+    "claim_id": "K13538",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1192,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "self, node",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "EvaluateFalseTransformer.visit_Call",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser.EvaluateFalseTransformer.visit_Call",
+    "text": "signature `sympy.parsing.sympy_parser.EvaluateFalseTransformer.visit_Call(self, node)`"
+  },
+  {
+    "claim_id": "K13539",
+    "evidence_revision": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+    "kind": "signature",
+    "line": 1225,
+    "path": "sympy/parsing/sympy_parser.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/parsing/sympy_parser.py",
+      "qualname": "_T.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.parsing.sympy_parser._T.__init__",
+    "text": "signature `sympy.parsing.sympy_parser._T.__init__(self)`"
+  }
+]

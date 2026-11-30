@@ -1,0 +1,70 @@
+{
+  "started_at": "2026-11-30T14:37:45Z",
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "model": "qwen3:8b",
+  "seeds": [
+    20261119,
+    20261120,
+    20261121
+  ],
+  "driver": "<repo>/experiments/case_studies/cases.py",
+  "driver_commit": "24587f7d4b64906f3a1a0a9e20fd04287d90c58a",
+  "limits": {
+    "time_s": 180,
+    "max_actions": 8
+  },
+  "python": "3.13.7",
+  "steps": [
+    {
+      "stage": "r1_S01",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_S02",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_S03",
+      "returncode": 0
+    },
+    {
+      "stage": "report_r1",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_S01",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_S02",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_S03",
+      "returncode": 0
+    },
+    {
+      "stage": "report_r2",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_S01",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_S02",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_S03",
+      "returncode": 0
+    },
+    {
+      "stage": "report_r3",
+      "returncode": 0
+    }
+  ],
+  "finished_at": "2026-11-30T14:44:39Z"
+}

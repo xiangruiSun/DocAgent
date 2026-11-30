@@ -1,0 +1,662 @@
+[
+  {
+    "claim_id": "K04064",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 32,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "ipython=True, quiet=False, source=None",
+      "path": "sympy/interactive/session.py",
+      "qualname": "_make_message",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session._make_message",
+    "text": "signature `sympy.interactive.session._make_message(ipython=True, quiet=False, source=None)`"
+  },
+  {
+    "claim_id": "K04065",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 88,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "s",
+      "path": "sympy/interactive/session.py",
+      "qualname": "int_to_Integer",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session.int_to_Integer",
+    "text": "signature `sympy.interactive.session.int_to_Integer(s)`"
+  },
+  {
+    "claim_id": "K04066",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 140,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "app",
+      "path": "sympy/interactive/session.py",
+      "qualname": "enable_automatic_int_sympification",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session.enable_automatic_int_sympification",
+    "text": "signature `sympy.interactive.session.enable_automatic_int_sympification(app)`"
+  },
+  {
+    "claim_id": "K04067",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 172,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "app",
+      "path": "sympy/interactive/session.py",
+      "qualname": "enable_automatic_symbols",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session.enable_automatic_symbols",
+    "text": "signature `sympy.interactive.session.enable_automatic_symbols(app)`"
+  },
+  {
+    "claim_id": "K04068",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 247,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "argv=[], auto_symbols=False, auto_int_to_Integer=False",
+      "path": "sympy/interactive/session.py",
+      "qualname": "init_ipython_session",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session.init_ipython_session",
+    "text": "signature `sympy.interactive.session.init_ipython_session(argv=[], auto_symbols=False, auto_int_to_Integer=False)`"
+  },
+  {
+    "claim_id": "K04069",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 279,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "",
+      "path": "sympy/interactive/session.py",
+      "qualname": "init_python_session",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session.init_python_session",
+    "text": "signature `sympy.interactive.session.init_python_session()`"
+  },
+  {
+    "claim_id": "K04070",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 312,
+    "path": "sympy/interactive/session.py",
+    "predicate": {
+      "args": "ipython=None, pretty_print=True, order=None, use_unicode=None, use_latex=None, quiet=False, auto_symbols=False, auto_int_to_Integer=False, str_printer=None, pretty_printer=None, latex_printer=None, argv=[]",
+      "path": "sympy/interactive/session.py",
+      "qualname": "init_session",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.session.init_session",
+    "text": "signature `sympy.interactive.session.init_session(ipython=None, pretty_print=True, order=None, use_unicode=None, use_latex=None, quiet=False, auto_symbols=False, auto_int_to_Integer=False, str_printer=None, pretty_printer=None, latex_printer=None, argv=[])`"
+  },
+  {
+    "claim_id": "K04059",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 40,
+    "path": "sympy/interactive/ipythonprinting.py",
+    "predicate": {
+      "args": "ip",
+      "path": "sympy/interactive/ipythonprinting.py",
+      "qualname": "load_ipython_extension",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.ipythonprinting.load_ipython_extension",
+    "text": "signature `sympy.interactive.ipythonprinting.load_ipython_extension(ip)`"
+  },
+  {
+    "claim_id": "K04060",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 15,
+    "path": "sympy/interactive/printing.py",
+    "predicate": {
+      "args": "stringify_func, **settings",
+      "path": "sympy/interactive/printing.py",
+      "qualname": "_init_python_printing",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.printing._init_python_printing",
+    "text": "signature `sympy.interactive.printing._init_python_printing(stringify_func, **settings)`"
+  },
+  {
+    "claim_id": "K04061",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 36,
+    "path": "sympy/interactive/printing.py",
+    "predicate": {
+      "args": "ip, stringify_func, use_latex, euler, forecolor, backcolor, fontsize, latex_mode, print_builtin, latex_printer, **settings",
+      "path": "sympy/interactive/printing.py",
+      "qualname": "_init_ipython_printing",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.printing._init_ipython_printing",
+    "text": "signature `sympy.interactive.printing._init_ipython_printing(ip, stringify_func, use_latex, euler, forecolor, backcolor, fontsize, latex_mode, print_builtin, latex_printer, **settings)`"
+  },
+  {
+    "claim_id": "K04062",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 232,
+    "path": "sympy/interactive/printing.py",
+    "predicate": {
+      "args": "shell",
+      "path": "sympy/interactive/printing.py",
+      "qualname": "_is_ipython",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.printing._is_ipython",
+    "text": "signature `sympy.interactive.printing._is_ipython(shell)`"
+  },
+  {
+    "claim_id": "K04063",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 250,
+    "path": "sympy/interactive/printing.py",
+    "predicate": {
+      "args": "pretty_print=True, order=None, use_unicode=None, use_latex=None, wrap_line=None, num_columns=None, no_global=False, ip=None, euler=False, forecolor='Black', backcolor='Transparent', fontsize='10pt', latex_mode='equation*', print_builtin=True, str_printer=None, pretty_printer=None, latex_printer=None, **settings",
+      "path": "sympy/interactive/printing.py",
+      "qualname": "init_printing",
+      "type": "signature"
+    },
+    "symbol": "sympy.interactive.printing.init_printing",
+    "text": "signature `sympy.interactive.printing.init_printing(pretty_print=True, order=None, use_unicode=None, use_latex=None, wrap_line=None, num_columns=None, no_global=False, ip=None, euler=False, forecolor='Black', backcolor='Transparent', fontsize='10pt', latex_mode='equation*', print_builtin=True, str_printer=None, pretty_printer=None, latex_printer=None, **settings)`"
+  },
+  {
+    "claim_id": "K03899",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5039,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "PureFunctionOfCotQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.PureFunctionOfCotQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.PureFunctionOfCotQ(u, v, x)`"
+  },
+  {
+    "claim_id": "K03900",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5052,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfCosQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfCosQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfCosQ(u, v, x)`"
+  },
+  {
+    "claim_id": "K03901",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5078,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfSinQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfSinQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfSinQ(u, v, x)`"
+  },
+  {
+    "claim_id": "K03902",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5113,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "OddTrigPowerQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.OddTrigPowerQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.OddTrigPowerQ(u, v, x)`"
+  },
+  {
+    "claim_id": "K03903",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5132,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfTanQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfTanQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfTanQ(u, v, x)`"
+  },
+  {
+    "claim_id": "K03904",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5156,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfTanWeight",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfTanWeight",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfTanWeight(u, v, x)`"
+  },
+  {
+    "claim_id": "K03905",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5181,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, v, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfTrigQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfTrigQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfTrigQ(u, v, x)`"
+  },
+  {
+    "claim_id": "K03906",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5191,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfDensePolynomialsQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfDensePolynomialsQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfDensePolynomialsQ(u, x)`"
+  },
+  {
+    "claim_id": "K03907",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5199,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, *args",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfLog",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfLog",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfLog(u, *args)`"
+  },
+  {
+    "claim_id": "K03908",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5236,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, m, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "PowerVariableExpn",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.PowerVariableExpn",
+    "text": "signature `sympy.integrals.rubi.utility_function.PowerVariableExpn(u, m, x)`"
+  },
+  {
+    "claim_id": "K03909",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5248,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, m, c, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "PowerVariableDegree",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.PowerVariableDegree",
+    "text": "signature `sympy.integrals.rubi.utility_function.PowerVariableDegree(u, m, c, x)`"
+  },
+  {
+    "claim_id": "K03910",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5270,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, m, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "PowerVariableSubst",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.PowerVariableSubst",
+    "text": "signature `sympy.integrals.rubi.utility_function.PowerVariableSubst(u, m, x)`"
+  },
+  {
+    "claim_id": "K03911",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5287,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "expr, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "EulerIntegrandQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.EulerIntegrandQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.EulerIntegrandQ(expr, x)`"
+  },
+  {
+    "claim_id": "K03912",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5310,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, *args",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "FunctionOfSquareRootOfQuadratic",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.FunctionOfSquareRootOfQuadratic",
+    "text": "signature `sympy.integrals.rubi.utility_function.FunctionOfSquareRootOfQuadratic(u, *args)`"
+  },
+  {
+    "claim_id": "K03913",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5367,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "u, vv, xx, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "SquareRootOfQuadraticSubst",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.SquareRootOfQuadraticSubst",
+    "text": "signature `sympy.integrals.rubi.utility_function.SquareRootOfQuadraticSubst(u, vv, xx, x)`"
+  },
+  {
+    "claim_id": "K03914",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5388,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "y, u, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "Divides",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.Divides",
+    "text": "signature `sympy.integrals.rubi.utility_function.Divides(y, u, x)`"
+  },
+  {
+    "claim_id": "K03915",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 5396,
+    "path": "sympy/integrals/rubi/utility_function.py",
+    "predicate": {
+      "args": "expr, x",
+      "path": "sympy/integrals/rubi/utility_function.py",
+      "qualname": "EasyDQ",
+      "type": "signature"
+    },
+    "symbol": "sympy.integrals.rubi.utility_function.EasyDQ",
+    "text": "signature `sympy.integrals.rubi.utility_function.EasyDQ(expr, x)`"
+  },
+  {
+    "claim_id": "K02409",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2541,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_is_real",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_is_real",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_is_real(self)`"
+  },
+  {
+    "claim_id": "K02410",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2547,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_rewrite_as_log",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_log",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_log(self, arg)`"
+  },
+  {
+    "claim_id": "K02411",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2550,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_rewrite_as_asin",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_asin",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_asin(self, arg)`"
+  },
+  {
+    "claim_id": "K02412",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2553,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_rewrite_as_acos",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_acos",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_acos(self, arg)`"
+  },
+  {
+    "claim_id": "K02413",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2556,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_rewrite_as_atan",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_atan",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_atan(self, arg)`"
+  },
+  {
+    "claim_id": "K02414",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2559,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_rewrite_as_acot",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_acot",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_acot(self, arg)`"
+  },
+  {
+    "claim_id": "K02415",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2562,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "asec._eval_rewrite_as_acsc",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_acsc",
+    "text": "signature `sympy.functions.elementary.trigonometric.asec._eval_rewrite_as_acsc(self, arg)`"
+  },
+  {
+    "claim_id": "K02416",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2602,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "cls, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc.eval",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc.eval",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc.eval(cls, arg)`"
+  },
+  {
+    "claim_id": "K02417",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2613,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, argindex=1",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc.fdiff",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc.fdiff",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc.fdiff(self, argindex=1)`"
+  },
+  {
+    "claim_id": "K02418",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2619,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, argindex=1",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc.inverse",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc.inverse",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc.inverse(self, argindex=1)`"
+  },
+  {
+    "claim_id": "K02419",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2625,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, x",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc._eval_as_leading_term",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc._eval_as_leading_term",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc._eval_as_leading_term(self, x)`"
+  },
+  {
+    "claim_id": "K02420",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2633,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc._eval_rewrite_as_log",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_log",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_log(self, arg)`"
+  },
+  {
+    "claim_id": "K02421",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2636,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc._eval_rewrite_as_asin",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_asin",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_asin(self, arg)`"
+  },
+  {
+    "claim_id": "K02422",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2639,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc._eval_rewrite_as_acos",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_acos",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_acos(self, arg)`"
+  },
+  {
+    "claim_id": "K02423",
+    "evidence_revision": "ae3d6f647f080240318d114f2c397b99be5cef5f",
+    "kind": "signature",
+    "line": 2642,
+    "path": "sympy/functions/elementary/trigonometric.py",
+    "predicate": {
+      "args": "self, arg",
+      "path": "sympy/functions/elementary/trigonometric.py",
+      "qualname": "acsc._eval_rewrite_as_atan",
+      "type": "signature"
+    },
+    "symbol": "sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_atan",
+    "text": "signature `sympy.functions.elementary.trigonometric.acsc._eval_rewrite_as_atan(self, arg)`"
+  }
+]

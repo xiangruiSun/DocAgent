@@ -1,0 +1,128 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6926,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13581",
+        "K13582",
+        "K13583",
+        "K13584",
+        "K13585",
+        "K13586",
+        "K13587",
+        "K13588",
+        "K13589",
+        "K13590",
+        "K13591",
+        "K13592",
+        "K13593",
+        "K13594",
+        "K13595",
+        "K13596",
+        "K13597"
+      ],
+      "covers": "sympy/parsing/mathematica.py",
+      "doc_path": "docs/memory/sympy/parsing/mathematica.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 199.492,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13598",
+        "K13599",
+        "K13600",
+        "K13601",
+        "K13602",
+        "K13603",
+        "K13604",
+        "K13605",
+        "K13606",
+        "K13607",
+        "K13608",
+        "K13609"
+      ],
+      "covers": "sympy/parsing/mathematica.py",
+      "doc_path": "docs/memory/sympy/parsing/mathematica.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 191.662,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13610",
+        "K13611"
+      ],
+      "covers": "sympy/parsing/mathematica.py",
+      "doc_path": "docs/memory/sympy/parsing/mathematica.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 191.662,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K19220",
+        "K19221",
+        "K19222",
+        "K19223",
+        "K19224",
+        "K19225",
+        "K19226",
+        "K19227",
+        "K19228",
+        "K19229",
+        "K19230",
+        "K19231",
+        "K19232",
+        "K19233",
+        "K19234",
+        "K19235"
+      ],
+      "covers": "sympy/printing/mathematica.py",
+      "doc_path": "docs/memory/sympy/printing/mathematica.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 142.803,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K19236",
+        "K19237",
+        "K19238",
+        "K19239",
+        "K19240",
+        "K19241",
+        "K19242",
+        "K19243",
+        "K19244",
+        "K19245",
+        "K19246",
+        "K19247",
+        "K19248",
+        "K19249",
+        "K19250"
+      ],
+      "covers": "sympy/printing/mathematica.py",
+      "doc_path": "docs/memory/sympy/printing/mathematica.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 142.803,
+      "stale": false
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "3dd6b98f9edabb3bdd9ae42fd116aa32c4510e6c4886450fb2a35b182a6bbab7",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

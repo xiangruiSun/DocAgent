@@ -1,0 +1,1142 @@
+[
+  {
+    "claim_id": "K00877",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 369,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, record: logging.LogRecord",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureHandler.emit",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureHandler.emit",
+    "text": "signature `_pytest.logging.LogCaptureHandler.emit(self, record: logging.LogRecord)`"
+  },
+  {
+    "claim_id": "K00878",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 374,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureHandler.reset",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureHandler.reset",
+    "text": "signature `_pytest.logging.LogCaptureHandler.reset(self)`"
+  },
+  {
+    "claim_id": "K00879",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 378,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureHandler.clear",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureHandler.clear",
+    "text": "signature `_pytest.logging.LogCaptureHandler.clear(self)`"
+  },
+  {
+    "claim_id": "K00880",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 382,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, record: logging.LogRecord",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureHandler.handleError",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureHandler.handleError",
+    "text": "signature `_pytest.logging.LogCaptureHandler.handleError(self, record: logging.LogRecord)`"
+  },
+  {
+    "claim_id": "K00881",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 395,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, item: nodes.Node, *, _ispytest: bool=False",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.__init__",
+    "text": "signature `_pytest.logging.LogCaptureFixture.__init__(self, item: nodes.Node, *, _ispytest: bool=False)`"
+  },
+  {
+    "claim_id": "K00882",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 403,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture._finalize",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture._finalize",
+    "text": "signature `_pytest.logging.LogCaptureFixture._finalize(self)`"
+  },
+  {
+    "claim_id": "K00883",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 420,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.handler",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.handler",
+    "text": "signature `_pytest.logging.LogCaptureFixture.handler(self)`"
+  },
+  {
+    "claim_id": "K00884",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 424,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, when: \"Literal['setup', 'call', 'teardown']\"",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.get_records",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.get_records",
+    "text": "signature `_pytest.logging.LogCaptureFixture.get_records(self, when: \"Literal['setup', 'call', 'teardown']\")`"
+  },
+  {
+    "claim_id": "K00885",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 440,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.text",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.text",
+    "text": "signature `_pytest.logging.LogCaptureFixture.text(self)`"
+  },
+  {
+    "claim_id": "K00886",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 445,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.records",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.records",
+    "text": "signature `_pytest.logging.LogCaptureFixture.records(self)`"
+  },
+  {
+    "claim_id": "K00887",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 450,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.record_tuples",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.record_tuples",
+    "text": "signature `_pytest.logging.LogCaptureFixture.record_tuples(self)`"
+  },
+  {
+    "claim_id": "K00888",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 461,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.messages",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.messages",
+    "text": "signature `_pytest.logging.LogCaptureFixture.messages(self)`"
+  },
+  {
+    "claim_id": "K00889",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 479,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.clear",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.clear",
+    "text": "signature `_pytest.logging.LogCaptureFixture.clear(self)`"
+  },
+  {
+    "claim_id": "K00890",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 483,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, level: Union[int, str], logger_obj: logging.Logger",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture._force_enable_logging",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture._force_enable_logging",
+    "text": "signature `_pytest.logging.LogCaptureFixture._force_enable_logging(self, level: Union[int, str], logger_obj: logging.Logger)`"
+  },
+  {
+    "claim_id": "K00891",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 517,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, level: Union[int, str], logger: Optional[str]=None",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.set_level",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.set_level",
+    "text": "signature `_pytest.logging.LogCaptureFixture.set_level(self, level: Union[int, str], logger: Optional[str]=None)`"
+  },
+  {
+    "claim_id": "K00892",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 541,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, level: Union[int, str], logger: Optional[str]=None",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureFixture.at_level",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureFixture.at_level",
+    "text": "signature `_pytest.logging.LogCaptureFixture.at_level(self, level: Union[int, str], logger: Optional[str]=None)`"
+  },
+  {
+    "claim_id": "K00863",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "literal",
+    "line": 49,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "name": "DEFAULT_LOG_FORMAT",
+      "path": "src/_pytest/logging.py",
+      "type": "literal",
+      "value": "'%(levelname)-8s %(name)s:%(filename)s:%(lineno)d %(message)s'"
+    },
+    "symbol": "_pytest.logging.DEFAULT_LOG_FORMAT",
+    "text": "default `_pytest.logging.DEFAULT_LOG_FORMAT = '%(levelname)-8s %(name)s:%(filename)s:%(lineno)d %(message)s'`"
+  },
+  {
+    "claim_id": "K00864",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "literal",
+    "line": 50,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "name": "DEFAULT_LOG_DATE_FORMAT",
+      "path": "src/_pytest/logging.py",
+      "type": "literal",
+      "value": "'%H:%M:%S'"
+    },
+    "symbol": "_pytest.logging.DEFAULT_LOG_DATE_FORMAT",
+    "text": "default `_pytest.logging.DEFAULT_LOG_DATE_FORMAT = '%H:%M:%S'`"
+  },
+  {
+    "claim_id": "K00865",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 56,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "text: str",
+      "path": "src/_pytest/logging.py",
+      "qualname": "_remove_ansi_escape_sequences",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging._remove_ansi_escape_sequences",
+    "text": "signature `_pytest.logging._remove_ansi_escape_sequences(text: str)`"
+  },
+  {
+    "claim_id": "K00866",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 66,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, record: LogRecord, datefmt=None",
+      "path": "src/_pytest/logging.py",
+      "qualname": "DatetimeFormatter.formatTime",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.DatetimeFormatter.formatTime",
+    "text": "signature `_pytest.logging.DatetimeFormatter.formatTime(self, record: LogRecord, datefmt=None)`"
+  },
+  {
+    "claim_id": "K00867",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 93,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, terminalwriter: TerminalWriter, *args, **kwargs",
+      "path": "src/_pytest/logging.py",
+      "qualname": "ColoredLevelFormatter.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.ColoredLevelFormatter.__init__",
+    "text": "signature `_pytest.logging.ColoredLevelFormatter.__init__(self, terminalwriter: TerminalWriter, *args, **kwargs)`"
+  },
+  {
+    "claim_id": "K00868",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 102,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, level: int, *color_opts: str",
+      "path": "src/_pytest/logging.py",
+      "qualname": "ColoredLevelFormatter.add_color_level",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.ColoredLevelFormatter.add_color_level",
+    "text": "signature `_pytest.logging.ColoredLevelFormatter.add_color_level(self, level: int, *color_opts: str)`"
+  },
+  {
+    "claim_id": "K00869",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 133,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, record: logging.LogRecord",
+      "path": "src/_pytest/logging.py",
+      "qualname": "ColoredLevelFormatter.format",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.ColoredLevelFormatter.format",
+    "text": "signature `_pytest.logging.ColoredLevelFormatter.format(self, record: logging.LogRecord)`"
+  },
+  {
+    "claim_id": "K00870",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 146,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, fmt: str, auto_indent: Union[int, str, bool, None]",
+      "path": "src/_pytest/logging.py",
+      "qualname": "PercentStyleMultiline.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.PercentStyleMultiline.__init__",
+    "text": "signature `_pytest.logging.PercentStyleMultiline.__init__(self, fmt: str, auto_indent: Union[int, str, bool, None])`"
+  },
+  {
+    "claim_id": "K00871",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 151,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "auto_indent_option: Union[int, str, bool, None]",
+      "path": "src/_pytest/logging.py",
+      "qualname": "PercentStyleMultiline._get_auto_indent",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.PercentStyleMultiline._get_auto_indent",
+    "text": "signature `_pytest.logging.PercentStyleMultiline._get_auto_indent(auto_indent_option: Union[int, str, bool, None])`"
+  },
+  {
+    "claim_id": "K00872",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 205,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, record: logging.LogRecord",
+      "path": "src/_pytest/logging.py",
+      "qualname": "PercentStyleMultiline.format",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.PercentStyleMultiline.format",
+    "text": "signature `_pytest.logging.PercentStyleMultiline.format(self, record: logging.LogRecord)`"
+  },
+  {
+    "claim_id": "K00873",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 229,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "config: Config, *names: str",
+      "path": "src/_pytest/logging.py",
+      "qualname": "get_option_ini",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.get_option_ini",
+    "text": "signature `_pytest.logging.get_option_ini(config: Config, *names: str)`"
+  },
+  {
+    "claim_id": "K00874",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 238,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "parser: Parser",
+      "path": "src/_pytest/logging.py",
+      "qualname": "pytest_addoption",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.pytest_addoption",
+    "text": "signature `_pytest.logging.pytest_addoption(parser: Parser)`"
+  },
+  {
+    "claim_id": "K00875",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 340,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, handler: _HandlerType, level: Optional[int]=None",
+      "path": "src/_pytest/logging.py",
+      "qualname": "catching_logs.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.catching_logs.__init__",
+    "text": "signature `_pytest.logging.catching_logs.__init__(self, handler: _HandlerType, level: Optional[int]=None)`"
+  },
+  {
+    "claim_id": "K00876",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 364,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LogCaptureHandler.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LogCaptureHandler.__init__",
+    "text": "signature `_pytest.logging.LogCaptureHandler.__init__(self)`"
+  },
+  {
+    "claim_id": "K00893",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 568,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "request: FixtureRequest",
+      "path": "src/_pytest/logging.py",
+      "qualname": "caplog",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.caplog",
+    "text": "signature `_pytest.logging.caplog(request: FixtureRequest)`"
+  },
+  {
+    "claim_id": "K00894",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 584,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "config: Config, *setting_names: str",
+      "path": "src/_pytest/logging.py",
+      "qualname": "get_log_level_for_setting",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.get_log_level_for_setting",
+    "text": "signature `_pytest.logging.get_log_level_for_setting(config: Config, *setting_names: str)`"
+  },
+  {
+    "claim_id": "K00895",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 609,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "config: Config",
+      "path": "src/_pytest/logging.py",
+      "qualname": "pytest_configure",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.pytest_configure",
+    "text": "signature `_pytest.logging.pytest_configure(config: Config)`"
+  },
+  {
+    "claim_id": "K00896",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 616,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, config: Config",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.__init__",
+    "text": "signature `_pytest.logging.LoggingPlugin.__init__(self, config: Config)`"
+  },
+  {
+    "claim_id": "K00897",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 676,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, loggers_to_disable: List[str]",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin._disable_loggers",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin._disable_loggers",
+    "text": "signature `_pytest.logging.LoggingPlugin._disable_loggers(self, loggers_to_disable: List[str])`"
+  },
+  {
+    "claim_id": "K00898",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 684,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, log_format, log_date_format, auto_indent",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin._create_formatter",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin._create_formatter",
+    "text": "signature `_pytest.logging.LoggingPlugin._create_formatter(self, log_format, log_date_format, auto_indent)`"
+  },
+  {
+    "claim_id": "K00899",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 702,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, fname: str",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.set_log_path",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.set_log_path",
+    "text": "signature `_pytest.logging.LoggingPlugin.set_log_path(self, fname: str)`"
+  },
+  {
+    "claim_id": "K00900",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 724,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin._log_cli_enabled",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin._log_cli_enabled",
+    "text": "signature `_pytest.logging.LoggingPlugin._log_cli_enabled(self)`"
+  },
+  {
+    "claim_id": "K00901",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 740,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_sessionstart",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_sessionstart",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_sessionstart(self)`"
+  },
+  {
+    "claim_id": "K00902",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 748,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_collection",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_collection",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_collection(self)`"
+  },
+  {
+    "claim_id": "K00903",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 756,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, session: Session",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_runtestloop",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_runtestloop",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_runtestloop(self, session: Session)`"
+  },
+  {
+    "claim_id": "K00904",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 770,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_runtest_logstart",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_runtest_logstart",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_runtest_logstart(self)`"
+  },
+  {
+    "claim_id": "K00905",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 775,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_runtest_logreport",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_runtest_logreport",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_runtest_logreport(self)`"
+  },
+  {
+    "claim_id": "K00906",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 778,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, item: nodes.Item, when: str",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin._runtest_for",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin._runtest_for",
+    "text": "signature `_pytest.logging.LoggingPlugin._runtest_for(self, item: nodes.Item, when: str)`"
+  },
+  {
+    "claim_id": "K00907",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 798,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, item: nodes.Item",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_runtest_setup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_runtest_setup",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_runtest_setup(self, item: nodes.Item)`"
+  },
+  {
+    "claim_id": "K00908",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 806,
+    "path": "src/_pytest/logging.py",
+    "predicate": {
+      "args": "self, item: nodes.Item",
+      "path": "src/_pytest/logging.py",
+      "qualname": "LoggingPlugin.pytest_runtest_call",
+      "type": "signature"
+    },
+    "symbol": "_pytest.logging.LoggingPlugin.pytest_runtest_call",
+    "text": "signature `_pytest.logging.LoggingPlugin.pytest_runtest_call(self, item: nodes.Item)`"
+  },
+  {
+    "claim_id": "K00401",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 765,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, in_: bool=False",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.suspend_global_capture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.suspend_global_capture",
+    "text": "signature `_pytest.capture.CaptureManager.suspend_global_capture(self, in_: bool=False)`"
+  },
+  {
+    "claim_id": "K00402",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 769,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, in_: bool=False",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.suspend",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.suspend",
+    "text": "signature `_pytest.capture.CaptureManager.suspend(self, in_: bool=False)`"
+  },
+  {
+    "claim_id": "K00403",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 774,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.resume",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.resume",
+    "text": "signature `_pytest.capture.CaptureManager.resume(self)`"
+  },
+  {
+    "claim_id": "K00404",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 778,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.read_global_capture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.read_global_capture",
+    "text": "signature `_pytest.capture.CaptureManager.read_global_capture(self)`"
+  },
+  {
+    "claim_id": "K00405",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 784,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, capture_fixture: 'CaptureFixture[Any]'",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.set_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.set_fixture",
+    "text": "signature `_pytest.capture.CaptureManager.set_fixture(self, capture_fixture: 'CaptureFixture[Any]')`"
+  },
+  {
+    "claim_id": "K00406",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 795,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.unset_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.unset_fixture",
+    "text": "signature `_pytest.capture.CaptureManager.unset_fixture(self)`"
+  },
+  {
+    "claim_id": "K00407",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 798,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.activate_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.activate_fixture",
+    "text": "signature `_pytest.capture.CaptureManager.activate_fixture(self)`"
+  },
+  {
+    "claim_id": "K00408",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 804,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.deactivate_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.deactivate_fixture",
+    "text": "signature `_pytest.capture.CaptureManager.deactivate_fixture(self)`"
+  },
+  {
+    "claim_id": "K00409",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 809,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.suspend_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.suspend_fixture",
+    "text": "signature `_pytest.capture.CaptureManager.suspend_fixture(self)`"
+  },
+  {
+    "claim_id": "K00410",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 813,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.resume_fixture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.resume_fixture",
+    "text": "signature `_pytest.capture.CaptureManager.resume_fixture(self)`"
+  },
+  {
+    "claim_id": "K00411",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 820,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.global_and_fixture_disabled",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.global_and_fixture_disabled",
+    "text": "signature `_pytest.capture.CaptureManager.global_and_fixture_disabled(self)`"
+  },
+  {
+    "claim_id": "K00412",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 837,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, when: str, item: Item",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.item_capture",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.item_capture",
+    "text": "signature `_pytest.capture.CaptureManager.item_capture(self, when: str, item: Item)`"
+  },
+  {
+    "claim_id": "K00413",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 853,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, collector: Collector",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.pytest_make_collect_report",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.pytest_make_collect_report",
+    "text": "signature `_pytest.capture.CaptureManager.pytest_make_collect_report(self, collector: Collector)`"
+  },
+  {
+    "claim_id": "K00414",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 868,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, item: Item",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.pytest_runtest_setup",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.pytest_runtest_setup",
+    "text": "signature `_pytest.capture.CaptureManager.pytest_runtest_setup(self, item: Item)`"
+  },
+  {
+    "claim_id": "K00415",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 873,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, item: Item",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.pytest_runtest_call",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.pytest_runtest_call",
+    "text": "signature `_pytest.capture.CaptureManager.pytest_runtest_call(self, item: Item)`"
+  },
+  {
+    "claim_id": "K00416",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 878,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, item: Item",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.pytest_runtest_teardown",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.pytest_runtest_teardown",
+    "text": "signature `_pytest.capture.CaptureManager.pytest_runtest_teardown(self, item: Item)`"
+  },
+  {
+    "claim_id": "K00417",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 883,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.pytest_keyboard_interrupt",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.pytest_keyboard_interrupt",
+    "text": "signature `_pytest.capture.CaptureManager.pytest_keyboard_interrupt(self)`"
+  },
+  {
+    "claim_id": "K00418",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 887,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureManager.pytest_internalerror",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureManager.pytest_internalerror",
+    "text": "signature `_pytest.capture.CaptureManager.pytest_internalerror(self)`"
+  },
+  {
+    "claim_id": "K00419",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 895,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self, captureclass: Type[CaptureBase[AnyStr]], request: SubRequest, *, _ispytest: bool=False",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture.__init__",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture.__init__",
+    "text": "signature `_pytest.capture.CaptureFixture.__init__(self, captureclass: Type[CaptureBase[AnyStr]], request: SubRequest, *, _ispytest: bool=False)`"
+  },
+  {
+    "claim_id": "K00420",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 909,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture._start",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture._start",
+    "text": "signature `_pytest.capture.CaptureFixture._start(self)`"
+  },
+  {
+    "claim_id": "K00421",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 918,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture.close",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture.close",
+    "text": "signature `_pytest.capture.CaptureFixture.close(self)`"
+  },
+  {
+    "claim_id": "K00422",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 926,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture.readouterr",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture.readouterr",
+    "text": "signature `_pytest.capture.CaptureFixture.readouterr(self)`"
+  },
+  {
+    "claim_id": "K00423",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 943,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture._suspend",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture._suspend",
+    "text": "signature `_pytest.capture.CaptureFixture._suspend(self)`"
+  },
+  {
+    "claim_id": "K00424",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 948,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture._resume",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture._resume",
+    "text": "signature `_pytest.capture.CaptureFixture._resume(self)`"
+  },
+  {
+    "claim_id": "K00425",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 953,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture._is_started",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture._is_started",
+    "text": "signature `_pytest.capture.CaptureFixture._is_started(self)`"
+  },
+  {
+    "claim_id": "K00426",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 960,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "self",
+      "path": "src/_pytest/capture.py",
+      "qualname": "CaptureFixture.disabled",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.CaptureFixture.disabled",
+    "text": "signature `_pytest.capture.CaptureFixture.disabled(self)`"
+  },
+  {
+    "claim_id": "K00427",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 973,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "request: SubRequest",
+      "path": "src/_pytest/capture.py",
+      "qualname": "capsys",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.capsys",
+    "text": "signature `_pytest.capture.capsys(request: SubRequest)`"
+  },
+  {
+    "claim_id": "K00428",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 1001,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "request: SubRequest",
+      "path": "src/_pytest/capture.py",
+      "qualname": "capsysbinary",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.capsysbinary",
+    "text": "signature `_pytest.capture.capsysbinary(request: SubRequest)`"
+  },
+  {
+    "claim_id": "K00429",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 1029,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "request: SubRequest",
+      "path": "src/_pytest/capture.py",
+      "qualname": "capfd",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.capfd",
+    "text": "signature `_pytest.capture.capfd(request: SubRequest)`"
+  },
+  {
+    "claim_id": "K00430",
+    "evidence_revision": "24534cdd29d74e302e86db1a719c99e024d7903e",
+    "kind": "signature",
+    "line": 1057,
+    "path": "src/_pytest/capture.py",
+    "predicate": {
+      "args": "request: SubRequest",
+      "path": "src/_pytest/capture.py",
+      "qualname": "capfdbinary",
+      "type": "signature"
+    },
+    "symbol": "_pytest.capture.capfdbinary",
+    "text": "signature `_pytest.capture.capfdbinary(request: SubRequest)`"
+  }
+]

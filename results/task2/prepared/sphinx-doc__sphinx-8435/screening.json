@@ -1,0 +1,17 @@
+{
+  "claims_at_s": 3907,
+  "claims_not_supported_at_t": 14,
+  "contradicted": 14,
+  "contradicted_exposed": [
+    "K01688"
+  ],
+  "contradicted_mentioned": [],
+  "contradicted_mentioned_exposed": [],
+  "documents_at_s": 374,
+  "instance_id": "sphinx-doc__sphinx-8435",
+  "router_miss": false,
+  "scope_files_changed_s_to_t": 130,
+  "skipped_ambiguous": 79,
+  "skipped_files": [],
+  "stale_documents_routed": 4
+}

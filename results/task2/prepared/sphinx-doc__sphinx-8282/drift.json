@@ -1,0 +1,110 @@
+[
+  {
+    "claim_id": "K00056",
+    "evidence": "line 1123: def Sphinx.add_source_parser(self, parser: 'Type[Parser]', override: bool=False)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.application.Sphinx.add_source_parser(self, *args: Any, **kwargs: Any)`",
+    "path": "sphinx/application.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.application.Sphinx.add_source_parser"
+  },
+  {
+    "claim_id": "K00281",
+    "evidence": "no definition of install_pakcages_for_ja in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.builders.latex.install_pakcages_for_ja(app: Sphinx)`",
+    "path": "sphinx/builders/latex/__init__.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.builders.latex.install_pakcages_for_ja"
+  },
+  {
+    "claim_id": "K00699",
+    "evidence": "line 1362: def ASTDeclaration.__init__(self, objectType: str, directiveType: str, declaration: Union[DeclarationType, ASTFunctionParameter], semicolon: bool=False)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.domains.c.ASTDeclaration.__init__(self, objectType: str, directiveType: str, declaration: Any, semicolon: bool=False)`",
+    "path": "sphinx/domains/c.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.domains.c.ASTDeclaration.__init__"
+  },
+  {
+    "claim_id": "K00799",
+    "evidence": "no definition of CDomain.objects in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.domains.c.CDomain.objects(self)`",
+    "path": "sphinx/domains/c.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.domains.c.CDomain.objects"
+  },
+  {
+    "claim_id": "K02129",
+    "evidence": "line 109: def init(locale_dirs: List[Optional[str]], language: str, catalog: str='sphinx', namespace: str='general')",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.locale.init(locale_dirs: List[str], language: str, catalog: str='sphinx', namespace: str='general')`",
+    "path": "sphinx/locale/__init__.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.locale.init"
+  },
+  {
+    "claim_id": "K02158",
+    "evidence": "line 61: def unparse(node: Optional[ast.AST], code: str='')",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.pycode.ast.unparse(node: Optional[ast.AST])`",
+    "path": "sphinx/pycode/ast.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.pycode.ast.unparse"
+  },
+  {
+    "claim_id": "K02233",
+    "evidence": "line 262: def SphinxComponentRegistry.add_source_parser(self, parser: 'Type[Parser]', override: bool=False)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.registry.SphinxComponentRegistry.add_source_parser(self, parser: 'Type[Parser]', **kwargs: Any)`",
+    "path": "sphinx/registry.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.registry.SphinxComponentRegistry.add_source_parser"
+  },
+  {
+    "claim_id": "K02667",
+    "evidence": "line 442: def signature(subject: Callable, bound_method: bool=False, follow_wrapped: bool=False, type_aliases: Dict={})",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.inspect.signature(subject: Callable, bound_method: bool=False, follow_wrapped: bool=False)`",
+    "path": "sphinx/util/inspect.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.inspect.signature"
+  },
+  {
+    "claim_id": "K02671",
+    "evidence": "line 610: def signature_from_ast(node: ast.FunctionDef, code: str='')",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.inspect.signature_from_ast(node: ast.FunctionDef)`",
+    "path": "sphinx/util/inspect.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.inspect.signature_from_ast"
+  }
+]

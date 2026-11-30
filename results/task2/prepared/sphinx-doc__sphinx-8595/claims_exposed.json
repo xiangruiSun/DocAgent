@@ -1,0 +1,887 @@
+[
+  {
+    "claim_id": "K02008",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "literal",
+    "line": 57,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "name": "_SINGLETONS",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "type": "literal",
+      "value": "('None', 'True', 'False', 'Ellipsis')"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring._SINGLETONS",
+    "text": "default `sphinx.ext.napoleon.docstring._SINGLETONS = ('None', 'True', 'False', 'Ellipsis')`"
+  },
+  {
+    "claim_id": "K02009",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 126,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, docstring: Union[str, List[str]], config: SphinxConfig=None, app: Sphinx=None, what: str='', name: str='', obj: Any=None, options: Any=None",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring.__init__",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring.__init__(self, docstring: Union[str, List[str]], config: SphinxConfig=None, app: Sphinx=None, what: str='', name: str='', obj: Any=None, options: Any=None)`"
+  },
+  {
+    "claim_id": "K02010",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 211,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring.lines",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring.lines",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring.lines(self)`"
+  },
+  {
+    "claim_id": "K02011",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 222,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, indent: int=1",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_indented_block",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_indented_block",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_indented_block(self, indent: int=1)`"
+  },
+  {
+    "claim_id": "K02012",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 231,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_contiguous",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_contiguous",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_contiguous(self)`"
+  },
+  {
+    "claim_id": "K02013",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 239,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_empty",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_empty",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_empty(self)`"
+  },
+  {
+    "claim_id": "K02014",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 247,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, parse_type: bool=True, prefer_type: bool=False",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_field",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_field",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_field(self, parse_type: bool=True, prefer_type: bool=False)`"
+  },
+  {
+    "claim_id": "K02015",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 269,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, parse_type: bool=True, prefer_type: bool=False, multiple: bool=False",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_fields",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_fields",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_fields(self, parse_type: bool=True, prefer_type: bool=False, multiple: bool=False)`"
+  },
+  {
+    "claim_id": "K02016",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 282,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_inline_attribute",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_inline_attribute",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_inline_attribute(self)`"
+  },
+  {
+    "claim_id": "K02017",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 292,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_returns_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_returns_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_returns_section(self)`"
+  },
+  {
+    "claim_id": "K02018",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 311,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_usage_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_usage_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_usage_section(self)`"
+  },
+  {
+    "claim_id": "K02019",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 315,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_section_header",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_section_header",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_section_header(self)`"
+  },
+  {
+    "claim_id": "K02020",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 322,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_to_end",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_to_end",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_to_end(self)`"
+  },
+  {
+    "claim_id": "K02021",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 328,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._consume_to_next_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._consume_to_next_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._consume_to_next_section(self)`"
+  },
+  {
+    "claim_id": "K02022",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 335,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, lines: List[str], full: bool=False",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._dedent",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._dedent",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._dedent(self, lines: List[str], full: bool=False)`"
+  },
+  {
+    "claim_id": "K02023",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 342,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, name: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._escape_args_and_kwargs",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._escape_args_and_kwargs",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._escape_args_and_kwargs(self, name: str)`"
+  },
+  {
+    "claim_id": "K02024",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 353,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, desc: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._fix_field_desc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._fix_field_desc",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._fix_field_desc(self, desc: List[str])`"
+  },
+  {
+    "claim_id": "K02025",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 366,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, admonition: str, lines: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._format_admonition",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._format_admonition",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._format_admonition(self, admonition: str, lines: List[str])`"
+  },
+  {
+    "claim_id": "K02026",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 376,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, prefix: str, lines: List[str], padding: str=None",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._format_block",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._format_block",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._format_block(self, prefix: str, lines: List[str], padding: str=None)`"
+  },
+  {
+    "claim_id": "K02027",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 392,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, fields: List[Tuple[str, str, List[str]]], field_role: str='param', type_role: str='type'",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._format_docutils_params",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._format_docutils_params",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._format_docutils_params(self, fields: List[Tuple[str, str, List[str]]], field_role: str='param', type_role: str='type')`"
+  },
+  {
+    "claim_id": "K02028",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 409,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, _name: str, _type: str, _desc: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._format_field",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._format_field",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._format_field(self, _name: str, _type: str, _desc: List[str])`"
+  },
+  {
+    "claim_id": "K02029",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 438,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, field_type: str, fields: List[Tuple[str, str, List[str]]]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._format_fields",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._format_fields",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._format_fields(self, field_type: str, fields: List[Tuple[str, str, List[str]]])`"
+  },
+  {
+    "claim_id": "K02030",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 457,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, peek_ahead: int=0",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._get_current_indent",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._get_current_indent",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._get_current_indent(self, peek_ahead: int=0)`"
+  },
+  {
+    "claim_id": "K02031",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 466,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, line: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._get_indent",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._get_indent",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._get_indent(self, line: str)`"
+  },
+  {
+    "claim_id": "K02032",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 472,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, lines: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._get_initial_indent",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._get_initial_indent",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._get_initial_indent(self, lines: List[str])`"
+  },
+  {
+    "claim_id": "K02033",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 478,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, lines: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._get_min_indent",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._get_min_indent",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._get_min_indent(self, lines: List[str])`"
+  },
+  {
+    "claim_id": "K02034",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 489,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, lines: List[str], n: int=4",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._indent",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._indent",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._indent(self, lines: List[str], n: int=4)`"
+  },
+  {
+    "claim_id": "K02035",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 492,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, line: str, indent: int=1",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._is_indented",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._is_indented",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._is_indented(self, line: str, indent: int=1)`"
+  },
+  {
+    "claim_id": "K02036",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 500,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, lines: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._is_list",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._is_list",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._is_list(self, lines: List[str])`"
+  },
+  {
+    "claim_id": "K02037",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 517,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._is_section_header",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._is_section_header",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._is_section_header(self)`"
+  },
+  {
+    "claim_id": "K02038",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 531,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._is_section_break",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._is_section_break",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._is_section_break(self)`"
+  },
+  {
+    "claim_id": "K02039",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 539,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._load_custom_sections",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._load_custom_sections",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._load_custom_sections(self)`"
+  },
+  {
+    "claim_id": "K02040",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 554,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse(self)`"
+  },
+  {
+    "claim_id": "K02041",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 588,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, admonition: str, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_admonition",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_admonition",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_admonition(self, admonition: str, section: str)`"
+  },
+  {
+    "claim_id": "K02042",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 593,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_attribute_docstring",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_attribute_docstring",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_attribute_docstring(self)`"
+  },
+  {
+    "claim_id": "K02043",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 600,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_attributes_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_attributes_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_attributes_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02044",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 625,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_examples_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_examples_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_examples_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02045",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 634,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_custom_generic_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_custom_generic_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_custom_generic_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02046",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 638,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_usage_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_usage_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_usage_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02047",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 645,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str, use_admonition: bool",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_generic_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_generic_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_generic_section(self, section: str, use_admonition: bool)`"
+  },
+  {
+    "claim_id": "K02048",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 658,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_keyword_arguments_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_keyword_arguments_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_keyword_arguments_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02049",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 668,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_methods_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_methods_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_methods_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02050",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 679,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_notes_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_notes_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_notes_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02051",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 683,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_other_parameters_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_other_parameters_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_other_parameters_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02052",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 686,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_parameters_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_parameters_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_parameters_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02053",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 695,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_raises_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_raises_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_raises_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02054",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 713,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_references_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_references_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_references_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02055",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 717,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_returns_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_returns_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_returns_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02056",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 745,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_see_also_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_see_also_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_see_also_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02057",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 748,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_warns_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_warns_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_warns_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02058",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 751,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, section: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._parse_yields_section",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._parse_yields_section",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._parse_yields_section(self, section: str)`"
+  },
+  {
+    "claim_id": "K02059",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 755,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, line: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._partition_field_on_colon",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._partition_field_on_colon",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._partition_field_on_colon(self, line: str)`"
+  },
+  {
+    "claim_id": "K02060",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 777,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, attr_name: str, klass: 'Type'",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._qualify_name",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._qualify_name",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._qualify_name(self, attr_name: str, klass: 'Type')`"
+  },
+  {
+    "claim_id": "K02061",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 788,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self, lines: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "GoogleDocstring._strip_empty",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.GoogleDocstring._strip_empty",
+    "text": "signature `sphinx.ext.napoleon.docstring.GoogleDocstring._strip_empty(self, lines: List[str])`"
+  },
+  {
+    "claim_id": "K02062",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 808,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "tokens: List[str]",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "_recombine_set_tokens",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring._recombine_set_tokens",
+    "text": "signature `sphinx.ext.napoleon.docstring._recombine_set_tokens(tokens: List[str])`"
+  },
+  {
+    "claim_id": "K02063",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 864,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "spec: str",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "_tokenize_type_spec",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring._tokenize_type_spec",
+    "text": "signature `sphinx.ext.napoleon.docstring._tokenize_type_spec(spec: str)`"
+  },
+  {
+    "claim_id": "K02064",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 885,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "token: str, location: str=None",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "_token_type",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring._token_type",
+    "text": "signature `sphinx.ext.napoleon.docstring._token_type(token: str, location: str=None)`"
+  },
+  {
+    "claim_id": "K02065",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 944,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "_type: str, location: str=None, translations: dict={}",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "_convert_numpy_type_spec",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring._convert_numpy_type_spec",
+    "text": "signature `sphinx.ext.napoleon.docstring._convert_numpy_type_spec(_type: str, location: str=None, translations: dict={})`"
+  },
+  {
+    "claim_id": "K02067",
+    "evidence_revision": "00cd12e7e28a4e69680ee7930db274d79149b238",
+    "kind": "signature",
+    "line": 1079,
+    "path": "sphinx/ext/napoleon/docstring.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/ext/napoleon/docstring.py",
+      "qualname": "NumpyDocstring._get_location",
+      "type": "signature"
+    },
+    "symbol": "sphinx.ext.napoleon.docstring.NumpyDocstring._get_location",
+    "text": "signature `sphinx.ext.napoleon.docstring.NumpyDocstring._get_location(self)`"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01:implementer",
+  "role": "implementer",
+  "status": "completed",
+  "exit_reason": "finished",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3-coder:30b",
+    "version": "ollama 0.40.19",
+    "quantization": "Q4_K_M",
+    "location": "local",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "parameter_size": "30.5B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 8796,
+  "actions": 5,
+  "refused_after_limit": 0,
+  "usage": {
+    "input_tokens": 38188,
+    "output_tokens": 753,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "Fixed the issue where --runxfail was breaking pytest.mark.skip location reporting by removing the early return that prevented skip location logic from executing when runxfail is enabled.",
+  "no_patch": null
+}

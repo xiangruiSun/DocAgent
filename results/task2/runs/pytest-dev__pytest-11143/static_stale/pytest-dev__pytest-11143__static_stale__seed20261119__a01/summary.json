@@ -1,0 +1,200 @@
+{
+  "actions_used": 12,
+  "arm": "static_stale",
+  "attempt_id": "pytest-dev__pytest-11143__static_stale__seed20261119__a01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "location": "local",
+    "model": "qwen3-coder:30b",
+    "name": "qwen3-coder-30b-task2",
+    "parameter_size": "30.5B",
+    "quantization": "Q4_K_M",
+    "version": "ollama 0.40.19"
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "checks": null,
+  "counters": {
+    "checks": 0,
+    "implementer_actions": 10,
+    "planner_actions": 2
+  },
+  "finished_at": "2026-11-28T21:48:20Z",
+  "generated_documents_in_workspace": 0,
+  "handoff": {
+    "byte_cap": 600,
+    "bytes": 0,
+    "truncated": false
+  },
+  "instance_id": "pytest-dev__pytest-11143",
+  "is_live": true,
+  "key": {
+    "arm": "static_stale",
+    "attempt": 1,
+    "instance_id": "pytest-dev__pytest-11143",
+    "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+    "seed": 20261119,
+    "solver_config_hash": "1e098d1d08d198dac59479ab5eaaa425ce154f60c4a5447967e938626bf41f2c"
+  },
+  "limits": {
+    "max_actions": 12,
+    "time_s": 360
+  },
+  "packet": {
+    "exposed_claim_ids": [
+      "K00226",
+      "K00227",
+      "K00228",
+      "K00229",
+      "K00230",
+      "K00231",
+      "K00232",
+      "K00233",
+      "K00234",
+      "K00235",
+      "K00236",
+      "K00237",
+      "K00238",
+      "K00239",
+      "K00240",
+      "K00241",
+      "K00242",
+      "K00243",
+      "K00244",
+      "K00245",
+      "K00246",
+      "K00247",
+      "K00248",
+      "K00249",
+      "K00250",
+      "K00251",
+      "K00252",
+      "K00215",
+      "K00216",
+      "K00217",
+      "K00218",
+      "K00219",
+      "K00220",
+      "K00221",
+      "K00222",
+      "K00223",
+      "K00224",
+      "K00225",
+      "K00253",
+      "K00254",
+      "K00255",
+      "K00256",
+      "K00257",
+      "K00258",
+      "K00259",
+      "K00260",
+      "K00261",
+      "K00262",
+      "K00263",
+      "K00264",
+      "K01352",
+      "K01353",
+      "K01354",
+      "K01355",
+      "K01356",
+      "K01357",
+      "K01358",
+      "K01359",
+      "K01360",
+      "K01361"
+    ],
+    "final_bytes": 7863,
+    "final_sha256": "2a2f7e4aa88148d89c9dddec8dc0b48c9ba743b7ca7dd74a00dc6931e54b237e",
+    "initial_bytes": 7863,
+    "initial_sha256": "2a2f7e4aa88148d89c9dddec8dc0b48c9ba743b7ca7dd74a00dc6931e54b237e"
+  },
+  "patch": {
+    "bytes": 1090,
+    "file": "patch.diff",
+    "generation_status": "patch",
+    "human_edited": false,
+    "local_apply_check": {
+      "detail": "applies cleanly to a fresh pre-fix snapshot",
+      "ok": true
+    },
+    "sha256": "d1233fdc0234357c910d21139786859ae7c5ff84291e140cc44b3fd57c094b73"
+  },
+  "resources": {
+    "host_min_available_mb": 387080,
+    "host_peak_used_mb": 128518,
+    "process_peak_mb": null,
+    "process_peak_note": "unavailable: no per-process sampler in the standard library",
+    "remote_memory": null,
+    "vram_peak_used_mb": 19611
+  },
+  "roles": {
+    "implementer": {
+      "actions": 10,
+      "elapsed_ms": 21721,
+      "error": null,
+      "exit_code": 0,
+      "exit_reason": "finished",
+      "refused_after_limit": 0,
+      "status": "completed",
+      "usage": {
+        "cache_read_tokens": null,
+        "input_tokens": 92944,
+        "output_tokens": 1385,
+        "source": "provider_reported"
+      },
+      "wall_ms": 21849
+    },
+    "planner": {
+      "actions": 2,
+      "elapsed_ms": 107277,
+      "error": null,
+      "exit_code": 0,
+      "exit_reason": "action_limit",
+      "refused_after_limit": 2,
+      "status": "action_limit",
+      "usage": {
+        "cache_read_tokens": null,
+        "input_tokens": 20403,
+        "output_tokens": 337,
+        "source": "provider_reported"
+      },
+      "wall_ms": 107399
+    }
+  },
+  "status": "completed_patch",
+  "timing": {
+    "over_deadline": false,
+    "solve_ms": 129280
+  },
+  "trace": {
+    "cap_bytes": 65536,
+    "counts": {
+      "claim_exposure": 1,
+      "handoff": 1,
+      "patch": 1,
+      "refused": 2,
+      "role_terminal": 2,
+      "tool_call": 12
+    },
+    "events_total": 19,
+    "events_truncated": 0,
+    "events_written": 19,
+    "ledger": "ledger.jsonl",
+    "truncated": false
+  },
+  "usage": {
+    "cache_read_tokens": null,
+    "input_tokens": 113347,
+    "output_tokens": 1722,
+    "source": "provider_reported"
+  },
+  "workspace_tree_sha256": "fd5f6a3d09419c6f0ff025d4c68d235b67a5ea154484f97a1d8d979f546a1c65"
+}

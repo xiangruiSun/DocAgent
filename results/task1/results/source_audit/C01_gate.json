@@ -1,0 +1,61 @@
+{
+  "case": "C01",
+  "mode": "released helper in shared-object worktree",
+  "direct_git_diff": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C01",
+      "diff",
+      "--name-only",
+      "--diff-filter=ACMRD",
+      "d9caf5b88cc2a5247de779bd13a69b63d60bd1c4",
+      "0e2cd5013f29cf18eef124e2061929c7cdb2df25"
+    ],
+    "exit_code": 0,
+    "stdout": "werkzeug/_internal.py\nwerkzeug/http.py\n",
+    "stderr": ""
+  },
+  "covered_path_exists_at_s": true,
+  "covered_path_exists_at_t": true,
+  "worktree_command": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C01",
+      "worktree",
+      "add",
+      "--detach",
+      "--quiet",
+      "/tmp/task1-gate-7s02dt_u/worktree",
+      "0e2cd5013f29cf18eef124e2061929c7cdb2df25"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "released_helper_success": true,
+  "changed_files": [
+    "werkzeug/_internal.py",
+    "werkzeug/http.py"
+  ],
+  "covered_file_changed": true,
+  "changed_covered_files": [
+    "werkzeug/_internal.py"
+  ],
+  "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+  "cleanup": {
+    "command": [
+      "git",
+      "-C",
+      "/workspace/docagent-task1/cache/C01",
+      "worktree",
+      "remove",
+      "--force",
+      "/tmp/task1-gate-7s02dt_u/worktree"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

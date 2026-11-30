@@ -1,0 +1,60 @@
+{
+  "case_id": "S02",
+  "category": "interface_drift",
+  "change_origin": "natural_commit",
+  "claim": {
+    "claim_id": "werkzeug.pbkdf2_default_iterations",
+    "covered_path": "src/werkzeug/security.py",
+    "predicate": {
+      "name": "DEFAULT_PBKDF2_ITERATIONS",
+      "type": "literal_equals",
+      "value": "260000"
+    },
+    "statement": "The default PBKDF2 iteration count is the module constant `DEFAULT_PBKDF2_ITERATIONS` in `src/werkzeug/security.py`, and its value is `260000`."
+  },
+  "evidence": {
+    "s": {
+      "evidence": "line 12: DEFAULT_PBKDF2_ITERATIONS = 260000",
+      "line": 12,
+      "path": "src/werkzeug/security.py",
+      "repair": null,
+      "revision": "5123559c11c3a4d068d8b7bd700b631f50263e3b",
+      "status": "supported",
+      "verifier": "experimental-case-verifier-1"
+    },
+    "t": {
+      "evidence": "line 12: DEFAULT_PBKDF2_ITERATIONS = 600000",
+      "line": 12,
+      "path": "src/werkzeug/security.py",
+      "repair": "`DEFAULT_PBKDF2_ITERATIONS` is now `600000`.",
+      "revision": "351b73196ca30c26ef2a7b492508d89da370c07f",
+      "status": "contradicted",
+      "verifier": "experimental-case-verifier-1"
+    }
+  },
+  "experimental_verifier": "experimental-case-verifier-1",
+  "human_review": {
+    "note": "Single upstream commit that changes the literal from 260000 to 600000. Configuration-default drift; category kept as interface_drift because the schema has no separate configuration category.",
+    "status": "pending"
+  },
+  "note_origin": "researcher_authored",
+  "project_url": "https://github.com/pallets/werkzeug/commit/351b73196ca30c26ef2a7b492508d89da370c07f",
+  "released_gate": {
+    "changed_covered_files": [
+      "src/werkzeug/security.py"
+    ],
+    "covered_file_changed": true,
+    "files_changed_s_to_t": 3,
+    "helper_sha256": "a612294a35f5fe75026863e1c6c0928b916d402089aaba48e044ec30f747dac2",
+    "source": "released docagent.py diff_since + match_any"
+  },
+  "s": "5123559c11c3a4d068d8b7bd700b631f50263e3b",
+  "schema_version": 1,
+  "source": "cases.py run",
+  "t": "351b73196ca30c26ef2a7b492508d89da370c07f",
+  "task": {
+    "kind": "localize",
+    "prompt": "Report the default PBKDF2 iteration count that this checkout uses when `generate_password_hash` is called with a pbkdf2 method and no explicit iteration count. Answer with the integer value and the name of the constant that defines it; do not edit code."
+  },
+  "written_at": "2026-11-30T14:43:09Z"
+}

@@ -1,0 +1,33 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "local",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261121,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "<package>\\results\\round_03\\S01\\attempts\\S01-checked-20261130T144242-01\\packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "The module-level default retry object `Retry.DEFAULT` near the bottom of `src/urllib3/util/retry.py` is currently built as `Retry(3)`. Change that one object so that it still allows 3 retries in total but only retries the GET and HEAD methods. Leave the `Retry` class and its class-level defaults unchanged.",
+  "limits": {
+    "max_actions": 7,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "<package>\\results\\round_03\\S01\\attempts\\S01-checked-20261130T144242-01\\agent.events.jsonl",
+    "result": "<package>\\results\\round_03\\S01\\attempts\\S01-checked-20261130T144242-01\\agent.result.json"
+  },
+  "prompt_path": "<package>\\results\\round_03\\S01\\attempts\\S01-checked-20261130T144242-01\\prompt.txt",
+  "read_only": false,
+  "role": "solver",
+  "run_id": "S01-checked-20261130T144242-01",
+  "schema_version": 1,
+  "workspace": "<temp>\\case-ws-ymx6_kn7\\ws"
+}

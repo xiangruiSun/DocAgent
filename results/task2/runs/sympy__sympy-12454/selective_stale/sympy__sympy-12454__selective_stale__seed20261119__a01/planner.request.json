@@ -1,0 +1,34 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "location": "local",
+    "model": "qwen3-coder:30b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261119,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "/workspace/docagent-task2/runs/sympy__sympy-12454/selective_stale/sympy__sympy-12454__selective_stale__seed20261119__a01/packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "is_upper() raises IndexError for tall matrices\nThe function Matrix.is_upper raises an IndexError for a 4x2 matrix of zeros.\n```\n>>> sympy.zeros(4,2).is_upper\nTraceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\n  File \"sympy/matrices/matrices.py\", line 1112, in is_upper\n    for i in range(1, self.rows)\n  File \"sympy/matrices/matrices.py\", line 1113, in <genexpr>\n    for j in range(i))\n  File \"sympy/matrices/dense.py\", line 119, in __getitem__\n    return self.extract(i, j)\n  File \"sympy/matrices/matrices.py\", line 352, in extract\n    colsList = [a2idx(k, self.cols) for k in colsList]\n  File \"sympy/matrices/matrices.py\", line 5261, in a2idx\n    raise IndexError(\"Index out of range: a[%s]\" % (j,))\nIndexError: Index out of range: a[2]\n```\nThe code for is_upper() is\n```\n        return all(self[i, j].is_zero\n                   for i in range(1, self.rows)\n                   for j in range(i))\n```\nFor a 4x2 matrix, is_upper iterates over the indices:\n```\n>>> A = sympy.zeros(4, 2)\n>>> print tuple([i, j] for i in range(1, A.rows) for j in range(i))\n([1, 0], [2, 0], [2, 1], [3, 0], [3, 1], [3, 2])\n```\nThe attempt to index the (3,2) entry appears to be the source of the error. \n",
+  "limits": {
+    "max_actions": 2,
+    "time_s": 120.0
+  },
+  "out": {
+    "events": "/workspace/docagent-task2/runs/sympy__sympy-12454/selective_stale/sympy__sympy-12454__selective_stale__seed20261119__a01/planner.events.jsonl",
+    "result": "/workspace/docagent-task2/runs/sympy__sympy-12454/selective_stale/sympy__sympy-12454__selective_stale__seed20261119__a01/planner.result.json"
+  },
+  "prompt_path": "/workspace/docagent-task2/runs/sympy__sympy-12454/selective_stale/sympy__sympy-12454__selective_stale__seed20261119__a01/planner.prompt.txt",
+  "read_only": true,
+  "role": "planner",
+  "run_id": "sympy__sympy-12454__selective_stale__seed20261119__a01:planner",
+  "schema_version": 1,
+  "seed": 20261119,
+  "workspace": "/tmp/docagent-bench-work/sympy__sympy-12454__selective_stale__seed20261119__a01/ws"
+}

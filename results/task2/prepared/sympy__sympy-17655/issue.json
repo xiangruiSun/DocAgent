@@ -1,0 +1,43 @@
+{
+  "age_days": 30.8,
+  "environment_setup_commit": "70381f282f2d9d039da860e391fe51649df2779d",
+  "exposed_claims": 83,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-17655:latest",
+  "instance_id": "sympy__sympy-17655",
+  "inventory_sha256": "18a2be2ce258dce668ae651545e29d8c4d5c120c08ed077f1b92568bb8b59940",
+  "issue_sha256": "933042963b8cdfbe2ba70d5a221c3a40e00b60595f5b865417d4494c0b566af0",
+  "packet_bytes": 7292,
+  "packet_sha256": "8dd3c357bdc14aa41b2088fd6c069316fad70088b678c191ae39fc6c14d7b6b8",
+  "prepared_at": "2026-11-28T21:22:05Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/geometry/point.part01.md",
+    "docs/memory/sympy/geometry/point.part02.md",
+    "docs/memory/sympy/core/sympify.part01.md",
+    "docs/memory/sympy/geometry/line.part01.md",
+    "docs/memory/sympy/geometry/line.part02.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 553,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "356f921c7dc39435f2f0c0bf89087b9a92d97bb4ea27eaa31620ef787b9676d3",
+  "s": "f88589f4512870794834f57edb39ec1afa730b68",
+  "s_date": "2019-08-25T14:25:55Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-17655/s-f88589f45128.tar",
+  "snapshot_s_sha256": "53af556167d91a3169e0befa58c7f59966e5a9e33e49655cf1a53127dd68f797",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-17655/t-f5e965947af2.tar",
+  "snapshot_t_sha256": "87f2e3ea9eb3bfd7c5a8ba8bd68bf2abf8715301c4f2cc7c8b92b28b73dbccd6",
+  "t": "f5e965947af2410ded92cfad987aaf45262ea434",
+  "t_date": "2019-09-25T09:51:12Z",
+  "timing_ms": {
+    "build_memory": 4231,
+    "prepare_total": 161704,
+    "route_and_check_freshness": 42860
+  },
+  "tree_t_sha256": "795558b2efc85923b4097129b7e77a805da3414c312b9d64fb2d7bdd3933ddcd",
+  "truncated_claims": 0
+}

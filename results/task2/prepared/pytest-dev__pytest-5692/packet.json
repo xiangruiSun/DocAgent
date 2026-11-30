@@ -1,0 +1,136 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6124,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "src/_pytest/reports.py"
+      ],
+      "claim_ids": [
+        "K01050",
+        "K01051",
+        "K01052",
+        "K01053",
+        "K01054"
+      ],
+      "covers": "src/_pytest/reports.py",
+      "doc_path": "docs/memory/src/_pytest/reports.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 118.522,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/reports.py"
+      ],
+      "claim_ids": [
+        "K01032",
+        "K01033",
+        "K01034",
+        "K01035",
+        "K01036",
+        "K01037",
+        "K01038",
+        "K01039",
+        "K01040",
+        "K01041",
+        "K01042",
+        "K01043",
+        "K01044",
+        "K01045",
+        "K01046",
+        "K01047",
+        "K01048",
+        "K01049"
+      ],
+      "covers": "src/_pytest/reports.py",
+      "doc_path": "docs/memory/src/_pytest/reports.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 115.77,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00869",
+        "K00870",
+        "K00871",
+        "K00872",
+        "K00873",
+        "K00874",
+        "K00875",
+        "K00876",
+        "K00877",
+        "K00878",
+        "K00879",
+        "K00880",
+        "K00881",
+        "K00882",
+        "K00883",
+        "K00884",
+        "K00885",
+        "K00886",
+        "K00887"
+      ],
+      "covers": "src/_pytest/pytester.py",
+      "doc_path": "docs/memory/src/_pytest/pytester.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 78.439,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "src/_pytest/deprecated.py"
+      ],
+      "claim_ids": [
+        "K00406",
+        "K00407"
+      ],
+      "covers": "src/_pytest/deprecated.py",
+      "doc_path": "docs/memory/src/_pytest/deprecated.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 78.151,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "src/_pytest/junitxml.py"
+      ],
+      "claim_ids": [
+        "K00589",
+        "K00590",
+        "K00591",
+        "K00592",
+        "K00593",
+        "K00594",
+        "K00595",
+        "K00596",
+        "K00597",
+        "K00598",
+        "K00599",
+        "K00600",
+        "K00601",
+        "K00602",
+        "K00603",
+        "K00604",
+        "K00605",
+        "K00606"
+      ],
+      "covers": "src/_pytest/junitxml.py",
+      "doc_path": "docs/memory/src/_pytest/junitxml.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 76.704,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "54eba441dd256d5f6fff3588e532f40d186c767d9e2c6d4ea43ee4c428db3a0f",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

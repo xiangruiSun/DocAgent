@@ -1,0 +1,557 @@
+[
+  {
+    "claim_id": "K01630",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 25,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "self, app: Sphinx, env: BuildEnvironment, docname: str",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "TocTreeCollector.clear_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.TocTreeCollector.clear_doc",
+    "text": "signature `sphinx.environment.collectors.toctree.TocTreeCollector.clear_doc(self, app: Sphinx, env: BuildEnvironment, docname: str)`"
+  },
+  {
+    "claim_id": "K01631",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 39,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "self, app: Sphinx, env: BuildEnvironment, docnames: set[str], other: BuildEnvironment",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "TocTreeCollector.merge_other",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.TocTreeCollector.merge_other",
+    "text": "signature `sphinx.environment.collectors.toctree.TocTreeCollector.merge_other(self, app: Sphinx, env: BuildEnvironment, docnames: set[str], other: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K01632",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 54,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "self, app: Sphinx, doctree: nodes.document",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "TocTreeCollector.process_doc",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.TocTreeCollector.process_doc",
+    "text": "signature `sphinx.environment.collectors.toctree.TocTreeCollector.process_doc(self, app: Sphinx, doctree: nodes.document)`"
+  },
+  {
+    "claim_id": "K01633",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 161,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "self, app: Sphinx, env: BuildEnvironment",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "TocTreeCollector.get_updated_docs",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.TocTreeCollector.get_updated_docs",
+    "text": "signature `sphinx.environment.collectors.toctree.TocTreeCollector.get_updated_docs(self, app: Sphinx, env: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K01634",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 164,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "self, env: BuildEnvironment",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "TocTreeCollector.assign_section_numbers",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.TocTreeCollector.assign_section_numbers",
+    "text": "signature `sphinx.environment.collectors.toctree.TocTreeCollector.assign_section_numbers(self, env: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K01635",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 242,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "self, env: BuildEnvironment",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "TocTreeCollector.assign_figure_numbers",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.TocTreeCollector.assign_figure_numbers",
+    "text": "signature `sphinx.environment.collectors.toctree.TocTreeCollector.assign_figure_numbers(self, env: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K01636",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 332,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "ids: list[str], num_entries: list[int]",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "_make_anchor_name",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree._make_anchor_name",
+    "text": "signature `sphinx.environment.collectors.toctree._make_anchor_name(ids: list[str], num_entries: list[int])`"
+  },
+  {
+    "claim_id": "K01637",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 343,
+    "path": "sphinx/environment/collectors/toctree.py",
+    "predicate": {
+      "args": "app: Sphinx",
+      "path": "sphinx/environment/collectors/toctree.py",
+      "qualname": "setup",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.collectors.toctree.setup",
+    "text": "signature `sphinx.environment.collectors.toctree.setup(app: Sphinx)`"
+  },
+  {
+    "claim_id": "K01596",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 25,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, env: BuildEnvironment",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree.__init__",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree.__init__(self, env: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K01597",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 28,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, docname: str, toctreenode: addnodes.toctree",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree.note",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree.note",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree.note(self, docname: str, toctreenode: addnodes.toctree)`"
+  },
+  {
+    "claim_id": "K01598",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 43,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, docname: str, builder: Builder, toctree: addnodes.toctree, prune: bool=True, maxdepth: int=0, titles_only: bool=False, collapse: bool=False, includehidden: bool=False",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree.resolve",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree.resolve",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree.resolve(self, docname: str, builder: Builder, toctree: addnodes.toctree, prune: bool=True, maxdepth: int=0, titles_only: bool=False, collapse: bool=False, includehidden: bool=False)`"
+  },
+  {
+    "claim_id": "K01599",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 269,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, docname: str",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree.get_toctree_ancestors",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree.get_toctree_ancestors",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree.get_toctree_ancestors(self, docname: str)`"
+  },
+  {
+    "claim_id": "K01600",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 283,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, node: ET, depth: int, maxdepth: int, collapse: bool",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree._toctree_copy",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree._toctree_copy",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree._toctree_copy(self, node: ET, depth: int, maxdepth: int, collapse: bool)`"
+  },
+  {
+    "claim_id": "K01601",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 305,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, docname: str, builder: Builder",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree.get_toc_for",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree.get_toc_for",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree.get_toc_for(self, docname: str, builder: Builder)`"
+  },
+  {
+    "claim_id": "K01602",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 319,
+    "path": "sphinx/environment/adapters/toctree.py",
+    "predicate": {
+      "args": "self, docname: str, builder: Builder, collapse: bool, **kwargs: Any",
+      "path": "sphinx/environment/adapters/toctree.py",
+      "qualname": "TocTree.get_toctree_for",
+      "type": "signature"
+    },
+    "symbol": "sphinx.environment.adapters.toctree.TocTree.get_toctree_for",
+    "text": "signature `sphinx.environment.adapters.toctree.TocTree.get_toctree_for(self, docname: str, builder: Builder, collapse: bool, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K02851",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 37,
+    "path": "sphinx/util/rst.py",
+    "predicate": {
+      "args": "text: str",
+      "path": "sphinx/util/rst.py",
+      "qualname": "escape",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.rst.escape",
+    "text": "signature `sphinx.util.rst.escape(text: str)`"
+  },
+  {
+    "claim_id": "K02852",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 43,
+    "path": "sphinx/util/rst.py",
+    "predicate": {
+      "args": "text: str, widechars: str='WF'",
+      "path": "sphinx/util/rst.py",
+      "qualname": "textwidth",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.rst.textwidth",
+    "text": "signature `sphinx.util.rst.textwidth(text: str, widechars: str='WF')`"
+  },
+  {
+    "claim_id": "K02853",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 55,
+    "path": "sphinx/util/rst.py",
+    "predicate": {
+      "args": "env: Environment, text: str, level: int=1",
+      "path": "sphinx/util/rst.py",
+      "qualname": "heading",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.rst.heading",
+    "text": "signature `sphinx.util.rst.heading(env: Environment, text: str, level: int=1)`"
+  },
+  {
+    "claim_id": "K02854",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 64,
+    "path": "sphinx/util/rst.py",
+    "predicate": {
+      "args": "docname: str, name: str",
+      "path": "sphinx/util/rst.py",
+      "qualname": "default_role",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.rst.default_role",
+    "text": "signature `sphinx.util.rst.default_role(docname: str, name: str)`"
+  },
+  {
+    "claim_id": "K02855",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 78,
+    "path": "sphinx/util/rst.py",
+    "predicate": {
+      "args": "content: StringList, prolog: str",
+      "path": "sphinx/util/rst.py",
+      "qualname": "prepend_prolog",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.rst.prepend_prolog",
+    "text": "signature `sphinx.util.rst.prepend_prolog(content: StringList, prolog: str)`"
+  },
+  {
+    "claim_id": "K02856",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 100,
+    "path": "sphinx/util/rst.py",
+    "predicate": {
+      "args": "content: StringList, epilog: str",
+      "path": "sphinx/util/rst.py",
+      "qualname": "append_epilog",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.rst.append_epilog",
+    "text": "signature `sphinx.util.rst.append_epilog(content: StringList, epilog: str)`"
+  },
+  {
+    "claim_id": "K02627",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 275,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, role_name: str, language_module: ModuleType, lineno: int, reporter: Reporter",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "CustomReSTDispatcher.role",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.CustomReSTDispatcher.role",
+    "text": "signature `sphinx.util.docutils.CustomReSTDispatcher.role(self, role_name: str, language_module: ModuleType, lineno: int, reporter: Reporter)`"
+  },
+  {
+    "claim_id": "K02628",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 289,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, env: BuildEnvironment",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "sphinx_domains.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.sphinx_domains.__init__",
+    "text": "signature `sphinx.util.docutils.sphinx_domains.__init__(self, env: BuildEnvironment)`"
+  },
+  {
+    "claim_id": "K02629",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 293,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, type: str, name: str",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "sphinx_domains.lookup_domain_element",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.sphinx_domains.lookup_domain_element",
+    "text": "signature `sphinx.util.docutils.sphinx_domains.lookup_domain_element(self, type: str, name: str)`"
+  },
+  {
+    "claim_id": "K02630",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 323,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, directive_name: str, language_module: ModuleType, document: nodes.document",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "sphinx_domains.directive",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.sphinx_domains.directive",
+    "text": "signature `sphinx.util.docutils.sphinx_domains.directive(self, directive_name: str, language_module: ModuleType, document: nodes.document)`"
+  },
+  {
+    "claim_id": "K02631",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 331,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, role_name: str, language_module: ModuleType, lineno: int, reporter: Reporter",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "sphinx_domains.role",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.sphinx_domains.role",
+    "text": "signature `sphinx.util.docutils.sphinx_domains.role(self, role_name: str, language_module: ModuleType, lineno: int, reporter: Reporter)`"
+  },
+  {
+    "claim_id": "K02632",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 341,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, text: str",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "WarningStream.write",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.WarningStream.write",
+    "text": "signature `sphinx.util.docutils.WarningStream.write(self, text: str)`"
+  },
+  {
+    "claim_id": "K02633",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 353,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "cls, reporter: Reporter",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "LoggingReporter.from_reporter",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.LoggingReporter.from_reporter",
+    "text": "signature `sphinx.util.docutils.LoggingReporter.from_reporter(cls, reporter: Reporter)`"
+  },
+  {
+    "claim_id": "K02634",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 358,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, source: str, report_level: int=Reporter.WARNING_LEVEL, halt_level: int=Reporter.SEVERE_LEVEL, debug: bool=False, error_handler: str='backslashreplace'",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "LoggingReporter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.LoggingReporter.__init__",
+    "text": "signature `sphinx.util.docutils.LoggingReporter.__init__(self, source: str, report_level: int=Reporter.WARNING_LEVEL, halt_level: int=Reporter.SEVERE_LEVEL, debug: bool=False, error_handler: str='backslashreplace')`"
+  },
+  {
+    "claim_id": "K02635",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 369,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "NullReporter.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.NullReporter.__init__",
+    "text": "signature `sphinx.util.docutils.NullReporter.__init__(self)`"
+  },
+  {
+    "claim_id": "K02636",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 374,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "state: State, content: StringList",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "switch_source_input",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.switch_source_input",
+    "text": "signature `sphinx.util.docutils.switch_source_input(state: State, content: StringList)`"
+  },
+  {
+    "claim_id": "K02637",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 394,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, **kwargs: Any",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "SphinxFileOutput.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.SphinxFileOutput.__init__",
+    "text": "signature `sphinx.util.docutils.SphinxFileOutput.__init__(self, **kwargs: Any)`"
+  },
+  {
+    "claim_id": "K02638",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 399,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self, data: str",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "SphinxFileOutput.write",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.SphinxFileOutput.write",
+    "text": "signature `sphinx.util.docutils.SphinxFileOutput.write(self, data: str)`"
+  },
+  {
+    "claim_id": "K02639",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 420,
+    "path": "sphinx/util/docutils.py",
+    "predicate": {
+      "args": "self",
+      "path": "sphinx/util/docutils.py",
+      "qualname": "SphinxDirective.env",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.docutils.SphinxDirective.env",
+    "text": "signature `sphinx.util.docutils.SphinxDirective.env(self)`"
+  },
+  {
+    "claim_id": "K02590",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 16,
+    "path": "sphinx/util/display.py",
+    "predicate": {
+      "args": "chunk: Any",
+      "path": "sphinx/util/display.py",
+      "qualname": "display_chunk",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.display.display_chunk",
+    "text": "signature `sphinx.util.display.display_chunk(chunk: Any)`"
+  },
+  {
+    "claim_id": "K02591",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 27,
+    "path": "sphinx/util/display.py",
+    "predicate": {
+      "args": "iterable: Iterable[T], summary: str, color: str='darkgreen', length: int=0, verbosity: int=0, stringify_func: Callable[[Any], str]=display_chunk",
+      "path": "sphinx/util/display.py",
+      "qualname": "status_iterator",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.display.status_iterator",
+    "text": "signature `sphinx.util.display.status_iterator(iterable: Iterable[T], summary: str, color: str='darkgreen', length: int=0, verbosity: int=0, stringify_func: Callable[[Any], str]=display_chunk)`"
+  },
+  {
+    "claim_id": "K02592",
+    "evidence_revision": "d3c91f951255c6729a53e38c895ddc0af036b5b9",
+    "kind": "signature",
+    "line": 63,
+    "path": "sphinx/util/display.py",
+    "predicate": {
+      "args": "self, message: str",
+      "path": "sphinx/util/display.py",
+      "qualname": "progress_message.__init__",
+      "type": "signature"
+    },
+    "symbol": "sphinx.util.display.progress_message.__init__",
+    "text": "signature `sphinx.util.display.progress_message.__init__(self, message: str)`"
+  }
+]

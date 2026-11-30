@@ -1,0 +1,11 @@
+stage	exit_code
+00_setup	skipped
+01_smoke	0
+02_validate	0
+03_source_audit	0
+04_demo	skipped
+10_C01	0
+10_C02	0
+10_C03	0
+10_C04	0
+20_report	0

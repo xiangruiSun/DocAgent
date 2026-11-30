@@ -1,0 +1,8 @@
+<unknown>:100: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:104: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:112: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:99: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:103: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:111: SyntaxWarning: invalid escape sequence '\s'
+{"attempt_id": "C01-blind-20261125T213453-01", "arm": "blind", "status": "completed", "live": true, "oracle": "fail"}
+{"attempt_id": "C01-checked-20261125T213502-01", "arm": "checked", "status": "completed", "live": true, "oracle": "fail"}

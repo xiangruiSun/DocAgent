@@ -1,0 +1,238 @@
+{
+  "design": "Xiangrui Task 1 unchanged required cases; repeated paired runs",
+  "rounds": 3,
+  "seeds": [
+    20261119,
+    20261120,
+    20261121
+  ],
+  "temperature": 0,
+  "seed_policy": "same seed for the two arms in a round, different fixed seed each round",
+  "overall": {
+    "primary": {
+      "expected_sessions": 24,
+      "live_sessions": 24,
+      "matched_pairs": 12,
+      "expected_pairs": 12,
+      "paired_outcomes": {
+        "both_fail": 1,
+        "both_pass": 6,
+        "improved": 5
+      }
+    }
+  },
+  "case_stats": [
+    {
+      "track": "primary",
+      "case": "C01",
+      "arm": "blind",
+      "expected": 3,
+      "live": 3,
+      "passed": 0,
+      "rate_live": 0.0
+    },
+    {
+      "track": "primary",
+      "case": "C01",
+      "arm": "checked",
+      "expected": 3,
+      "live": 3,
+      "passed": 2,
+      "rate_live": 0.667
+    },
+    {
+      "track": "primary",
+      "case": "C02",
+      "arm": "blind",
+      "expected": 3,
+      "live": 3,
+      "passed": 3,
+      "rate_live": 1.0
+    },
+    {
+      "track": "primary",
+      "case": "C02",
+      "arm": "checked",
+      "expected": 3,
+      "live": 3,
+      "passed": 3,
+      "rate_live": 1.0
+    },
+    {
+      "track": "primary",
+      "case": "C03",
+      "arm": "blind",
+      "expected": 3,
+      "live": 3,
+      "passed": 0,
+      "rate_live": 0.0
+    },
+    {
+      "track": "primary",
+      "case": "C03",
+      "arm": "checked",
+      "expected": 3,
+      "live": 3,
+      "passed": 3,
+      "rate_live": 1.0
+    },
+    {
+      "track": "primary",
+      "case": "C04",
+      "arm": "blind",
+      "expected": 3,
+      "live": 3,
+      "passed": 3,
+      "rate_live": 1.0
+    },
+    {
+      "track": "primary",
+      "case": "C04",
+      "arm": "checked",
+      "expected": 3,
+      "live": 3,
+      "passed": 3,
+      "rate_live": 1.0
+    }
+  ],
+  "paired_runs": [
+    {
+      "track": "primary",
+      "round": 1,
+      "case": "C01",
+      "seed": 20261119,
+      "matched": true,
+      "outcome": "both_fail",
+      "blind_oracle": "fail",
+      "checked_oracle": "fail",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 1,
+      "case": "C02",
+      "seed": 20261119,
+      "matched": true,
+      "outcome": "both_pass",
+      "blind_oracle": "pass",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 1,
+      "case": "C03",
+      "seed": 20261119,
+      "matched": true,
+      "outcome": "improved",
+      "blind_oracle": "fail",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 1,
+      "case": "C04",
+      "seed": 20261119,
+      "matched": true,
+      "outcome": "both_pass",
+      "blind_oracle": "pass",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 2,
+      "case": "C01",
+      "seed": 20261120,
+      "matched": true,
+      "outcome": "improved",
+      "blind_oracle": "fail",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 2,
+      "case": "C02",
+      "seed": 20261120,
+      "matched": true,
+      "outcome": "both_pass",
+      "blind_oracle": "pass",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 2,
+      "case": "C03",
+      "seed": 20261120,
+      "matched": true,
+      "outcome": "improved",
+      "blind_oracle": "fail",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 2,
+      "case": "C04",
+      "seed": 20261120,
+      "matched": true,
+      "outcome": "both_pass",
+      "blind_oracle": "pass",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 3,
+      "case": "C01",
+      "seed": 20261121,
+      "matched": true,
+      "outcome": "improved",
+      "blind_oracle": "fail",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 3,
+      "case": "C02",
+      "seed": 20261121,
+      "matched": true,
+      "outcome": "both_pass",
+      "blind_oracle": "pass",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 3,
+      "case": "C03",
+      "seed": 20261121,
+      "matched": true,
+      "outcome": "improved",
+      "blind_oracle": "fail",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    },
+    {
+      "track": "primary",
+      "round": 3,
+      "case": "C04",
+      "seed": 20261121,
+      "matched": true,
+      "outcome": "both_pass",
+      "blind_oracle": "pass",
+      "checked_oracle": "pass",
+      "hashes_match": true
+    }
+  ],
+  "limits": [
+    "Temperature 0 can produce identical outputs despite seed changes.",
+    "Pair outcomes describe these cases, not a prevalence or statistical population.",
+    "Tool traces, not oracle failure alone, are required to argue stale-memory reliance.",
+    "Optional cases are kept separate and contain extracted notes, not verbatim historic user memory."
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7975,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01430",
+        "K01431",
+        "K01432",
+        "K01433",
+        "K01434",
+        "K01435",
+        "K01436",
+        "K01437",
+        "K01438",
+        "K01439",
+        "K01440",
+        "K01441",
+        "K01442",
+        "K01443",
+        "K01444",
+        "K01445",
+        "K01446",
+        "K01447",
+        "K01448",
+        "K01449"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 185.039,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01450",
+        "K01451",
+        "K01452",
+        "K01453",
+        "K01454",
+        "K01455",
+        "K01456",
+        "K01457",
+        "K01458",
+        "K01459",
+        "K01460",
+        "K01461",
+        "K01462",
+        "K01463",
+        "K01464",
+        "K01465",
+        "K01466",
+        "K01467",
+        "K01468"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 179.544,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01408",
+        "K01409",
+        "K01410",
+        "K01411",
+        "K01412",
+        "K01413",
+        "K01414",
+        "K01415",
+        "K01416",
+        "K01417",
+        "K01418",
+        "K01419",
+        "K01420",
+        "K01421",
+        "K01422",
+        "K01423",
+        "K01424",
+        "K01425",
+        "K01426",
+        "K01427",
+        "K01428",
+        "K01429"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 177.241,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01489",
+        "K01490",
+        "K01491",
+        "K01492",
+        "K01493",
+        "K01494",
+        "K01495",
+        "K01496",
+        "K01497",
+        "K01498",
+        "K01499",
+        "K01500",
+        "K01501",
+        "K01502",
+        "K01503",
+        "K01504",
+        "K01505",
+        "K01506"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part05.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 177.241,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01469",
+        "K01470",
+        "K01471",
+        "K01472",
+        "K01473",
+        "K01474",
+        "K01475",
+        "K01476",
+        "K01477",
+        "K01478",
+        "K01479",
+        "K01480",
+        "K01481",
+        "K01482",
+        "K01483"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part04.md",
+      "dropped_claim_ids": [
+        "K01484",
+        "K01485",
+        "K01486",
+        "K01487",
+        "K01488"
+      ],
+      "rank": 5,
+      "score": 173.261,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "f57f8e9541f42d0a769a604fa9ab9832fa19d27c35ca0221f90f0ca6694d475a",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 5
+}

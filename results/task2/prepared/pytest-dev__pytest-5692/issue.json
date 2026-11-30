@@ -1,0 +1,43 @@
+{
+  "age_days": 35.4,
+  "environment_setup_commit": "c2f762460f4c42547de906d53ea498dd499ea837",
+  "exposed_claims": 62,
+  "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5692:latest",
+  "instance_id": "pytest-dev__pytest-5692",
+  "inventory_sha256": "9f69698185cc1db6ee13c1899e707074918da465d2905b975273e0d672b5039f",
+  "issue_sha256": "e2f0a3010a29eb5938e4284dec328ea3b57e3f6f02b0b16b9f35669440689445",
+  "packet_bytes": 6124,
+  "packet_sha256": "54eba441dd256d5f6fff3588e532f40d186c767d9e2c6d4ea43ee4c428db3a0f",
+  "prepared_at": "2026-11-28T21:33:19Z",
+  "repo": "pytest-dev/pytest",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/src/_pytest/reports.part02.md",
+    "docs/memory/src/_pytest/reports.part01.md",
+    "docs/memory/src/_pytest/pytester.part03.md",
+    "docs/memory/src/_pytest/deprecated.part01.md",
+    "docs/memory/src/_pytest/junitxml.part01.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 73,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "910c18c4b1fd8e2b8d1e8872f03a8cd19b8788ae0a367f10f3b6309c13b4af0e",
+  "s": "4f9bf028f503dbf99a5339db8466757e71647918",
+  "s_date": "2019-06-29T03:22:56Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/pytest-dev__pytest-5692/s-4f9bf028f503.tar",
+  "snapshot_s_sha256": "829fc0ef8283f4a9bd7f398dcce525a2fe23097024492aaf2edece2bf60319a2",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/pytest-dev__pytest-5692/t-29e336bd9bf8.tar",
+  "snapshot_t_sha256": "4fe47af797511aaf7abbe5fa5e9f66e43699bad5ad2eb7d185589eff36ec7cb9",
+  "t": "29e336bd9bf87eaef8e2683196ee1975f1ad4088",
+  "t_date": "2019-08-03T12:12:02Z",
+  "timing_ms": {
+    "build_memory": 125,
+    "prepare_total": 5403,
+    "route_and_check_freshness": 1131
+  },
+  "tree_t_sha256": "11c8bd3dd57870f4a5415619000a74e443081e9b78f2538b474d985637143c7a",
+  "truncated_claims": 0
+}

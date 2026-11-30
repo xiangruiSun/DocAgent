@@ -1,0 +1,610 @@
+{
+  "actions_used": 10,
+  "arm": "selective_stale",
+  "attempt_id": "sympy__sympy-12454__selective_stale__seed20261119__a01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "location": "local",
+    "model": "qwen3-coder:30b",
+    "name": "qwen3-coder-30b-task2",
+    "parameter_size": "30.5B",
+    "quantization": "Q4_K_M",
+    "version": "ollama 0.40.19"
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "checks": {
+    "check_ms": 32,
+    "checker": "experimental-claim-checker-1",
+    "checks": 3,
+    "decisions": [
+      {
+        "check_ms": 13,
+        "claim_id": "K03529",
+        "evidence": "line 278: def DenseMatrix.equals(self, other, failing_expression=False)",
+        "line": 278,
+        "old_text": "signature `sympy.matrices.dense.DenseMatrix.equals(self, other, failing_expression=False)`",
+        "path": "sympy/matrices/dense.py",
+        "policy_action": "reuse",
+        "repair_text": null,
+        "status": "supported",
+        "symbol": "sympy.matrices.dense.DenseMatrix.equals"
+      },
+      {
+        "check_ms": 9,
+        "claim_id": "K03530",
+        "evidence": "line 323: def DenseMatrix.eye(cls, n)",
+        "line": 323,
+        "old_text": "signature `sympy.matrices.dense.DenseMatrix.eye(cls, n)`",
+        "path": "sympy/matrices/dense.py",
+        "policy_action": "reuse",
+        "repair_text": null,
+        "status": "supported",
+        "symbol": "sympy.matrices.dense.DenseMatrix.eye"
+      },
+      {
+        "check_ms": 9,
+        "claim_id": "K03531",
+        "evidence": "no definition of DenseMatrix.is_Identity in the current file; new location unknown",
+        "line": null,
+        "old_text": "signature `sympy.matrices.dense.DenseMatrix.is_Identity(self)`",
+        "path": "sympy/matrices/dense.py",
+        "policy_action": "omit",
+        "repair_text": null,
+        "status": "contradicted",
+        "symbol": "sympy.matrices.dense.DenseMatrix.is_Identity"
+      }
+    ],
+    "skipped": [
+      {
+        "claim_id": "K03532",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03533",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03534",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03535",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03536",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03537",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03538",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03539",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03540",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03541",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03542",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03543",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03544",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03545",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03546",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03566",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03511",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03512",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03513",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03514",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03515",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03516",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03517",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03518",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03519",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03520",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03521",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03522",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03523",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03524",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03525",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03526",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03527",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03528",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03547",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03548",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03549",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03550",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03551",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03552",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03553",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03554",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03555",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03556",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03557",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03558",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03559",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03560",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03561",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03562",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03563",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03564",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03565",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03793",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03794",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03795",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03796",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03797",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03798",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03799",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03800",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03801",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03802",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03803",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03804",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03805",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03806",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03807",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03808",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      },
+      {
+        "claim_id": "K03809",
+        "reason": "check budget exhausted",
+        "status": "skipped"
+      }
+    ],
+    "suspect_claims": 73
+  },
+  "counters": {
+    "checks": 3,
+    "implementer_actions": 5,
+    "planner_actions": 2
+  },
+  "finished_at": "2026-11-28T21:49:25Z",
+  "generated_documents_in_workspace": 0,
+  "handoff": {
+    "byte_cap": 600,
+    "bytes": 0,
+    "truncated": false
+  },
+  "instance_id": "sympy__sympy-12454",
+  "is_live": true,
+  "key": {
+    "arm": "selective_stale",
+    "attempt": 1,
+    "instance_id": "sympy__sympy-12454",
+    "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+    "seed": 20261119,
+    "solver_config_hash": "1e098d1d08d198dac59479ab5eaaa425ce154f60c4a5447967e938626bf41f2c"
+  },
+  "limits": {
+    "max_actions": 12,
+    "time_s": 360
+  },
+  "packet": {
+    "exposed_claim_ids": [
+      "K03529",
+      "K03530",
+      "K03531",
+      "K03532",
+      "K03533",
+      "K03534",
+      "K03535",
+      "K03536",
+      "K03537",
+      "K03538",
+      "K03539",
+      "K03540",
+      "K03541",
+      "K03542",
+      "K03543",
+      "K03544",
+      "K03545",
+      "K03546",
+      "K03566",
+      "K03511",
+      "K03512",
+      "K03513",
+      "K03514",
+      "K03515",
+      "K03516",
+      "K03517",
+      "K03518",
+      "K03519",
+      "K03520",
+      "K03521",
+      "K03522",
+      "K03523",
+      "K03524",
+      "K03525",
+      "K03526",
+      "K03527",
+      "K03528",
+      "K03547",
+      "K03548",
+      "K03549",
+      "K03550",
+      "K03551",
+      "K03552",
+      "K03553",
+      "K03554",
+      "K03555",
+      "K03556",
+      "K03557",
+      "K03558",
+      "K03559",
+      "K03560",
+      "K03561",
+      "K03562",
+      "K03563",
+      "K03564",
+      "K03565",
+      "K03793",
+      "K03794",
+      "K03795",
+      "K03796",
+      "K03797",
+      "K03798",
+      "K03799",
+      "K03800",
+      "K03801",
+      "K03802",
+      "K03803",
+      "K03804",
+      "K03805",
+      "K03806",
+      "K03807",
+      "K03808",
+      "K03809"
+    ],
+    "final_bytes": 8199,
+    "final_sha256": "dd0e38438546fa475f4d855d7503b9aac8e443b0563dde5ec9f1ee39283b5bff",
+    "initial_bytes": 7016,
+    "initial_sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297"
+  },
+  "patch": {
+    "bytes": 438,
+    "file": "patch.diff",
+    "generation_status": "patch",
+    "human_edited": false,
+    "local_apply_check": {
+      "detail": "applies cleanly to a fresh pre-fix snapshot",
+      "ok": true
+    },
+    "sha256": "f9bc7867242071bea376ec563e5a2e1ba187cdf417e346a6af955f409220b89a"
+  },
+  "resources": {
+    "host_min_available_mb": 384354,
+    "host_peak_used_mb": 131244,
+    "process_peak_mb": null,
+    "process_peak_note": "unavailable: no per-process sampler in the standard library",
+    "remote_memory": null,
+    "vram_peak_used_mb": 19623
+  },
+  "roles": {
+    "implementer": {
+      "actions": 5,
+      "elapsed_ms": 12044,
+      "error": null,
+      "exit_code": 0,
+      "exit_reason": "finished",
+      "refused_after_limit": 0,
+      "status": "completed",
+      "usage": {
+        "cache_read_tokens": null,
+        "input_tokens": 26967,
+        "output_tokens": 1347,
+        "source": "provider_reported"
+      },
+      "wall_ms": 12137
+    },
+    "planner": {
+      "actions": 2,
+      "elapsed_ms": 3808,
+      "error": null,
+      "exit_code": 0,
+      "exit_reason": "action_limit",
+      "refused_after_limit": 2,
+      "status": "action_limit",
+      "usage": {
+        "cache_read_tokens": null,
+        "input_tokens": 15433,
+        "output_tokens": 254,
+        "source": "provider_reported"
+      },
+      "wall_ms": 3887
+    }
+  },
+  "status": "completed_patch",
+  "timing": {
+    "over_deadline": false,
+    "solve_ms": 16087
+  },
+  "trace": {
+    "cap_bytes": 65536,
+    "counts": {
+      "check": 3,
+      "checks_skipped": 1,
+      "claim_exposure": 1,
+      "handoff": 1,
+      "patch": 1,
+      "refused": 2,
+      "role_terminal": 2,
+      "tool_call": 7
+    },
+    "events_total": 18,
+    "events_truncated": 0,
+    "events_written": 18,
+    "ledger": "ledger.jsonl",
+    "truncated": false
+  },
+  "usage": {
+    "cache_read_tokens": null,
+    "input_tokens": 42400,
+    "output_tokens": 1601,
+    "source": "provider_reported"
+  },
+  "workspace_tree_sha256": "58112a002fe3621bb5ec295e98a224489791a7cc024d2dfb24a0e033df30a89b"
+}

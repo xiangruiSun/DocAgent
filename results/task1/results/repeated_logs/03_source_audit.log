@@ -1,0 +1,14 @@
+<unknown>:100: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:104: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:112: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:99: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:103: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:111: SyntaxWarning: invalid escape sequence '\s'
+PASS: _dump_date moved from werkzeug/_internal.py to werkzeug/http.py
+PASS: Retry.__init__ removed deprecated method_whitelist alias; allowed_methods remains
+PASS: serializer test file renamed, class preserved
+PASS: changed source bytes but exact same executable AST
+{
+  "source_audit_passed": true,
+  "case_count": 4
+}

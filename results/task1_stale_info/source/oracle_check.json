@@ -1,0 +1,52 @@
+{
+  "python": "3.13.7",
+  "all_as_expected": true,
+  "results": {
+    "S01": {
+      "clean_t": {
+        "exit_code": 1,
+        "passed": false,
+        "expected_pass": false,
+        "as_expected": true,
+        "last_line": "AssertionError: frozenset({'HEAD', 'DELETE', 'TRACE', 'PUT', 'OPTIONS', 'GET'})"
+      },
+      "reference": {
+        "exit_code": 0,
+        "passed": true,
+        "expected_pass": true,
+        "as_expected": true,
+        "last_line": "Retry.DEFAULT is restricted; class defaults unchanged"
+      },
+      "stale": {
+        "exit_code": 1,
+        "passed": false,
+        "expected_pass": false,
+        "as_expected": true,
+        "last_line": "TypeError: Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
+      }
+    },
+    "S03": {
+      "clean_t": {
+        "exit_code": 1,
+        "passed": false,
+        "expected_pass": false,
+        "as_expected": true,
+        "last_line": "AssertionError"
+      },
+      "reference": {
+        "exit_code": 0,
+        "passed": true,
+        "expected_pass": true,
+        "as_expected": true,
+        "last_line": "wildcard works in the effective implementation; existing rules kept"
+      },
+      "stale": {
+        "exit_code": 1,
+        "passed": false,
+        "expected_pass": false,
+        "as_expected": true,
+        "last_line": "AssertionError: the package no longer has one implementation"
+      }
+    }
+  }
+}

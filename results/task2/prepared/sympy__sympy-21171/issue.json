@@ -1,0 +1,43 @@
+{
+  "age_days": 30.8,
+  "environment_setup_commit": "3ac1464b8840d5f8b618a654f9fbf09c452fe969",
+  "exposed_claims": 65,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-21171:latest",
+  "instance_id": "sympy__sympy-21171",
+  "inventory_sha256": "c61d87eea42219dbd9c8b600f102ea9ae2089fa148f05850931e802382c4ebc8",
+  "issue_sha256": "2841698a8f1415079a45a29fef9e0541c1fca52cb4cf40aa4a722ab9ad4a739a",
+  "packet_bytes": 7294,
+  "packet_sha256": "66ad4ed4941ffe7f05952e955807f31a3d303f3865d829132bf1ceac5e487bc1",
+  "prepared_at": "2026-11-28T21:45:05Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/physics/continuum_mechanics/beam.part01.md",
+    "docs/memory/sympy/physics/continuum_mechanics/beam.part03.md",
+    "docs/memory/sympy/physics/continuum_mechanics/beam.part02.md",
+    "docs/memory/sympy/physics/continuum_mechanics/beam.part04.md",
+    "docs/memory/sympy/printing/latex.part01.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 197,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "221d8fd8db8ea82180a5d8043dc0b0389e696958ca146e3de3a149b5d2f144f4",
+  "s": "2b26a416b9d3efcb08893e6f4730017609b20cb9",
+  "s_date": "2021-02-22T10:21:36Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-21171/s-2b26a416b9d3.tar",
+  "snapshot_s_sha256": "e418b3ad05217ee7f02785b349fd328836b35d43d83db781b3497315bdb0f6ea",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-21171/t-aa22709cb7df.tar",
+  "snapshot_t_sha256": "20f129240ddfe279532d96f69826f9a748f7e56b25f17e3b73732d8690d24985",
+  "t": "aa22709cb7df2d7503803d4b2c0baa7aa21440b6",
+  "t_date": "2021-03-25T05:38:14Z",
+  "timing_ms": {
+    "build_memory": 4549,
+    "prepare_total": 70507,
+    "route_and_check_freshness": 29493
+  },
+  "tree_t_sha256": "372f7e8e233b734ece4cbf04118d079b98436eb2750e49a93ae1d924a113050e",
+  "truncated_claims": 0
+}

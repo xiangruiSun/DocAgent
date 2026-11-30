@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "pytest-dev__pytest-7373__source_only__seed20261119__a01:planner",
+  "role": "planner",
+  "status": "completed",
+  "exit_reason": "finished_after_action_limit",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3-coder:30b",
+    "version": "ollama 0.40.19",
+    "quantization": "Q4_K_M",
+    "location": "local",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "parameter_size": "30.5B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 2846,
+  "actions": 2,
+  "refused_after_limit": 1,
+  "usage": {
+    "input_tokens": 3865,
+    "output_tokens": 298,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "Based on my analysis, I need to examine the file `_pytest/mark/evaluate.py` which contains the `cached_eval` function that's causing the caching issue with skipif/xfail string conditions. The problem is that the caching key only uses the string itself rather than including the item's globals in the cache key, leading to incorrect evaluation results when the same string condition is used with different global contexts.\n\nThe fix should be to remove the caching mechanism from `cached_eval` and inline it into `MarkEvaluator._istrue` as suggested in the issue description. This will ensure that string conditions are evaluated with their proper global context each time rather than being cached incorrectly.",
+  "no_patch": null
+}

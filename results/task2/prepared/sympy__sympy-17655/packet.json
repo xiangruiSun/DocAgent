@@ -1,0 +1,157 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7292,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sympy/geometry/point.py"
+      ],
+      "claim_ids": [
+        "K03515",
+        "K03516",
+        "K03517",
+        "K03518",
+        "K03519",
+        "K03520",
+        "K03521",
+        "K03522",
+        "K03523",
+        "K03524",
+        "K03525",
+        "K03526",
+        "K03527",
+        "K03528",
+        "K03529",
+        "K03530",
+        "K03531",
+        "K03532",
+        "K03533",
+        "K03534"
+      ],
+      "covers": "sympy/geometry/point.py",
+      "doc_path": "docs/memory/sympy/geometry/point.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 200.856,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/geometry/point.py"
+      ],
+      "claim_ids": [
+        "K03535",
+        "K03536",
+        "K03537",
+        "K03538",
+        "K03539",
+        "K03540",
+        "K03541",
+        "K03542",
+        "K03543",
+        "K03544",
+        "K03545",
+        "K03546",
+        "K03547",
+        "K03548",
+        "K03549",
+        "K03550",
+        "K03551",
+        "K03552",
+        "K03553"
+      ],
+      "covers": "sympy/geometry/point.py",
+      "doc_path": "docs/memory/sympy/geometry/point.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 193.312,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01978",
+        "K01979",
+        "K01980",
+        "K01981",
+        "K01982"
+      ],
+      "covers": "sympy/core/sympify.py",
+      "doc_path": "docs/memory/sympy/core/sympify.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 161.591,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/geometry/line.py"
+      ],
+      "claim_ids": [
+        "K03430",
+        "K03431",
+        "K03432",
+        "K03433",
+        "K03434",
+        "K03435",
+        "K03436",
+        "K03437",
+        "K03438",
+        "K03439",
+        "K03440",
+        "K03441",
+        "K03442",
+        "K03443",
+        "K03444",
+        "K03445",
+        "K03446",
+        "K03447",
+        "K03448"
+      ],
+      "covers": "sympy/geometry/line.py",
+      "doc_path": "docs/memory/sympy/geometry/line.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 148.547,
+      "stale": true
+    },
+    {
+      "changed_files": [
+        "sympy/geometry/line.py"
+      ],
+      "claim_ids": [
+        "K03449",
+        "K03450",
+        "K03451",
+        "K03452",
+        "K03453",
+        "K03454",
+        "K03455",
+        "K03456",
+        "K03457",
+        "K03458",
+        "K03459",
+        "K03460",
+        "K03461",
+        "K03462",
+        "K03463",
+        "K03464",
+        "K03465",
+        "K03466",
+        "K03467",
+        "K03468"
+      ],
+      "covers": "sympy/geometry/line.py",
+      "doc_path": "docs/memory/sympy/geometry/line.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 143.326,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "8dd3c357bdc14aa41b2088fd6c069316fad70088b678c191ae39fc6c14d7b6b8",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

@@ -1,0 +1,43 @@
+{
+  "age_days": 30.0,
+  "environment_setup_commit": "fd40404e72921b9e52a5f9582246e4a6cd96c431",
+  "exposed_claims": 58,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-22714:latest",
+  "instance_id": "sympy__sympy-22714",
+  "inventory_sha256": "6652f6c784f14ca63afc10f63b99ff152288fb89dd8a30ed796da7c9a464a736",
+  "issue_sha256": "8f4d48e9d985d6bbdd7b61fbdf1342c381f26da9849ebd45c4b78252fdaf1f11",
+  "packet_bytes": 6144,
+  "packet_sha256": "d47fc2e39962be9f29ca378e2a96cc362876b7201cc8f404b6436b445e97e7bf",
+  "prepared_at": "2026-11-28T21:31:09Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/parsing/sympy_parser.part02.md",
+    "docs/memory/sympy/core/sympify.part01.md",
+    "docs/memory/sympy/parsing/sympy_parser.part01.md",
+    "docs/memory/sympy/geometry/point.part02.md",
+    "docs/memory/sympy/parsing/sympy_parser.part03.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 420,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "4e10ab446ad938a4a3dd19b68494fb74100a9103f25e580609e9102a7477cb7f",
+  "s": "b2b13055cf15368bafc6bd80c44a865eb86b105b",
+  "s_date": "2021-11-19T18:20:56Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-22714/s-b2b13055cf15.tar",
+  "snapshot_s_sha256": "dfd47e8ff7b9dc33b2cad55f12f514a8ac8c561b761480cd560518b79d7fed6e",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-22714/t-3ff4717b6aef.tar",
+  "snapshot_t_sha256": "eccad044c6262f6d97d8bf64f100015de8833aa20b5163ab56d9c897a5eb358a",
+  "t": "3ff4717b6aef6086e78f01cdfa06f64ae23aed7e",
+  "t_date": "2021-12-19T18:58:20Z",
+  "timing_ms": {
+    "build_memory": 4300,
+    "prepare_total": 139423,
+    "route_and_check_freshness": 31303
+  },
+  "tree_t_sha256": "ca6ef595e99a7e103d957c4c53c954e7dcf3ac0beaa30ec1cedbb7642b36cc87",
+  "truncated_claims": 0
+}

@@ -1,0 +1,43 @@
+{
+  "age_days": 32.3,
+  "environment_setup_commit": "50b81f9f6be151014501ffac44e5dc6b2416938f",
+  "exposed_claims": 73,
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-12454:latest",
+  "instance_id": "sympy__sympy-12454",
+  "inventory_sha256": "a83fc3c17d14856e4bb01032651046a8cb19aca5e52aa277195334114a1b8e6b",
+  "issue_sha256": "4c91e9e270f43ad1dbf54d901410335356d3a309fbe5070958e3e7c5bad12935",
+  "packet_bytes": 7016,
+  "packet_sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297",
+  "prepared_at": "2026-11-28T21:24:57Z",
+  "repo": "sympy/sympy",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/sympy/matrices/dense.part02.md",
+    "docs/memory/sympy/matrices/dense.part04.md",
+    "docs/memory/sympy/matrices/dense.part01.md",
+    "docs/memory/sympy/matrices/dense.part03.md",
+    "docs/memory/sympy/matrices/matrices.part01.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 133,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "67d0a70c4bae24627b71d2b8fb4bc0c1bc6527a959d7cb29e06ead44da6f0e61",
+  "s": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+  "s_date": "2017-02-26T11:48:20Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-12454/s-d60497958f6d.tar",
+  "snapshot_s_sha256": "c4769d5dd9b497d604f5c8191557de617c26f5f5dca3618e13534cc416ec62c0",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/sympy__sympy-12454/t-d3fcdb72bfcb.tar",
+  "snapshot_t_sha256": "8e66d40a9f433722030c3a640b49df2bf8cb36dcbdcdc7789ad83ea3bfb53fe9",
+  "t": "d3fcdb72bfcbb560eb45264ac1c03f359436edef",
+  "t_date": "2017-03-30T19:27:10Z",
+  "timing_ms": {
+    "build_memory": 1540,
+    "prepare_total": 89187,
+    "route_and_check_freshness": 67108
+  },
+  "tree_t_sha256": "58112a002fe3621bb5ec295e98a224489791a7cc024d2dfb24a0e033df30a89b",
+  "truncated_claims": 0
+}

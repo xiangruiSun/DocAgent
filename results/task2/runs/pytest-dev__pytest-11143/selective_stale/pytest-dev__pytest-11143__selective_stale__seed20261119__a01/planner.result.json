@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "pytest-dev__pytest-11143__selective_stale__seed20261119__a01:planner",
+  "role": "planner",
+  "status": "completed",
+  "exit_reason": "finished_after_action_limit",
+  "error": null,
+  "is_live": true,
+  "backend": {
+    "agent": "toolloop-1",
+    "model": "qwen3-coder:30b",
+    "version": "ollama 0.40.19",
+    "quantization": "Q4_K_M",
+    "location": "local",
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11435",
+    "parameter_size": "30.5B"
+  },
+  "capabilities": {
+    "can_reset_session": true,
+    "can_limit_time": true,
+    "can_count_actions": true,
+    "can_capture_diff": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "elapsed_ms": 7502,
+  "actions": 2,
+  "refused_after_limit": 1,
+  "usage": {
+    "input_tokens": 26942,
+    "output_tokens": 546,
+    "cache_read_tokens": null,
+    "source": "provider_reported"
+  },
+  "final_answer": "The issue is in `src/_pytest/assertion/rewrite.py` at line 760 in the `is_rewrite_disabled` method. The error occurs because when a Python file starts with a number (like `1`), the AST parser treats it as a statement rather than a docstring, and this integer value gets passed to the `is_rewrite_disabled` function where it's checked for membership with `\"PYTEST_DONT_REWRITE\"` using the `in` operator. Since integers are not iterable, this causes a TypeError.\n\nThe fix needs to ensure that the `docstring` parameter is properly checked to be a string before attempting the `in` operation. The method signature shows `is_rewrite_disabled(docstring: str)` but the actual value being passed can be an integer when the file starts with a number.\n\nFile to change: `src/_pytest/assertion/rewrite.py`\nMethod to modify: `is_rewrite_disabled` (around line 760)\nChange: Add a type check to ensure docstring is a string before using `in` operator",
+  "no_patch": null
+}

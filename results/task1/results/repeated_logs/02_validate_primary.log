@@ -1,0 +1,11 @@
+<unknown>:100: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:104: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:112: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:99: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:103: SyntaxWarning: invalid escape sequence '\s'
+<unknown>:111: SyntaxWarning: invalid escape sequence '\s'
+OK   C01 moved_owner: s=supported t=unresolved change=natural_commit note=researcher_authored expected_answer=recorded
+OK   C02 interface_drift: s=supported t=contradicted change=natural_commit note=researcher_authored expected_answer=missing
+OK   C03 obsolete_test: s=supported t=unresolved change=natural_commit note=researcher_authored expected_answer=recorded
+OK   C04 harmless_change: s=supported t=supported change=natural_commit note=researcher_authored expected_answer=missing
+manifest schema valid; 4/4 cases have a claim supported at s

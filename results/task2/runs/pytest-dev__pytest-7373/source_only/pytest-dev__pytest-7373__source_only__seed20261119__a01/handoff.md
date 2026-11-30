@@ -1,0 +1,3 @@
+Based on my analysis, I need to examine the file `_pytest/mark/evaluate.py` which contains the `cached_eval` function that's causing the caching issue with skipif/xfail string conditions. The problem is that the caching key only uses the string itself rather than including the item's globals in the cache key, leading to incorrect evaluation results when the same string condition is used with different global contexts.
+
+The fix should be to remove the caching mechanism from `cached_eval` and inline it into `MarkEvaluator._istrue` as suggested in the issue description. This will ensure that stri

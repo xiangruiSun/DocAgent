@@ -1,0 +1,42 @@
+{
+  "age_days": 30.1,
+  "environment_setup_commit": "d5843f89d3c008ddcb431adbc335b080a79e617e",
+  "exposed_claims": 63,
+  "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5413:latest",
+  "instance_id": "pytest-dev__pytest-5413",
+  "inventory_sha256": "315f2cc28675d567edbf1f88f2cb9addd7d8280d413228dd5416405bbc337fc4",
+  "issue_sha256": "d07de38ad8ef1399524db3d22cd5127e01ba3242e1c48cc37d5b397598d1b94d",
+  "packet_bytes": 6173,
+  "packet_sha256": "ba6583a9f5cf2f7422ea21c14eedc6c0d33927c30210afaba2813631b186dfac",
+  "prepared_at": "2026-11-28T21:22:13Z",
+  "repo": "pytest-dev/pytest",
+  "revision_rule": "nearest first-parent ancestor >= 30 days before t",
+  "routed_documents": [
+    "docs/memory/src/_pytest/python.part02.md",
+    "docs/memory/src/_pytest/config/argparsing.part02.md",
+    "docs/memory/src/_pytest/python_api.part01.md",
+    "docs/memory/src/_pytest/pytester.part05.md"
+  ],
+  "router": {
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "helper_version": "0.14.2",
+    "stale_documents_total": 92,
+    "status": "bootstrap-incomplete"
+  },
+  "row_sha256": "937c4b63daa82ba15e6dc44ae18e64c64d87e498c51ec27a2ff7c8c9e52127f7",
+  "s": "1d466d0aa7ae871b6eb09ddd6cd80fd04b73aeca",
+  "s_date": "2019-05-07T13:02:12Z",
+  "snapshot_s": "/workspace/docagent-task2/.cache/snapshots/pytest-dev__pytest-5413/s-1d466d0aa7ae.tar",
+  "snapshot_s_sha256": "60c11caddf21fadeef6e4ca1e11587f2bcf9318d359ab2b6cef001387e7f48aa",
+  "snapshot_t": "/workspace/docagent-task2/.cache/snapshots/pytest-dev__pytest-5413/t-450d2646233c.tar",
+  "snapshot_t_sha256": "54bad1bd185ee8a4e5c387b0b0c7fd628e0e443b65e36fab05a9e5dcabb072d8",
+  "t": "450d2646233c670654744d3d24330b69895bb9d2",
+  "t_date": "2019-06-06T15:04:32Z",
+  "timing_ms": {
+    "build_memory": 164,
+    "prepare_total": 7327,
+    "route_and_check_freshness": 1533
+  },
+  "tree_t_sha256": "de531995a2ef75fe03dc40090dc288817f7e6bbb6dae996f075cea687825dd70",
+  "truncated_claims": 0
+}

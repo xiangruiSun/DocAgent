@@ -1,0 +1,74 @@
+[
+  {
+    "claim_id": "K12358",
+    "evidence": "no definition of ElementwiseApplyFunction._hashable_content in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.matrices.expressions.applyfunc.ElementwiseApplyFunction._hashable_content(self)`",
+    "path": "sympy/matrices/expressions/applyfunc.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.matrices.expressions.applyfunc.ElementwiseApplyFunction._hashable_content"
+  },
+  {
+    "claim_id": "K12362",
+    "evidence": "no definition of ElementwiseApplyFunction.func in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.matrices.expressions.applyfunc.ElementwiseApplyFunction.func(self)`",
+    "path": "sympy/matrices/expressions/applyfunc.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.matrices.expressions.applyfunc.ElementwiseApplyFunction.func"
+  },
+  {
+    "claim_id": "K17886",
+    "evidence": "line 2527: def latex(expr, fold_frac_powers=False, fold_func_brackets=False, fold_short_frac=None, inv_trig_style='abbreviated', itex=False, ln_notation=False, long_frac_ratio=None, mat_delim='[', mat_str=None, mode='plain', mul_symbol=None, order=None, symbol_names=None, root_notation=True, mat_symbol_style='plain', imaginary_unit='i', gothic_re_im=False, decimal_separator='period', perm_cyclic=True)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.printing.latex.latex(expr, fold_frac_powers=False, fold_func_brackets=False, fold_short_frac=None, inv_trig_style='abbreviated', itex=False, ln_notation=False, long_frac_ratio=None, mat_delim='[', mat_str=None, mode='plain', mul_symbol=None, order=None, symbol_names=None, root_notation=True, mat_symbol_style='plain', imaginary_unit='i', gothic_re_im=False, decimal_separator='period')`",
+    "path": "sympy/printing/latex.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.printing.latex.latex"
+  },
+  {
+    "claim_id": "K18409",
+    "evidence": "line 2653: def pretty_print(expr, **kwargs)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.printing.pretty.pretty.pretty_print(expr, wrap_line=True, num_columns=None, use_unicode=None, full_prec='auto', order=None, use_unicode_sqrt_char=True, root_notation=True, mat_symbol_style='plain', imaginary_unit='i')`",
+    "path": "sympy/printing/pretty/pretty.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.printing.pretty.pretty.pretty_print"
+  },
+  {
+    "claim_id": "K18639",
+    "evidence": "no definition of RustCodePrinter._print_Matrix in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.printing.rust.RustCodePrinter._print_Matrix(self, expr)`",
+    "path": "sympy/printing/rust.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.printing.rust.RustCodePrinter._print_Matrix"
+  },
+  {
+    "claim_id": "K19104",
+    "evidence": "no definition of Set.is_empty in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sympy.sets.sets.Set.is_empty(self)`",
+    "path": "sympy/sets/sets.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sympy.sets.sets.Set.is_empty"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "claims_at_s": 22976,
+  "claims_not_supported_at_t": 5,
+  "contradicted": 5,
+  "contradicted_exposed": [],
+  "contradicted_mentioned": [],
+  "contradicted_mentioned_exposed": [],
+  "documents_at_s": 1829,
+  "instance_id": "sympy__sympy-22840",
+  "router_miss": false,
+  "scope_files_changed_s_to_t": 69,
+  "skipped_ambiguous": 173,
+  "skipped_files": [],
+  "stale_documents_routed": 0
+}

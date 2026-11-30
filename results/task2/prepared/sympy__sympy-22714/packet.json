@@ -1,0 +1,130 @@
+{
+  "byte_cap": 8000,
+  "bytes": 6144,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [
+        "sympy/parsing/sympy_parser.py"
+      ],
+      "claim_ids": [
+        "K13523",
+        "K13524",
+        "K13525",
+        "K13526",
+        "K13527",
+        "K13528",
+        "K13529",
+        "K13530",
+        "K13531",
+        "K13532",
+        "K13533",
+        "K13534",
+        "K13535",
+        "K13536"
+      ],
+      "covers": "sympy/parsing/sympy_parser.py",
+      "doc_path": "docs/memory/sympy/parsing/sympy_parser.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 244.545,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01900",
+        "K01901",
+        "K01902",
+        "K01903",
+        "K01904",
+        "K01905"
+      ],
+      "covers": "sympy/core/sympify.py",
+      "doc_path": "docs/memory/sympy/core/sympify.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 217.019,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/parsing/sympy_parser.py"
+      ],
+      "claim_ids": [
+        "K13508",
+        "K13509",
+        "K13510",
+        "K13511",
+        "K13512",
+        "K13513",
+        "K13514",
+        "K13515",
+        "K13516",
+        "K13517",
+        "K13518",
+        "K13519",
+        "K13520",
+        "K13521",
+        "K13522"
+      ],
+      "covers": "sympy/parsing/sympy_parser.py",
+      "doc_path": "docs/memory/sympy/parsing/sympy_parser.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 216.433,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K03630",
+        "K03631",
+        "K03632",
+        "K03633",
+        "K03634",
+        "K03635",
+        "K03636",
+        "K03637",
+        "K03638",
+        "K03639",
+        "K03640",
+        "K03641",
+        "K03642",
+        "K03643",
+        "K03644",
+        "K03645",
+        "K03646",
+        "K03647",
+        "K03648",
+        "K03649"
+      ],
+      "covers": "sympy/geometry/point.py",
+      "doc_path": "docs/memory/sympy/geometry/point.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 201.824,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/parsing/sympy_parser.py"
+      ],
+      "claim_ids": [
+        "K13537",
+        "K13538",
+        "K13539"
+      ],
+      "covers": "sympy/parsing/sympy_parser.py",
+      "doc_path": "docs/memory/sympy/parsing/sympy_parser.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 199.356,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "d47fc2e39962be9f29ca378e2a96cc362876b7201cc8f404b6436b445e97e7bf",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

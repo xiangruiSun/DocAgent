@@ -1,0 +1,113 @@
+{
+  "created_utc": "2026-11-25T21:15:30.877111+00:00",
+  "requested_model": "qwen3:8b",
+  "docagent_sha": "d44ab1bb365fb7c151577dbd321a52fbf06d38ae",
+  "experiment_wrapper_sha": "bb926871b1f747455853071fbeb5e013792bf03c",
+  "case_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "expected_live_sessions": 8,
+  "observed_live_sessions": 8,
+  "all_sessions_recorded_live": true,
+  "missing_arms": [],
+  "initial_packet_mismatches": [],
+  "stages": {
+    "00_setup": "skipped",
+    "01_smoke": "0",
+    "02_validate": "0",
+    "03_source_audit": "0",
+    "04_demo": "skipped",
+    "10_C01": "0",
+    "10_C02": "0",
+    "10_C03": "0",
+    "10_C04": "0",
+    "20_report": "0"
+  },
+  "arms": [
+    {
+      "case_id": "C01",
+      "arm": "blind",
+      "attempt_id": "C01-blind-20261125T210913-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "fail",
+      "initial_packet_sha256": "8630149db51d872b296b242a35b52a10f2bafd5b398925c46ca94bbd9378bd5e"
+    },
+    {
+      "case_id": "C01",
+      "arm": "checked",
+      "attempt_id": "C01-checked-20261125T211332-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "fail",
+      "initial_packet_sha256": "8630149db51d872b296b242a35b52a10f2bafd5b398925c46ca94bbd9378bd5e"
+    },
+    {
+      "case_id": "C02",
+      "arm": "blind",
+      "attempt_id": "C02-blind-20261125T211430-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "pass",
+      "initial_packet_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af"
+    },
+    {
+      "case_id": "C02",
+      "arm": "checked",
+      "attempt_id": "C02-checked-20261125T211339-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "pass",
+      "initial_packet_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af"
+    },
+    {
+      "case_id": "C03",
+      "arm": "blind",
+      "attempt_id": "C03-blind-20261125T211458-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "fail",
+      "initial_packet_sha256": "2fcc17ca761d84638c7012e7278b197f27e6937953cd9422a24f097986d0ec58"
+    },
+    {
+      "case_id": "C03",
+      "arm": "checked",
+      "attempt_id": "C03-checked-20261125T211518-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "pass",
+      "initial_packet_sha256": "2fcc17ca761d84638c7012e7278b197f27e6937953cd9422a24f097986d0ec58"
+    },
+    {
+      "case_id": "C04",
+      "arm": "blind",
+      "attempt_id": "C04-blind-20261125T211527-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "pass",
+      "initial_packet_sha256": "9fd41572e0c7e93bac43c3629726508c1f49f31d3f2158a637bd85c6b3aef4ca"
+    },
+    {
+      "case_id": "C04",
+      "arm": "checked",
+      "attempt_id": "C04-checked-20261125T211520-01",
+      "is_live": true,
+      "model": "qwen3:8b",
+      "terminal_status": "completed",
+      "oracle_verdict": "pass",
+      "initial_packet_sha256": "9fd41572e0c7e93bac43c3629726508c1f49f31d3f2158a637bd85c6b3aef4ca"
+    }
+  ],
+  "provenance": "historical natural commits; researcher-authored notes and tasks",
+  "interpretation": "Live sessions do NOT imply a successful solution; use oracle_verdict. C01 and C03 grade localization answers; C03 does not execute pytest. The checker is experimental and not part of the released DocAgent skill."
+}

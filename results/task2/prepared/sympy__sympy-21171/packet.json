@@ -1,0 +1,133 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7294,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13536",
+        "K13537",
+        "K13538",
+        "K13539",
+        "K13540",
+        "K13541",
+        "K13542",
+        "K13543",
+        "K13544",
+        "K13545",
+        "K13546",
+        "K13547",
+        "K13548",
+        "K13549"
+      ],
+      "covers": "sympy/physics/continuum_mechanics/beam.py",
+      "doc_path": "docs/memory/sympy/physics/continuum_mechanics/beam.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 321.16,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13565",
+        "K13566",
+        "K13567",
+        "K13568",
+        "K13569",
+        "K13570",
+        "K13571",
+        "K13572",
+        "K13573",
+        "K13574",
+        "K13575",
+        "K13576",
+        "K13577",
+        "K13578",
+        "K13579"
+      ],
+      "covers": "sympy/physics/continuum_mechanics/beam.py",
+      "doc_path": "docs/memory/sympy/physics/continuum_mechanics/beam.part03.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 299.893,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13550",
+        "K13551",
+        "K13552",
+        "K13553",
+        "K13554",
+        "K13555",
+        "K13556",
+        "K13557",
+        "K13558",
+        "K13559",
+        "K13560",
+        "K13561",
+        "K13562",
+        "K13563",
+        "K13564"
+      ],
+      "covers": "sympy/physics/continuum_mechanics/beam.py",
+      "doc_path": "docs/memory/sympy/physics/continuum_mechanics/beam.part02.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 260.347,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K13580",
+        "K13581",
+        "K13582",
+        "K13583"
+      ],
+      "covers": "sympy/physics/continuum_mechanics/beam.py",
+      "doc_path": "docs/memory/sympy/physics/continuum_mechanics/beam.part04.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 255.011,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/printing/latex.py"
+      ],
+      "claim_ids": [
+        "K18164",
+        "K18165",
+        "K18166",
+        "K18167",
+        "K18168",
+        "K18169",
+        "K18170",
+        "K18171",
+        "K18172",
+        "K18173",
+        "K18174",
+        "K18175",
+        "K18176",
+        "K18177",
+        "K18178",
+        "K18179",
+        "K18180"
+      ],
+      "covers": "sympy/printing/latex.py",
+      "doc_path": "docs/memory/sympy/printing/latex.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 223.808,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "66ad4ed4941ffe7f05952e955807f31a3d303f3865d829132bf1ceac5e487bc1",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

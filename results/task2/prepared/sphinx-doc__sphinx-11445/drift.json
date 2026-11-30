@@ -1,0 +1,122 @@
+[
+  {
+    "claim_id": "K00352",
+    "evidence": "no definition of check_anchor in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.builders.linkcheck.check_anchor(response: requests.requests.Response, anchor: str)`",
+    "path": "sphinx/builders/linkcheck.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.builders.linkcheck.check_anchor"
+  },
+  {
+    "claim_id": "K00358",
+    "evidence": "line 191: def HyperlinkAvailabilityChecker.__init__(self, config: Config)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.builders.linkcheck.HyperlinkAvailabilityChecker.__init__(self, env: BuildEnvironment, config: Config)`",
+    "path": "sphinx/builders/linkcheck.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.builders.linkcheck.HyperlinkAvailabilityChecker.__init__"
+  },
+  {
+    "claim_id": "K00363",
+    "evidence": "line 255: def HyperlinkAvailabilityCheckWorker.__init__(self, config: Config, rqueue: Queue[CheckResult], wqueue: Queue[CheckRequest], rate_limits: dict[str, RateLimit])",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.builders.linkcheck.HyperlinkAvailabilityCheckWorker.__init__(self, env: BuildEnvironment, config: Config, rqueue: Queue[CheckResult], wqueue: Queue[CheckRequest], rate_limits: dict[str, RateLimit])`",
+    "path": "sphinx/builders/linkcheck.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.builders.linkcheck.HyperlinkAvailabilityCheckWorker.__init__"
+  },
+  {
+    "claim_id": "K00365",
+    "evidence": "line 456: def HyperlinkAvailabilityCheckWorker.limit_rate(self, response_url: str, retry_after: str)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.builders.linkcheck.HyperlinkAvailabilityCheckWorker.limit_rate(self, response: Response)`",
+    "path": "sphinx/builders/linkcheck.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.builders.linkcheck.HyperlinkAvailabilityCheckWorker.limit_rate"
+  },
+  {
+    "claim_id": "K01558",
+    "evidence": "line 58: ENV_VERSION = 58",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "default `sphinx.environment.ENV_VERSION = 57`",
+    "path": "sphinx/environment/__init__.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.environment.ENV_VERSION"
+  },
+  {
+    "claim_id": "K02846",
+    "evidence": "line 20: def ignore_insecure_warning(verify: bool)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.requests.ignore_insecure_warning(**kwargs: Any)`",
+    "path": "sphinx/util/requests.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.requests.ignore_insecure_warning"
+  },
+  {
+    "claim_id": "K02847",
+    "evidence": "line 28: def _get_tls_cacert(url: str, certs: str | dict[str, str] | None)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.requests._get_tls_cacert(url: str, config: Config)`",
+    "path": "sphinx/util/requests.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.requests._get_tls_cacert"
+  },
+  {
+    "claim_id": "K02848",
+    "evidence": "no definition of _get_user_agent in the current file; new location unknown",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.requests._get_user_agent(config: Config)`",
+    "path": "sphinx/util/requests.py",
+    "repairable": false,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.requests._get_user_agent"
+  },
+  {
+    "claim_id": "K02849",
+    "evidence": "line 42: def get(url: str, _user_agent: str='', _tls_info: tuple[bool, str | dict[str, str] | None]=(), **kwargs: Any)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.requests.get(url: str, **kwargs: Any)`",
+    "path": "sphinx/util/requests.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.requests.get"
+  },
+  {
+    "claim_id": "K02850",
+    "evidence": "line 62: def head(url: str, _user_agent: str='', _tls_info: tuple[bool, str | dict[str, str] | None]=(), **kwargs: Any)",
+    "exposed": false,
+    "mentioned_in_issue": false,
+    "old_text": "signature `sphinx.util.requests.head(url: str, **kwargs: Any)`",
+    "path": "sphinx/util/requests.py",
+    "repairable": true,
+    "routed": false,
+    "status": "contradicted",
+    "symbol": "sphinx.util.requests.head"
+  }
+]

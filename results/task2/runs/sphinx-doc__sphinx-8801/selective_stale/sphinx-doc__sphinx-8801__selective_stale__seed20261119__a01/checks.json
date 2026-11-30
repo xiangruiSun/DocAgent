@@ -1,0 +1,326 @@
+{
+  "check_ms": 5,
+  "checker": "experimental-claim-checker-1",
+  "checks": 3,
+  "decisions": [
+    {
+      "check_ms": 1,
+      "claim_id": "K01746",
+      "evidence": "line 55: def DocumenterBridge.__init__(self, env: BuildEnvironment, reporter: Reporter, options: Options, lineno: int, state: Any=None)",
+      "line": 55,
+      "old_text": "signature `sphinx.ext.autodoc.directive.DocumenterBridge.__init__(self, env: BuildEnvironment, reporter: Reporter, options: Options, lineno: int, state: Any=None)`",
+      "path": "sphinx/ext/autodoc/directive.py",
+      "policy_action": "reuse",
+      "repair_text": null,
+      "status": "supported",
+      "symbol": "sphinx.ext.autodoc.directive.DocumenterBridge.__init__"
+    },
+    {
+      "check_ms": 1,
+      "claim_id": "K01747",
+      "evidence": "line 74: def DocumenterBridge.warn(self, msg: str)",
+      "line": 74,
+      "old_text": "signature `sphinx.ext.autodoc.directive.DocumenterBridge.warn(self, msg: str)`",
+      "path": "sphinx/ext/autodoc/directive.py",
+      "policy_action": "reuse",
+      "repair_text": null,
+      "status": "supported",
+      "symbol": "sphinx.ext.autodoc.directive.DocumenterBridge.warn"
+    },
+    {
+      "check_ms": 1,
+      "claim_id": "K01748",
+      "evidence": "line 84: def process_documenter_options(documenter: 'Type[Documenter]', config: Config, options: Dict)",
+      "line": 84,
+      "old_text": "signature `sphinx.ext.autodoc.directive.process_documenter_options(documenter: 'Type[Documenter]', config: Config, options: Dict)`",
+      "path": "sphinx/ext/autodoc/directive.py",
+      "policy_action": "reuse",
+      "repair_text": null,
+      "status": "supported",
+      "symbol": "sphinx.ext.autodoc.directive.process_documenter_options"
+    }
+  ],
+  "skipped": [
+    {
+      "claim_id": "K01749",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01750",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01641",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01642",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01643",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01644",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01645",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01646",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01647",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01648",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01649",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01650",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01651",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01652",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01653",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01654",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01655",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01656",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01957",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01958",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01959",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01960",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01961",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01962",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01963",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01964",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01965",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01966",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01967",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01968",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01969",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01970",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01971",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01972",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01973",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01974",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01975",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01976",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01977",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01978",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01979",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01980",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01981",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01982",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01983",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01984",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01985",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01986",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01987",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01988",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01989",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01990",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01991",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01992",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01993",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    },
+    {
+      "claim_id": "K01994",
+      "reason": "check budget exhausted",
+      "status": "skipped"
+    }
+  ],
+  "suspect_claims": 59
+}

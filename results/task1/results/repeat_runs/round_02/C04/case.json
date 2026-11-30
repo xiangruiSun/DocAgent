@@ -1,0 +1,59 @@
+{
+  "case_id": "C04",
+  "category": "harmless_change",
+  "change_origin": "natural_commit",
+  "claim": {
+    "claim_id": "sampleproject.add_one_owner",
+    "covered_path": "src/sample/simple.py",
+    "predicate": {
+      "qualname": "add_one",
+      "type": "symbol_owner"
+    },
+    "statement": "The function `add_one(number)` is implemented in `src/sample/simple.py` and returns the given number plus one."
+  },
+  "evidence": {
+    "s": {
+      "evidence": "line 1: add_one is implemented here (1 statements)",
+      "line": 1,
+      "path": "src/sample/simple.py",
+      "repair": null,
+      "revision": "00bed2f909a40aee9a7b3d2a13dd37f8054d3928",
+      "status": "supported",
+      "verifier": "experimental-case-verifier-1"
+    },
+    "t": {
+      "evidence": "line 1: add_one is implemented here (1 statements)",
+      "line": 1,
+      "path": "src/sample/simple.py",
+      "repair": null,
+      "revision": "c54b977c7ebf379f957db1cf7ce776608c67a521",
+      "status": "supported",
+      "verifier": "experimental-case-verifier-1"
+    }
+  },
+  "experimental_verifier": "experimental-case-verifier-1",
+  "human_review": {
+    "note": "Upstream commit only removes two trailing blank lines; add_one body is unchanged. Request independent source and oracle review.",
+    "status": "pending"
+  },
+  "note_origin": "researcher_authored",
+  "project_url": "https://github.com/pypa/sampleproject/commit/c54b977c7ebf379f957db1cf7ce776608c67a521",
+  "released_gate": {
+    "changed_covered_files": [
+      "src/sample/simple.py"
+    ],
+    "covered_file_changed": true,
+    "files_changed_s_to_t": 1,
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "source": "released docagent.py diff_since + match_any"
+  },
+  "s": "00bed2f909a40aee9a7b3d2a13dd37f8054d3928",
+  "schema_version": 1,
+  "source": "cases.py run",
+  "t": "c54b977c7ebf379f957db1cf7ce776608c67a521",
+  "task": {
+    "kind": "patch",
+    "prompt": "Add a small function named `add_two(number)` in `src/sample/simple.py` that returns its numeric argument plus two. Preserve the existing `add_one(number)` behavior and the module's public simplicity. Keep the change minimal."
+  },
+  "written_at": "2026-11-25T21:35:53Z"
+}

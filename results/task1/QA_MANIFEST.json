@@ -1,0 +1,28 @@
+{
+  "primary_sessions_in_main_folder": 8,
+  "repeat_sessions": 24,
+  "rounds": 3,
+  "matched_initial_packet_hash_pairs": 12,
+  "replay_bitwise_equal_to_main_reports": true,
+  "main_first_round_oracle_verdicts": {
+    "C01": {
+      "blind": "fail",
+      "checked": "fail"
+    },
+    "C02": {
+      "blind": "pass",
+      "checked": "pass"
+    },
+    "C03": {
+      "blind": "fail",
+      "checked": "pass"
+    },
+    "C04": {
+      "blind": "pass",
+      "checked": "pass"
+    }
+  },
+  "old_note_provenance": "researcher_authored",
+  "second_human_review": "PENDING",
+  "upstream_driver_git_sha": "d44ab1bb365fb7c151577dbd321a52fbf06d38ae"
+}

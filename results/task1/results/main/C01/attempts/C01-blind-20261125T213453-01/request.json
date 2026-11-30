@@ -1,0 +1,33 @@
+{
+  "backend": {
+    "api_key_env": null,
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "location": "runpod",
+    "model": "qwen3:8b",
+    "num_ctx": 16384,
+    "quantization": null,
+    "seed": 20261119,
+    "temperature": 0,
+    "think": false
+  },
+  "context_paths": [
+    "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C01/attempts/C01-blind-20261125T213453-01/packet_final.md"
+  ],
+  "handoff_path": null,
+  "issue_text": "Identify the repository-relative Python file and function that currently implement the common date-string formatter used by both the HTTP-date and cookie-date helpers. Report the exact file path and function name; do not edit code.",
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "out": {
+    "events": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C01/attempts/C01-blind-20261125T213453-01/agent.events.jsonl",
+    "result": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C01/attempts/C01-blind-20261125T213453-01/agent.result.json"
+  },
+  "prompt_path": "/workspace/docagent-task1/repeat_batches/20261125T213451Z-5947/runs/primary/round_01/C01/attempts/C01-blind-20261125T213453-01/prompt.txt",
+  "read_only": true,
+  "role": "solver",
+  "run_id": "C01-blind-20261125T213453-01",
+  "schema_version": 1,
+  "workspace": "/tmp/case-ws-aubrc15c/ws"
+}

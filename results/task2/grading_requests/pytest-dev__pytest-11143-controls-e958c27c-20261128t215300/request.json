@@ -1,0 +1,18 @@
+{
+  "controls": [
+    "base_control",
+    "gold_control"
+  ],
+  "created_at": "2026-11-28T21:53:00Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "pytest-dev__pytest-11143",
+  "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+  "max_workers": 1,
+  "predictions": [],
+  "request_id": "pytest-dev__pytest-11143-controls-e958c27c-20261128t215300",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}

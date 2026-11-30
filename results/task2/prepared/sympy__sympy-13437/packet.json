@@ -1,0 +1,149 @@
+{
+  "byte_cap": 8000,
+  "bytes": 7325,
+  "doc_cap": 5,
+  "documents": [
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K01802",
+        "K01803",
+        "K01804",
+        "K01805",
+        "K01806",
+        "K01807",
+        "K01808",
+        "K01809",
+        "K01810",
+        "K01811",
+        "K01812",
+        "K01813",
+        "K01814",
+        "K01815",
+        "K01816",
+        "K01817"
+      ],
+      "covers": "sympy/functions/combinatorial/numbers.py",
+      "doc_path": "docs/memory/sympy/functions/combinatorial/numbers.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 1,
+      "score": 156.141,
+      "stale": false
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K05751",
+        "K05752",
+        "K05753",
+        "K05754",
+        "K05755",
+        "K05756",
+        "K05757",
+        "K05758"
+      ],
+      "covers": "sympy/physics/quantum/represent.py",
+      "doc_path": "docs/memory/sympy/physics/quantum/represent.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 2,
+      "score": 150.025,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01489",
+        "K01490",
+        "K01491",
+        "K01492",
+        "K01493",
+        "K01494",
+        "K01495",
+        "K01496",
+        "K01497",
+        "K01498",
+        "K01499",
+        "K01500",
+        "K01501",
+        "K01502",
+        "K01503",
+        "K01504",
+        "K01505",
+        "K01506"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part05.md",
+      "dropped_claim_ids": [],
+      "rank": 3,
+      "score": 146.155,
+      "stale": true
+    },
+    {
+      "changed_files": [],
+      "claim_ids": [
+        "K00635",
+        "K00636",
+        "K00637",
+        "K00638",
+        "K00639",
+        "K00640",
+        "K00641",
+        "K00642",
+        "K00643",
+        "K00644",
+        "K00645",
+        "K00646",
+        "K00647",
+        "K00648",
+        "K00649"
+      ],
+      "covers": "sympy/combinatorics/partitions.py",
+      "doc_path": "docs/memory/sympy/combinatorics/partitions.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 4,
+      "score": 145.971,
+      "stale": false
+    },
+    {
+      "changed_files": [
+        "sympy/core/numbers.py"
+      ],
+      "claim_ids": [
+        "K01408",
+        "K01409",
+        "K01410",
+        "K01411",
+        "K01412",
+        "K01413",
+        "K01414",
+        "K01415",
+        "K01416",
+        "K01417",
+        "K01418",
+        "K01419",
+        "K01420",
+        "K01421",
+        "K01422",
+        "K01423",
+        "K01424",
+        "K01425",
+        "K01426",
+        "K01427",
+        "K01428",
+        "K01429"
+      ],
+      "covers": "sympy/core/numbers.py",
+      "doc_path": "docs/memory/sympy/core/numbers.part01.md",
+      "dropped_claim_ids": [],
+      "rank": 5,
+      "score": 140.646,
+      "stale": true
+    }
+  ],
+  "router_status": "bootstrap-incomplete",
+  "sha256": "656d2ab1ed3d2c92b94822e91aeae4b050b330a8a18739b6a37b399a5349b067",
+  "token_accounting": "UTF-8 bytes; no tokenizer for this backend",
+  "truncated_claims": 0
+}

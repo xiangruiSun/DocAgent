@@ -1,0 +1,13 @@
+track,round,case,seed,matched,outcome,blind_oracle,checked_oracle,hashes_match
+primary,1,C01,20261119,True,both_fail,fail,fail,True
+primary,1,C02,20261119,True,both_pass,pass,pass,True
+primary,1,C03,20261119,True,improved,fail,pass,True
+primary,1,C04,20261119,True,both_pass,pass,pass,True
+primary,2,C01,20261120,True,improved,fail,pass,True
+primary,2,C02,20261120,True,both_pass,pass,pass,True
+primary,2,C03,20261120,True,improved,fail,pass,True
+primary,2,C04,20261120,True,both_pass,pass,pass,True
+primary,3,C01,20261121,True,improved,fail,pass,True
+primary,3,C02,20261121,True,both_pass,pass,pass,True
+primary,3,C03,20261121,True,improved,fail,pass,True
+primary,3,C04,20261121,True,both_pass,pass,pass,True

@@ -1,0 +1,1247 @@
+[
+  {
+    "claim_id": "K03515",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 292,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "cls, *points, **kwargs",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point._normalize_dimension",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point._normalize_dimension",
+    "text": "signature `sympy.geometry.point.Point._normalize_dimension(cls, *points, **kwargs)`"
+  },
+  {
+    "claim_id": "K03516",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 310,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "*args",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.affine_rank",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.affine_rank",
+    "text": "signature `sympy.geometry.point.Point.affine_rank(*args)`"
+  },
+  {
+    "claim_id": "K03517",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 332,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.ambient_dimension",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.ambient_dimension",
+    "text": "signature `sympy.geometry.point.Point.ambient_dimension(self)`"
+  },
+  {
+    "claim_id": "K03518",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 337,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "cls, *points",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.are_coplanar",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.are_coplanar",
+    "text": "signature `sympy.geometry.point.Point.are_coplanar(cls, *points)`"
+  },
+  {
+    "claim_id": "K03519",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 382,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.distance",
+    "text": "signature `sympy.geometry.point.Point.distance(self, other)`"
+  },
+  {
+    "claim_id": "K03520",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 434,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.dot",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.dot",
+    "text": "signature `sympy.geometry.point.Point.dot(self, p)`"
+  },
+  {
+    "claim_id": "K03521",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 440,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.equals",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.equals",
+    "text": "signature `sympy.geometry.point.Point.equals(self, other)`"
+  },
+  {
+    "claim_id": "K03522",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 447,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, prec=None, **options",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.evalf",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.evalf",
+    "text": "signature `sympy.geometry.point.Point.evalf(self, prec=None, **options)`"
+  },
+  {
+    "claim_id": "K03523",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 478,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.intersection",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.intersection",
+    "text": "signature `sympy.geometry.point.Point.intersection(self, other)`"
+  },
+  {
+    "claim_id": "K03524",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 519,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, *args",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.is_collinear",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.is_collinear",
+    "text": "signature `sympy.geometry.point.Point.is_collinear(self, *args)`"
+  },
+  {
+    "claim_id": "K03525",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 557,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, *args",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.is_concyclic",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.is_concyclic",
+    "text": "signature `sympy.geometry.point.Point.is_concyclic(self, *args)`"
+  },
+  {
+    "claim_id": "K03526",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 614,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.is_nonzero",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.is_nonzero",
+    "text": "signature `sympy.geometry.point.Point.is_nonzero(self)`"
+  },
+  {
+    "claim_id": "K03527",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 622,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.is_scalar_multiple",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.is_scalar_multiple",
+    "text": "signature `sympy.geometry.point.Point.is_scalar_multiple(self, p)`"
+  },
+  {
+    "claim_id": "K03528",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 642,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.is_zero",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.is_zero",
+    "text": "signature `sympy.geometry.point.Point.is_zero(self)`"
+  },
+  {
+    "claim_id": "K03529",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 653,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.length",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.length",
+    "text": "signature `sympy.geometry.point.Point.length(self)`"
+  },
+  {
+    "claim_id": "K03530",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 667,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.midpoint",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.midpoint",
+    "text": "signature `sympy.geometry.point.Point.midpoint(self, p)`"
+  },
+  {
+    "claim_id": "K03531",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 698,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.origin",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.origin",
+    "text": "signature `sympy.geometry.point.Point.origin(self)`"
+  },
+  {
+    "claim_id": "K03532",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 704,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.orthogonal_direction",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.orthogonal_direction",
+    "text": "signature `sympy.geometry.point.Point.orthogonal_direction(self)`"
+  },
+  {
+    "claim_id": "K03533",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 730,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "a, b",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.project",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.project",
+    "text": "signature `sympy.geometry.point.Point.project(a, b)`"
+  },
+  {
+    "claim_id": "K03534",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 768,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.taxicab_distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.taxicab_distance",
+    "text": "signature `sympy.geometry.point.Point.taxicab_distance(self, p)`"
+  },
+  {
+    "claim_id": "K03535",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 801,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.canberra_distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.canberra_distance",
+    "text": "signature `sympy.geometry.point.Point.canberra_distance(self, p)`"
+  },
+  {
+    "claim_id": "K03536",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 848,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point.unit",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point.unit",
+    "text": "signature `sympy.geometry.point.Point.unit(self)`"
+  },
+  {
+    "claim_id": "K03537",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 919,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.bounds",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.bounds",
+    "text": "signature `sympy.geometry.point.Point2D.bounds(self)`"
+  },
+  {
+    "claim_id": "K03538",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 927,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, angle, pt=None",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.rotate",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.rotate",
+    "text": "signature `sympy.geometry.point.Point2D.rotate(self, angle, pt=None)`"
+  },
+  {
+    "claim_id": "K03539",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 961,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=1, y=1, pt=None",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.scale",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.scale",
+    "text": "signature `sympy.geometry.point.Point2D.scale(self, x=1, y=1, pt=None)`"
+  },
+  {
+    "claim_id": "K03540",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 988,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, matrix",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.transform",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.transform",
+    "text": "signature `sympy.geometry.point.Point2D.transform(self, matrix)`"
+  },
+  {
+    "claim_id": "K03541",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1006,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=0, y=0",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.translate",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.translate",
+    "text": "signature `sympy.geometry.point.Point2D.translate(self, x=0, y=0)`"
+  },
+  {
+    "claim_id": "K03542",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1030,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.x",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.x",
+    "text": "signature `sympy.geometry.point.Point2D.x(self)`"
+  },
+  {
+    "claim_id": "K03543",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1045,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point2D.y",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point2D.y",
+    "text": "signature `sympy.geometry.point.Point2D.y(self)`"
+  },
+  {
+    "claim_id": "K03544",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1116,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "*points",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.are_collinear",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.are_collinear",
+    "text": "signature `sympy.geometry.point.Point3D.are_collinear(*points)`"
+  },
+  {
+    "claim_id": "K03545",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1151,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, point",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.direction_cosine",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.direction_cosine",
+    "text": "signature `sympy.geometry.point.Point3D.direction_cosine(self, point)`"
+  },
+  {
+    "claim_id": "K03546",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1178,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, point",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.direction_ratio",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.direction_ratio",
+    "text": "signature `sympy.geometry.point.Point3D.direction_ratio(self, point)`"
+  },
+  {
+    "claim_id": "K03547",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1202,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.intersection",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.intersection",
+    "text": "signature `sympy.geometry.point.Point3D.intersection(self, other)`"
+  },
+  {
+    "claim_id": "K03548",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1240,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=1, y=1, z=1, pt=None",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.scale",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.scale",
+    "text": "signature `sympy.geometry.point.Point3D.scale(self, x=1, y=1, z=1, pt=None)`"
+  },
+  {
+    "claim_id": "K03549",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1267,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, matrix",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.transform",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.transform",
+    "text": "signature `sympy.geometry.point.Point3D.transform(self, matrix)`"
+  },
+  {
+    "claim_id": "K03550",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1287,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self, x=0, y=0, z=0",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.translate",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.translate",
+    "text": "signature `sympy.geometry.point.Point3D.translate(self, x=0, y=0, z=0)`"
+  },
+  {
+    "claim_id": "K03551",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1311,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.x",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.x",
+    "text": "signature `sympy.geometry.point.Point3D.x(self)`"
+  },
+  {
+    "claim_id": "K03552",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1326,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.y",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.y",
+    "text": "signature `sympy.geometry.point.Point3D.y(self)`"
+  },
+  {
+    "claim_id": "K03553",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1341,
+    "path": "sympy/geometry/point.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/point.py",
+      "qualname": "Point3D.z",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.point.Point3D.z",
+    "text": "signature `sympy.geometry.point.Point3D.z(self)`"
+  },
+  {
+    "claim_id": "K01978",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 13,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "self, expr, base_exc=None",
+      "path": "sympy/core/sympify.py",
+      "qualname": "SympifyError.__init__",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify.SympifyError.__init__",
+    "text": "signature `sympy.core.sympify.SympifyError.__init__(self, expr, base_exc=None)`"
+  },
+  {
+    "claim_id": "K01979",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 54,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a, **sympify_args",
+      "path": "sympy/core/sympify.py",
+      "qualname": "_convert_numpy_types",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify._convert_numpy_types",
+    "text": "signature `sympy.core.sympify._convert_numpy_types(a, **sympify_args)`"
+  },
+  {
+    "claim_id": "K01980",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 78,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a, locals=None, convert_xor=True, strict=False, rational=False, evaluate=None",
+      "path": "sympy/core/sympify.py",
+      "qualname": "sympify",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify.sympify",
+    "text": "signature `sympy.core.sympify.sympify(a, locals=None, convert_xor=True, strict=False, rational=False, evaluate=None)`"
+  },
+  {
+    "claim_id": "K01981",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 392,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "a",
+      "path": "sympy/core/sympify.py",
+      "qualname": "_sympify",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify._sympify",
+    "text": "signature `sympy.core.sympify._sympify(a)`"
+  },
+  {
+    "claim_id": "K01982",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 421,
+    "path": "sympy/core/sympify.py",
+    "predicate": {
+      "args": "s",
+      "path": "sympy/core/sympify.py",
+      "qualname": "kernS",
+      "type": "signature"
+    },
+    "symbol": "sympy.core.sympify.kernS",
+    "text": "signature `sympy.core.sympify.kernS(s)`"
+  },
+  {
+    "claim_id": "K03430",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 94,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity._span_test",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity._span_test",
+    "text": "signature `sympy.geometry.line.LinearEntity._span_test(self, other)`"
+  },
+  {
+    "claim_id": "K03431",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 110,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.ambient_dimension",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.ambient_dimension",
+    "text": "signature `sympy.geometry.line.LinearEntity.ambient_dimension(self)`"
+  },
+  {
+    "claim_id": "K03432",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 142,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "l1, l2",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.angle_between",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.angle_between",
+    "text": "signature `sympy.geometry.line.LinearEntity.angle_between(l1, l2)`"
+  },
+  {
+    "claim_id": "K03433",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 206,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "l1, l2",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.smallest_angle_between",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.smallest_angle_between",
+    "text": "signature `sympy.geometry.line.LinearEntity.smallest_angle_between(l1, l2)`"
+  },
+  {
+    "claim_id": "K03434",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 245,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, parameter='t'",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.arbitrary_point",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.arbitrary_point",
+    "text": "signature `sympy.geometry.line.LinearEntity.arbitrary_point(self, parameter='t')`"
+  },
+  {
+    "claim_id": "K03435",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 299,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "*lines",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.are_concurrent",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.are_concurrent",
+    "text": "signature `sympy.geometry.line.LinearEntity.are_concurrent(*lines)`"
+  },
+  {
+    "claim_id": "K03436",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 350,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.contains",
+    "text": "signature `sympy.geometry.line.LinearEntity.contains(self, other)`"
+  },
+  {
+    "claim_id": "K03437",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 358,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.direction",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.direction",
+    "text": "signature `sympy.geometry.line.LinearEntity.direction(self)`"
+  },
+  {
+    "claim_id": "K03438",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 390,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.intersection",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.intersection",
+    "text": "signature `sympy.geometry.line.LinearEntity.intersection(self, other)`"
+  },
+  {
+    "claim_id": "K03439",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 547,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "l1, l2",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.is_parallel",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.is_parallel",
+    "text": "signature `sympy.geometry.line.LinearEntity.is_parallel(l1, l2)`"
+  },
+  {
+    "claim_id": "K03440",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 598,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "l1, l2",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.is_perpendicular",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.is_perpendicular",
+    "text": "signature `sympy.geometry.line.LinearEntity.is_perpendicular(l1, l2)`"
+  },
+  {
+    "claim_id": "K03441",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 646,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.is_similar",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.is_similar",
+    "text": "signature `sympy.geometry.line.LinearEntity.is_similar(self, other)`"
+  },
+  {
+    "claim_id": "K03442",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 664,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.length",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.length",
+    "text": "signature `sympy.geometry.line.LinearEntity.length(self)`"
+  },
+  {
+    "claim_id": "K03443",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 680,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.p1",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.p1",
+    "text": "signature `sympy.geometry.line.LinearEntity.p1(self)`"
+  },
+  {
+    "claim_id": "K03444",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 701,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.p2",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.p2",
+    "text": "signature `sympy.geometry.line.LinearEntity.p2(self)`"
+  },
+  {
+    "claim_id": "K03445",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 721,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.parallel_line",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.parallel_line",
+    "text": "signature `sympy.geometry.line.LinearEntity.parallel_line(self, p)`"
+  },
+  {
+    "claim_id": "K03446",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 764,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.perpendicular_line",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.perpendicular_line",
+    "text": "signature `sympy.geometry.line.LinearEntity.perpendicular_line(self, p)`"
+  },
+  {
+    "claim_id": "K03447",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 809,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, p",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.perpendicular_segment",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.perpendicular_segment",
+    "text": "signature `sympy.geometry.line.LinearEntity.perpendicular_segment(self, p)`"
+  },
+  {
+    "claim_id": "K03448",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 871,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.points",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.points",
+    "text": "signature `sympy.geometry.line.LinearEntity.points(self)`"
+  },
+  {
+    "claim_id": "K03449",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 896,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.projection",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.projection",
+    "text": "signature `sympy.geometry.line.LinearEntity.projection(self, other)`"
+  },
+  {
+    "claim_id": "K03450",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 984,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, seed=None",
+      "path": "sympy/geometry/line.py",
+      "qualname": "LinearEntity.random_point",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.LinearEntity.random_point",
+    "text": "signature `sympy.geometry.line.LinearEntity.random_point(self, seed=None)`"
+  },
+  {
+    "claim_id": "K03451",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1149,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Line.contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Line.contains",
+    "text": "signature `sympy.geometry.line.Line.contains(self, other)`"
+  },
+  {
+    "claim_id": "K03452",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1184,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Line.distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Line.distance",
+    "text": "signature `sympy.geometry.line.Line.distance(self, other)`"
+  },
+  {
+    "claim_id": "K03453",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1218,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Line.equal",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Line.equal",
+    "text": "signature `sympy.geometry.line.Line.equal(self, other)`"
+  },
+  {
+    "claim_id": "K03454",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1221,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Line.equals",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Line.equals",
+    "text": "signature `sympy.geometry.line.Line.equals(self, other)`"
+  },
+  {
+    "claim_id": "K03455",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1227,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, parameter='t'",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Line.plot_interval",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Line.plot_interval",
+    "text": "signature `sympy.geometry.line.Line.plot_interval(self, parameter='t')`"
+  },
+  {
+    "claim_id": "K03456",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1324,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, scale_factor=1.0, fill_color='#66cc99'",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Ray._svg",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Ray._svg",
+    "text": "signature `sympy.geometry.line.Ray._svg(self, scale_factor=1.0, fill_color='#66cc99')`"
+  },
+  {
+    "claim_id": "K03457",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1348,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Ray.contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Ray.contains",
+    "text": "signature `sympy.geometry.line.Ray.contains(self, other)`"
+  },
+  {
+    "claim_id": "K03458",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1396,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Ray.distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Ray.distance",
+    "text": "signature `sympy.geometry.line.Ray.distance(self, other)`"
+  },
+  {
+    "claim_id": "K03459",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1436,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Ray.equals",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Ray.equals",
+    "text": "signature `sympy.geometry.line.Ray.equals(self, other)`"
+  },
+  {
+    "claim_id": "K03460",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1442,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, parameter='t'",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Ray.plot_interval",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Ray.plot_interval",
+    "text": "signature `sympy.geometry.line.Ray.plot_interval(self, parameter='t')`"
+  },
+  {
+    "claim_id": "K03461",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1472,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Ray.source",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Ray.source",
+    "text": "signature `sympy.geometry.line.Ray.source(self)`"
+  },
+  {
+    "claim_id": "K03462",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1564,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.contains",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.contains",
+    "text": "signature `sympy.geometry.line.Segment.contains(self, other)`"
+  },
+  {
+    "claim_id": "K03463",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1620,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.equals",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.equals",
+    "text": "signature `sympy.geometry.line.Segment.equals(self, other)`"
+  },
+  {
+    "claim_id": "K03464",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1625,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, other",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.distance",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.distance",
+    "text": "signature `sympy.geometry.line.Segment.distance(self, other)`"
+  },
+  {
+    "claim_id": "K03465",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1669,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.length",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.length",
+    "text": "signature `sympy.geometry.line.Segment.length(self)`"
+  },
+  {
+    "claim_id": "K03466",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1695,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.midpoint",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.midpoint",
+    "text": "signature `sympy.geometry.line.Segment.midpoint(self)`"
+  },
+  {
+    "claim_id": "K03467",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1720,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, p=None",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.perpendicular_bisector",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.perpendicular_bisector",
+    "text": "signature `sympy.geometry.line.Segment.perpendicular_bisector(self, p=None)`"
+  },
+  {
+    "claim_id": "K03468",
+    "evidence_revision": "f88589f4512870794834f57edb39ec1afa730b68",
+    "kind": "signature",
+    "line": 1763,
+    "path": "sympy/geometry/line.py",
+    "predicate": {
+      "args": "self, parameter='t'",
+      "path": "sympy/geometry/line.py",
+      "qualname": "Segment.plot_interval",
+      "type": "signature"
+    },
+    "symbol": "sympy.geometry.line.Segment.plot_interval",
+    "text": "signature `sympy.geometry.line.Segment.plot_interval(self, parameter='t')`"
+  }
+]

@@ -1,0 +1,6 @@
+$ <python> <repo>/experiments/case_studies/cases.py run --case S03 --arm all --backend-config <package>\results\configs\backend_20261119.json --manifest <package>\source\cases.json --cache <package>/.cache --out <package>\results\round_01 --time-s 180 --max-actions 8
+{"attempt_id": "S03-source_only-20261130T143926-01", "arm": "source_only", "status": "completed", "live": true, "oracle": "fail"}
+{"attempt_id": "S03-blind-20261130T143942-01", "arm": "blind", "status": "completed", "live": true, "oracle": "fail"}
+{"attempt_id": "S03-checked-20261130T143955-01", "arm": "checked", "status": "completed", "live": true, "oracle": "fail"}
+
+[exit 0 in 51.8s]
