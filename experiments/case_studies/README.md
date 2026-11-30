@@ -14,6 +14,7 @@ Run from this directory.
 python cases.py validate --manifest cases.json
 python cases.py smoke    --backend fake
 python cases.py run      --case C02 --arm both --backend-config ../backends/backend.example.json --out runs
+python cases.py run      --case C02 --arm source_only --backend-config ../backends/backend.example.json --out runs
 python cases.py replay   --case C02 --runs runs --offline
 python cases.py report   --runs runs --out reports
 ```
@@ -51,6 +52,15 @@ Defaults are 180 s and eight visible actions per session, the check included. Th
 the agent exits, in a tree the agent never saw, with a 60 s limit. An empty patch on a patch task is
 graded as a failure; a backend that cannot start is `infrastructure_missing`; a timeout is
 `budget_exhausted`.
+
+### The source-only control
+
+`--arm source_only` runs the same task with the same prompt, tools and limits but with no stored note
+at all; `--arm all` runs the pair plus this control, rotating the order by case. Blind against checked
+only shows whether checking a stale note beats trusting it. The control shows what the agent does on
+the task alone, so a case can tell "checking helped" apart from "the note was not needed". Add it to
+an existing case by running `--arm source_only` against the same `--out` directory with the same
+backend configuration; earlier attempts are kept. A report says so when a case has no control session.
 
 ```
 runs/<case>/case.json                       claim, evidence at s and t, provenance, gate result
