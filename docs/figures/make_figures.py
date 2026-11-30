@@ -30,6 +30,8 @@ STYLE = (
     ".c-red>rect,rect.c-red,circle.c-red{fill:#FCEBEB;stroke:#A32D2D}.c-red>.th{fill:#791F1F}.c-red>.ts{fill:#A32D2D}"
     ".c-teal>rect,rect.c-teal,circle.c-teal{fill:#E1F5EE;stroke:#0F6E56}.c-teal>.th{fill:#085041}.c-teal>.ts{fill:#0F6E56}"
     ".c-gray>rect,rect.c-gray,circle.c-gray{fill:#F1EFE8;stroke:#5F5E5A}.c-gray>.th{fill:#444441}.c-gray>.ts{fill:#5F5E5A}"
+    ".c-purple>rect,rect.c-purple{fill:#EEEDFE;stroke:#534AB7}.c-purple>.th{fill:#3C3489}.c-purple>.ts{fill:#534AB7}"
+    ".c-blue>rect,rect.c-blue{fill:#E6F1FB;stroke:#185FA5}.c-blue>.th{fill:#0C447C}.c-blue>.ts{fill:#185FA5}"
 )
 MARKER = '<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>'
 RED, TEAL = "#E24B4A", "#1D9E75"
@@ -143,6 +145,62 @@ def overview(cards: list[dict]) -> str:
     return wrap(306, "Three cases, three kinds of staleness, three advantages", "".join(parts))
 
 
+def pipeline() -> str:
+    """The DocAgent pipeline: memory written at s, released routing and freshness, the added claim check, the agent."""
+    parts = []
+
+    def panel(x: float, w: float, title: str) -> None:
+        parts.append(f'<rect class="box" x="{x:g}" y="76" width="{w:g}" height="222" rx="10" stroke-width="0.5"/>' + text(x + w / 2, 96, title, "th"))
+
+    def two_line(x: float, y: float, w: float, tone: str, top: str, bottom: str) -> None:
+        parts.append(box(x, y, w, 36, tone, [(y + 12, top, "th", False), (y + 26, bottom, "ts", False)], rx=6))
+
+    def path(d: str) -> None:
+        parts.append(f'<path d="{d}" class="arr" marker-end="url(#arrow)"/>')
+
+    panel(40, 150, "Repository memory")
+    panel(215, 250, "DocAgent")
+    panel(490, 150, "Context for agent")
+    parts.append(box(227, 24, 104, 30, "gray", [(39, "Task", "th", False)], rx=6))
+    parts.append(arrow(279, 56, 279, 108))
+
+    parts.append(text(115, 114, "written at revision s"))
+    for index, name in enumerate(("claim A", "claim B", "claim C")):
+        parts.append(box(52, 130 + 40 * index, 126, 30, "gray", [(145 + 40 * index, name, "th", False)], rx=6))
+    parts.append(text(115, 262, "each claim: statement,") + text(115, 278, "evidence, predicate"))
+    parts.append(arrow(192, 130, 223, 130))
+
+    two_line(227, 112, 104, "blue", "1  Route", "relevant notes")
+    two_line(227, 160, 104, "blue", "2  Freshness", "file changed?")
+    two_line(227, 208, 104, "purple", "3  Check claim", "vs. source at t")
+    parts.append(arrow(279, 150, 279, 157) + arrow(279, 198, 279, 205))
+    two_line(352, 112, 101, "teal", "supported", "reuse")
+    two_line(352, 160, 101, "red", "contradicted", "repair")
+    parts.append('<rect class="box" x="352" y="208" width="101" height="36" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/>' + text(402.5, 220, "unresolved", "th") + text(402.5, 234, "omit"))
+    path("M331 226 L348 226")
+    path("M341 226 L341 178 L348 178")
+    path("M341 178 L341 130 L348 130")
+    parts.append(text(403, 270, "verdict, then action"))
+
+    parts.append(box(502, 112, 126, 30, "teal", [(127, "claim A, kept", "ts", False)], rx=6))
+    parts.append(box(502, 150, 126, 30, "teal", [(165, "claim B, rewritten", "ts", False)], rx=6))
+    parts.append('<rect class="box" x="502" y="188" width="126" height="30" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/>' + text(565, 203, "claim C: see source"))
+    parts.append(arrow(455, 130, 498, 127) + arrow(455, 178, 498, 165) + arrow(455, 226, 498, 203))
+    parts.append(arrow(565, 220, 565, 228))
+    parts.append(box(502, 232, 126, 26, "gray", [(245, "Coding agent (fixed)", "ts", False)], rx=6))
+    parts.append(arrow(565, 260, 565, 266))
+    parts.append(box(502, 270, 126, 22, "gray", [(281, "patch, then tests", "ts", False)], rx=6))
+
+    parts.append(box(227, 318, 104, 30, "gray", [(333, "Source at t", "th", False)], rx=6))
+    parts.append(arrow(279, 316, 279, 248))
+    path("M115 300 L115 333 L223 333")
+    parts.append(text(169, 350, "code changes, s to t"))
+
+    parts.append('<rect class="c-blue" x="196" y="368" width="12" height="12" rx="2" stroke-width="0.5"/>' + text(214, 374, "released DocAgent", anchor="start")
+                 + '<rect class="c-purple" x="352" y="368" width="12" height="12" rx="2" stroke-width="0.5"/>' + text(370, 374, "added in this work", anchor="start"))
+    return wrap(396, "DocAgent pipeline", "".join(parts))
+
+
 def red(value: str) -> dict:
     return {"kind": "pill", "tone": "red", "text": value}
 
@@ -208,6 +266,7 @@ CARDS = [
 ]
 
 FIGURES = {
+    "docagent_pipeline": pipeline,
     "case_overview": lambda: overview(CARDS),
     "case_s01_changed_interface": lambda: lane_figure(S01),
     "case_c03_moved_test_file": lambda: lane_figure(C03),
