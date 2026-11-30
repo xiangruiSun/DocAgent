@@ -266,9 +266,16 @@ def released_gate(repo: Path, case: dict) -> dict:
         sys.modules[spec.name] = helper
         spec.loader.exec_module(helper)
         with tempfile.TemporaryDirectory(prefix="gate-") as temp:
-            sh(["git", "clone", "--quiet", str(repo), temp], check=True)
-            git(Path(temp), "checkout", "--quiet", case["t"])
-            changed = sorted(helper.diff_since(Path(temp).resolve(), case["s"]))
+            # A detached worktree with nothing checked out. It shares the source repository's objects (and its
+            # promisor remote when that is a partial clone), so the helper's own `git diff` can always resolve
+            # s and t, and no line-ending conversion can make the tree look modified.
+            tree = Path(temp) / "wt"
+            git(repo, "worktree", "add", "--detach", "--no-checkout", "--quiet", str(tree), case["t"])
+            try:
+                changed = sorted(helper.diff_since(tree.resolve(), case["s"]))
+            finally:
+                git(repo, "worktree", "remove", "--force", str(tree), check=False)
+                git(repo, "worktree", "prune", check=False)
         covered = [f for f in changed if helper.match_any(f, [case["claim"]["covered_path"]])]
         return {"source": "released docagent.py diff_since + match_any", "helper_sha256": sha(HELPER.read_bytes()), "covered_file_changed": bool(covered), "changed_covered_files": covered, "files_changed_s_to_t": len(changed)}
     except Exception as exc:  # the gate is informative; a failure here must not hide the case
@@ -647,6 +654,7 @@ def cmd_smoke(args) -> int:
             "source-only control receives no note": attempts.get(CONTROL_ARM, {}).get("packet_initial_sha256", "x") is None and read_json(base / "runs" / "C00" / "attempts" / attempts[CONTROL_ARM]["attempt_id"] / "request.json")["context_paths"] == [] and not (base / "runs" / "C00" / "attempts" / attempts[CONTROL_ARM]["attempt_id"] / "packet_final.md").exists(),
             "report states the result of every arm": "Oracle result by arm" in report and "no stored note" in report,
             "checked arm repaired the drifted claim": attempts.get("checked", {}).get("check", {}).get("policy_action") == "repair",
+            "released helper reports the covered file changed": read_json(base / "runs" / "C00" / "case.json")["released_gate"].get("covered_file_changed") is True,
             "fake sessions are not counted as observations": all(not s["is_live"] for s in attempts.values()) and "zero agent observations" in report,
             "report cites the constructed provenance": "not an observed incident" in report,
         }
