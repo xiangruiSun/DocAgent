@@ -43,18 +43,22 @@ prepared/pytest-dev__pytest-11143/      issue text, the stale packet, exposed cl
 screening/                              candidate order and the seven screened candidates with decisions
 runs/<instance>/<arm>/<attempt>/        summary.json, ledger.jsonl (trace), patch.diff, packets, handoff, requests
 grading_requests/controls|attempts/     the requests sent to the official grader, predictions JSONL
-official/controls|attempts/             the harness's report.json plus outcome.json and done.json
+official/controls|attempts/             the harness's report.json, test_output.txt and run log, plus outcome.json and done.json
 report/                                 summary.md, per_issue.csv, report.json
 case_runs/, case_report/                the pilot trace as a case bundle and its offline report
 validation/                             summary.json (three verdicts, every command and exit status), state.json
 study.pilot.json, backend.json          the study and backend configuration used
 ```
 
-The per-test output and harness run logs are not copied here. They are on the two grading branches,
-under `grading/results/`:
+The harness's raw per-test output (`test_output.txt`) and run logs (`run_instance.log`) are in the
+same `official/` folders. The reference-patch control has no run log by design, because that log
+would contain the reference patch.
 
-- `grading/pytest-dev__pytest-11143-controls-03b3c25d-20261120t002507`
-- `grading/pytest-dev__pytest-11143-attempts-03b3c25d-20261120t003216`
+The official grading ran on two GitHub branches, which were deleted after every file on them was
+copied here and verified byte for byte:
+
+- `grading/pytest-dev__pytest-11143-controls-03b3c25d-20261120t002507` (Actions run 44645806441)
+- `grading/pytest-dev__pytest-11143-attempts-03b3c25d-20261120t003216` (Actions run 44646658055)
 
 In this folder those two request ids are shortened to `controls` and `attempts`.
 
