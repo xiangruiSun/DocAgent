@@ -1,10 +1,10 @@
 \subsection{Framework}
 
-\paragraph{Setting.} A task instance is $x = (q, R_t, M_s, B)$: a task description $q$, the repository at its current revision $t$, memory $M_s$ written at an earlier revision $s$, and a budget $B$. Memory is a set of atomic claims. Each claim $m_j = (u_j, E_j, s_j, v_j)$ holds a statement $u_j$, the source file and symbol it rests on $E_j$, the revision at which it was last checked $s_j$, and an optional machine-checkable predicate $v_j$. Given a claim and the current source, a policy chooses to \emph{reuse}, \emph{repair} or \emph{omit} it. The resulting context is passed to a fixed coding agent, and success is judged by a test or answer check that the agent never sees.
+A task instance is $x = (q, R_t, M_s, B)$: a task description $q$, the repository at its current revision $t$, memory $M_s$ written at an earlier revision $s$, and a budget $B$. Memory is a set of atomic claims. Each claim $m_j = (u_j, E_j, s_j, v_j)$ holds a statement $u_j$, the source file and symbol it rests on $E_j$, the revision at which it was last checked $s_j$, and an optional machine-checkable predicate $v_j$. Given a claim and the current source, a policy chooses to \emph{reuse}, \emph{repair} or \emph{omit} it. The resulting context is passed to a fixed coding agent, and success is judged by a test or answer check that the agent never sees.
 
-\paragraph{Released foundation.} At commit \texttt{cfd5224} (skill v0.14.2), DocAgent stores canonical documents with authority labels, the source files each document covers, and a Git anchor recording when it was last verified \citep{docagent2026}. It routes documents to a task by lexical match and authority, and it reports a freshness finding when a covered file has changed since the anchor. These checks identify a review obligation. Recording a revision does not execute a semantic check of what a claim says.
+DocAgent builds on a released foundation. At commit \texttt{cfd5224} (skill v0.14.2), it stores canonical documents with authority labels, the source files each document covers, and a Git anchor recording when it was last verified \citep{docagent2026}. It routes documents to a task by lexical match and authority, and it reports a freshness finding when a covered file has changed since the anchor. These checks identify a review obligation; recording a revision does not execute a semantic check of what a claim says. We add a claim-level check that takes one claim and the current source and returns \emph{supported}, \emph{contradicted} or \emph{unresolved}, restricted to the claim's recorded predicate. The policy follows from the verdict (Figure~\ref{fig:pipeline}): a supported claim is reused unchanged; a contradicted claim is repaired when exactly one current definition supplies the corrected fact; anything else is omitted and replaced by a pointer to the source file. A passing check certifies only the recorded predicate, not a broader behavioural statement, and the check is reported separately from the released file-level signal throughout.
 
-\paragraph{Claim-level check.} We add a check that takes one claim and the current source and returns \emph{supported}, \emph{contradicted} or \emph{unresolved}, restricted to the claim's recorded predicate. The policy follows from the verdict (Figure~\ref{fig:pipeline}): a supported claim is reused unchanged; a contradicted claim is repaired when exactly one current definition supplies the corrected fact; anything else is omitted and replaced by a pointer to the source file. A passing check certifies only the recorded predicate, not a broader behavioural statement. The check is experimental and is reported separately from the released file-level signal throughout.
+DocAgent involves no model training. The coding agent is an off-the-shelf language model with frozen weights, the router is lexical, and the claim check is a deterministic program over the abstract syntax tree of the current source. What is prepared ahead of time is the memory itself: notes are written against a revision and anchored to it. Because nothing is learned, a difference between conditions can be attributed to the context the agent receives and not to a change in the agent.
 
 \begin{figure}[t]
 \centering
@@ -13,13 +13,9 @@
 \label{fig:pipeline}
 \end{figure}
 
-\subsection{Training}
+\subsection{Claim check}
 
-DocAgent involves no model training. The coding agent is an off-the-shelf language model used with frozen weights, the router is lexical, and the claim check is a deterministic program over the abstract syntax tree of the current source. What is prepared ahead of time is the memory itself: notes are written against a revision and anchored to it. Because nothing is learned, a difference between conditions can be attributed to the context the agent receives and not to a change in the agent.
-
-\subsection{Algorithm}
-
-\paragraph{Predicates.} The check supports three predicate types, each evaluated on the file the claim names at the current revision (Table~\ref{tab:predicates}). The rules are conservative: when the evidence is ambiguous the verdict is unresolved, never a guess.
+The check supports three predicate types, each evaluated on the file the claim names at the current revision (Table~\ref{tab:predicates}). The rules are conservative: when the evidence is ambiguous the verdict is unresolved, never a guess. In particular, an absent file or symbol yields unresolved and not contradicted, because absence does not show where the behaviour went; a human can establish the new location by reading the source, and the check does not claim to.
 
 \begin{table}[t]
 \centering
@@ -37,11 +33,4 @@ Predicate & Claim it encodes & Verdict at the current revision \\
 \label{tab:predicates}
 \end{table}
 
-\paragraph{Procedure.} For a task and a stored note, DocAgent proceeds as follows.
-\begin{enumerate}
-\item Query the released helper for the files changed between the note's anchor $s$ and the current revision $t$. A changed covered file marks the claim as suspect. This step is recorded but never used as a verdict.
-\item Evaluate the claim's predicate on the source at $t$ and obtain supported, contradicted or unresolved, with the source line as evidence.
-\item Apply the policy: reuse a supported claim; rewrite a contradicted claim from the current definition when one exists; otherwise omit the claim and leave a pointer to its source file.
-\item Give the agent the resulting note in the same prompt position the original note would have occupied. The check counts as one action against the agent's budget.
-\end{enumerate}
-An absent file or symbol yields unresolved and not contradicted, because absence does not show where the behaviour went. A human can establish the new location by reading the source; the check does not claim to.
+For a task and a stored note, DocAgent proceeds in four steps. (1) It queries the released helper for the files changed between the note's anchor $s$ and the current revision $t$; a changed covered file marks the claim as suspect, and this step is recorded but never used as a verdict. (2) It evaluates the claim's predicate on the source at $t$ and obtains supported, contradicted or unresolved, with the source line as evidence. (3) It applies the policy: reuse a supported claim, rewrite a contradicted claim from the current definition when one exists, and otherwise omit the claim and leave a pointer to its source file. (4) It gives the agent the resulting note in the same prompt position the original note would have occupied, with the check counted as one action against the agent's budget.
