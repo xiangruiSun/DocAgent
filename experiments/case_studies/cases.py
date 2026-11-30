@@ -4,6 +4,7 @@
     python cases.py validate --manifest cases.json
     python cases.py smoke    --backend fake
     python cases.py run      --case C02 --arm both --backend-config backend.json --out runs
+    python cases.py run      --case C02 --arm source_only --backend-config backend.json --out runs
     python cases.py replay   --case C02 --runs runs --offline
     python cases.py report   --runs runs --out reports
 
@@ -42,7 +43,8 @@ CATEGORIES = {"moved_owner", "interface_drift", "obsolete_test", "harmless_chang
 CHANGE_ORIGINS = {"natural_commit", "injected_fixture"}
 NOTE_ORIGINS = {"historical_document", "snapshot_generated", "researcher_authored"}
 TASK_KINDS = {"localize", "patch"}
-ARMS = ("blind", "checked")
+ARMS = ("blind", "checked")  # the matched pair every case needs
+CONTROL_ARM = "source_only"  # optional control: same task, same limits, no stored note at all
 PROMPT = (
     "You are working on a task in a code repository. Use the tools to inspect the source. "
     "A stored repository note may be included; it can be outdated, and the source is the authority. "
@@ -383,10 +385,14 @@ def run_arm(case: dict, expected: dict, arm: str, order: int, backend: dict, rep
     attempt.mkdir(parents=True, exist_ok=False)
     ledger = Ledger(attempt / "ledger.jsonl", attempt_id)
     claim = case["claim"]
-    write(attempt / "packet_initial.md", packets["blind"])
-    write(attempt / "packet_final.md", packets[arm])
+    has_note = arm != CONTROL_ARM
     write(attempt / "prompt.txt", PROMPT)
-    ledger.event("claim_exposure", role="harness", stage="context", claim_id=claim["claim_id"], path=claim["covered_path"], action="inject stored note", evidence=claim["statement"])
+    if has_note:
+        write(attempt / "packet_initial.md", packets["blind"])
+        write(attempt / "packet_final.md", packets[arm])
+        ledger.event("claim_exposure", role="harness", stage="context", claim_id=claim["claim_id"], path=claim["covered_path"], action="inject stored note", evidence=claim["statement"])
+    else:
+        ledger.event("no_note", role="harness", stage="context", action="source-only control: no stored note is given")
     actions_left = int(limits["max_actions"])
     if arm == "checked":
         ledger.event("gate", role="released_helper", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="file-level change signal s..t", evidence=json.dumps({k: gate.get(k) for k in ("covered_file_changed", "changed_covered_files")}))
@@ -398,7 +404,7 @@ def run_arm(case: dict, expected: dict, arm: str, order: int, backend: dict, rep
         export_tree(repo, case["t"], work / "ws")
         request = {
             "schema_version": 1, "run_id": attempt_id, "workspace": str(work / "ws"), "issue_text": case["task"]["prompt"], "role": "solver", "prompt_path": str(attempt / "prompt.txt"),
-            "context_paths": [str(attempt / "packet_final.md")], "handoff_path": None, "limits": {"time_s": limits["time_s"], "max_actions": actions_left}, "read_only": case["task"]["kind"] == "localize",
+            "context_paths": [str(attempt / "packet_final.md")] if has_note else [], "handoff_path": None, "limits": {"time_s": limits["time_s"], "max_actions": actions_left}, "read_only": case["task"]["kind"] == "localize",
             "out": {"events": str(attempt / "agent.events.jsonl"), "result": str(attempt / "agent.result.json")}, "backend": backend.get("settings", {}),
         }
         write_json(attempt / "request.json", request)
@@ -436,7 +442,7 @@ def run_arm(case: dict, expected: dict, arm: str, order: int, backend: dict, rep
     summary = {
         "attempt_id": attempt_id, "case_id": case["case_id"], "arm": arm, "order": order, "finished_at": now(), "status": result.get("status"), "exit_reason": result.get("exit_reason"),
         "is_live": result.get("is_live") is True, "backend": {"name": backend.get("name"), **(result.get("backend") or {})}, "capabilities": result.get("capabilities") or {},
-        "packet_initial_sha256": packets["initial_sha256"], "packet_final_sha256": packets["final_sha256"][arm],
+        "packet_initial_sha256": packets["initial_sha256"] if has_note else None, "packet_final_sha256": packets["final_sha256"][arm] if has_note else None,
         "check": {"status": evidence["t"]["status"], "policy_action": packets["policy_action"], "evidence": evidence["t"]["evidence"], "verifier": VERIFIER} if arm == "checked" else None,
         "final_answer": cut(answer), "first_inspected_path": first_path, "actions": result.get("actions"), "limits": limits, "patch_bytes": len(patch.encode("utf-8")), "oracle": oracle,
         "timing": {"wall_ms": elapsed, "agent_ms": result.get("elapsed_ms")}, "usage": result.get("usage") or {}, "resources": {"peak_memory_mb": None, "note": "unavailable: no per-process sampler in the standard library"},
@@ -471,9 +477,13 @@ def cmd_run(args) -> int:
         raise CaseError(f"{case['case_id']}: the stored claim is not supported at s ({evidence['s']['evidence']}); it cannot be a staleness case")
     limits = {"time_s": args.time_s, "max_actions": args.max_actions}
     index = [c["case_id"] for c in manifest["cases"]].index(case["case_id"])
-    arms = list(ARMS) if args.arm == "both" else [args.arm]
-    if args.arm == "both" and index % 2:
+    # Order is fixed by the case's position in the manifest: the pair alternates, and with "all" the three arms rotate.
+    arms = list(ARMS) if args.arm in ("both", "all") else [args.arm]
+    if len(arms) == 2 and index % 2:
         arms.reverse()
+    if args.arm == "all":
+        arms.append(CONTROL_ARM)
+        arms = arms[index % 3:] + arms[:index % 3]
     for order, arm in enumerate(arms, 1):
         summary = run_arm(case, evaluator.get(case["case_id"], {}), arm, order, backend, repo, evidence, packets, gate, runs, limits)
         print(json.dumps({"attempt_id": summary["attempt_id"], "arm": arm, "status": summary["status"], "live": summary["is_live"], "oracle": summary["oracle"]["verdict"]}))
@@ -517,7 +527,7 @@ def render_case(case_dir: Path) -> str:
     lines += ["## Sessions", "", "| Arm | Attempt | Live agent | Backend / model | Initial packet | Final packet | Terminal state | Oracle |", "|---|---|---|---|---|---|---|---|"]
     for arm, summary in attempts.items():
         backend = summary.get("backend", {})
-        lines.append(f"| {arm} | `{summary['attempt_id']}` | {'yes' if summary['is_live'] else '**no**'} | {backend.get('name')} / {backend.get('model')} | `{str(summary.get('packet_initial_sha256'))[:12]}` | `{str(summary.get('packet_final_sha256'))[:12]}` | {summary['status']} | {summary['oracle']['verdict']}{' (official SWE-bench harness)' if summary['oracle'].get('official') else ''} |")
+        lines.append(f"| {arm} | `{summary['attempt_id']}` | {'yes' if summary['is_live'] else '**no**'} | {backend.get('name')} / {backend.get('model')} | {('`' + summary['packet_initial_sha256'][:12] + '`') if summary.get('packet_initial_sha256') else 'no note'} | {('`' + summary['packet_final_sha256'][:12] + '`') if summary.get('packet_final_sha256') else 'no note'} | {summary['status']} | {summary['oracle']['verdict']}{' (official SWE-bench harness)' if summary['oracle'].get('official') else ''} |")
     not_live = [a for a, s in attempts.items() if not s["is_live"]]
     if not_live:
         lines += ["", f"> Sessions {', '.join(not_live)} came from a fake or replayed backend. They test the recorder and contribute **zero agent observations**."]
@@ -530,6 +540,8 @@ def render_case(case_dir: Path) -> str:
     ledgers = {arm: read_jsonl(summary["_dir"] / "ledger.jsonl") for arm, summary in attempts.items()}
     lines += ["", "## Side by side", ""]
     order = [a for a in ("source_only", "blind", "checked") if a in ledgers]
+    lines += ["Oracle result by arm: " + ", ".join(f"{arm} **{attempts[arm]['oracle']['verdict']}**" for arm in order) + "."
+              + (" The source-only session had no stored note, so it shows what the agent does on the task alone." if CONTROL_ARM in order else " No source-only control session is recorded, so this case cannot separate the effect of checking from the effect of having a note at all."), ""]
     acts = {arm: [e for e in ledgers[arm] if e.get("event_type") in {"source_read", "source_edit", "check", "checks_skipped", "gate", "terminal_answer", "oracle_outcome", "handoff"}] for arm in order}
     lines += ["| Step | " + " | ".join(order) + " |", "|---|" + "---|" * len(order)]
     for step in range(max((len(v) for v in acts.values()), default=0)):
@@ -622,7 +634,7 @@ def cmd_smoke(args) -> int:
         common = ["--manifest", str(manifest_path), "--cache", str(base / "cache")]
         steps = [
             ("validate", lambda: cmd_validate(argparse.Namespace(manifest=str(manifest_path), cache=str(base / "cache")))),
-            ("run both arms", lambda: main(["run", "--case", "C00", "--arm", "both", "--backend-config", args.backend, "--out", str(base / "runs"), *common])),
+            ("run all three arms", lambda: main(["run", "--case", "C00", "--arm", "all", "--backend-config", args.backend, "--out", str(base / "runs"), *common])),
             ("replay offline", lambda: main(["replay", "--case", "C00", "--runs", str(base / "runs"), "--offline"])),
             ("report", lambda: main(["report", "--runs", str(base / "runs"), "--out", str(base / "reports")])),
         ]
@@ -631,7 +643,9 @@ def cmd_smoke(args) -> int:
         report = (base / "runs" / "C00" / "report.md").read_text(encoding="utf-8") if (base / "runs" / "C00" / "report.md").is_file() else ""
         checks = {
             "all steps exited 0": not failed,
-            "blind and checked start from the same packet bytes": len({s["packet_initial_sha256"] for s in attempts.values()}) == 1 and len(attempts) == 2,
+            "blind and checked start from the same packet bytes": len(attempts) == 3 and attempts["blind"]["packet_initial_sha256"] == attempts["checked"]["packet_initial_sha256"] is not None,
+            "source-only control receives no note": attempts.get(CONTROL_ARM, {}).get("packet_initial_sha256", "x") is None and read_json(base / "runs" / "C00" / "attempts" / attempts[CONTROL_ARM]["attempt_id"] / "request.json")["context_paths"] == [] and not (base / "runs" / "C00" / "attempts" / attempts[CONTROL_ARM]["attempt_id"] / "packet_final.md").exists(),
+            "report states the result of every arm": "Oracle result by arm" in report and "no stored note" in report,
             "checked arm repaired the drifted claim": attempts.get("checked", {}).get("check", {}).get("policy_action") == "repair",
             "fake sessions are not counted as observations": all(not s["is_live"] for s in attempts.values()) and "zero agent observations" in report,
             "report cites the constructed provenance": "not an observed incident" in report,
@@ -656,7 +670,7 @@ def main(argv: list[str] | None = None) -> int:
     item.add_argument("--backend", default="fake")
     item = sub.add_parser("run")
     item.add_argument("--case", required=True)
-    item.add_argument("--arm", choices=("blind", "checked", "both"), default="both")
+    item.add_argument("--arm", choices=("blind", "checked", "both", "source_only", "all"), default="both", help="both = the matched pair; source_only = the no-note control; all = the pair plus the control")
     item.add_argument("--backend-config", required=True)
     item.add_argument("--out", required=True)
     item.add_argument("--manifest", default=str(HERE / "cases.json"))
