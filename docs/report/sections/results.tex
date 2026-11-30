@@ -1,0 +1,75 @@
+\subsection{Overview}
+
+Table~\ref{tab:results} gives the oracle outcome for every case and condition. Across the 21 matched pairs, blind reuse passed 6 and checked reuse passed 17: 11 pairs improved, 6 passed under both, 4 failed under both, and none regressed. These counts describe seven selected cases and are not an estimate of how often stale memory occurs or how often checking helps. At temperature 0 every case had the same outcome in all three rounds, with one exception (C01, checked), so the rounds are close to one observation per cell.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llllccc@{}}
+\toprule
+Case & Kind of change & Verdict & Action & Source only & Blind & Checked \\
+\midrule
+C01 & moved implementation & unresolved & omit & n/a & 0/3 & 2/3 \\
+C02 & changed signature & contradicted & repair & n/a & 3/3 & 3/3 \\
+C03 & moved test file & unresolved & omit & n/a & 0/3 & 3/3 \\
+C04 & harmless edit & supported & reuse & n/a & 3/3 & 3/3 \\
+\midrule
+S01 & changed signature & contradicted & repair & 0/3 & 0/3 & 3/3 \\
+S02 & changed default value & contradicted & repair & 3/3 & 0/3 & 3/3 \\
+S03 & moved implementation & contradicted & repair & 0/3 & 0/3 & 0/3 \\
+\bottomrule
+\end{tabular}
+\caption{Oracle passes over three rounds per condition. The source-only condition was run for S01 to S03 only.}
+\label{tab:results}
+\end{table}
+
+We now look at three cases in detail. Each shows a different kind of staleness, a different action by the check, and a different benefit.
+
+\subsection{S01: a repaired note yields correct code}
+
+urllib3 removed the \texttt{method\_whitelist} keyword of \texttt{Retry} in favour of \texttt{allowed\_methods}. The stored note still names the old keyword. The task is to restrict the module-level object \texttt{Retry.DEFAULT} to GET and HEAD, which requires passing the method set to the constructor.
+
+Under blind reuse the agent wrote \texttt{Retry(3, method\_whitelist=...)}, which raises \texttt{TypeError} at this revision (Figure~\ref{fig:s01}). The source-only agent, given no note at all, wrote the same line: it located the assignment and edited it without reading the constructor's signature. Under checked reuse the check marked the claim contradicted and rewrote it with the current signature, and the agent wrote \texttt{Retry(total=3, allowed\_methods=\{'GET', 'HEAD'\})}, which passes. All three conditions used two actions. The repaired note was the only condition that produced code that runs. That the no-memory agent made the same error is consistent with the model carrying the old interface from its training data, although the trace shows what it wrote and not why.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{images/case_s01_changed_interface.pdf}
+\caption{Case S01. Both baselines wrote the removed keyword and their code fails when run; only the repaired note led to a passing patch.}
+\label{fig:s01}
+\end{figure}
+
+\subsection{C03: withholding a stale path keeps the agent from being misled}
+
+itsdangerous moved \texttt{tests/test\_serializer.py} into \texttt{tests/test\_itsdangerous/}. The stored note gives the old pytest selector. The old file no longer exists at $t$, so the check cannot confirm the claim, returns unresolved, and withholds it.
+
+Under blind reuse the agent answered with the old selector in all three rounds without a single source search (Figure~\ref{fig:c03}). With the note withheld, the agent searched the source twice and returned the current selector in all three rounds. An independent audit confirmed the ground truth by pytest collection: the old selector collects 36 tests at $s$ and fails with exit code 4 at $t$, and the new selector collects 36 tests at $t$. Here the benefit comes from removing a claim the check could not vouch for, not from supplying a better one. The released file-level signal did not flag this case: the diff reports the renamed file under its new path only, so the covered path does not appear as changed.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{images/case_c03_moved_test_file.pdf}
+\caption{Case C03. With the stale path the agent answered without searching; with it withheld, the agent searched and found the current path. The source-only condition was not run for this case.}
+\label{fig:c03}
+\end{figure}
+
+\subsection{S02: a repaired note gives the right answer at lower cost}
+
+Werkzeug raised its default PBKDF2 iteration count from 260000 to 600000 in a single commit. The stored note records the old value, and the task asks for the current default.
+
+Under blind reuse the agent answered 260000 from the note with no source read (Figure~\ref{fig:s02}). The source-only agent read the source twice and answered 600000, using about 1{,}760 input tokens. Under checked reuse the check repaired the literal, and the agent answered 600000 directly from the note with no source read and about 610 input tokens. Checked reuse was as cheap as blind reuse and as correct as reading the source.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{images/case_s02_changed_default.pdf}
+\caption{Case S02. Blind reuse is cheap and wrong, source-only is right and costly, and the repaired note is right at about a third of the input tokens.}
+\label{fig:s02}
+\end{figure}
+
+\subsection{Remaining cases}
+
+\paragraph{C04, harmless edit.} The covered file changed by two trailing blank lines and the claim stayed true. The check returned supported and kept the note, and both conditions produced byte-identical passing patches. The check did not discard a note that was still correct.
+
+\paragraph{C02, drift that did not matter.} C02 shares its claim with S01 but asks for a change to the class default, which can be made without the stale keyword. Both conditions passed with different patches. The only difference was effort: checked reuse used 2 actions and about 2{,}800 input tokens against 4 actions and about 10{,}200.
+
+\paragraph{C01, recovery that was not stable.} With the note withheld the agent searched and named the new owner in two rounds. In the remaining round it spent its whole action budget on searches and returned no answer. Blind reuse repeated the old location in all three rounds with no source read.
+
+\paragraph{S03, better localization and a wrong patch.} The repaired note sent the agent to the real owner of \texttt{host\_is\_trusted}, which it edited in three actions in every round. Blind reuse repeated one search confined to the old file eight times and never edited; the source-only agent found the new file but used its remaining actions re-reading it. The checked patch was logically wrong and failed the oracle, so all three conditions fail. The error is in the model's code and not in the memory it was given.

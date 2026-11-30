@@ -4,6 +4,7 @@ One overview and three per-case figures, as PDF for slides and SVG as the editab
 
 | File | Case | What it shows |
 |---|---|---|
+| `docagent_pipeline` | none | The pipeline: memory written as claims, released routing and freshness, the added claim check with its three verdicts, and the agent. |
 | `case_overview` | all three | What went stale, what DocAgent did with the note, and what that bought. |
 | `case_s01_changed_interface` | S01, urllib3 | A removed keyword. Only the repaired note produced code that runs. |
 | `case_c03_moved_test_file` | C03, itsdangerous | A moved test file. With the stale path withheld, the agent searched and found the new one. |

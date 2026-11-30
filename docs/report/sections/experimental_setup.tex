@@ -1,0 +1,30 @@
+\paragraph{Cases.} We study seven cases, each built on a real upstream change between an old revision $s$ and a later revision $t$ (Table~\ref{tab:cases}). Cases C01 to C04 cover the four situations we set out to illustrate: a moved implementation, an interface change, an obsolete test procedure, and a harmless edit that leaves the stored claim true. Cases S01 to S03 form a stale-information track: in each, the stored claim is contradicted at $t$ and the check can repair it, and the task is written so that its natural solution depends on the claim. The code changes are natural commits. The stored notes and the task prompts were written for this study, so these are controlled case studies over real history and not observed incidents of stale documentation.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llp{0.33\linewidth}lll@{}}
+\toprule
+Case & Project & Stale claim & $s \rightarrow t$ & Task & Check \\
+\midrule
+C01 & Werkzeug & \texttt{\_dump\_date} is implemented in \texttt{\_internal.py} & \texttt{d9caf5b}$\rightarrow$\texttt{0e2cd50} & localize & omit \\
+C02 & urllib3 & \texttt{Retry} accepts \texttt{method\_whitelist} & \texttt{ce16b21}$\rightarrow$\texttt{6446fef} & patch & repair \\
+C03 & itsdangerous & Serializer tests are in \texttt{tests/test\_serializer.py} & \texttt{f685200}$\rightarrow$\texttt{c493cd8} & localize & omit \\
+C04 & sampleproject & \texttt{add\_one} is implemented in \texttt{simple.py} & \texttt{00bed2f}$\rightarrow$\texttt{c54b977} & patch & reuse \\
+\midrule
+S01 & urllib3 & \texttt{Retry} accepts \texttt{method\_whitelist} & \texttt{ce16b21}$\rightarrow$\texttt{6446fef} & patch & repair \\
+S02 & Werkzeug & Default PBKDF2 iterations is \texttt{260000} & \texttt{5123559}$\rightarrow$\texttt{351b731} & localize & repair \\
+S03 & Werkzeug & \texttt{host\_is\_trusted} is implemented in \texttt{wsgi.py} & \texttt{d581775}$\rightarrow$\texttt{94af9ee} & patch & repair \\
+\bottomrule
+\end{tabular}
+\caption{The seven cases. Every claim is supported at $s$. At $t$ the check finds the C04 claim still supported, the C01 and C03 claims unresolved, and the remaining claims contradicted; the last column gives the resulting policy action. C02 and S01 share a claim and revisions but pose different tasks.}
+\label{tab:cases}
+\end{table}
+
+\paragraph{Conditions.} Every case is run under \emph{blind reuse}, in which the agent receives the old note as written, and \emph{checked reuse}, in which it receives the note after the claim-level check. The two conditions start from byte-identical note text, which we verify by hash. The stale-information track adds a \emph{source-only} condition with no note at all. All conditions use a clean snapshot of $t$ with no Git history, the same prompt, tools and limits, and the order of conditions is fixed by the case's position.
+
+\paragraph{Agent.} The agent is \texttt{qwen3:8b} (Q4\_K\_M) served by Ollama, with temperature 0, a 16{,}384-token context and thinking disabled. It acts through a small tool loop with five tools, list a directory, read a file, search, replace text in a file, and finish, all confined to the task workspace. It has no shell and no network access, so it cannot see the oracle, the evaluator's answers or another session. Each session is limited to 180 seconds and 8 visible actions, with the check counting as one. Localization tasks are read-only.
+
+\paragraph{Oracles.} Patch tasks are graded by an executable check run after the agent exits, in a tree the agent never saw. For S01 and S03 we confirmed beforehand that the oracle fails on the unmodified tree, passes with a reference edit, and fails with the edit a stale note suggests. Localization tasks are graded by matching the answer against a value held only on the evaluator side. An empty patch on a patch task is a failure.
+
+\paragraph{Protocol.} Each case is run for three rounds with seeds 20261119, 20261120 and 20261121. Before any session we verify that each claim is supported at $s$ and record the check's verdict at $t$. Every session writes a compact event log of tool calls, the note it received, its answer or diff, and the oracle outcome, from which the per-case reports are rebuilt offline with no model call. C01 to C04 were run on a cloud GPU (NVIDIA RTX PRO 4000, Ollama 0.40.18) and include blind and checked conditions only. S01 to S03 were run on a workstation (NVIDIA RTX 4090, Ollama 0.40.19). In total this gives 51 live sessions: 24 for C01 to C04 and 27 for S01 to S03.
