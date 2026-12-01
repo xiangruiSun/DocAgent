@@ -1,0 +1,18 @@
+2026-12-01 05:19:59,276 - INFO - Creating container for sympy__sympy-21847...
+2026-12-01 05:19:59,952 - INFO - Container for sympy__sympy-21847 created: 4e10a170cba94c286c57e91b55e06bcb7da5ee831b0409c46742d4148958703e
+2026-12-01 05:20:00,054 - INFO - Container for sympy__sympy-21847 started: 4e10a170cba94c286c57e91b55e06bcb7da5ee831b0409c46742d4148958703e
+2026-12-01 05:20:00,054 - INFO - Skipping model patch for sympy__sympy-21847 (--no-patch mode)
+2026-12-01 05:20:00,411 - INFO - Git diff before:
+
+2026-12-01 05:20:00,411 - INFO - Eval script for sympy__sympy-21847 written to logs/run_evaluation/base-sympy__sympy-21847-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-21847/eval.sh; copying to container...
+2026-12-01 05:20:03,576 - INFO - Test runtime: 3.12 seconds
+2026-12-01 05:20:03,577 - INFO - Test output for sympy__sympy-21847 written to logs/run_evaluation/base-sympy__sympy-21847-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-21847/test_output.txt
+2026-12-01 05:20:03,618 - INFO - Git diff after:
+
+2026-12-01 05:20:03,618 - INFO - Grading answer for sympy__sympy-21847...
+2026-12-01 05:20:03,620 - INFO - report: {'sympy__sympy-21847': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_monomials']}, 'PASS_TO_PASS': {'success': ['test_monomial_count', 'test_monomial_mul', 'test_monomial_div', 'test_monomial_gcd', 'test_monomial_lcm', 'test_monomial_max', 'test_monomial_pow', 'test_monomial_min', 'test_monomial_divides'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-21847: resolved: False
+2026-12-01 05:20:03,620 - INFO - Attempting to stop container sweb.eval.sympy__sympy-21847.base-sympy__sympy-21847-controls-60147695-20261201t051313...
+2026-12-01 05:20:18,774 - INFO - Container sweb.eval.sympy__sympy-21847.base-sympy__sympy-21847-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:20:18,774 - INFO - Attempting to remove container sweb.eval.sympy__sympy-21847.base-sympy__sympy-21847-controls-60147695-20261201t051313...
+2026-12-01 05:20:18,867 - INFO - Container sweb.eval.sympy__sympy-21847.base-sympy__sympy-21847-controls-60147695-20261201t051313 removed successfully.
