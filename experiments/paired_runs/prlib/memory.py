@@ -207,9 +207,50 @@ def build_routing_repo(root: Path, tree_s: Path, tree_t: Path, documents: list[d
     return {"anchor": anchor, "head": git(root, "rev-parse", "HEAD"), "files_s": len(files_s), "files_t": len(files_t), "changed_scope_files": changed, "helper_sha256": sha256_file(HELPER), "helper_version": helper.skill_version()}
 
 
-def route(root: Path, intent: str, limit: int) -> dict:
+MEMOISED_GIT_QUERIES = ("revision_exists", "revision_is_ancestor", "diff_since")
+
+
+class answer_git_queries_once:
+    """Within one router call, answer each repeated read-only git query once.
+
+    The released router asks git the same three questions for every document: does the anchor
+    exist, is it an ancestor of HEAD, and which files changed since it. Every document in the
+    routing repository has the same anchor and no commit is made during a call, so the answers
+    cannot differ. Asking once turns thousands of git processes into three; the router's code and
+    its results are unchanged (`route(..., memo=False)` runs it without this and is tested equal).
+    """
+
+    def __init__(self, helper):
+        self.helper, self.originals = helper, {}
+
+    def __enter__(self):
+        for name in MEMOISED_GIT_QUERIES:
+            original, answers = getattr(self.helper, name), {}
+            self.originals[name] = original
+
+            def cached(*args, _original=original, _answers=answers):
+                key = tuple(str(arg) for arg in args)
+                if key not in _answers:
+                    _answers[key] = _original(*args)  # an error is raised again on every call, not stored
+                value = _answers[key]
+                return set(value) if isinstance(value, set) else value
+
+            setattr(self.helper, name, cached)
+        return self
+
+    def __exit__(self, *_):
+        for name, original in self.originals.items():
+            setattr(self.helper, name, original)
+
+
+def route(root: Path, intent: str, limit: int, memo: bool = True) -> dict:
     """Unmodified released router. Returns ranked documents and its freshness findings."""
-    bundle = load_helper().context_bundle(root.resolve(), intent, limit)
+    helper = load_helper()
+    if memo:
+        with answer_git_queries_once(helper):
+            bundle = helper.context_bundle(root.resolve(), intent, limit)
+    else:
+        bundle = helper.context_bundle(root.resolve(), intent, limit)
     if bundle.get("status") in {"unconfigured", "disabled"}:
         raise BenchError(f"released helper reports {bundle.get('status')}")
     stale = {f["document"]: f.get("files") or [] for f in bundle.get("freshness_findings", []) if f.get("code") == "stale-document"}

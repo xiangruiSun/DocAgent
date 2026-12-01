@@ -76,10 +76,10 @@ def prepare_issue(spec: dict, study: dict, prepared: Path) -> dict:
         claims_by_id = {c["claim_id"]: c for c in inventory["claims"]}
         changed = set(routing["changed_scope_files"])
         # Evaluator-side labels for claims whose file changed between s and t, from the same experimental checker.
-        drift = []
+        drift, parsed = [], {}
         for claim in inventory["claims"]:
             if claim["path"] in changed:
-                result = checker.check_claim(claim, tree_t)
+                result = checker.check_claim(claim, tree_t, parsed)
                 if result["status"] != "supported":
                     drift.append({"claim_id": claim["claim_id"], "path": claim["path"], "symbol": claim["symbol"], "status": result["status"], "old_text": claim["text"], "evidence": result["evidence"], "repairable": bool(result.get("repair_text")), "mentioned_in_issue": mentioned(claim, spec["problem_statement"])})
         tree_t_hash = tree_hash(tree_t)
@@ -116,6 +116,41 @@ def prepare_issue(spec: dict, study: dict, prepared: Path) -> dict:
     return {"issue": issue, "screening": screening}
 
 
+def prepare_key(spec: dict, study: dict) -> str:
+    """Everything a prepared issue depends on. A saved issue is reused only under the same key."""
+    return hash_obj({"s": spec["s"], "t": spec["t"], "issue": sha256_bytes(spec["problem_statement"].encode("utf-8")), "packet": study["packet"], "builder": memory.BUILDER_VERSION, "checker": checker.CHECKER_VERSION, "helper": sha256_file(memory.HELPER)})
+
+
+def saved_issue(spec: dict, study: dict, prepared: Path) -> dict | None:
+    """A finished preparation of this issue under the same settings, or None. Lets a long preparation resume."""
+    issue_dir = prepared / spec["instance_id"]
+    try:
+        if read_json(issue_dir / "prepare_key.json")["key"] != prepare_key(spec, study):
+            return None
+        issue, screening = read_json(issue_dir / "issue.json"), read_json(issue_dir / "screening.json")
+        intact = Path(issue["snapshot_t"]).is_file() and sha256_bytes((issue_dir / "packet.md").read_bytes()) == issue["packet_sha256"] and (issue_dir / "drift.json").is_file()
+    except (OSError, ValueError, KeyError):
+        return None
+    return {"issue": issue, "screening": screening, "reused": True} if intact else None
+
+
+def prepare_or_reuse(spec: dict, study: dict, prepared: Path) -> dict:
+    result = saved_issue(spec, study, prepared)
+    if result is None:
+        result = prepare_issue(spec, study, prepared)
+        write_json(prepared / spec["instance_id"] / "prepare_key.json", {"key": prepare_key(spec, study)})
+    return result
+
+
+def stratum(screening: dict) -> str:
+    """Fixed before any solver runs, from the issue text and the s..t change only."""
+    if screening["contradicted_mentioned_exposed"]:
+        return "named_drift_exposed"
+    if screening["contradicted_mentioned"]:
+        return "named_drift_not_exposed"
+    return "no_named_drift"
+
+
 def spec_from_dataset(row: dict, study: dict) -> dict:
     clone = dataset.ensure_clone(row["repo"], Path(study["cache_dir"]))
     revisions = dataset.resolve_revisions(clone, row["base_commit"], int(study["min_age_days"]))
@@ -127,7 +162,7 @@ def driver_facts() -> dict:
     return {"docagent_checkout_sha": head, "docagent_reference_sha": "cfd5224729c8b2eb7502e51934aa2a2a38501357", "worktree_dirty": bool(git(REPO_ROOT, "status", "--porcelain", "--", "experiments", "skills", check=False)), "helper_sha256": sha256_file(memory.HELPER), "builder": memory.BUILDER_VERSION, "checker": checker.CHECKER_VERSION}
 
 
-def freeze(study: dict, issues: list[dict], statuses: dict, prepared: Path) -> dict:
+def freeze(study: dict, issues: list[dict], statuses: dict, prepared: Path, shard: dict | None = None) -> dict:
     """Frozen manifest: everything a run or a grade needs, hashed as a whole."""
     import random
 
@@ -140,6 +175,8 @@ def freeze(study: dict, issues: list[dict], statuses: dict, prepared: Path) -> d
         "schema_version": 1, "frozen_at": now_iso(), "seed": study["seed"], "dataset": study["dataset"], "evaluator": study["evaluator"], "limits": study["limits"], "planner": study["planner"], "checker": study["checker"], "packet": study["packet"],
         "min_age_days": study["min_age_days"], "driver": driver_facts(), "token_accounting": "provider-reported tokens when the backend exposes them; context bound is a UTF-8 byte ceiling", "cached_work": "routing and the stale packet are built once per issue and charged equally to static and selective", "issues": entries,
     }
+    if shard:
+        manifest["shard"] = shard
     write_json(prepared / "frozen.json", manifest)
     return manifest
 

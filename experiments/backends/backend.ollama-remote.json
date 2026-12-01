@@ -1,0 +1,17 @@
+{
+  "_comment": "Model served by Ollama on a rented GPU machine (RunPod, Lambda, a lab server) while this machine only runs the harness. Replace REMOTE_HOST with the address of that machine, or keep the address private by opening an SSH tunnel (ssh -N -L 11434:127.0.0.1:11434 user@host) and using backend.ollama-local.json unchanged. On the remote machine: ollama pull qwen3-coder:30b, and start Ollama with OLLAMA_HOST=0.0.0.0 only if you are not using a tunnel. Do not commit this file with a real address in it.",
+  "name": "qwen3-coder-30b",
+  "command": ["{python}", "{experiments}/backends/toolloop_agent.py"],
+  "settings": {
+    "api_style": "ollama",
+    "base_url": "http://REMOTE_HOST:11434",
+    "model": "qwen3-coder:30b",
+    "api_key_env": null,
+    "temperature": 0,
+    "seed": 20261119,
+    "num_ctx": 16384,
+    "think": false,
+    "location": "remote",
+    "quantization": null
+  }
+}

@@ -191,6 +191,34 @@ class RoutingRepoTest(unittest.TestCase):
             self.assertEqual(len(routed["documents"]), 1)
             self.assertEqual(list(routed["stale_documents"].values()), [["pkg/mod.py"]])
 
+    def test_answering_repeated_git_queries_once_does_not_change_the_router_result(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp).resolve()
+            for label in ("s", "t"):
+                (base / label / "pkg").mkdir(parents=True)
+                for number in range(6):
+                    changed = label == "t" and number % 2 == 0
+                    (base / label / "pkg" / f"mod{number}.py").write_text(f"def retry{number}(total{', backoff=1' if changed else ''}):\n    return total\n", encoding="utf-8")
+            inventory = memory.build_claims(base / "s", "s" * 40)
+            documents = memory.build_documents(inventory, 1500)
+            memory.build_routing_repo(base / "routing", base / "s", base / "t", documents)
+            helper = memory.load_helper()
+            original = helper.diff_since
+            calls = []
+            helper.diff_since = lambda *args: calls.append(args) or original(*args)
+            try:
+                plain = memory.route(base / "routing", "retry total backoff in pkg mod0 mod1 fails", 5, memo=False)
+                without = len(calls)
+                calls.clear()
+                fast = memory.route(base / "routing", "retry total backoff in pkg mod0 mod1 fails", 5)
+            finally:
+                helper.diff_since = original
+            self.assertEqual(plain, fast)
+            self.assertGreater(len(plain["stale_documents"]), 1)
+            self.assertGreater(without, 1, "the released router asks once per document")
+            self.assertEqual(len(calls), 1, "with the memo the same question is asked once")
+            self.assertIs(helper.diff_since, original, "the helper is left as it was")
+
 
 class LedgerAndGradingTest(unittest.TestCase):
     def test_trace_truncation_keeps_terminal_counters(self) -> None:
@@ -309,6 +337,186 @@ class EndToEndSmokeTest(unittest.TestCase):
         self.assertEqual(len(bench.select_issues(manifest, type("Args", (), {"instance_id": None, "batch": True})(), ("held_out",))), 2)
         with self.assertRaises(util.BenchError):
             bench.one_instance_id("a*")
+
+
+def report_issue(instance_id: str, static: str, selective: str, controls_ok: bool | None = True, repo: str = "o/r", model: str = "m:1") -> dict:
+    """A synthetic report row in the shape report.build writes. Not a result."""
+
+    def arm(outcome: str) -> dict:
+        return {"status": "completed_patch", "outcome": outcome, "generation_status": "patch", "is_live": True, "backend": {"model": model, "quantization": "Q4", "parameter_size": "30B"}, "usage": {"input_tokens": 100, "output_tokens": 10}, "solve_ms": 2000, "actions_used": 3, "counters": {"checks": 0}, "attempt_id": f"{instance_id}__x", "apply_status": "applied", "grading_status": outcome, "patch_bytes": 10, "resources": {}, "exploration": {"reads_until_first_relevant_source": None, "handoff_overlap_ratio": None}}
+
+    controls = None if controls_ok is None else {"ok": controls_ok, "base_control": {"ok": controls_ok, "grading_status": "unresolved", "fail_to_pass_failed": ["t"]}, "gold_control": {"ok": controls_ok, "grading_status": "resolved"}}
+    return {"instance_id": instance_id, "status": "held_out", "repo": repo, "stratum": "no_named_drift", "s": "s" * 40, "t": "t" * 40, "packet_sha256": "p" * 64, "controls": controls, "arms": {"source_only": arm("unresolved"), "static_stale": arm(static), "selective_stale": arm(selective)}}
+
+
+def shard_report(index: int, issues: list[dict], limits: dict | None = None) -> dict:
+    study = {"dataset": {"name": "d", "split": "test", "revision": "r"}, "limits": limits or {"time_s": 360, "max_actions": 12}, "planner": {}, "checker": {"max_checks": 3}, "packet": {}, "min_age_days": 30, "seed": 1, "evaluator": {"swebench_revision": "v"}, "driver": {"builder": "b"}, "shard": {"index": index, "of": 2, "split": {"of": 2}}}
+    return {"manifest_hash": f"{index}" * 64, "generated_at": "now", "study": study, "issues": issues}
+
+
+class FullRunTest(unittest.TestCase):
+    LITE = {"django/django": 114, "sympy/sympy": 77, "matplotlib/matplotlib": 23, "scikit-learn/scikit-learn": 23, "pytest-dev/pytest": 17, "sphinx-doc/sphinx": 16, "astropy/astropy": 6, "psf/requests": 6, "pylint-dev/pylint": 6, "pydata/xarray": 5, "mwaskom/seaborn": 4, "pallets/flask": 3}
+
+    def test_shards_are_disjoint_complete_and_balanced(self) -> None:
+        from prlib import dataset, shard
+
+        public = {f"{repo.replace('/', '__')}-{n}": {"repo": repo} for repo, count in self.LITE.items() for n in range(count)}
+        order = dataset.candidate_order(public, sorted(self.LITE), 20261119)
+        assignment = shard.assign(order["per_repo"], order["repos"], 2)
+        halves = [shard.members(order["round_robin"], assignment, index) for index in (1, 2)]
+        self.assertEqual([len(h) for h in halves], [150, 150])
+        self.assertEqual(sorted(halves[0] + halves[1]), sorted(public))
+        for repo, count in self.LITE.items():
+            mine = sum(1 for i in halves[0] if public[i]["repo"] == repo)
+            self.assertLessEqual(abs(2 * mine - count), 1, repo)
+        # any prefix of a half already covers every repository, and a second person computes the same split
+        self.assertEqual({public[i]["repo"] for i in halves[0][:12]}, set(self.LITE))
+        again = shard.describe(order["round_robin"], shard.assign(order["per_repo"], order["repos"], 2), 2)
+        self.assertEqual(again, shard.describe(order["round_robin"], assignment, 2))
+        self.assertEqual(shard.parse("2/2"), (2, 2))
+        self.assertEqual(shard.parse(None), (1, 1))
+        for bad in ("3/2", "0/2", "half", "1/99"):
+            with self.assertRaises(util.BenchError):
+                shard.parse(bad)
+
+    def test_grading_requests_travel_on_one_branch_and_reports_come_back(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+
+            def git(cwd: Path, *args: str) -> str:
+                return subprocess.run(["git", "-c", "core.autocrlf=false", *args], cwd=cwd, check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout.strip()
+
+            git(base, "init", "-q", "--bare", "-b", "main", "origin.git")
+            work = base / "work"
+            git(base, "clone", "-q", str(base / "origin.git"), "work")
+            for name, value in (("user.email", "t@example.invalid"), ("user.name", "t")):
+                git(work, "config", name, value)
+            (work / "experiments").mkdir()
+            (work / "experiments" / "grader.py").write_text("print('grader')\n", encoding="utf-8")
+            git(work, "add", "-A")
+            git(work, "commit", "-q", "-m", "pipeline")
+            requests = []
+            for name in ("req-a", "req-b"):
+                (base / "requests" / name / "predictions").mkdir(parents=True)
+                (base / "requests" / name / "request.json").write_text(json.dumps({"request_id": name}), encoding="utf-8")
+                (base / "requests" / name / "predictions" / "p.jsonl").write_bytes(b"first line\r\nsecond line\n")
+                requests.append(base / "requests" / name)
+            branch = grading.push_requests(requests, "grading/test-01", "origin", repo=work)
+            listed = git(base / "origin.git", "ls-tree", "-r", "--name-only", branch).splitlines()
+            self.assertIn("grading/requests/req-b/predictions/p.jsonl", listed)
+            self.assertIn("experiments/grader.py", listed)
+            sent = subprocess.run(["git", "cat-file", "blob", f"{branch}:grading/requests/req-a/predictions/p.jsonl"], cwd=base / "origin.git", stdout=subprocess.PIPE, check=True).stdout
+            self.assertEqual(sent, b"first line\r\nsecond line\n", "request files travel byte for byte")
+            self.assertEqual(git(work, "status", "--porcelain"), "", "publishing touches neither the working tree nor the index")
+            self.assertEqual(grading.collect(branch, ["req-a", "req-b"], base / "results", "origin", repo=work), [])
+            # a grader finishes one request and commits its report to the same branch
+            runner_tree = base / "runner"
+            git(base, "clone", "-q", "-b", branch, str(base / "origin.git"), "runner")
+            for name, value in (("user.email", "g@example.invalid"), ("user.name", "g")):
+                git(runner_tree, "config", name, value)
+            (runner_tree / "grading" / "results" / "req-a" / "base_control").mkdir(parents=True)
+            (runner_tree / "grading" / "results" / "req-a" / "done.json").write_text(json.dumps({"instance_id": "inst"}), encoding="utf-8")
+            (runner_tree / "grading" / "results" / "req-a" / "base_control" / "outcome.json").write_text("{}", encoding="utf-8")
+            git(runner_tree, "add", "-A")
+            git(runner_tree, "commit", "-q", "-m", "reports")
+            git(runner_tree, "push", "-q")
+            self.assertEqual(grading.collect(branch, ["req-a", "req-b"], base / "results", "origin", repo=work), ["req-a"])
+            landed = grading.result_dir(base / "results", "req-a")
+            self.assertTrue((landed / "base_control" / "outcome.json").is_file())
+            self.assertLessEqual(len(landed.name), 18, "the local folder name stays short for Windows")
+            self.assertFalse(grading.result_dir(base / "results", "req-b").exists())
+            (base / "results" / "an-older-request-id").mkdir()  # written under the full id by an earlier version
+            self.assertEqual(grading.result_dir(base / "results", "an-older-request-id").name, "an-older-request-id")
+            (work / "experiments" / "grader.py").write_text("print('edited')\n", encoding="utf-8")
+            with self.assertRaises(util.BenchError):
+                grading.push_requests(requests, "grading/test-02", "origin", repo=work)
+
+    def test_infrastructure_errors_are_retried_only_when_asked_and_never_hide_a_solver_result(self) -> None:
+        from prlib import report
+
+        with tempfile.TemporaryDirectory() as temp:
+            runs = Path(temp)
+            key = {"manifest_hash": "h", "instance_id": "inst", "arm": "static_stale", "solver_config_hash": "c", "seed": 1}
+
+            def record(number: int, status: str) -> None:
+                folder = runs / "inst" / "static_stale" / f"inst__static_stale__seed1__a{number:02d}"
+                util.write_json(folder / "state.json", {"attempt_id": folder.name, "key": {**key, "attempt": number}, "status": status})
+                util.write_json(folder / "summary.json", {"attempt_id": folder.name, "key": {**key, "attempt": number}, "status": status})
+
+            record(1, "infra_error")
+            self.assertEqual(runner.plan_attempt(runs, key), ("inst__static_stale__seed1__a01", 2))
+            self.assertEqual(runner.plan_attempt(runs, key, retry_infra=True), (None, 2))
+            self.assertEqual(report.primary_attempt(runs, "inst", "static_stale", "h")["status"], "infra_error")
+            record(2, "completed_patch")
+            self.assertEqual(runner.plan_attempt(runs, key, retry_infra=True), ("inst__static_stale__seed1__a02", 3))
+            self.assertEqual(report.primary_attempt(runs, "inst", "static_stale", "h")["attempt_id"], "inst__static_stale__seed1__a02")
+            record(3, "completed_empty")  # a later attempt never replaces the first solver result
+            self.assertEqual(report.primary_attempt(runs, "inst", "static_stale", "h")["attempt_id"], "inst__static_stale__seed1__a02")
+
+    def test_a_shared_workspace_is_reused_only_when_git_confirms_it_is_clean(self) -> None:
+        import tarfile
+
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            source = base / "src"
+            (source / "pkg").mkdir(parents=True)
+            (source / "pkg" / "a.py").write_bytes(b"x = 1\n")
+            (source / ".gitignore").write_bytes(b"*.log\n")
+            with tarfile.open(base / "t.tar", "w") as archive:
+                for path in sorted(p for p in source.rglob("*") if p.is_file()):
+                    archive.add(path, arcname=path.relative_to(source).as_posix())
+            issue = {"instance_id": "inst", "snapshot_t": str(base / "t.tar"), "tree_t_sha256": runner.tree_hash(source)}
+            slot = base / "slot"
+            workspace, tree, commit, reused = runner.open_workspace(slot, issue, True)
+            self.assertFalse(reused)
+            # what an arm can leave behind: an edit, a new file, and a file git ignores
+            (workspace / "pkg" / "a.py").write_bytes(b"x = 2\n")
+            (workspace / "new.py").write_bytes(b"y = 1\n")
+            (workspace / "debug.log").write_bytes(b"ignored by git\n")
+            again, tree_again, commit_again, reused = runner.open_workspace(slot, issue, True)
+            self.assertTrue(reused)
+            self.assertEqual((tree_again, commit_again), (tree, commit))
+            self.assertEqual(runner.tree_hash(again), issue["tree_t_sha256"], "the next arm starts from the same bytes as a fresh copy")
+            self.assertFalse(runner.open_workspace(slot, issue, False)[3], "without the option every workspace is fresh")
+            with self.assertRaises(util.BenchError):
+                runner.open_workspace(slot, {**issue, "tree_t_sha256": "0" * 64}, True)
+
+    def test_only_issues_with_passed_controls_are_counted(self) -> None:
+        from prlib import report
+
+        issues = [report_issue("a", "unresolved", "resolved"), report_issue("b", "resolved", "resolved"), report_issue("c", "unresolved", "resolved", controls_ok=False), report_issue("d", "unresolved", "resolved", controls_ok=None)]
+        summary = report.summarise(issues)
+        primary = summary["primary_paired_success"]
+        self.assertEqual((primary["held_out_issues"], primary["controls_not_established"], primary["complete_pairs"]), (4, 2, 2))
+        self.assertEqual((primary["selective_only"], primary["both_resolved"], primary["static_only"]), (1, 1, 0))
+        self.assertEqual(summary["arm_totals"]["selective_stale"]["resolved"], 2)
+        self.assertEqual(summary["controls_summary"], {"ok": 2, "not_ok": 1, "no_report": 1})
+        self.assertIsNone(report.sign_test_p(0, 0))
+        self.assertEqual(report.sign_test_p(5, 0), 0.0625)
+        self.assertEqual(report.sign_test_p(1, 1), 1.0)
+
+    def test_combine_merges_disjoint_halves_and_says_when_they_differ(self) -> None:
+        from prlib import report
+
+        first = shard_report(1, [report_issue("a", "unresolved", "resolved"), report_issue("b", "resolved", "resolved")])
+        second = shard_report(2, [report_issue("c", "resolved", "unresolved"), report_issue("d", "unresolved", "unresolved")])
+        merged = report.combine([first, second])
+        self.assertTrue(merged["comparable"], [c for c in merged["consistency"] if not c["ok"]])
+        primary = merged["primary_paired_success"]
+        self.assertEqual((primary["complete_pairs"], primary["selective_only"], primary["static_only"], primary["both_resolved"], primary["neither_resolved"]), (4, 1, 1, 1, 1))
+        with tempfile.TemporaryDirectory() as temp:
+            report.write(merged, Path(temp))
+            text = (Path(temp) / "summary.md").read_text(encoding="utf-8")
+            self.assertIn("every check passed", text)
+            self.assertEqual(len((Path(temp) / "per_issue.csv").read_text(encoding="utf-8").splitlines()), 1 + 4 * 3)
+        with self.assertRaises(util.BenchError):
+            report.combine([first, shard_report(2, [report_issue("a", "resolved", "resolved")])])
+        other_budget = report.combine([first, shard_report(2, second["issues"], limits={"time_s": 900, "max_actions": 12})])
+        self.assertFalse(other_budget["comparable"])
+        other_model = report.combine([first, shard_report(2, [report_issue("c", "resolved", "resolved", model="other:7b")])])
+        self.assertIn("solver model (name / quantization / size)", [c["check"] for c in other_model["consistency"] if not c["ok"]])
+        same_half_twice = report.combine([first, shard_report(1, second["issues"])])
+        self.assertIn("shards cover the whole split exactly once", [c["check"] for c in same_half_twice["consistency"] if not c["ok"]])
 
 
 if __name__ == "__main__":
