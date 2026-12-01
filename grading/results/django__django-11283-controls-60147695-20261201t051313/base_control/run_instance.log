@@ -1,0 +1,18 @@
+2026-12-01 05:22:26,606 - INFO - Creating container for django__django-11283...
+2026-12-01 05:22:30,041 - INFO - Container for django__django-11283 created: edd10c89355947bf2e0f4c98550c908d6c05323894212c4d3d6fe0f0c5622ff2
+2026-12-01 05:22:30,222 - INFO - Container for django__django-11283 started: edd10c89355947bf2e0f4c98550c908d6c05323894212c4d3d6fe0f0c5622ff2
+2026-12-01 05:22:30,222 - INFO - Skipping model patch for django__django-11283 (--no-patch mode)
+2026-12-01 05:22:31,007 - INFO - Git diff before:
+
+2026-12-01 05:22:31,007 - INFO - Eval script for django__django-11283 written to logs/run_evaluation/base-django__django-11283-controls-60147695-20261201t051313/base-control-no-patch/django__django-11283/eval.sh; copying to container...
+2026-12-01 05:22:37,439 - INFO - Test runtime: 6.38 seconds
+2026-12-01 05:22:37,441 - INFO - Test output for django__django-11283 written to logs/run_evaluation/base-django__django-11283-controls-60147695-20261201t051313/base-control-no-patch/django__django-11283/test_output.txt
+2026-12-01 05:22:37,501 - INFO - Git diff after:
+
+2026-12-01 05:22:37,501 - INFO - Grading answer for django__django-11283...
+2026-12-01 05:22:37,507 - INFO - report: {'django__django-11283': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_migrate_with_existing_target_permission (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)']}, 'PASS_TO_PASS': {'success': ['test_migrate_backwards (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_proxy_model_permissions_contenttype (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_user_has_now_proxy_model_permissions (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_user_keeps_same_permissions_after_migrating_backward (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_migrate_backwards (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)', 'test_proxy_model_permissions_contenttype (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)', 'test_user_keeps_same_permissions_after_migrating_backward (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)', 'test_user_still_has_proxy_model_permissions (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-11283: resolved: False
+2026-12-01 05:22:37,507 - INFO - Attempting to stop container sweb.eval.django__django-11283.base-django__django-11283-controls-60147695-20261201t051313...
+2026-12-01 05:22:52,671 - INFO - Container sweb.eval.django__django-11283.base-django__django-11283-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:22:52,671 - INFO - Attempting to remove container sweb.eval.django__django-11283.base-django__django-11283-controls-60147695-20261201t051313...
+2026-12-01 05:22:52,731 - INFO - Container sweb.eval.django__django-11283.base-django__django-11283-controls-60147695-20261201t051313 removed successfully.
