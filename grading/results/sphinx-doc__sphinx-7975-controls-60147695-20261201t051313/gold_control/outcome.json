@@ -1,0 +1,47 @@
+{
+  "name": "gold_control",
+  "run_id": "gold-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313",
+  "model_name_or_path": "gold",
+  "mode": "harness main(predictions_path='gold')",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "tests/test_environment_indexentries.py::test_create_single_index"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "tests/test_environment_indexentries.py::test_create_pair_index",
+          "tests/test_environment_indexentries.py::test_create_triple_index",
+          "tests/test_environment_indexentries.py::test_create_see_index",
+          "tests/test_environment_indexentries.py::test_create_seealso_index",
+          "tests/test_environment_indexentries.py::test_create_main_index",
+          "tests/test_environment_indexentries.py::test_create_index_with_name",
+          "tests/test_environment_indexentries.py::test_create_index_by_key"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:20:36,983 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 05:20:40,705 - INFO - Test runtime: 3.43 seconds"
+  ],
+  "elapsed_s": 20.0
+}

@@ -1,0 +1,18 @@
+2026-12-01 05:20:13,902 - INFO - Creating container for sphinx-doc__sphinx-7975...
+2026-12-01 05:20:17,212 - INFO - Container for sphinx-doc__sphinx-7975 created: 608c7fabc7d5bb1572fb77a053ba85bc1b7bc9ed10c1a3d1f38d6e1e0a3f184a
+2026-12-01 05:20:17,335 - INFO - Container for sphinx-doc__sphinx-7975 started: 608c7fabc7d5bb1572fb77a053ba85bc1b7bc9ed10c1a3d1f38d6e1e0a3f184a
+2026-12-01 05:20:17,335 - INFO - Skipping model patch for sphinx-doc__sphinx-7975 (--no-patch mode)
+2026-12-01 05:20:17,585 - INFO - Git diff before:
+
+2026-12-01 05:20:17,585 - INFO - Eval script for sphinx-doc__sphinx-7975 written to logs/run_evaluation/base-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-7975/eval.sh; copying to container...
+2026-12-01 05:20:21,207 - INFO - Test runtime: 3.57 seconds
+2026-12-01 05:20:21,208 - INFO - Test output for sphinx-doc__sphinx-7975 written to logs/run_evaluation/base-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-7975/test_output.txt
+2026-12-01 05:20:21,257 - INFO - Git diff after:
+
+2026-12-01 05:20:21,257 - INFO - Grading answer for sphinx-doc__sphinx-7975...
+2026-12-01 05:20:21,263 - INFO - report: {'sphinx-doc__sphinx-7975': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_environment_indexentries.py::test_create_single_index']}, 'PASS_TO_PASS': {'success': ['tests/test_environment_indexentries.py::test_create_pair_index', 'tests/test_environment_indexentries.py::test_create_triple_index', 'tests/test_environment_indexentries.py::test_create_see_index', 'tests/test_environment_indexentries.py::test_create_seealso_index', 'tests/test_environment_indexentries.py::test_create_main_index', 'tests/test_environment_indexentries.py::test_create_index_with_name', 'tests/test_environment_indexentries.py::test_create_index_by_key'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-7975: resolved: False
+2026-12-01 05:20:21,263 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-7975.base-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313...
+2026-12-01 05:20:36,385 - INFO - Container sweb.eval.sphinx-doc__sphinx-7975.base-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:20:36,385 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-7975.base-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313...
+2026-12-01 05:20:36,427 - INFO - Container sweb.eval.sphinx-doc__sphinx-7975.base-sphinx-doc__sphinx-7975-controls-60147695-20261201t051313 removed successfully.
