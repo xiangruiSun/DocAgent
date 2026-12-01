@@ -1,0 +1,49 @@
+{
+  "name": "django__django-13660__static_stale__seed20261119__a01",
+  "run_id": "django__django-13660__static_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__static_stale",
+  "arm": "static_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_command_option_inline_function_call (shell.tests.ShellCommandTestCase)",
+          "test_stdin_read_inline_function_call (shell.tests.ShellCommandTestCase)"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_command_option (shell.tests.ShellCommandTestCase)",
+          "test_shell_with_bpython_not_installed (shell.tests.ShellCommandTestCase)",
+          "test_shell_with_ipython_not_installed (shell.tests.ShellCommandTestCase)",
+          "test_stdin_read (shell.tests.ShellCommandTestCase)"
+        ],
+        "failure": [
+          "test_command_option_globals (shell.tests.ShellCommandTestCase)",
+          "test_stdin_read_globals (shell.tests.ShellCommandTestCase)"
+        ]
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:12:50,091 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:12:55,707 - INFO - Test runtime: 4.91 seconds"
+  ],
+  "elapsed_s": 21.8
+}

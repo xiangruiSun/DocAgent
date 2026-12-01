@@ -1,0 +1,61 @@
+2026-12-01 10:12:49,897 - INFO - Creating container for django__django-13660...
+2026-12-01 10:12:49,925 - INFO - Container for django__django-13660 created: 9157bddb550ece721c435949997a8096d9bc58df5560c549900ebd84db5fb51f
+2026-12-01 10:12:50,015 - INFO - Container for django__django-13660 started: 9157bddb550ece721c435949997a8096d9bc58df5560c549900ebd84db5fb51f
+2026-12-01 10:12:50,015 - INFO - Intermediate patch for django__django-13660 written to logs/run_evaluation/django__django-13660__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-13660/patch.diff, now applying to container...
+2026-12-01 10:12:50,091 - INFO - >>>>> Applied Patch:
+Checking patch django/core/management/commands/shell.py...
+warning: django/core/management/commands/shell.py has type 100755, expected 100644
+Applied patch django/core/management/commands/shell.py cleanly.
+
+2026-12-01 10:12:50,756 - INFO - Git diff before:
+diff --git a/django/core/management/commands/shell.py b/django/core/management/commands/shell.py
+index 2b306a579e..571d120467 100755
+--- a/django/core/management/commands/shell.py
++++ b/django/core/management/commands/shell.py
+@@ -84,13 +84,13 @@ class Command(BaseCommand):
+     def handle(self, **options):
+         # Execute the command and exit.
+         if options['command']:
+-            exec(options['command'])
++            exec(options['command'], {})
+             return
+ 
+         # Execute stdin if it has anything to read and exit.
+         # Not supported on Windows due to select.select() limitations.
+         if sys.platform != 'win32' and not sys.stdin.isatty() and select.select([sys.stdin], [], [], 0)[0]:
+-            exec(sys.stdin.read())
++            exec(sys.stdin.read(), {})
+             return
+ 
+         available_shells = [options['interface']] if options['interface'] else self.shells
+2026-12-01 10:12:50,756 - INFO - Eval script for django__django-13660 written to logs/run_evaluation/django__django-13660__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-13660/eval.sh; copying to container...
+2026-12-01 10:12:55,707 - INFO - Test runtime: 4.91 seconds
+2026-12-01 10:12:55,708 - INFO - Test output for django__django-13660 written to logs/run_evaluation/django__django-13660__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-13660/test_output.txt
+2026-12-01 10:12:55,759 - INFO - Git diff after:
+diff --git a/django/core/management/commands/shell.py b/django/core/management/commands/shell.py
+index 2b306a579e..571d120467 100755
+--- a/django/core/management/commands/shell.py
++++ b/django/core/management/commands/shell.py
+@@ -84,13 +84,13 @@ class Command(BaseCommand):
+     def handle(self, **options):
+         # Execute the command and exit.
+         if options['command']:
+-            exec(options['command'])
++            exec(options['command'], {})
+             return
+ 
+         # Execute stdin if it has anything to read and exit.
+         # Not supported on Windows due to select.select() limitations.
+         if sys.platform != 'win32' and not sys.stdin.isatty() and select.select([sys.stdin], [], [], 0)[0]:
+-            exec(sys.stdin.read())
++            exec(sys.stdin.read(), {})
+             return
+ 
+         available_shells = [options['interface']] if options['interface'] else self.shells
+2026-12-01 10:12:55,760 - INFO - Grading answer for django__django-13660...
+2026-12-01 10:12:55,764 - INFO - report: {'django__django-13660': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_command_option_inline_function_call (shell.tests.ShellCommandTestCase)', 'test_stdin_read_inline_function_call (shell.tests.ShellCommandTestCase)'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_command_option (shell.tests.ShellCommandTestCase)', 'test_shell_with_bpython_not_installed (shell.tests.ShellCommandTestCase)', 'test_shell_with_ipython_not_installed (shell.tests.ShellCommandTestCase)', 'test_stdin_read (shell.tests.ShellCommandTestCase)'], 'failure': ['test_command_option_globals (shell.tests.ShellCommandTestCase)', 'test_stdin_read_globals (shell.tests.ShellCommandTestCase)']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-13660: resolved: False
+2026-12-01 10:12:55,764 - INFO - Attempting to stop container sweb.eval.django__django-13660.django__django-13660__static_stale__seed20261119__a01...
+2026-12-01 10:13:10,936 - INFO - Container sweb.eval.django__django-13660.django__django-13660__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:13:10,936 - INFO - Attempting to remove container sweb.eval.django__django-13660.django__django-13660__static_stale__seed20261119__a01...
+2026-12-01 10:13:11,005 - INFO - Container sweb.eval.django__django-13660.django__django-13660__static_stale__seed20261119__a01 removed successfully.
