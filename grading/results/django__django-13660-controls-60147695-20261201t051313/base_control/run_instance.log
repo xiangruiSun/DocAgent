@@ -1,0 +1,18 @@
+2026-12-01 05:25:36,076 - INFO - Creating container for django__django-13660...
+2026-12-01 05:25:39,259 - INFO - Container for django__django-13660 created: e6aac5a72975e3536174b258ea8e099ec10b65c143e217de3d9ba17739d8fe5b
+2026-12-01 05:25:39,376 - INFO - Container for django__django-13660 started: e6aac5a72975e3536174b258ea8e099ec10b65c143e217de3d9ba17739d8fe5b
+2026-12-01 05:25:39,376 - INFO - Skipping model patch for django__django-13660 (--no-patch mode)
+2026-12-01 05:25:40,178 - INFO - Git diff before:
+
+2026-12-01 05:25:40,178 - INFO - Eval script for django__django-13660 written to logs/run_evaluation/base-django__django-13660-controls-60147695-20261201t051313/base-control-no-patch/django__django-13660/eval.sh; copying to container...
+2026-12-01 05:25:46,454 - INFO - Test runtime: 6.23 seconds
+2026-12-01 05:25:46,456 - INFO - Test output for django__django-13660 written to logs/run_evaluation/base-django__django-13660-controls-60147695-20261201t051313/base-control-no-patch/django__django-13660/test_output.txt
+2026-12-01 05:25:46,515 - INFO - Git diff after:
+
+2026-12-01 05:25:46,515 - INFO - Grading answer for django__django-13660...
+2026-12-01 05:25:46,521 - INFO - report: {'django__django-13660': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_command_option_inline_function_call (shell.tests.ShellCommandTestCase)', 'test_stdin_read_inline_function_call (shell.tests.ShellCommandTestCase)']}, 'PASS_TO_PASS': {'success': ['test_command_option (shell.tests.ShellCommandTestCase)', 'test_command_option_globals (shell.tests.ShellCommandTestCase)', 'test_shell_with_bpython_not_installed (shell.tests.ShellCommandTestCase)', 'test_shell_with_ipython_not_installed (shell.tests.ShellCommandTestCase)', 'test_stdin_read (shell.tests.ShellCommandTestCase)', 'test_stdin_read_globals (shell.tests.ShellCommandTestCase)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-13660: resolved: False
+2026-12-01 05:25:46,521 - INFO - Attempting to stop container sweb.eval.django__django-13660.base-django__django-13660-controls-60147695-20261201t051313...
+2026-12-01 05:26:01,670 - INFO - Container sweb.eval.django__django-13660.base-django__django-13660-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:26:01,671 - INFO - Attempting to remove container sweb.eval.django__django-13660.base-django__django-13660-controls-60147695-20261201t051313...
+2026-12-01 05:26:01,732 - INFO - Container sweb.eval.django__django-13660.base-django__django-13660-controls-60147695-20261201t051313 removed successfully.
