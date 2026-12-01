@@ -1,0 +1,47 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-16046-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_empty (utils_tests.test_numberformat.TestNumberFormat)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_decimal_numbers (utils_tests.test_numberformat.TestNumberFormat)",
+          "test_decimal_subclass (utils_tests.test_numberformat.TestNumberFormat)",
+          "test_float_numbers (utils_tests.test_numberformat.TestNumberFormat)",
+          "test_format_number (utils_tests.test_numberformat.TestNumberFormat)",
+          "test_format_string (utils_tests.test_numberformat.TestNumberFormat)",
+          "test_large_number (utils_tests.test_numberformat.TestNumberFormat)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:16:15,385 - INFO - Skipping model patch for django__django-16046 (--no-patch mode)",
+    "2026-12-01 05:16:20,327 - INFO - Test runtime: 4.39 seconds"
+  ],
+  "elapsed_s": 28.0
+}

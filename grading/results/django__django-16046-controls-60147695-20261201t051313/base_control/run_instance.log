@@ -1,0 +1,18 @@
+2026-12-01 05:16:07,757 - INFO - Creating container for django__django-16046...
+2026-12-01 05:16:15,294 - INFO - Container for django__django-16046 created: 36af08c999fb9a1e2df21c1776b4bf5d54bd8849eaf2bf58ecea66a7d8e1c8a7
+2026-12-01 05:16:15,385 - INFO - Container for django__django-16046 started: 36af08c999fb9a1e2df21c1776b4bf5d54bd8849eaf2bf58ecea66a7d8e1c8a7
+2026-12-01 05:16:15,385 - INFO - Skipping model patch for django__django-16046 (--no-patch mode)
+2026-12-01 05:16:15,905 - INFO - Git diff before:
+
+2026-12-01 05:16:15,905 - INFO - Eval script for django__django-16046 written to logs/run_evaluation/base-django__django-16046-controls-60147695-20261201t051313/base-control-no-patch/django__django-16046/eval.sh; copying to container...
+2026-12-01 05:16:20,327 - INFO - Test runtime: 4.39 seconds
+2026-12-01 05:16:20,329 - INFO - Test output for django__django-16046 written to logs/run_evaluation/base-django__django-16046-controls-60147695-20261201t051313/base-control-no-patch/django__django-16046/test_output.txt
+2026-12-01 05:16:20,373 - INFO - Git diff after:
+
+2026-12-01 05:16:20,373 - INFO - Grading answer for django__django-16046...
+2026-12-01 05:16:20,378 - INFO - report: {'django__django-16046': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_empty (utils_tests.test_numberformat.TestNumberFormat)']}, 'PASS_TO_PASS': {'success': ['test_decimal_numbers (utils_tests.test_numberformat.TestNumberFormat)', 'test_decimal_subclass (utils_tests.test_numberformat.TestNumberFormat)', 'test_float_numbers (utils_tests.test_numberformat.TestNumberFormat)', 'test_format_number (utils_tests.test_numberformat.TestNumberFormat)', 'test_format_string (utils_tests.test_numberformat.TestNumberFormat)', 'test_large_number (utils_tests.test_numberformat.TestNumberFormat)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-16046: resolved: False
+2026-12-01 05:16:20,379 - INFO - Attempting to stop container sweb.eval.django__django-16046.base-django__django-16046-controls-60147695-20261201t051313...
+2026-12-01 05:16:35,559 - INFO - Container sweb.eval.django__django-16046.base-django__django-16046-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:16:35,559 - INFO - Attempting to remove container sweb.eval.django__django-16046.base-django__django-16046-controls-60147695-20261201t051313...
+2026-12-01 05:16:35,692 - INFO - Container sweb.eval.django__django-16046.base-django__django-16046-controls-60147695-20261201t051313 removed successfully.
