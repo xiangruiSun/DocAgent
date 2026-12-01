@@ -1,0 +1,57 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-11964-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_str (model_enums.tests.ChoicesTests)",
+          "test_textchoices (model_enums.tests.ChoicesTests)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_integerchoices (model_enums.tests.ChoicesTests)",
+          "test_integerchoices_auto_label (model_enums.tests.ChoicesTests)",
+          "test_integerchoices_containment (model_enums.tests.ChoicesTests)",
+          "test_integerchoices_empty_label (model_enums.tests.ChoicesTests)",
+          "test_integerchoices_functional_api (model_enums.tests.ChoicesTests)",
+          "test_invalid_definition (model_enums.tests.ChoicesTests)",
+          "test_textchoices_auto_label (model_enums.tests.ChoicesTests)",
+          "test_textchoices_blank_value (model_enums.tests.ChoicesTests)",
+          "test_textchoices_containment (model_enums.tests.ChoicesTests)",
+          "test_textchoices_empty_label (model_enums.tests.ChoicesTests)",
+          "test_textchoices_functional_api (model_enums.tests.ChoicesTests)",
+          "test_bool_unsupported (model_enums.tests.CustomChoicesTests)",
+          "test_labels_valid (model_enums.tests.CustomChoicesTests)",
+          "test_timezone_unsupported (model_enums.tests.CustomChoicesTests)",
+          "test_uuid_unsupported (model_enums.tests.CustomChoicesTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:22:31,187 - INFO - Skipping model patch for django__django-11964 (--no-patch mode)",
+    "2026-12-01 05:22:38,426 - INFO - Test runtime: 6.39 seconds"
+  ],
+  "elapsed_s": 24.3
+}
