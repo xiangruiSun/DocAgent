@@ -1,0 +1,18 @@
+2026-12-01 05:28:38,801 - INFO - Creating container for django__django-16873...
+2026-12-01 05:28:42,129 - INFO - Container for django__django-16873 created: aac82ba25a35bbd07879d9be76bf2c5909c4c887e1c27a6e6f61409923e62a54
+2026-12-01 05:28:42,240 - INFO - Container for django__django-16873 started: aac82ba25a35bbd07879d9be76bf2c5909c4c887e1c27a6e6f61409923e62a54
+2026-12-01 05:28:42,240 - INFO - Skipping model patch for django__django-16873 (--no-patch mode)
+2026-12-01 05:28:43,077 - INFO - Git diff before:
+
+2026-12-01 05:28:43,077 - INFO - Eval script for django__django-16873 written to logs/run_evaluation/base-django__django-16873-controls-60147695-20261201t051313/base-control-no-patch/django__django-16873/eval.sh; copying to container...
+2026-12-01 05:28:49,203 - INFO - Test runtime: 6.08 seconds
+2026-12-01 05:28:49,204 - INFO - Test output for django__django-16873 written to logs/run_evaluation/base-django__django-16873-controls-60147695-20261201t051313/base-control-no-patch/django__django-16873/test_output.txt
+2026-12-01 05:28:49,266 - INFO - Git diff after:
+
+2026-12-01 05:28:49,266 - INFO - Grading answer for django__django-16873...
+2026-12-01 05:28:49,272 - INFO - report: {'django__django-16873': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_autoescape_off (template_tests.filter_tests.test_join.FunctionTests.test_autoescape_off)', 'test_join_autoescape_off (template_tests.filter_tests.test_join.JoinTests.test_join_autoescape_off)']}, 'PASS_TO_PASS': {'success': ['test_autoescape (template_tests.filter_tests.test_join.FunctionTests.test_autoescape)', 'test_list (template_tests.filter_tests.test_join.FunctionTests.test_list)', 'test_noniterable_arg (template_tests.filter_tests.test_join.FunctionTests.test_noniterable_arg)', 'test_noniterable_arg_autoescape_off (template_tests.filter_tests.test_join.FunctionTests.test_noniterable_arg_autoescape_off)', 'test_join01 (template_tests.filter_tests.test_join.JoinTests.test_join01)', 'test_join02 (template_tests.filter_tests.test_join.JoinTests.test_join02)', 'test_join03 (template_tests.filter_tests.test_join.JoinTests.test_join03)', 'test_join04 (template_tests.filter_tests.test_join.JoinTests.test_join04)', 'test_join05 (template_tests.filter_tests.test_join.JoinTests.test_join05)', 'test_join06 (template_tests.filter_tests.test_join.JoinTests.test_join06)', 'test_join07 (template_tests.filter_tests.test_join.JoinTests.test_join07)', 'test_join08 (template_tests.filter_tests.test_join.JoinTests.test_join08)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-16873: resolved: False
+2026-12-01 05:28:49,272 - INFO - Attempting to stop container sweb.eval.django__django-16873.base-django__django-16873-controls-60147695-20261201t051313...
+2026-12-01 05:29:04,424 - INFO - Container sweb.eval.django__django-16873.base-django__django-16873-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:29:04,425 - INFO - Attempting to remove container sweb.eval.django__django-16873.base-django__django-16873-controls-60147695-20261201t051313...
+2026-12-01 05:29:04,482 - INFO - Container sweb.eval.django__django-16873.base-django__django-16873-controls-60147695-20261201t051313 removed successfully.
