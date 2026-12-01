@@ -1,0 +1,49 @@
+{
+  "name": "base_control",
+  "run_id": "base-sphinx-doc__sphinx-8801-controls-e958c27c-20261128t215300",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "tests/test_ext_autodoc_autoclass.py::test_uninitialized_attributes"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "tests/test_ext_autodoc_autoclass.py::test_classes",
+          "tests/test_ext_autodoc_autoclass.py::test_instance_variable",
+          "tests/test_ext_autodoc_autoclass.py::test_inherited_instance_variable",
+          "tests/test_ext_autodoc_autoclass.py::test_undocumented_uninitialized_attributes",
+          "tests/test_ext_autodoc_autoclass.py::test_decorators",
+          "tests/test_ext_autodoc_autoclass.py::test_slots_attribute",
+          "tests/test_ext_autodoc_autoclass.py::test_show_inheritance_for_subclass_of_generic_type",
+          "tests/test_ext_autodoc_autoclass.py::test_class_alias"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 00:36:25,310 - INFO - Skipping model patch for sphinx-doc__sphinx-8801 (--no-patch mode)",
+    "2026-12-01 00:36:28,663 - INFO - Test runtime: 3.12 seconds"
+  ],
+  "elapsed_s": 25.4
+}
