@@ -1,0 +1,50 @@
+{
+  "request_id": "matplotlib__matplotlib-25498-controls-60147695-20261201t051313",
+  "instance_id": "matplotlib__matplotlib-25498",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15982,
+    "MemAvailable": 14920
+  },
+  "disk_free_gb_start": 72.3,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000255",
+  "github_run": "46581445792",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25498:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25498:latest",
+  "image_pull_s": 47.3,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25498@sha256:8d06579eade2be0cde2c0ccab60756a6f9c0c4bf523f22f8eb95de71f30f252e\"] sha256:8d06579eade2be0cde2c0ccab60756a6f9c0c4bf523f22f8eb95de71f30f252e",
+  "items": {
+    "base_control": {
+      "run_id": "base-matplotlib__matplotlib-25498-controls-60147695-20261201t051313",
+      "elapsed_s": 78.0,
+      "error": null,
+      "resolved": false
+    },
+    "gold_control": {
+      "run_id": "gold-matplotlib__matplotlib-25498-controls-60147695-20261201t051313",
+      "elapsed_s": 70.3,
+      "error": null,
+      "resolved": true
+    }
+  },
+  "elapsed_s": 197.4,
+  "memory_mb_end": {
+    "MemTotal": 15982,
+    "MemAvailable": 14734
+  },
+  "disk_free_gb_end": 64.2,
+  "finished_at": "2026-12-01T05:21:04Z"
+}
