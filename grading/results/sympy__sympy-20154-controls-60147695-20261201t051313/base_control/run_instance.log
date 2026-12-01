@@ -1,0 +1,18 @@
+2026-12-01 05:23:42,769 - INFO - Creating container for sympy__sympy-20154...
+2026-12-01 05:23:43,473 - INFO - Container for sympy__sympy-20154 created: a6ee9747e34c9511db0d098d5d68f7331f5dbd11a8954a914a3267bda5bd9032
+2026-12-01 05:23:43,574 - INFO - Container for sympy__sympy-20154 started: a6ee9747e34c9511db0d098d5d68f7331f5dbd11a8954a914a3267bda5bd9032
+2026-12-01 05:23:43,574 - INFO - Skipping model patch for sympy__sympy-20154 (--no-patch mode)
+2026-12-01 05:23:43,952 - INFO - Git diff before:
+
+2026-12-01 05:23:43,952 - INFO - Eval script for sympy__sympy-20154 written to logs/run_evaluation/base-sympy__sympy-20154-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-20154/eval.sh; copying to container...
+2026-12-01 05:23:47,755 - INFO - Test runtime: 3.76 seconds
+2026-12-01 05:23:47,756 - INFO - Test output for sympy__sympy-20154 written to logs/run_evaluation/base-sympy__sympy-20154-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-20154/test_output.txt
+2026-12-01 05:23:47,802 - INFO - Git diff after:
+
+2026-12-01 05:23:47,802 - INFO - Grading answer for sympy__sympy-20154...
+2026-12-01 05:23:47,805 - INFO - report: {'sympy__sympy-20154': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_partitions', 'test_uniq']}, 'PASS_TO_PASS': {'success': ['test_is_palindromic', 'test_postorder_traversal', 'test_flatten', 'test_iproduct', 'test_group', 'test_subsets', 'test_variations', 'test_cartes', 'test_filter_symbols', 'test_numbered_symbols', 'test_sift', 'test_take', 'test_dict_merge', 'test_prefixes', 'test_postfixes', 'test_topological_sort', 'test_strongly_connected_components', 'test_connected_components', 'test_rotate', 'test_multiset_partitions', 'test_multiset_combinations', 'test_multiset_permutations', 'test_binary_partitions', 'test_bell_perm', 'test_involutions', 'test_derangements', 'test_necklaces', 'test_bracelets', 'test_generate_oriented_forest', 'test_unflatten', 'test_common_prefix_suffix', 'test_minlex', 'test_ordered', 'test_runs', 'test_reshape', 'test_kbins', 'test_has_dups', 'test__partition', 'test_ordered_partitions', 'test_rotations'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-20154: resolved: False
+2026-12-01 05:23:47,805 - INFO - Attempting to stop container sweb.eval.sympy__sympy-20154.base-sympy__sympy-20154-controls-60147695-20261201t051313...
+2026-12-01 05:24:02,967 - INFO - Container sweb.eval.sympy__sympy-20154.base-sympy__sympy-20154-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:24:02,967 - INFO - Attempting to remove container sweb.eval.sympy__sympy-20154.base-sympy__sympy-20154-controls-60147695-20261201t051313...
+2026-12-01 05:24:03,054 - INFO - Container sweb.eval.sympy__sympy-20154.base-sympy__sympy-20154-controls-60147695-20261201t051313 removed successfully.
