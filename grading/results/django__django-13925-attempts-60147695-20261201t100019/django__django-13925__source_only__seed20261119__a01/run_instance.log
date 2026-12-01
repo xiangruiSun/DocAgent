@@ -1,0 +1,80 @@
+2026-12-01 10:02:02,205 - INFO - Creating container for django__django-13925...
+2026-12-01 10:02:03,725 - INFO - Container for django__django-13925 created: 767f9950b73d90d5c146e45269bbfea1d019ac0e15afcea860fd8e6c1d393a19
+2026-12-01 10:02:03,890 - INFO - Container for django__django-13925 started: 767f9950b73d90d5c146e45269bbfea1d019ac0e15afcea860fd8e6c1d393a19
+2026-12-01 10:02:03,890 - INFO - Intermediate patch for django__django-13925 written to logs/run_evaluation/django__django-13925__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-13925/patch.diff, now applying to container...
+2026-12-01 10:02:03,989 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:14: trailing whitespace.
+                # This handles the case where a child inherits from a parent 
+Checking patch django/db/models/options.py...
+warning: django/db/models/options.py has type 100755, expected 100644
+Applied patch django/db/models/options.py cleanly.
+warning: 1 line adds whitespace errors.
+
+2026-12-01 10:02:04,803 - INFO - Git diff before:
+diff --git a/django/db/models/options.py b/django/db/models/options.py
+index 4028e05b99..e9c8863c71 100755
+--- a/django/db/models/options.py
++++ b/django/db/models/options.py
+@@ -282,9 +282,20 @@ class Options:
+                 field.primary_key = True
+                 self.setup_pk(field)
+             else:
+-                pk_class = self._get_default_pk_class()
+-                auto = pk_class(verbose_name='ID', primary_key=True, auto_created=True)
+-                model.add_to_class('id', auto)
++                # Check if any parent class already has a primary key defined
++                # and inherit it instead of creating a new auto-created one.
++                # This handles the case where a child inherits from a parent 
++                # that manually specified a primary key.
++                for base in reversed(self.apps.get_model(self.app_label, self.object_name).mro()):
++                    if hasattr(base, '_meta') and base._meta.pk and not base._meta.pk.auto_created:
++                        # Inherit the parent's primary key
++                        self.pk = base._meta.pk
++                        break
++                else:
++                    # No parent with existing primary key, create auto-created one
++                    pk_class = self._get_default_pk_class()
++                    auto = pk_class(verbose_name='ID', primary_key=True, auto_created=True)
++                    model.add_to_class('id', auto)
+ 
+     def add_manager(self, manager):
+         self.local_managers.append(manager)
+2026-12-01 10:02:04,804 - INFO - Eval script for django__django-13925 written to logs/run_evaluation/django__django-13925__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-13925/eval.sh; copying to container...
+2026-12-01 10:02:08,745 - INFO - Test runtime: 3.89 seconds
+2026-12-01 10:02:08,747 - INFO - Test output for django__django-13925 written to logs/run_evaluation/django__django-13925__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-13925/test_output.txt
+2026-12-01 10:02:08,809 - INFO - Git diff after:
+diff --git a/django/db/models/options.py b/django/db/models/options.py
+index 4028e05b99..e9c8863c71 100755
+--- a/django/db/models/options.py
++++ b/django/db/models/options.py
+@@ -282,9 +282,20 @@ class Options:
+                 field.primary_key = True
+                 self.setup_pk(field)
+             else:
+-                pk_class = self._get_default_pk_class()
+-                auto = pk_class(verbose_name='ID', primary_key=True, auto_created=True)
+-                model.add_to_class('id', auto)
++                # Check if any parent class already has a primary key defined
++                # and inherit it instead of creating a new auto-created one.
++                # This handles the case where a child inherits from a parent 
++                # that manually specified a primary key.
++                for base in reversed(self.apps.get_model(self.app_label, self.object_name).mro()):
++                    if hasattr(base, '_meta') and base._meta.pk and not base._meta.pk.auto_created:
++                        # Inherit the parent's primary key
++                        self.pk = base._meta.pk
++                        break
++                else:
++                    # No parent with existing primary key, create auto-created one
++                    pk_class = self._get_default_pk_class()
++                    auto = pk_class(verbose_name='ID', primary_key=True, auto_created=True)
++                    model.add_to_class('id', auto)
+ 
+     def add_manager(self, manager):
+         self.local_managers.append(manager)
+2026-12-01 10:02:08,809 - INFO - Grading answer for django__django-13925...
+2026-12-01 10:02:09,097 - INFO - report: {'django__django-13925': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': False, 'resolved': False, 'infra_failure': False}}
+Result for django__django-13925: resolved: False
+2026-12-01 10:02:09,097 - INFO - Attempting to stop container sweb.eval.django__django-13925.django__django-13925__source_only__seed20261119__a01...
+2026-12-01 10:02:24,245 - INFO - Container sweb.eval.django__django-13925.django__django-13925__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:02:24,245 - INFO - Attempting to remove container sweb.eval.django__django-13925.django__django-13925__source_only__seed20261119__a01...
+2026-12-01 10:02:24,295 - INFO - Container sweb.eval.django__django-13925.django__django-13925__source_only__seed20261119__a01 removed successfully.
