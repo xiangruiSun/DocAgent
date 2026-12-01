@@ -1,0 +1,43 @@
+{
+  "controls": [],
+  "created_at": "2026-11-28T21:53:00Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "sympy__sympy-12454",
+  "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "source_only",
+      "attempt_id": "sympy__sympy-12454__source_only__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/sympy__sympy-12454__source_only__seed20261119__a01.jsonl",
+      "model_name_or_path": "qwen3-coder-30b-task2__source_only",
+      "patch_sha256": "892a5cf76bec2901caacef35920b66b837a290d21294a007c14b889615c079b9",
+      "run_id": "sympy__sympy-12454__source_only__seed20261119__a01"
+    },
+    {
+      "arm": "static_stale",
+      "attempt_id": "sympy__sympy-12454__static_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/sympy__sympy-12454__static_stale__seed20261119__a01.jsonl",
+      "model_name_or_path": "qwen3-coder-30b-task2__static_stale",
+      "patch_sha256": "892a5cf76bec2901caacef35920b66b837a290d21294a007c14b889615c079b9",
+      "run_id": "sympy__sympy-12454__static_stale__seed20261119__a01"
+    },
+    {
+      "arm": "selective_stale",
+      "attempt_id": "sympy__sympy-12454__selective_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/sympy__sympy-12454__selective_stale__seed20261119__a01.jsonl",
+      "model_name_or_path": "qwen3-coder-30b-task2__selective_stale",
+      "patch_sha256": "f9bc7867242071bea376ec563e5a2e1ba187cdf417e346a6af955f409220b89a",
+      "run_id": "sympy__sympy-12454__selective_stale__seed20261119__a01"
+    }
+  ],
+  "request_id": "sympy__sympy-12454-attempts-e958c27c-20261128t215300",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
