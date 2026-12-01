@@ -1,0 +1,56 @@
+{
+  "name": "gold_control",
+  "run_id": "gold-django__django-15061-controls-60147695-20261201t051313",
+  "model_name_or_path": "gold",
+  "mode": "harness main(predictions_path='gold')",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_form_as_table (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_form_as_table_data (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_form_as_table (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_bad_choice (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_clean (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_clean_disabled_multivalue (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_disabled_has_changed (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_form_cleaned_data (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "Test when the first widget's data has changed.",
+          "Test when the last widget's data has changed. This ensures that it is",
+          "test_has_changed_no_initial (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_has_changed_same (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "If insufficient data is provided, None is substituted.",
+          "test_render_required_attributes (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)",
+          "test_splitdatetimefield_1 (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)",
+          "test_splitdatetimefield_2 (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)",
+          "test_splitdatetimefield_changed (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:15:48,834 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 05:15:54,277 - INFO - Test runtime: 4.77 seconds"
+  ],
+  "elapsed_s": 21.4
+}

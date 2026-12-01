@@ -1,0 +1,18 @@
+2026-12-01 05:15:16,970 - INFO - Creating container for django__django-15061...
+2026-12-01 05:15:27,259 - INFO - Container for django__django-15061 created: c4159a754bc9fdf09e030b72bd0396c6c095a3a8539a56719a0698311ac946b7
+2026-12-01 05:15:27,391 - INFO - Container for django__django-15061 started: c4159a754bc9fdf09e030b72bd0396c6c095a3a8539a56719a0698311ac946b7
+2026-12-01 05:15:27,391 - INFO - Skipping model patch for django__django-15061 (--no-patch mode)
+2026-12-01 05:15:28,055 - INFO - Git diff before:
+
+2026-12-01 05:15:28,055 - INFO - Eval script for django__django-15061 written to logs/run_evaluation/base-django__django-15061-controls-60147695-20261201t051313/base-control-no-patch/django__django-15061/eval.sh; copying to container...
+2026-12-01 05:15:32,978 - INFO - Test runtime: 4.89 seconds
+2026-12-01 05:15:32,979 - INFO - Test output for django__django-15061 written to logs/run_evaluation/base-django__django-15061-controls-60147695-20261201t051313/base-control-no-patch/django__django-15061/test_output.txt
+2026-12-01 05:15:33,027 - INFO - Git diff after:
+
+2026-12-01 05:15:33,027 - INFO - Grading answer for django__django-15061...
+2026-12-01 05:15:33,032 - INFO - report: {'django__django-15061': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_form_as_table (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_form_as_table_data (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_form_as_table (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)']}, 'PASS_TO_PASS': {'success': ['test_bad_choice (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_clean (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_clean_disabled_multivalue (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_disabled_has_changed (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_form_cleaned_data (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', "Test when the first widget's data has changed.", "Test when the last widget's data has changed. This ensures that it is", 'test_has_changed_no_initial (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_has_changed_same (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'If insufficient data is provided, None is substituted.', 'test_render_required_attributes (forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest)', 'test_splitdatetimefield_1 (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)', 'test_splitdatetimefield_2 (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)', 'test_splitdatetimefield_changed (forms_tests.field_tests.test_splitdatetimefield.SplitDateTimeFieldTest)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15061: resolved: False
+2026-12-01 05:15:33,032 - INFO - Attempting to stop container sweb.eval.django__django-15061.base-django__django-15061-controls-60147695-20261201t051313...
+2026-12-01 05:15:48,255 - INFO - Container sweb.eval.django__django-15061.base-django__django-15061-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:15:48,255 - INFO - Attempting to remove container sweb.eval.django__django-15061.base-django__django-15061-controls-60147695-20261201t051313...
+2026-12-01 05:15:48,371 - INFO - Container sweb.eval.django__django-15061.base-django__django-15061-controls-60147695-20261201t051313 removed successfully.
