@@ -1,0 +1,51 @@
+2026-12-01 10:05:10,502 - INFO - Creating container for django__django-16229...
+2026-12-01 10:05:10,531 - INFO - Container for django__django-16229 created: 532cadb19fb8f253603ce73e7ce3a6392508efdf8114d0d91678686a861466a2
+2026-12-01 10:05:10,623 - INFO - Container for django__django-16229 started: 532cadb19fb8f253603ce73e7ce3a6392508efdf8114d0d91678686a861466a2
+2026-12-01 10:05:10,623 - INFO - Intermediate patch for django__django-16229 written to logs/run_evaluation/django__django-16229__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-16229/patch.diff, now applying to container...
+2026-12-01 10:05:10,698 - INFO - >>>>> Applied Patch:
+Checking patch django/db/models/fields/__init__.py...
+warning: django/db/models/fields/__init__.py has type 100755, expected 100644
+Applied patch django/db/models/fields/__init__.py cleanly.
+
+2026-12-01 10:05:11,396 - INFO - Git diff before:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+index 2a98396cad..1e4a346163 100755
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -1013,7 +1013,9 @@ class Field(RegisterLookupMixin):
+         }
+         if self.has_default():
+             if callable(self.default):
+-                defaults["initial"] = self.default
++                # For callable defaults, we need to execute the callable to get
++                # the actual default value for initial, not the callable itself
++                defaults["initial"] = self._get_default()()
+                 defaults["show_hidden_initial"] = True
+             else:
+                 defaults["initial"] = self.get_default()
+2026-12-01 10:05:11,397 - INFO - Eval script for django__django-16229 written to logs/run_evaluation/django__django-16229__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-16229/eval.sh; copying to container...
+2026-12-01 10:05:16,823 - INFO - Test runtime: 5.39 seconds
+2026-12-01 10:05:16,824 - INFO - Test output for django__django-16229 written to logs/run_evaluation/django__django-16229__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-16229/test_output.txt
+2026-12-01 10:05:16,877 - INFO - Git diff after:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+index 2a98396cad..1e4a346163 100755
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -1013,7 +1013,9 @@ class Field(RegisterLookupMixin):
+         }
+         if self.has_default():
+             if callable(self.default):
+-                defaults["initial"] = self.default
++                # For callable defaults, we need to execute the callable to get
++                # the actual default value for initial, not the callable itself
++                defaults["initial"] = self._get_default()()
+                 defaults["show_hidden_initial"] = True
+             else:
+                 defaults["initial"] = self.get_default()
+2026-12-01 10:05:16,877 - INFO - Grading answer for django__django-16229...
+2026-12-01 10:05:17,107 - INFO - report: {'django__django-16229': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': False, 'resolved': False, 'infra_failure': False}}
+Result for django__django-16229: resolved: False
+2026-12-01 10:05:17,107 - INFO - Attempting to stop container sweb.eval.django__django-16229.django__django-16229__selective_stale__seed20261119__a01...
+2026-12-01 10:05:32,292 - INFO - Container sweb.eval.django__django-16229.django__django-16229__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:05:32,292 - INFO - Attempting to remove container sweb.eval.django__django-16229.django__django-16229__selective_stale__seed20261119__a01...
+2026-12-01 10:05:32,523 - INFO - Container sweb.eval.django__django-16229.django__django-16229__selective_stale__seed20261119__a01 removed successfully.

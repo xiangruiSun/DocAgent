@@ -1,0 +1,20 @@
+{
+  "name": "django__django-16229__static_stale__seed20261119__a01",
+  "run_id": "django__django-16229__static_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__static_stale",
+  "arm": "static_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": false,
+    "resolved": false,
+    "infra_failure": false
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:04:48,666 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:04:54,439 - INFO - Test runtime: 5.03 seconds"
+  ],
+  "elapsed_s": 29.9
+}
