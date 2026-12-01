@@ -1,0 +1,18 @@
+2026-12-01 05:20:34,592 - INFO - Creating container for pydata__xarray-4248...
+2026-12-01 05:20:42,695 - INFO - Container for pydata__xarray-4248 created: cfce37f3e25f8a5c58fbd00c853f24e934d18f793e32441bad013bc18b6ef979
+2026-12-01 05:20:42,798 - INFO - Container for pydata__xarray-4248 started: cfce37f3e25f8a5c58fbd00c853f24e934d18f793e32441bad013bc18b6ef979
+2026-12-01 05:20:42,798 - INFO - Skipping model patch for pydata__xarray-4248 (--no-patch mode)
+2026-12-01 05:20:42,889 - INFO - Git diff before:
+
+2026-12-01 05:20:42,889 - INFO - Eval script for pydata__xarray-4248 written to logs/run_evaluation/base-pydata__xarray-4248-controls-60147695-20261201t051313/base-control-no-patch/pydata__xarray-4248/eval.sh; copying to container...
+2026-12-01 05:20:48,506 - INFO - Test runtime: 5.57 seconds
+2026-12-01 05:20:48,506 - INFO - Test output for pydata__xarray-4248 written to logs/run_evaluation/base-pydata__xarray-4248-controls-60147695-20261201t051313/base-control-no-patch/pydata__xarray-4248/test_output.txt
+2026-12-01 05:20:48,548 - INFO - Git diff after:
+
+2026-12-01 05:20:48,548 - INFO - Grading answer for pydata__xarray-4248...
+2026-12-01 05:20:48,549 - INFO - report: {'pydata__xarray-4248': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['xarray/tests/test_formatting.py::test_inline_variable_array_repr_custom_repr']}, 'PASS_TO_PASS': {'success': ['xarray/tests/test_formatting.py::TestFormatting::test_get_indexer_at_least_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_first_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_last_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_last_item', 'xarray/tests/test_formatting.py::TestFormatting::test_format_item', 'xarray/tests/test_formatting.py::TestFormatting::test_format_items', 'xarray/tests/test_formatting.py::TestFormatting::test_format_array_flat', 'xarray/tests/test_formatting.py::TestFormatting::test_pretty_print', 'xarray/tests/test_formatting.py::TestFormatting::test_maybe_truncate', 'xarray/tests/test_formatting.py::TestFormatting::test_format_timestamp_out_of_bounds', 'xarray/tests/test_formatting.py::TestFormatting::test_attribute_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_array_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_attrs_repr_with_array', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_dataset_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_array_repr', 'xarray/tests/test_formatting.py::test_set_numpy_options', 'xarray/tests/test_formatting.py::test_short_numpy_repr', 'xarray/tests/test_formatting.py::test_large_array_repr_length'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for pydata__xarray-4248: resolved: False
+2026-12-01 05:20:48,549 - INFO - Attempting to stop container sweb.eval.pydata__xarray-4248.base-pydata__xarray-4248-controls-60147695-20261201t051313...
+2026-12-01 05:21:03,685 - INFO - Container sweb.eval.pydata__xarray-4248.base-pydata__xarray-4248-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:21:03,685 - INFO - Attempting to remove container sweb.eval.pydata__xarray-4248.base-pydata__xarray-4248-controls-60147695-20261201t051313...
+2026-12-01 05:21:03,763 - INFO - Container sweb.eval.pydata__xarray-4248.base-pydata__xarray-4248-controls-60147695-20261201t051313 removed successfully.
