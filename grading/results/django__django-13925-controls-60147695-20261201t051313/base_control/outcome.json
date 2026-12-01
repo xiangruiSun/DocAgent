@@ -1,0 +1,66 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-13925-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_auto_created_inherited_pk (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_explicit_inherited_pk (check_framework.test_model_checks.ModelDefaultAutoFieldTests)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_app_default_auto_field (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_auto_created_inherited_parent_link (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_auto_created_pk (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_default_auto_field_setting (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_explicit_inherited_parent_link (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_explicit_pk (check_framework.test_model_checks.ModelDefaultAutoFieldTests)",
+          "test_collision_abstract_model (check_framework.test_model_checks.IndexNameTests)",
+          "test_collision_across_apps (check_framework.test_model_checks.IndexNameTests)",
+          "test_collision_in_different_models (check_framework.test_model_checks.IndexNameTests)",
+          "test_collision_in_same_model (check_framework.test_model_checks.IndexNameTests)",
+          "test_no_collision_abstract_model_interpolation (check_framework.test_model_checks.IndexNameTests)",
+          "test_no_collision_across_apps_interpolation (check_framework.test_model_checks.IndexNameTests)",
+          "test_collision_abstract_model (check_framework.test_model_checks.ConstraintNameTests)",
+          "test_collision_across_apps (check_framework.test_model_checks.ConstraintNameTests)",
+          "test_collision_in_different_models (check_framework.test_model_checks.ConstraintNameTests)",
+          "test_collision_in_same_model (check_framework.test_model_checks.ConstraintNameTests)",
+          "test_no_collision_abstract_model_interpolation (check_framework.test_model_checks.ConstraintNameTests)",
+          "test_no_collision_across_apps_interpolation (check_framework.test_model_checks.ConstraintNameTests)",
+          "test_collision_across_apps (check_framework.test_model_checks.DuplicateDBTableTests)",
+          "test_collision_across_apps_database_routers_installed (check_framework.test_model_checks.DuplicateDBTableTests)",
+          "test_collision_in_same_app (check_framework.test_model_checks.DuplicateDBTableTests)",
+          "test_collision_in_same_app_database_routers_installed (check_framework.test_model_checks.DuplicateDBTableTests)",
+          "test_no_collision_for_proxy_models (check_framework.test_model_checks.DuplicateDBTableTests)",
+          "test_no_collision_for_unmanaged_models (check_framework.test_model_checks.DuplicateDBTableTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:14:58,963 - INFO - Skipping model patch for django__django-13925 (--no-patch mode)",
+    "2026-12-01 05:15:02,219 - INFO - Test runtime: 2.76 seconds"
+  ],
+  "elapsed_s": 26.6
+}
