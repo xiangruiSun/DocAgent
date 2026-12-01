@@ -1,0 +1,51 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-12915-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_get_async_response (staticfiles_tests.test_handlers.TestASGIStaticFilesHandler)",
+          "test_get_async_response_not_found (staticfiles_tests.test_handlers.TestASGIStaticFilesHandler)",
+          "test_static_file_response (asgi.tests.ASGITest)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_disconnect (asgi.tests.ASGITest)",
+          "test_file_response (asgi.tests.ASGITest)",
+          "test_get_asgi_application (asgi.tests.ASGITest)",
+          "test_get_query_string (asgi.tests.ASGITest)",
+          "test_headers (asgi.tests.ASGITest)",
+          "test_non_unicode_query_string (asgi.tests.ASGITest)",
+          "test_request_lifecycle_signals_dispatched_with_thread_sensitive (asgi.tests.ASGITest)",
+          "test_wrong_connection_type (asgi.tests.ASGITest)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:23:00,593 - INFO - Skipping model patch for django__django-12915 (--no-patch mode)",
+    "2026-12-01 05:23:09,682 - INFO - Test runtime: 8.41 seconds"
+  ],
+  "elapsed_s": 32.9
+}
