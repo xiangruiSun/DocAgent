@@ -1,0 +1,69 @@
+2026-12-01 10:09:22,117 - INFO - Creating container for sympy__sympy-21847...
+2026-12-01 10:09:22,137 - INFO - Container for sympy__sympy-21847 created: e3f4729d5496c5a213896443d9728b43ab7166c7c07cf509e9acd9c53e3ac610
+2026-12-01 10:09:22,203 - INFO - Container for sympy__sympy-21847 started: e3f4729d5496c5a213896443d9728b43ab7166c7c07cf509e9acd9c53e3ac610
+2026-12-01 10:09:22,203 - INFO - Intermediate patch for sympy__sympy-21847 written to logs/run_evaluation/sympy__sympy-21847__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-21847/patch.diff, now applying to container...
+2026-12-01 10:09:22,267 - INFO - >>>>> Applied Patch:
+Checking patch sympy/polys/monomials.py...
+warning: sympy/polys/monomials.py has type 100755, expected 100644
+Applied patch sympy/polys/monomials.py cleanly.
+
+2026-12-01 10:09:22,559 - INFO - Git diff before:
+diff --git a/sympy/polys/monomials.py b/sympy/polys/monomials.py
+index 0e84403307..9ee8404969 100755
+--- a/sympy/polys/monomials.py
++++ b/sympy/polys/monomials.py
+@@ -127,7 +127,8 @@ def itermonomials(variables, max_degrees, min_degrees=None):
+                 for variable in item:
+                     if variable != 1:
+                         powers[variable] += 1
+-                if max(powers.values()) >= min_degree:
++                total_power = sum(powers.values())
++                if min_degree <= total_power <= max_degree:
+                     monomials_list_comm.append(Mul(*item))
+             yield from set(monomials_list_comm)
+         else:
+@@ -139,7 +140,8 @@ def itermonomials(variables, max_degrees, min_degrees=None):
+                 for variable in item:
+                     if variable != 1:
+                         powers[variable] += 1
+-                if max(powers.values()) >= min_degree:
++                total_power = sum(powers.values())
++                if min_degree <= total_power <= max_degree:
+                     monomials_list_non_comm.append(Mul(*item))
+             yield from set(monomials_list_non_comm)
+     else:
+2026-12-01 10:09:22,559 - INFO - Eval script for sympy__sympy-21847 written to logs/run_evaluation/sympy__sympy-21847__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-21847/eval.sh; copying to container...
+2026-12-01 10:09:25,359 - INFO - Test runtime: 2.77 seconds
+2026-12-01 10:09:25,359 - INFO - Test output for sympy__sympy-21847 written to logs/run_evaluation/sympy__sympy-21847__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-21847/test_output.txt
+2026-12-01 10:09:25,393 - INFO - Git diff after:
+diff --git a/sympy/polys/monomials.py b/sympy/polys/monomials.py
+index 0e84403307..9ee8404969 100755
+--- a/sympy/polys/monomials.py
++++ b/sympy/polys/monomials.py
+@@ -127,7 +127,8 @@ def itermonomials(variables, max_degrees, min_degrees=None):
+                 for variable in item:
+                     if variable != 1:
+                         powers[variable] += 1
+-                if max(powers.values()) >= min_degree:
++                total_power = sum(powers.values())
++                if min_degree <= total_power <= max_degree:
+                     monomials_list_comm.append(Mul(*item))
+             yield from set(monomials_list_comm)
+         else:
+@@ -139,7 +140,8 @@ def itermonomials(variables, max_degrees, min_degrees=None):
+                 for variable in item:
+                     if variable != 1:
+                         powers[variable] += 1
+-                if max(powers.values()) >= min_degree:
++                total_power = sum(powers.values())
++                if min_degree <= total_power <= max_degree:
+                     monomials_list_non_comm.append(Mul(*item))
+             yield from set(monomials_list_non_comm)
+     else:
+2026-12-01 10:09:25,393 - INFO - Grading answer for sympy__sympy-21847...
+2026-12-01 10:09:25,395 - INFO - report: {'sympy__sympy-21847': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_monomials'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_monomial_count', 'test_monomial_mul', 'test_monomial_div', 'test_monomial_gcd', 'test_monomial_lcm', 'test_monomial_max', 'test_monomial_pow', 'test_monomial_min', 'test_monomial_divides'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-21847: resolved: True
+2026-12-01 10:09:25,395 - INFO - Attempting to stop container sweb.eval.sympy__sympy-21847.sympy__sympy-21847__static_stale__seed20261119__a01...
+2026-12-01 10:09:40,476 - INFO - Container sweb.eval.sympy__sympy-21847.sympy__sympy-21847__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:40,476 - INFO - Attempting to remove container sweb.eval.sympy__sympy-21847.sympy__sympy-21847__static_stale__seed20261119__a01...
+2026-12-01 10:09:40,494 - INFO - Container sweb.eval.sympy__sympy-21847.sympy__sympy-21847__static_stale__seed20261119__a01 removed successfully.
