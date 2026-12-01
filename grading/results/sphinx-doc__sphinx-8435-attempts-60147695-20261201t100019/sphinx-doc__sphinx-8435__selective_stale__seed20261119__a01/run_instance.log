@@ -1,0 +1,73 @@
+2026-12-01 10:06:01,826 - INFO - Creating container for sphinx-doc__sphinx-8435...
+2026-12-01 10:06:01,865 - INFO - Container for sphinx-doc__sphinx-8435 created: ac07af2f63f0a34aad1281643f6948c73edde360a9ad5dcbedadacae78b781be
+2026-12-01 10:06:01,977 - INFO - Container for sphinx-doc__sphinx-8435 started: ac07af2f63f0a34aad1281643f6948c73edde360a9ad5dcbedadacae78b781be
+2026-12-01 10:06:01,977 - INFO - Intermediate patch for sphinx-doc__sphinx-8435 written to logs/run_evaluation/sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sphinx-doc__sphinx-8435/patch.diff, now applying to container...
+2026-12-01 10:06:02,071 - INFO - >>>>> Applied Patch:
+Checking patch sphinx/ext/autodoc/__init__.py...
+warning: sphinx/ext/autodoc/__init__.py has type 100755, expected 100644
+Applied patch sphinx/ext/autodoc/__init__.py cleanly.
+
+2026-12-01 10:06:02,323 - INFO - Git diff before:
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 171a3e7b0..4294bb51a 100755
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -2107,7 +2107,20 @@ class AttributeDocumenter(DocstringStripSignatureMixin, ClassLevelDocumenter):
+                 annotations = {}
+ 
+             if self.objpath[-1] in annotations:
+-                objrepr = stringify_typehint(annotations.get(self.objpath[-1]))
++                annotation = annotations.get(self.objpath[-1])
++                # Apply type aliases if configured
++                if self.config.autodoc_type_aliases:
++                    try:
++                        from sphinx.util.typing import stringify as stringify_typehint_with_aliases
++                        # Create a temporary function to handle alias resolution
++                        import typing
++                        resolved_annotation = typing.get_type_hints(self.parent, None, self.config.autodoc_type_aliases)
++                        if self.objpath[-1] in resolved_annotation:
++                            annotation = resolved_annotation[self.objpath[-1]]
++                    except Exception:
++                        # If alias resolution fails, fall back to original behavior
++                        pass
++                objrepr = stringify_typehint(annotation)
+                 self.add_line('   :type: ' + objrepr, sourcename)
+             else:
+                 key = ('.'.join(self.objpath[:-1]), self.objpath[-1])
+2026-12-01 10:06:02,323 - INFO - Eval script for sphinx-doc__sphinx-8435 written to logs/run_evaluation/sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sphinx-doc__sphinx-8435/eval.sh; copying to container...
+2026-12-01 10:06:06,967 - INFO - Test runtime: 4.60 seconds
+2026-12-01 10:06:06,967 - INFO - Test output for sphinx-doc__sphinx-8435 written to logs/run_evaluation/sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sphinx-doc__sphinx-8435/test_output.txt
+2026-12-01 10:06:07,019 - INFO - Git diff after:
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 171a3e7b0..4294bb51a 100755
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -2107,7 +2107,20 @@ class AttributeDocumenter(DocstringStripSignatureMixin, ClassLevelDocumenter):
+                 annotations = {}
+ 
+             if self.objpath[-1] in annotations:
+-                objrepr = stringify_typehint(annotations.get(self.objpath[-1]))
++                annotation = annotations.get(self.objpath[-1])
++                # Apply type aliases if configured
++                if self.config.autodoc_type_aliases:
++                    try:
++                        from sphinx.util.typing import stringify as stringify_typehint_with_aliases
++                        # Create a temporary function to handle alias resolution
++                        import typing
++                        resolved_annotation = typing.get_type_hints(self.parent, None, self.config.autodoc_type_aliases)
++                        if self.objpath[-1] in resolved_annotation:
++                            annotation = resolved_annotation[self.objpath[-1]]
++                    except Exception:
++                        # If alias resolution fails, fall back to original behavior
++                        pass
++                objrepr = stringify_typehint(annotation)
+                 self.add_line('   :type: ' + objrepr, sourcename)
+             else:
+                 key = ('.'.join(self.objpath[:-1]), self.objpath[-1])
+2026-12-01 10:06:07,019 - INFO - Grading answer for sphinx-doc__sphinx-8435...
+2026-12-01 10:06:07,025 - INFO - report: {'sphinx-doc__sphinx-8435': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_ext_autodoc_configs.py::test_autodoc_type_aliases']}, 'PASS_TO_PASS': {'success': ['tests/test_ext_autodoc_configs.py::test_autoclass_content_class', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_init', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_both', 'tests/test_ext_autodoc_configs.py::test_autodoc_inherit_docstrings', 'tests/test_ext_autodoc_configs.py::test_autodoc_docstring_signature', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_and_docstring_signature_class', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_and_docstring_signature_init', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_and_docstring_signature_both', 'tests/test_ext_autodoc_configs.py::test_mocked_module_imports', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_signature', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_none', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_none_for_overload', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_description', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_description_for_invalid_node', 'tests/test_ext_autodoc_configs.py::test_autodoc_default_options', 'tests/test_ext_autodoc_configs.py::test_autodoc_default_options_with_values'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8435: resolved: False
+2026-12-01 10:06:07,026 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8435.sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01...
+2026-12-01 10:06:22,153 - INFO - Container sweb.eval.sphinx-doc__sphinx-8435.sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:06:22,153 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8435.sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01...
+2026-12-01 10:06:22,201 - INFO - Container sweb.eval.sphinx-doc__sphinx-8435.sphinx-doc__sphinx-8435__selective_stale__seed20261119__a01 removed successfully.
