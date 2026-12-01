@@ -1,0 +1,18 @@
+2026-12-01 05:51:34,732 - INFO - Creating container for sympy__sympy-24909...
+2026-12-01 05:51:42,647 - INFO - Container for sympy__sympy-24909 created: 7f4d8a1e584f46e62377bbe3d6b47e2bb837d79518427d1cb7be6c46c86eeb6b
+2026-12-01 05:51:42,756 - INFO - Container for sympy__sympy-24909 started: 7f4d8a1e584f46e62377bbe3d6b47e2bb837d79518427d1cb7be6c46c86eeb6b
+2026-12-01 05:51:42,756 - INFO - Skipping model patch for sympy__sympy-24909 (--no-patch mode)
+2026-12-01 05:51:43,122 - INFO - Git diff before:
+
+2026-12-01 05:51:43,122 - INFO - Eval script for sympy__sympy-24909 written to logs/run_evaluation/base-sympy__sympy-24909-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-24909/eval.sh; copying to container...
+2026-12-01 05:51:48,351 - INFO - Test runtime: 5.18 seconds
+2026-12-01 05:51:48,351 - INFO - Test output for sympy__sympy-24909 written to logs/run_evaluation/base-sympy__sympy-24909-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-24909/test_output.txt
+2026-12-01 05:51:48,400 - INFO - Git diff after:
+
+2026-12-01 05:51:48,400 - INFO - Grading answer for sympy__sympy-24909...
+2026-12-01 05:51:48,402 - INFO - report: {'sympy__sympy-24909': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_prefix_operations']}, 'PASS_TO_PASS': {'success': ['test_prefix_unit', 'test_bases'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-24909: resolved: False
+2026-12-01 05:51:48,402 - INFO - Attempting to stop container sweb.eval.sympy__sympy-24909.base-sympy__sympy-24909-controls-60147695-20261201t051313...
+2026-12-01 05:52:03,575 - INFO - Container sweb.eval.sympy__sympy-24909.base-sympy__sympy-24909-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:52:03,575 - INFO - Attempting to remove container sweb.eval.sympy__sympy-24909.base-sympy__sympy-24909-controls-60147695-20261201t051313...
+2026-12-01 05:52:03,683 - INFO - Container sweb.eval.sympy__sympy-24909.base-sympy__sympy-24909-controls-60147695-20261201t051313 removed successfully.
