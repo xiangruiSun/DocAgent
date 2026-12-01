@@ -1,0 +1,50 @@
+{
+  "request_id": "pytest-dev__pytest-5413-controls-60147695-20261201t051313",
+  "instance_id": "pytest-dev__pytest-5413",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15983,
+    "MemAvailable": 14955
+  },
+  "disk_free_gb_start": 78.1,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000246",
+  "github_run": "46581377857",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5413:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5413:latest",
+  "image_pull_s": 11.5,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5413@sha256:75700210c9eb925d1abde2cb95b7dfffc2c409376ae434854375bacaa193864f\"] sha256:75700210c9eb925d1abde2cb95b7dfffc2c409376ae434854375bacaa193864f",
+  "items": {
+    "base_control": {
+      "run_id": "base-pytest-dev__pytest-5413-controls-60147695-20261201t051313",
+      "elapsed_s": 26.6,
+      "error": null,
+      "resolved": false
+    },
+    "gold_control": {
+      "run_id": "gold-pytest-dev__pytest-5413-controls-60147695-20261201t051313",
+      "elapsed_s": 20.8,
+      "error": null,
+      "resolved": true
+    }
+  },
+  "elapsed_s": 60.5,
+  "memory_mb_end": {
+    "MemTotal": 15983,
+    "MemAvailable": 14781
+  },
+  "disk_free_gb_end": 76.5,
+  "finished_at": "2026-12-01T05:19:24Z"
+}
