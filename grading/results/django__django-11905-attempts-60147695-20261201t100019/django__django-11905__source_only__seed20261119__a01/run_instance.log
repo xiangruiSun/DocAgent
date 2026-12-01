@@ -1,0 +1,47 @@
+2026-12-01 10:10:51,524 - INFO - Creating container for django__django-11905...
+2026-12-01 10:11:00,712 - INFO - Container for django__django-11905 created: 1d7ce041a6d8fc898040e0ba13ada96cef160011db20c70eb93d2e321be8903f
+2026-12-01 10:11:00,806 - INFO - Container for django__django-11905 started: 1d7ce041a6d8fc898040e0ba13ada96cef160011db20c70eb93d2e321be8903f
+2026-12-01 10:11:00,806 - INFO - Intermediate patch for django__django-11905 written to logs/run_evaluation/django__django-11905__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-11905/patch.diff, now applying to container...
+2026-12-01 10:11:00,880 - INFO - >>>>> Applied Patch:
+Checking patch django/db/models/lookups.py...
+warning: django/db/models/lookups.py has type 100755, expected 100644
+Applied patch django/db/models/lookups.py cleanly.
+
+2026-12-01 10:11:01,530 - INFO - Git diff before:
+diff --git a/django/db/models/lookups.py b/django/db/models/lookups.py
+index 9344979c56..5bcd02982d 100755
+--- a/django/db/models/lookups.py
++++ b/django/db/models/lookups.py
+@@ -464,6 +464,8 @@ class IsNull(BuiltinLookup):
+ 
+     def as_sql(self, compiler, connection):
+         sql, params = compiler.compile(self.lhs)
++        if not isinstance(self.rhs, bool):
++            raise ValueError('isnull lookup only accepts boolean values.')
+         if self.rhs:
+             return "%s IS NULL" % sql, params
+         else:
+2026-12-01 10:11:01,530 - INFO - Eval script for django__django-11905 written to logs/run_evaluation/django__django-11905__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-11905/eval.sh; copying to container...
+2026-12-01 10:11:06,602 - INFO - Test runtime: 5.03 seconds
+2026-12-01 10:11:06,603 - INFO - Test output for django__django-11905 written to logs/run_evaluation/django__django-11905__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-11905/test_output.txt
+2026-12-01 10:11:06,655 - INFO - Git diff after:
+diff --git a/django/db/models/lookups.py b/django/db/models/lookups.py
+index 9344979c56..5bcd02982d 100755
+--- a/django/db/models/lookups.py
++++ b/django/db/models/lookups.py
+@@ -464,6 +464,8 @@ class IsNull(BuiltinLookup):
+ 
+     def as_sql(self, compiler, connection):
+         sql, params = compiler.compile(self.lhs)
++        if not isinstance(self.rhs, bool):
++            raise ValueError('isnull lookup only accepts boolean values.')
+         if self.rhs:
+             return "%s IS NULL" % sql, params
+         else:
+2026-12-01 10:11:06,655 - INFO - Grading answer for django__django-11905...
+2026-12-01 10:11:06,723 - INFO - report: {'django__django-11905': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': False, 'resolved': False, 'infra_failure': False}}
+Result for django__django-11905: resolved: False
+2026-12-01 10:11:06,723 - INFO - Attempting to stop container sweb.eval.django__django-11905.django__django-11905__source_only__seed20261119__a01...
+2026-12-01 10:11:21,893 - INFO - Container sweb.eval.django__django-11905.django__django-11905__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:11:21,893 - INFO - Attempting to remove container sweb.eval.django__django-11905.django__django-11905__source_only__seed20261119__a01...
+2026-12-01 10:11:21,964 - INFO - Container sweb.eval.django__django-11905.django__django-11905__source_only__seed20261119__a01 removed successfully.
