@@ -1,0 +1,43 @@
+{
+  "controls": [],
+  "created_at": "2026-11-28T21:53:00Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "pytest-dev__pytest-7373",
+  "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "source_only",
+      "attempt_id": "pytest-dev__pytest-7373__source_only__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/pytest-dev__pytest-7373__source_only__seed20261119__a01.jsonl",
+      "model_name_or_path": "qwen3-coder-30b-task2__source_only",
+      "patch_sha256": "25fabef0f172226da1f063ff0e090355983a9a5746386ba0517fe6586f9f603c",
+      "run_id": "pytest-dev__pytest-7373__source_only__seed20261119__a01"
+    },
+    {
+      "arm": "static_stale",
+      "attempt_id": "pytest-dev__pytest-7373__static_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/pytest-dev__pytest-7373__static_stale__seed20261119__a01.jsonl",
+      "model_name_or_path": "qwen3-coder-30b-task2__static_stale",
+      "patch_sha256": "1ec01e32de7438a978ea75033fa85f98a76d77c35fd7633c1726dc07ade0a9fb",
+      "run_id": "pytest-dev__pytest-7373__static_stale__seed20261119__a01"
+    },
+    {
+      "arm": "selective_stale",
+      "attempt_id": "pytest-dev__pytest-7373__selective_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/pytest-dev__pytest-7373__selective_stale__seed20261119__a01.jsonl",
+      "model_name_or_path": "qwen3-coder-30b-task2__selective_stale",
+      "patch_sha256": "2ce8008e1d5ac3d1419e662830653946778c6ce19905ed5ecf33e3a28cbd8044",
+      "run_id": "pytest-dev__pytest-7373__selective_stale__seed20261119__a01"
+    }
+  ],
+  "request_id": "pytest-dev__pytest-7373-attempts-e958c27c-20261128t215300",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
