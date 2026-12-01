@@ -1,0 +1,226 @@
+2026-12-01 10:07:36,960 - INFO - Creating container for scikit-learn__scikit-learn-11281...
+2026-12-01 10:07:42,283 - INFO - Container for scikit-learn__scikit-learn-11281 created: 1219059745e08db7101709246a591563d5db761fb172db0070bc99ec5ced75bb
+2026-12-01 10:07:42,359 - INFO - Container for scikit-learn__scikit-learn-11281 started: 1219059745e08db7101709246a591563d5db761fb172db0070bc99ec5ced75bb
+2026-12-01 10:07:42,359 - INFO - Intermediate patch for scikit-learn__scikit-learn-11281 written to logs/run_evaluation/scikit-learn__scikit-learn-11281__source_only__seed20261119__a01/qwen3-coder-30b__source_only/scikit-learn__scikit-learn-11281/patch.diff, now applying to container...
+2026-12-01 10:07:42,422 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:48: trailing whitespace.
+            
+/tmp/patch.diff:72: trailing whitespace.
+        
+/tmp/patch.diff:78: trailing whitespace.
+        
+Checking patch sklearn/mixture/gaussian_mixture.py...
+warning: sklearn/mixture/gaussian_mixture.py has type 100755, expected 100644
+Applied patch sklearn/mixture/gaussian_mixture.py cleanly.
+warning: 3 lines add whitespace errors.
+
+2026-12-01 10:07:42,565 - INFO - Git diff before:
+diff --git a/sklearn/mixture/gaussian_mixture.py b/sklearn/mixture/gaussian_mixture.py
+index d58a9e326..d8f142c8c 100755
+--- a/sklearn/mixture/gaussian_mixture.py
++++ b/sklearn/mixture/gaussian_mixture.py
+@@ -13,6 +13,7 @@ from ..externals.six.moves import zip
+ from ..utils import check_array
+ from ..utils.validation import check_is_fitted
+ from ..utils.extmath import row_norms
++from ..base import ClusterMixin
+ 
+ 
+ ###############################################################################
+@@ -432,7 +433,7 @@ def _estimate_log_gaussian_prob(X, means, precisions_chol, covariance_type):
+     return -.5 * (n_features * np.log(2 * np.pi) + log_prob) + log_det
+ 
+ 
+-class GaussianMixture(BaseMixture):
++class GaussianMixture(BaseMixture, ClusterMixin):
+     """Gaussian Mixture.
+ 
+     Representation of a Gaussian mixture model probability distribution.
+@@ -447,6 +448,7 @@ class GaussianMixture(BaseMixture):
+     ----------
+     n_components : int, defaults to 1.
+         The number of mixture components.
++        Equivalent to the n_clusters parameter in clusterers.
+ 
+     covariance_type : {'full', 'tied', 'diag', 'spherical'},
+             defaults to 'full'.
+@@ -574,6 +576,10 @@ class GaussianMixture(BaseMixture):
+     lower_bound_ : float
+         Log-likelihood of the best fit of EM.
+ 
++    labels_ : array, shape (n_samples,)
++        Component labels for each sample in X.
++        This attribute is set after calling fit or fit_predict.
++
+     See Also
+     --------
+     BayesianGaussianMixture : Gaussian mixture model fit with a variational
+@@ -585,6 +591,10 @@ class GaussianMixture(BaseMixture):
+                  weights_init=None, means_init=None, precisions_init=None,
+                  random_state=None, warm_start=False,
+                  verbose=0, verbose_interval=10):
++        # Support for n_clusters parameter as alias for n_components
++        if 'n_clusters' in locals() and n_components == 1:
++            n_components = locals()['n_clusters']
++            
+         super(GaussianMixture, self).__init__(
+             n_components=n_components, tol=tol, reg_covar=reg_covar,
+             max_iter=max_iter, n_init=n_init, init_params=init_params,
+@@ -748,3 +758,47 @@ class GaussianMixture(BaseMixture):
+             The lower the better.
+         """
+         return -2 * self.score(X) * X.shape[0] + 2 * self._n_parameters()
++
++    def fit(self, X, y=None):
++        """Fit the model using X and y.
++
++        Parameters
++        ----------
++        X : array-like, shape (n_samples, n_features)
++            List of n_features-dimensional data points. Each row
++            corresponds to a single data point.
++
++        Returns
++        -------
++        self
++        """
++        # Call the parent fit method
++        super(GaussianMixture, self).fit(X, y)
++        
++        # Compute the cluster labels for each sample
++        # This is done by finding the component with highest probability
++        log_prob = self._estimate_log_prob(X)
++        responsibilities = np.exp(log_prob)
++        self.labels_ = responsibilities.argmax(axis=1)
++        
++        return self
++
++    def fit_predict(self, X, y=None):
++        """Fit the model and return cluster labels for X.
++
++        Parameters
++        ----------
++        X : array-like, shape (n_samples, n_features)
++            Training data.
++
++        y : Ignored
++
++        Returns
++        -------
++        labels : ndarray, shape (n_samples,)
++            Cluster labels.
++        """
++        # Fit the model
++        self.fit(X)
++        # Return the cluster labels for each sample
++        return self.labels_
+2026-12-01 10:07:42,566 - INFO - Eval script for scikit-learn__scikit-learn-11281 written to logs/run_evaluation/scikit-learn__scikit-learn-11281__source_only__seed20261119__a01/qwen3-coder-30b__source_only/scikit-learn__scikit-learn-11281/eval.sh; copying to container...
+2026-12-01 10:07:46,864 - INFO - Test runtime: 4.27 seconds
+2026-12-01 10:07:46,864 - INFO - Test output for scikit-learn__scikit-learn-11281 written to logs/run_evaluation/scikit-learn__scikit-learn-11281__source_only__seed20261119__a01/qwen3-coder-30b__source_only/scikit-learn__scikit-learn-11281/test_output.txt
+2026-12-01 10:07:46,898 - INFO - Git diff after:
+diff --git a/sklearn/mixture/gaussian_mixture.py b/sklearn/mixture/gaussian_mixture.py
+index d58a9e326..d8f142c8c 100755
+--- a/sklearn/mixture/gaussian_mixture.py
++++ b/sklearn/mixture/gaussian_mixture.py
+@@ -13,6 +13,7 @@ from ..externals.six.moves import zip
+ from ..utils import check_array
+ from ..utils.validation import check_is_fitted
+ from ..utils.extmath import row_norms
++from ..base import ClusterMixin
+ 
+ 
+ ###############################################################################
+@@ -432,7 +433,7 @@ def _estimate_log_gaussian_prob(X, means, precisions_chol, covariance_type):
+     return -.5 * (n_features * np.log(2 * np.pi) + log_prob) + log_det
+ 
+ 
+-class GaussianMixture(BaseMixture):
++class GaussianMixture(BaseMixture, ClusterMixin):
+     """Gaussian Mixture.
+ 
+     Representation of a Gaussian mixture model probability distribution.
+@@ -447,6 +448,7 @@ class GaussianMixture(BaseMixture):
+     ----------
+     n_components : int, defaults to 1.
+         The number of mixture components.
++        Equivalent to the n_clusters parameter in clusterers.
+ 
+     covariance_type : {'full', 'tied', 'diag', 'spherical'},
+             defaults to 'full'.
+@@ -574,6 +576,10 @@ class GaussianMixture(BaseMixture):
+     lower_bound_ : float
+         Log-likelihood of the best fit of EM.
+ 
++    labels_ : array, shape (n_samples,)
++        Component labels for each sample in X.
++        This attribute is set after calling fit or fit_predict.
++
+     See Also
+     --------
+     BayesianGaussianMixture : Gaussian mixture model fit with a variational
+@@ -585,6 +591,10 @@ class GaussianMixture(BaseMixture):
+                  weights_init=None, means_init=None, precisions_init=None,
+                  random_state=None, warm_start=False,
+                  verbose=0, verbose_interval=10):
++        # Support for n_clusters parameter as alias for n_components
++        if 'n_clusters' in locals() and n_components == 1:
++            n_components = locals()['n_clusters']
++            
+         super(GaussianMixture, self).__init__(
+             n_components=n_components, tol=tol, reg_covar=reg_covar,
+             max_iter=max_iter, n_init=n_init, init_params=init_params,
+@@ -748,3 +758,47 @@ class GaussianMixture(BaseMixture):
+             The lower the better.
+         """
+         return -2 * self.score(X) * X.shape[0] + 2 * self._n_parameters()
++
++    def fit(self, X, y=None):
++        """Fit the model using X and y.
++
++        Parameters
++        ----------
++        X : array-like, shape (n_samples, n_features)
++            List of n_features-dimensional data points. Each row
++            corresponds to a single data point.
++
++        Returns
++        -------
++        self
++        """
++        # Call the parent fit method
++        super(GaussianMixture, self).fit(X, y)
++        
++        # Compute the cluster labels for each sample
++        # This is done by finding the component with highest probability
++        log_prob = self._estimate_log_prob(X)
++        responsibilities = np.exp(log_prob)
++        self.labels_ = responsibilities.argmax(axis=1)
++        
++        return self
++
++    def fit_predict(self, X, y=None):
++        """Fit the model and return cluster labels for X.
++
++        Parameters
++        ----------
++        X : array-like, shape (n_samples, n_features)
++            Training data.
++
++        y : Ignored
++
++        Returns
++        -------
++        labels : ndarray, shape (n_samples,)
++            Cluster labels.
++        """
++        # Fit the model
++        self.fit(X)
++        # Return the cluster labels for each sample
++        return self.labels_
+2026-12-01 10:07:46,898 - INFO - Grading answer for scikit-learn__scikit-learn-11281...
+2026-12-01 10:07:46,900 - INFO - report: {'scikit-learn__scikit-learn-11281': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit_predict'], 'failure': ['sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_fit_predict']}, 'PASS_TO_PASS': {'success': ['sklearn/mixture/tests/test_bayesian_mixture.py::test_log_dirichlet_norm', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_log_wishart_norm', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_covariance_type', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_weight_concentration_prior_type', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_weights_prior_initialisation', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_means_prior_initialisation', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_precisions_prior_initialisation', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_check_is_fitted', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_weights', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_monotonic_likelihood', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_compare_covar_type', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_check_covariance_precision', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_invariant_translation', 'sklearn/mixture/tests/test_bayesian_mixture.py::test_bayesian_mixture_predict_predict_proba', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_attributes', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_check_X', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_check_weights', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_check_means', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_check_precisions', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_suffstat_sk_full', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_suffstat_sk_tied', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_suffstat_sk_diag', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_suffstat_sk_spherical', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_compute_log_det_cholesky', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_log_probabilities', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_estimate_log_prob_resp', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_predict_predict_proba', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit_best_params', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_fit_convergence_warning', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_multiple_init', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_n_parameters', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_bic_1d_1component', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_aic_bic', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_gaussian_mixture_verbose', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_warm_start', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_score', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_score_samples', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_monotonic_likelihood', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_regularisation', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_property', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_sample', 'sklearn/mixture/tests/test_gaussian_mixture.py::test_init'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for scikit-learn__scikit-learn-11281: resolved: False
+2026-12-01 10:07:46,900 - INFO - Attempting to stop container sweb.eval.scikit-learn__scikit-learn-11281.scikit-learn__scikit-learn-11281__source_only__seed20261119__a01...
+2026-12-01 10:08:01,987 - INFO - Container sweb.eval.scikit-learn__scikit-learn-11281.scikit-learn__scikit-learn-11281__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:08:01,987 - INFO - Attempting to remove container sweb.eval.scikit-learn__scikit-learn-11281.scikit-learn__scikit-learn-11281__source_only__seed20261119__a01...
+2026-12-01 10:08:02,006 - INFO - Container sweb.eval.scikit-learn__scikit-learn-11281.scikit-learn__scikit-learn-11281__source_only__seed20261119__a01 removed successfully.
