@@ -1,0 +1,54 @@
+{
+  "request_id": "matplotlib__matplotlib-25498-attempts-60147695-20261201t100019",
+  "instance_id": "matplotlib__matplotlib-25498",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15982,
+    "MemAvailable": 14983
+  },
+  "disk_free_gb_start": 82.2,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000279",
+  "github_run": "46622359010",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25498:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25498:latest",
+  "image_pull_s": 47.7,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25498@sha256:8d06579eade2be0cde2c0ccab60756a6f9c0c4bf523f22f8eb95de71f30f252e\"] sha256:8d06579eade2be0cde2c0ccab60756a6f9c0c4bf523f22f8eb95de71f30f252e",
+  "items": {
+    "matplotlib__matplotlib-25498__source_only__seed20261119__a01": {
+      "run_id": "matplotlib__matplotlib-25498__source_only__seed20261119__a01",
+      "elapsed_s": 86.5,
+      "error": null,
+      "resolved": false
+    },
+    "matplotlib__matplotlib-25498__static_stale__seed20261119__a01": {
+      "run_id": "matplotlib__matplotlib-25498__static_stale__seed20261119__a01",
+      "skipped_empty": true,
+      "resolved": false
+    },
+    "matplotlib__matplotlib-25498__selective_stale__seed20261119__a01": {
+      "run_id": "matplotlib__matplotlib-25498__selective_stale__seed20261119__a01",
+      "skipped_empty": true,
+      "resolved": false
+    }
+  },
+  "elapsed_s": 136.0,
+  "memory_mb_end": {
+    "MemTotal": 15982,
+    "MemAvailable": 14735
+  },
+  "disk_free_gb_end": 72.2,
+  "finished_at": "2026-12-01T10:05:43Z"
+}
