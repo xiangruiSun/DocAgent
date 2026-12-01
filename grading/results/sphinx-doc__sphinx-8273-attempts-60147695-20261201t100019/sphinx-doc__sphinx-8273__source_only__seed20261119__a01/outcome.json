@@ -1,0 +1,45 @@
+{
+  "name": "sphinx-doc__sphinx-8273__source_only__seed20261119__a01",
+  "run_id": "sphinx-doc__sphinx-8273__source_only__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__source_only",
+  "arm": "source_only",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "tests/test_build_manpage.py::test_man_make_section_directory"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "tests/test_build_manpage.py::test_default_man_pages"
+        ],
+        "failure": [
+          "tests/test_build_manpage.py::test_all",
+          "tests/test_build_manpage.py::test_rubric"
+        ]
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:11:36,523 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:11:40,996 - INFO - Test runtime: 4.18 seconds"
+  ],
+  "elapsed_s": 24.0
+}
