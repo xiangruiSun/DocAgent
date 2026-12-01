@@ -1,0 +1,55 @@
+2026-12-01 10:03:33,918 - INFO - Creating container for django__django-15388...
+2026-12-01 10:03:39,745 - INFO - Container for django__django-15388 created: a9d35452429c5d08e0fbf1c93b9c58656aadd48995878ff336643999ebef48a7
+2026-12-01 10:03:39,823 - INFO - Container for django__django-15388 started: a9d35452429c5d08e0fbf1c93b9c58656aadd48995878ff336643999ebef48a7
+2026-12-01 10:03:39,823 - INFO - Intermediate patch for django__django-15388 written to logs/run_evaluation/django__django-15388__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15388/patch.diff, now applying to container...
+2026-12-01 10:03:39,888 - INFO - >>>>> Applied Patch:
+Checking patch django/template/autoreload.py...
+warning: django/template/autoreload.py has type 100755, expected 100644
+Applied patch django/template/autoreload.py cleanly.
+
+2026-12-01 10:03:40,370 - INFO - Git diff before:
+diff --git a/django/template/autoreload.py b/django/template/autoreload.py
+index cf1b20ba95..e9919ca6b1 100755
+--- a/django/template/autoreload.py
++++ b/django/template/autoreload.py
+@@ -42,8 +42,11 @@ def reset_loaders():
+ 
+ @receiver(autoreload_started, dispatch_uid='template_loaders_watch_changes')
+ def watch_for_template_changes(sender, **kwargs):
++    # Only watch template directories that are not the current working directory
++    # to avoid conflicts with the main autoreload system
+     for directory in get_template_directories():
+-        sender.watch_dir(directory, '**/*')
++        if directory != Path.cwd():
++            sender.watch_dir(directory, '**/*')
+ 
+ 
+ @receiver(file_changed, dispatch_uid='template_loaders_file_changed')
+2026-12-01 10:03:40,370 - INFO - Eval script for django__django-15388 written to logs/run_evaluation/django__django-15388__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15388/eval.sh; copying to container...
+2026-12-01 10:03:44,581 - INFO - Test runtime: 4.18 seconds
+2026-12-01 10:03:44,582 - INFO - Test output for django__django-15388 written to logs/run_evaluation/django__django-15388__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15388/test_output.txt
+2026-12-01 10:03:44,622 - INFO - Git diff after:
+diff --git a/django/template/autoreload.py b/django/template/autoreload.py
+index cf1b20ba95..e9919ca6b1 100755
+--- a/django/template/autoreload.py
++++ b/django/template/autoreload.py
+@@ -42,8 +42,11 @@ def reset_loaders():
+ 
+ @receiver(autoreload_started, dispatch_uid='template_loaders_watch_changes')
+ def watch_for_template_changes(sender, **kwargs):
++    # Only watch template directories that are not the current working directory
++    # to avoid conflicts with the main autoreload system
+     for directory in get_template_directories():
+-        sender.watch_dir(directory, '**/*')
++        if directory != Path.cwd():
++            sender.watch_dir(directory, '**/*')
+ 
+ 
+ @receiver(file_changed, dispatch_uid='template_loaders_file_changed')
+2026-12-01 10:03:44,622 - INFO - Grading answer for django__django-15388...
+2026-12-01 10:03:44,628 - INFO - report: {'django__django-15388': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_non_template_changed_in_template_directory (template_tests.test_autoreloader.TemplateReloadTests)']}, 'PASS_TO_PASS': {'success': ['test_get_template_directories (template_tests.test_autoreloader.Jinja2TemplateReloadTests)', 'test_reset_all_loaders (template_tests.test_autoreloader.Jinja2TemplateReloadTests)', 'test_watch_for_template_changes (template_tests.test_autoreloader.Jinja2TemplateReloadTests)', 'test_get_template_directories (template_tests.test_autoreloader.TemplateReloadTests)', 'test_non_template_changed (template_tests.test_autoreloader.TemplateReloadTests)', 'test_reset_all_loaders (template_tests.test_autoreloader.TemplateReloadTests)', 'test_template_changed (template_tests.test_autoreloader.TemplateReloadTests)', 'test_template_dirs_normalized_to_paths (template_tests.test_autoreloader.TemplateReloadTests)', 'test_watch_for_template_changes (template_tests.test_autoreloader.TemplateReloadTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15388: resolved: False
+2026-12-01 10:03:44,628 - INFO - Attempting to stop container sweb.eval.django__django-15388.django__django-15388__static_stale__seed20261119__a01...
+2026-12-01 10:03:59,731 - INFO - Container sweb.eval.django__django-15388.django__django-15388__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:03:59,731 - INFO - Attempting to remove container sweb.eval.django__django-15388.django__django-15388__static_stale__seed20261119__a01...
+2026-12-01 10:03:59,751 - INFO - Container sweb.eval.django__django-15388.django__django-15388__static_stale__seed20261119__a01 removed successfully.
