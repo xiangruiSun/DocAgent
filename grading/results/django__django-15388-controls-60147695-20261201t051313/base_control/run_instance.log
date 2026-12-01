@@ -1,0 +1,18 @@
+2026-12-01 05:17:13,617 - INFO - Creating container for django__django-15388...
+2026-12-01 05:17:14,581 - INFO - Container for django__django-15388 created: 185534fa883b97c951f4b88734810c5d735df6bff3dd646bbca4dd5fe430b0ed
+2026-12-01 05:17:14,678 - INFO - Container for django__django-15388 started: 185534fa883b97c951f4b88734810c5d735df6bff3dd646bbca4dd5fe430b0ed
+2026-12-01 05:17:14,678 - INFO - Skipping model patch for django__django-15388 (--no-patch mode)
+2026-12-01 05:17:15,381 - INFO - Git diff before:
+
+2026-12-01 05:17:15,381 - INFO - Eval script for django__django-15388 written to logs/run_evaluation/base-django__django-15388-controls-60147695-20261201t051313/base-control-no-patch/django__django-15388/eval.sh; copying to container...
+2026-12-01 05:17:20,692 - INFO - Test runtime: 5.27 seconds
+2026-12-01 05:17:20,693 - INFO - Test output for django__django-15388 written to logs/run_evaluation/base-django__django-15388-controls-60147695-20261201t051313/base-control-no-patch/django__django-15388/test_output.txt
+2026-12-01 05:17:20,744 - INFO - Git diff after:
+
+2026-12-01 05:17:20,744 - INFO - Grading answer for django__django-15388...
+2026-12-01 05:17:20,749 - INFO - report: {'django__django-15388': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_non_template_changed_in_template_directory (template_tests.test_autoreloader.TemplateReloadTests)']}, 'PASS_TO_PASS': {'success': ['test_get_template_directories (template_tests.test_autoreloader.Jinja2TemplateReloadTests)', 'test_reset_all_loaders (template_tests.test_autoreloader.Jinja2TemplateReloadTests)', 'test_watch_for_template_changes (template_tests.test_autoreloader.Jinja2TemplateReloadTests)', 'test_get_template_directories (template_tests.test_autoreloader.TemplateReloadTests)', 'test_non_template_changed (template_tests.test_autoreloader.TemplateReloadTests)', 'test_reset_all_loaders (template_tests.test_autoreloader.TemplateReloadTests)', 'test_template_changed (template_tests.test_autoreloader.TemplateReloadTests)', 'test_template_dirs_normalized_to_paths (template_tests.test_autoreloader.TemplateReloadTests)', 'test_watch_for_template_changes (template_tests.test_autoreloader.TemplateReloadTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15388: resolved: False
+2026-12-01 05:17:20,749 - INFO - Attempting to stop container sweb.eval.django__django-15388.base-django__django-15388-controls-60147695-20261201t051313...
+2026-12-01 05:17:35,907 - INFO - Container sweb.eval.django__django-15388.base-django__django-15388-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:17:35,907 - INFO - Attempting to remove container sweb.eval.django__django-15388.base-django__django-15388-controls-60147695-20261201t051313...
+2026-12-01 05:17:35,977 - INFO - Container sweb.eval.django__django-15388.base-django__django-15388-controls-60147695-20261201t051313 removed successfully.

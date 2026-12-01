@@ -1,0 +1,49 @@
+{
+  "name": "gold_control",
+  "run_id": "gold-django__django-15388-controls-60147695-20261201t051313",
+  "model_name_or_path": "gold",
+  "mode": "harness main(predictions_path='gold')",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_non_template_changed_in_template_directory (template_tests.test_autoreloader.TemplateReloadTests)"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_get_template_directories (template_tests.test_autoreloader.Jinja2TemplateReloadTests)",
+          "test_reset_all_loaders (template_tests.test_autoreloader.Jinja2TemplateReloadTests)",
+          "test_watch_for_template_changes (template_tests.test_autoreloader.Jinja2TemplateReloadTests)",
+          "test_get_template_directories (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_non_template_changed (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_reset_all_loaders (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_template_changed (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_template_dirs_normalized_to_paths (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_watch_for_template_changes (template_tests.test_autoreloader.TemplateReloadTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:17:36,641 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 05:17:42,586 - INFO - Test runtime: 5.21 seconds"
+  ],
+  "elapsed_s": 22.2
+}

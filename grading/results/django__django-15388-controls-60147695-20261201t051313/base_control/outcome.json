@@ -1,0 +1,50 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-15388-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_non_template_changed_in_template_directory (template_tests.test_autoreloader.TemplateReloadTests)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_get_template_directories (template_tests.test_autoreloader.Jinja2TemplateReloadTests)",
+          "test_reset_all_loaders (template_tests.test_autoreloader.Jinja2TemplateReloadTests)",
+          "test_watch_for_template_changes (template_tests.test_autoreloader.Jinja2TemplateReloadTests)",
+          "test_get_template_directories (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_non_template_changed (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_reset_all_loaders (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_template_changed (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_template_dirs_normalized_to_paths (template_tests.test_autoreloader.TemplateReloadTests)",
+          "test_watch_for_template_changes (template_tests.test_autoreloader.TemplateReloadTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:17:14,678 - INFO - Skipping model patch for django__django-15388 (--no-patch mode)",
+    "2026-12-01 05:17:20,692 - INFO - Test runtime: 5.27 seconds"
+  ],
+  "elapsed_s": 22.4
+}
