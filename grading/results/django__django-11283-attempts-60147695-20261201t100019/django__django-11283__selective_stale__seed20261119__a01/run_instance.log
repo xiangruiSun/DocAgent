@@ -1,0 +1,69 @@
+2026-12-01 10:10:06,752 - INFO - Creating container for django__django-11283...
+2026-12-01 10:10:06,780 - INFO - Container for django__django-11283 created: 0c49e1dbc0727105eb9a4ce41c2a07ca7ac98275d94e3d719f4b60f37d81caa1
+2026-12-01 10:10:06,874 - INFO - Container for django__django-11283 started: 0c49e1dbc0727105eb9a4ce41c2a07ca7ac98275d94e3d719f4b60f37d81caa1
+2026-12-01 10:10:06,874 - INFO - Intermediate patch for django__django-11283 written to logs/run_evaluation/django__django-11283__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-11283/patch.diff, now applying to container...
+2026-12-01 10:10:06,950 - INFO - >>>>> Applied Patch:
+Checking patch django/contrib/auth/migrations/0011_update_proxy_permissions.py...
+warning: django/contrib/auth/migrations/0011_update_proxy_permissions.py has type 100755, expected 100644
+Applied patch django/contrib/auth/migrations/0011_update_proxy_permissions.py cleanly.
+
+2026-12-01 10:10:07,590 - INFO - Git diff before:
+diff --git a/django/contrib/auth/migrations/0011_update_proxy_permissions.py b/django/contrib/auth/migrations/0011_update_proxy_permissions.py
+index 0e66649695..9dc467ecd3 100755
+--- a/django/contrib/auth/migrations/0011_update_proxy_permissions.py
++++ b/django/contrib/auth/migrations/0011_update_proxy_permissions.py
+@@ -24,10 +24,16 @@ def update_proxy_model_permissions(apps, schema_editor, reverse=False):
+         proxy_content_type = ContentType.objects.get_for_model(Model, for_concrete_model=False)
+         old_content_type = proxy_content_type if reverse else concrete_content_type
+         new_content_type = concrete_content_type if reverse else proxy_content_type
+-        Permission.objects.filter(
++        # Check if permissions with the new content_type already exist to avoid duplicates
++        existing_permissions = Permission.objects.filter(
+             permissions_query,
+-            content_type=old_content_type,
+-        ).update(content_type=new_content_type)
++            content_type=new_content_type,
++        )
++        if not existing_permissions.exists():
++            Permission.objects.filter(
++                permissions_query,
++                content_type=old_content_type,
++            ).update(content_type=new_content_type)
+ 
+ 
+ def revert_proxy_model_permissions(apps, schema_editor):
+2026-12-01 10:10:07,590 - INFO - Eval script for django__django-11283 written to logs/run_evaluation/django__django-11283__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-11283/eval.sh; copying to container...
+2026-12-01 10:10:12,701 - INFO - Test runtime: 5.07 seconds
+2026-12-01 10:10:12,702 - INFO - Test output for django__django-11283 written to logs/run_evaluation/django__django-11283__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-11283/test_output.txt
+2026-12-01 10:10:12,751 - INFO - Git diff after:
+diff --git a/django/contrib/auth/migrations/0011_update_proxy_permissions.py b/django/contrib/auth/migrations/0011_update_proxy_permissions.py
+index 0e66649695..9dc467ecd3 100755
+--- a/django/contrib/auth/migrations/0011_update_proxy_permissions.py
++++ b/django/contrib/auth/migrations/0011_update_proxy_permissions.py
+@@ -24,10 +24,16 @@ def update_proxy_model_permissions(apps, schema_editor, reverse=False):
+         proxy_content_type = ContentType.objects.get_for_model(Model, for_concrete_model=False)
+         old_content_type = proxy_content_type if reverse else concrete_content_type
+         new_content_type = concrete_content_type if reverse else proxy_content_type
+-        Permission.objects.filter(
++        # Check if permissions with the new content_type already exist to avoid duplicates
++        existing_permissions = Permission.objects.filter(
+             permissions_query,
+-            content_type=old_content_type,
+-        ).update(content_type=new_content_type)
++            content_type=new_content_type,
++        )
++        if not existing_permissions.exists():
++            Permission.objects.filter(
++                permissions_query,
++                content_type=old_content_type,
++            ).update(content_type=new_content_type)
+ 
+ 
+ def revert_proxy_model_permissions(apps, schema_editor):
+2026-12-01 10:10:12,751 - INFO - Grading answer for django__django-11283...
+2026-12-01 10:10:12,755 - INFO - report: {'django__django-11283': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_migrate_with_existing_target_permission (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)']}, 'PASS_TO_PASS': {'success': ['test_migrate_backwards (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_proxy_model_permissions_contenttype (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_user_has_now_proxy_model_permissions (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_user_keeps_same_permissions_after_migrating_backward (auth_tests.test_migrations.ProxyModelWithDifferentAppLabelTests)', 'test_migrate_backwards (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)', 'test_proxy_model_permissions_contenttype (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)', 'test_user_keeps_same_permissions_after_migrating_backward (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)', 'test_user_still_has_proxy_model_permissions (auth_tests.test_migrations.ProxyModelWithSameAppLabelTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-11283: resolved: False
+2026-12-01 10:10:12,755 - INFO - Attempting to stop container sweb.eval.django__django-11283.django__django-11283__selective_stale__seed20261119__a01...
+2026-12-01 10:10:27,939 - INFO - Container sweb.eval.django__django-11283.django__django-11283__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:27,939 - INFO - Attempting to remove container sweb.eval.django__django-11283.django__django-11283__selective_stale__seed20261119__a01...
+2026-12-01 10:10:28,012 - INFO - Container sweb.eval.django__django-11283.django__django-11283__selective_stale__seed20261119__a01 removed successfully.
