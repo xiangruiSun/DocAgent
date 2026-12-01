@@ -1,0 +1,55 @@
+2026-12-01 10:07:23,145 - INFO - Creating container for sympy__sympy-23117...
+2026-12-01 10:07:23,184 - INFO - Container for sympy__sympy-23117 created: 238e04d84d1722fceba084fa7c996c8f47a57d9935078a3d527bf17182df2010
+2026-12-01 10:07:23,296 - INFO - Container for sympy__sympy-23117 started: 238e04d84d1722fceba084fa7c996c8f47a57d9935078a3d527bf17182df2010
+2026-12-01 10:07:23,296 - INFO - Intermediate patch for sympy__sympy-23117 written to logs/run_evaluation/sympy__sympy-23117__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-23117/patch.diff, now applying to container...
+2026-12-01 10:07:23,395 - INFO - >>>>> Applied Patch:
+Checking patch sympy/tensor/array/ndim_array.py...
+warning: sympy/tensor/array/ndim_array.py has type 100755, expected 100644
+Applied patch sympy/tensor/array/ndim_array.py cleanly.
+
+2026-12-01 10:07:23,828 - INFO - Git diff before:
+diff --git a/sympy/tensor/array/ndim_array.py b/sympy/tensor/array/ndim_array.py
+index 6490a655a4..8030a9f652 100755
+--- a/sympy/tensor/array/ndim_array.py
++++ b/sympy/tensor/array/ndim_array.py
+@@ -195,7 +195,11 @@ def f(pointer):
+                 return [pointer], ()
+ 
+             result = []
+-            elems, shapes = zip(*[f(i) for i in pointer])
++            list_of_results = [f(i) for i in pointer]
++            if not list_of_results:
++                # Handle empty iterable case
++                return [], ()
++            elems, shapes = zip(*list_of_results)
+             if len(set(shapes)) != 1:
+                 raise ValueError("could not determine shape unambiguously")
+             for i in elems:
+2026-12-01 10:07:23,828 - INFO - Eval script for sympy__sympy-23117 written to logs/run_evaluation/sympy__sympy-23117__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-23117/eval.sh; copying to container...
+2026-12-01 10:07:28,792 - INFO - Test runtime: 4.92 seconds
+2026-12-01 10:07:28,792 - INFO - Test output for sympy__sympy-23117 written to logs/run_evaluation/sympy__sympy-23117__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-23117/test_output.txt
+2026-12-01 10:07:28,843 - INFO - Git diff after:
+diff --git a/sympy/tensor/array/ndim_array.py b/sympy/tensor/array/ndim_array.py
+index 6490a655a4..8030a9f652 100755
+--- a/sympy/tensor/array/ndim_array.py
++++ b/sympy/tensor/array/ndim_array.py
+@@ -195,7 +195,11 @@ def f(pointer):
+                 return [pointer], ()
+ 
+             result = []
+-            elems, shapes = zip(*[f(i) for i in pointer])
++            list_of_results = [f(i) for i in pointer]
++            if not list_of_results:
++                # Handle empty iterable case
++                return [], ()
++            elems, shapes = zip(*list_of_results)
+             if len(set(shapes)) != 1:
+                 raise ValueError("could not determine shape unambiguously")
+             for i in elems:
+2026-12-01 10:07:28,843 - INFO - Grading answer for sympy__sympy-23117...
+2026-12-01 10:07:28,845 - INFO - report: {'sympy__sympy-23117': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_17851']}, 'PASS_TO_PASS': {'success': ['test_array_negative_indices', 'test_issue_18361', 'test_issue_20222'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-23117: resolved: False
+2026-12-01 10:07:28,845 - INFO - Attempting to stop container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__selective_stale__seed20261119__a01...
+2026-12-01 10:07:43,982 - INFO - Container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:43,982 - INFO - Attempting to remove container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__selective_stale__seed20261119__a01...
+2026-12-01 10:07:44,047 - INFO - Container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__selective_stale__seed20261119__a01 removed successfully.

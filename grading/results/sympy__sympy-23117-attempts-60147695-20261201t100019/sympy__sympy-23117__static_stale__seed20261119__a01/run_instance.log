@@ -1,0 +1,55 @@
+2026-12-01 10:07:01,309 - INFO - Creating container for sympy__sympy-23117...
+2026-12-01 10:07:01,349 - INFO - Container for sympy__sympy-23117 created: 60460ddc6db1f37bed035099fcf6ede9795038359635dfda180c6fd764797d60
+2026-12-01 10:07:01,471 - INFO - Container for sympy__sympy-23117 started: 60460ddc6db1f37bed035099fcf6ede9795038359635dfda180c6fd764797d60
+2026-12-01 10:07:01,471 - INFO - Intermediate patch for sympy__sympy-23117 written to logs/run_evaluation/sympy__sympy-23117__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-23117/patch.diff, now applying to container...
+2026-12-01 10:07:01,565 - INFO - >>>>> Applied Patch:
+Checking patch sympy/tensor/array/ndim_array.py...
+warning: sympy/tensor/array/ndim_array.py has type 100755, expected 100644
+Applied patch sympy/tensor/array/ndim_array.py cleanly.
+
+2026-12-01 10:07:02,000 - INFO - Git diff before:
+diff --git a/sympy/tensor/array/ndim_array.py b/sympy/tensor/array/ndim_array.py
+index 6490a655a4..2353776dd1 100755
+--- a/sympy/tensor/array/ndim_array.py
++++ b/sympy/tensor/array/ndim_array.py
+@@ -195,7 +195,11 @@ def f(pointer):
+                 return [pointer], ()
+ 
+             result = []
+-            elems, shapes = zip(*[f(i) for i in pointer])
++            elem_list = [f(i) for i in pointer]
++            if not elem_list:
++                # Handle empty iterable case
++                return [], ()
++            elems, shapes = zip(*elem_list)
+             if len(set(shapes)) != 1:
+                 raise ValueError("could not determine shape unambiguously")
+             for i in elems:
+2026-12-01 10:07:02,000 - INFO - Eval script for sympy__sympy-23117 written to logs/run_evaluation/sympy__sympy-23117__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-23117/eval.sh; copying to container...
+2026-12-01 10:07:07,015 - INFO - Test runtime: 4.97 seconds
+2026-12-01 10:07:07,016 - INFO - Test output for sympy__sympy-23117 written to logs/run_evaluation/sympy__sympy-23117__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-23117/test_output.txt
+2026-12-01 10:07:07,068 - INFO - Git diff after:
+diff --git a/sympy/tensor/array/ndim_array.py b/sympy/tensor/array/ndim_array.py
+index 6490a655a4..2353776dd1 100755
+--- a/sympy/tensor/array/ndim_array.py
++++ b/sympy/tensor/array/ndim_array.py
+@@ -195,7 +195,11 @@ def f(pointer):
+                 return [pointer], ()
+ 
+             result = []
+-            elems, shapes = zip(*[f(i) for i in pointer])
++            elem_list = [f(i) for i in pointer]
++            if not elem_list:
++                # Handle empty iterable case
++                return [], ()
++            elems, shapes = zip(*elem_list)
+             if len(set(shapes)) != 1:
+                 raise ValueError("could not determine shape unambiguously")
+             for i in elems:
+2026-12-01 10:07:07,068 - INFO - Grading answer for sympy__sympy-23117...
+2026-12-01 10:07:07,070 - INFO - report: {'sympy__sympy-23117': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_17851']}, 'PASS_TO_PASS': {'success': ['test_array_negative_indices', 'test_issue_18361', 'test_issue_20222'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-23117: resolved: False
+2026-12-01 10:07:07,070 - INFO - Attempting to stop container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__static_stale__seed20261119__a01...
+2026-12-01 10:07:22,201 - INFO - Container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:22,201 - INFO - Attempting to remove container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__static_stale__seed20261119__a01...
+2026-12-01 10:07:22,264 - INFO - Container sweb.eval.sympy__sympy-23117.sympy__sympy-23117__static_stale__seed20261119__a01 removed successfully.
