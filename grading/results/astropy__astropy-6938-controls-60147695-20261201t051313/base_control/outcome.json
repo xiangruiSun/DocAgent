@@ -1,0 +1,53 @@
+{
+  "name": "base_control",
+  "run_id": "base-astropy__astropy-6938-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data",
+          "astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_sample_file",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_image_create",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data_auto_rescale",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_uint16_data",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_groups_hdu_data",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_open_with_no_keywords",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_writeto_convenience",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_hdu_writeto",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_datasum_only",
+          "astropy/io/fits/tests/test_table.py::test_regression_scalar_indexing"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:14:22,417 - INFO - Skipping model patch for astropy__astropy-6938 (--no-patch mode)",
+    "2026-12-01 05:14:28,609 - INFO - Test runtime: 5.79 seconds"
+  ],
+  "elapsed_s": 32.7
+}
