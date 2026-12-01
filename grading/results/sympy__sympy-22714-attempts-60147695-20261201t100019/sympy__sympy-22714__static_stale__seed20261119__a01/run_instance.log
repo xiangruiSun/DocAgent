@@ -1,0 +1,51 @@
+2026-12-01 10:07:36,638 - INFO - Creating container for sympy__sympy-22714...
+2026-12-01 10:07:36,665 - INFO - Container for sympy__sympy-22714 created: d4aecfcb624afa1bbe0c0f8d825e0d3a304ed9b567ae2ca97d5ea94941a27a3b
+2026-12-01 10:07:36,762 - INFO - Container for sympy__sympy-22714 started: d4aecfcb624afa1bbe0c0f8d825e0d3a304ed9b567ae2ca97d5ea94941a27a3b
+2026-12-01 10:07:36,762 - INFO - Intermediate patch for sympy__sympy-22714 written to logs/run_evaluation/sympy__sympy-22714__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-22714/patch.diff, now applying to container...
+2026-12-01 10:07:36,842 - INFO - >>>>> Applied Patch:
+Checking patch sympy/geometry/point.py...
+warning: sympy/geometry/point.py has type 100755, expected 100644
+Applied patch sympy/geometry/point.py cleanly.
+
+2026-12-01 10:07:37,208 - INFO - Git diff before:
+diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py
+index 73c20334d0..683309c688 100755
+--- a/sympy/geometry/point.py
++++ b/sympy/geometry/point.py
+@@ -152,6 +152,10 @@ def __new__(cls, *args, **kwargs):
+                         'warn' or 'ignore'.'''))
+         if any(coords[dim:]):
+             raise ValueError('Nonzero coordinates cannot be removed.')
++        # DEBUG: Print the coordinates to understand what's happening
++        # print(f"DEBUG: coords = {coords}")
++        # print(f"DEBUG: coords types = {[type(c) for c in coords]}")
++        # print(f"DEBUG: im(a) for each a = {[im(a) for a in coords]}")
+         if any(a.is_number and im(a) for a in coords):
+             raise ValueError('Imaginary coordinates are not permitted.')
+         if not all(isinstance(a, Expr) for a in coords):
+2026-12-01 10:07:37,208 - INFO - Eval script for sympy__sympy-22714 written to logs/run_evaluation/sympy__sympy-22714__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-22714/eval.sh; copying to container...
+2026-12-01 10:07:43,716 - INFO - Test runtime: 6.47 seconds
+2026-12-01 10:07:43,716 - INFO - Test output for sympy__sympy-22714 written to logs/run_evaluation/sympy__sympy-22714__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-22714/test_output.txt
+2026-12-01 10:07:43,759 - INFO - Git diff after:
+diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py
+index 73c20334d0..683309c688 100755
+--- a/sympy/geometry/point.py
++++ b/sympy/geometry/point.py
+@@ -152,6 +152,10 @@ def __new__(cls, *args, **kwargs):
+                         'warn' or 'ignore'.'''))
+         if any(coords[dim:]):
+             raise ValueError('Nonzero coordinates cannot be removed.')
++        # DEBUG: Print the coordinates to understand what's happening
++        # print(f"DEBUG: coords = {coords}")
++        # print(f"DEBUG: coords types = {[type(c) for c in coords]}")
++        # print(f"DEBUG: im(a) for each a = {[im(a) for a in coords]}")
+         if any(a.is_number and im(a) for a in coords):
+             raise ValueError('Imaginary coordinates are not permitted.')
+         if not all(isinstance(a, Expr) for a in coords):
+2026-12-01 10:07:43,759 - INFO - Grading answer for sympy__sympy-22714...
+2026-12-01 10:07:43,761 - INFO - report: {'sympy__sympy-22714': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_22684']}, 'PASS_TO_PASS': {'success': ['test_point', 'test_point3D', 'test_Point2D', 'test_issue_9214', 'test_issue_11617', 'test_transform', 'test_concyclic_doctest_bug', 'test_arguments', 'test_unit', 'test_dot', 'test__normalize_dimension'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-22714: resolved: False
+2026-12-01 10:07:43,761 - INFO - Attempting to stop container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__static_stale__seed20261119__a01...
+2026-12-01 10:07:58,943 - INFO - Container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:58,943 - INFO - Attempting to remove container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__static_stale__seed20261119__a01...
+2026-12-01 10:07:59,027 - INFO - Container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__static_stale__seed20261119__a01 removed successfully.

@@ -1,0 +1,67 @@
+2026-12-01 10:07:06,561 - INFO - Creating container for sympy__sympy-22714...
+2026-12-01 10:07:13,793 - INFO - Container for sympy__sympy-22714 created: bd43411b18b5580ae6a2870f232be10b9bf32169827e1a3db46f2c18af1a5168
+2026-12-01 10:07:13,892 - INFO - Container for sympy__sympy-22714 started: bd43411b18b5580ae6a2870f232be10b9bf32169827e1a3db46f2c18af1a5168
+2026-12-01 10:07:13,893 - INFO - Intermediate patch for sympy__sympy-22714 written to logs/run_evaluation/sympy__sympy-22714__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-22714/patch.diff, now applying to container...
+2026-12-01 10:07:13,973 - INFO - >>>>> Applied Patch:
+Checking patch sympy/geometry/point.py...
+warning: sympy/geometry/point.py has type 100755, expected 100644
+Applied patch sympy/geometry/point.py cleanly.
+
+2026-12-01 10:07:14,334 - INFO - Git diff before:
+diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py
+index 73c20334d0..ac2ef3cf4c 100755
+--- a/sympy/geometry/point.py
++++ b/sympy/geometry/point.py
+@@ -153,7 +153,18 @@ def __new__(cls, *args, **kwargs):
+         if any(coords[dim:]):
+             raise ValueError('Nonzero coordinates cannot be removed.')
+         if any(a.is_number and im(a) for a in coords):
+-            raise ValueError('Imaginary coordinates are not permitted.')
++            # When evaluate=False, we need to be more careful about what constitutes an imaginary coordinate
++            # If all coordinates are integers or rationals, they're definitely real numbers
++            # Check if any non-integer/rational coordinates have non-zero imaginary parts
++            has_imaginary = False
++            for a in coords:
++                if a.is_number and im(a):
++                    # If it's an integer or rational, it's definitely real
++                    if not (a.is_Integer or a.is_Rational):
++                        has_imaginary = True
++                        break
++            if has_imaginary:
++                raise ValueError('Imaginary coordinates are not permitted.')
+         if not all(isinstance(a, Expr) for a in coords):
+             raise TypeError('Coordinates must be valid SymPy expressions.')
+2026-12-01 10:07:14,334 - INFO - Eval script for sympy__sympy-22714 written to logs/run_evaluation/sympy__sympy-22714__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-22714/eval.sh; copying to container...
+2026-12-01 10:07:20,821 - INFO - Test runtime: 6.45 seconds
+2026-12-01 10:07:20,822 - INFO - Test output for sympy__sympy-22714 written to logs/run_evaluation/sympy__sympy-22714__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-22714/test_output.txt
+2026-12-01 10:07:20,864 - INFO - Git diff after:
+diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py
+index 73c20334d0..ac2ef3cf4c 100755
+--- a/sympy/geometry/point.py
++++ b/sympy/geometry/point.py
+@@ -153,7 +153,18 @@ def __new__(cls, *args, **kwargs):
+         if any(coords[dim:]):
+             raise ValueError('Nonzero coordinates cannot be removed.')
+         if any(a.is_number and im(a) for a in coords):
+-            raise ValueError('Imaginary coordinates are not permitted.')
++            # When evaluate=False, we need to be more careful about what constitutes an imaginary coordinate
++            # If all coordinates are integers or rationals, they're definitely real numbers
++            # Check if any non-integer/rational coordinates have non-zero imaginary parts
++            has_imaginary = False
++            for a in coords:
++                if a.is_number and im(a):
++                    # If it's an integer or rational, it's definitely real
++                    if not (a.is_Integer or a.is_Rational):
++                        has_imaginary = True
++                        break
++            if has_imaginary:
++                raise ValueError('Imaginary coordinates are not permitted.')
+         if not all(isinstance(a, Expr) for a in coords):
+             raise TypeError('Coordinates must be valid SymPy expressions.')
+2026-12-01 10:07:20,864 - INFO - Grading answer for sympy__sympy-22714...
+2026-12-01 10:07:20,865 - INFO - report: {'sympy__sympy-22714': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_issue_22684'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_point', 'test_point3D', 'test_Point2D', 'test_issue_9214', 'test_issue_11617', 'test_transform', 'test_concyclic_doctest_bug', 'test_arguments', 'test_unit', 'test_dot', 'test__normalize_dimension'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-22714: resolved: True
+2026-12-01 10:07:20,865 - INFO - Attempting to stop container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__source_only__seed20261119__a01...
+2026-12-01 10:07:36,029 - INFO - Container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:36,029 - INFO - Attempting to remove container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__source_only__seed20261119__a01...
+2026-12-01 10:07:36,111 - INFO - Container sweb.eval.sympy__sympy-22714.sympy__sympy-22714__source_only__seed20261119__a01 removed successfully.
