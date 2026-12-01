@@ -1,0 +1,18 @@
+2026-12-01 05:19:38,297 - INFO - Creating container for sphinx-doc__sphinx-10325...
+2026-12-01 05:19:45,685 - INFO - Container for sphinx-doc__sphinx-10325 created: eb4c89c0b8c9f5188acce22b8b6d676e4857f3334412611657686b49fe2ab10d
+2026-12-01 05:19:45,787 - INFO - Container for sphinx-doc__sphinx-10325 started: eb4c89c0b8c9f5188acce22b8b6d676e4857f3334412611657686b49fe2ab10d
+2026-12-01 05:19:45,787 - INFO - Skipping model patch for sphinx-doc__sphinx-10325 (--no-patch mode)
+2026-12-01 05:19:46,019 - INFO - Git diff before:
+
+2026-12-01 05:19:46,019 - INFO - Eval script for sphinx-doc__sphinx-10325 written to logs/run_evaluation/base-sphinx-doc__sphinx-10325-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-10325/eval.sh; copying to container...
+2026-12-01 05:19:49,309 - INFO - Test runtime: 3.25 seconds
+2026-12-01 05:19:49,310 - INFO - Test output for sphinx-doc__sphinx-10325 written to logs/run_evaluation/base-sphinx-doc__sphinx-10325-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-10325/test_output.txt
+2026-12-01 05:19:49,350 - INFO - Git diff after:
+
+2026-12-01 05:19:49,350 - INFO - Grading answer for sphinx-doc__sphinx-10325...
+2026-12-01 05:19:49,352 - INFO - report: {'sphinx-doc__sphinx-10325': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_ext_autodoc_automodule.py::test_automodule_inherited_members']}, 'PASS_TO_PASS': {'success': ['tests/test_ext_autodoc_automodule.py::test_empty_all', 'tests/test_ext_autodoc_automodule.py::test_automodule', 'tests/test_ext_autodoc_automodule.py::test_automodule_undoc_members', 'tests/test_ext_autodoc_automodule.py::test_automodule_special_members', 'tests/test_ext_autodoc_automodule.py::test_subclass_of_mocked_object'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-10325: resolved: False
+2026-12-01 05:19:49,353 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-10325.base-sphinx-doc__sphinx-10325-controls-60147695-20261201t051313...
+2026-12-01 05:20:04,521 - INFO - Container sweb.eval.sphinx-doc__sphinx-10325.base-sphinx-doc__sphinx-10325-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:20:04,521 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-10325.base-sphinx-doc__sphinx-10325-controls-60147695-20261201t051313...
+2026-12-01 05:20:04,576 - INFO - Container sweb.eval.sphinx-doc__sphinx-10325.base-sphinx-doc__sphinx-10325-controls-60147695-20261201t051313 removed successfully.
