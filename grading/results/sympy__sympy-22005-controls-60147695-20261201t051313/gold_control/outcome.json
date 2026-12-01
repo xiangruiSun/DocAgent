@@ -1,0 +1,42 @@
+{
+  "name": "gold_control",
+  "run_id": "gold-sympy__sympy-22005-controls-60147695-20261201t051313",
+  "model_name_or_path": "gold",
+  "mode": "harness main(predictions_path='gold')",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_solve_poly_system"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_solve_biquadratic",
+          "test_solve_triangulated"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:25:03,915 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 05:25:09,954 - INFO - Test runtime: 5.63 seconds"
+  ],
+  "elapsed_s": 22.5
+}

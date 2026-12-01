@@ -1,0 +1,18 @@
+2026-12-01 05:24:40,941 - INFO - Creating container for sympy__sympy-22005...
+2026-12-01 05:24:41,611 - INFO - Container for sympy__sympy-22005 created: 60823e435400897d4d2c7805a7a1cb434a7d776be0be6b6f4e59c81b3449d5d6
+2026-12-01 05:24:41,798 - INFO - Container for sympy__sympy-22005 started: 60823e435400897d4d2c7805a7a1cb434a7d776be0be6b6f4e59c81b3449d5d6
+2026-12-01 05:24:41,798 - INFO - Skipping model patch for sympy__sympy-22005 (--no-patch mode)
+2026-12-01 05:24:42,161 - INFO - Git diff before:
+
+2026-12-01 05:24:42,161 - INFO - Eval script for sympy__sympy-22005 written to logs/run_evaluation/base-sympy__sympy-22005-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-22005/eval.sh; copying to container...
+2026-12-01 05:24:47,880 - INFO - Test runtime: 5.68 seconds
+2026-12-01 05:24:47,880 - INFO - Test output for sympy__sympy-22005 written to logs/run_evaluation/base-sympy__sympy-22005-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-22005/test_output.txt
+2026-12-01 05:24:47,922 - INFO - Git diff after:
+
+2026-12-01 05:24:47,922 - INFO - Grading answer for sympy__sympy-22005...
+2026-12-01 05:24:47,924 - INFO - report: {'sympy__sympy-22005': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_solve_poly_system']}, 'PASS_TO_PASS': {'success': ['test_solve_biquadratic', 'test_solve_triangulated'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-22005: resolved: False
+2026-12-01 05:24:47,924 - INFO - Attempting to stop container sweb.eval.sympy__sympy-22005.base-sympy__sympy-22005-controls-60147695-20261201t051313...
+2026-12-01 05:25:03,084 - INFO - Container sweb.eval.sympy__sympy-22005.base-sympy__sympy-22005-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:25:03,084 - INFO - Attempting to remove container sweb.eval.sympy__sympy-22005.base-sympy__sympy-22005-controls-60147695-20261201t051313...
+2026-12-01 05:25:03,172 - INFO - Container sweb.eval.sympy__sympy-22005.base-sympy__sympy-22005-controls-60147695-20261201t051313 removed successfully.
