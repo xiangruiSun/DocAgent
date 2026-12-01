@@ -1,0 +1,53 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-15790-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_template_tags_same_library_in_installed_apps_libraries (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "Error if template loaders are specified and APP_DIRS is True.",
+          "test_app_dirs_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)",
+          "test_loaders_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)",
+          "test_string_if_invalid_both_are_strings (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_string_if_invalid_first_is_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_string_if_invalid_not_specified (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_string_if_invalid_not_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_template_tags_with_different_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_different_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_same_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_same_library_name_and_module_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_same_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:16:48,952 - INFO - Skipping model patch for django__django-15790 (--no-patch mode)",
+    "2026-12-01 05:16:55,305 - INFO - Test runtime: 5.63 seconds"
+  ],
+  "elapsed_s": 30.1
+}
