@@ -1,0 +1,18 @@
+2026-12-01 05:19:16,028 - INFO - Creating container for django__django-15819...
+2026-12-01 05:19:19,255 - INFO - Container for django__django-15819 created: fab954355a898b954c5cdd03b039ea5a53bdab070e4ed129c744b1ee6b575eb4
+2026-12-01 05:19:19,382 - INFO - Container for django__django-15819 started: fab954355a898b954c5cdd03b039ea5a53bdab070e4ed129c744b1ee6b575eb4
+2026-12-01 05:19:19,382 - INFO - Skipping model patch for django__django-15819 (--no-patch mode)
+2026-12-01 05:19:20,235 - INFO - Git diff before:
+
+2026-12-01 05:19:20,235 - INFO - Eval script for django__django-15819 written to logs/run_evaluation/base-django__django-15819-controls-60147695-20261201t051313/base-control-no-patch/django__django-15819/eval.sh; copying to container...
+2026-12-01 05:19:27,836 - INFO - Test runtime: 7.55 seconds
+2026-12-01 05:19:27,837 - INFO - Test output for django__django-15819 written to logs/run_evaluation/base-django__django-15819-controls-60147695-20261201t051313/base-control-no-patch/django__django-15819/test_output.txt
+2026-12-01 05:19:27,898 - INFO - Git diff after:
+
+2026-12-01 05:19:27,898 - INFO - Grading answer for django__django-15819...
+2026-12-01 05:19:27,904 - INFO - report: {'django__django-15819': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_same_relations (inspectdb.tests.InspectDBTestCase)']}, 'PASS_TO_PASS': {'success': ['test_composite_primary_key (inspectdb.tests.InspectDBTransactionalTests)', 'inspectdb --include-views creates models for database views.', 'test_attribute_name_not_python_keyword (inspectdb.tests.InspectDBTestCase)', 'test_char_field_db_collation (inspectdb.tests.InspectDBTestCase)', 'Introspection of columns with a custom field (#21090)', 'Introspection of column names consist/start with digits (#16536/#17676)', 'Test introspection of various Django field types', 'test_foreign_key_to_field (inspectdb.tests.InspectDBTestCase)', 'Introspection errors should not crash the command, and the error should', 'test_json_field (inspectdb.tests.InspectDBTestCase)', 'By default the command generates models with `Meta.managed = False`.', 'Introspection of column names containing special characters,', 'test_stealth_table_name_filter_option (inspectdb.tests.InspectDBTestCase)', 'Introspection of table names containing special characters,', 'inspectdb can inspect a subset of tables by passing the table names as', 'test_table_with_func_unique_constraint (inspectdb.tests.InspectDBTestCase)', 'test_text_field_db_collation (inspectdb.tests.InspectDBTestCase)', 'test_unique_together_meta (inspectdb.tests.InspectDBTestCase)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15819: resolved: False
+2026-12-01 05:19:27,904 - INFO - Attempting to stop container sweb.eval.django__django-15819.base-django__django-15819-controls-60147695-20261201t051313...
+2026-12-01 05:19:43,058 - INFO - Container sweb.eval.django__django-15819.base-django__django-15819-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:19:43,058 - INFO - Attempting to remove container sweb.eval.django__django-15819.base-django__django-15819-controls-60147695-20261201t051313...
+2026-12-01 05:19:43,120 - INFO - Container sweb.eval.django__django-15819.base-django__django-15819-controls-60147695-20261201t051313 removed successfully.
