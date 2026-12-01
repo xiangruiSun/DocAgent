@@ -1,0 +1,18 @@
+2026-12-01 05:20:54,333 - INFO - Creating container for sphinx-doc__sphinx-8506...
+2026-12-01 05:21:01,581 - INFO - Container for sphinx-doc__sphinx-8506 created: 86377b02be13e999117e59359d63979ccf018d8b98f882356c8d262c2835280b
+2026-12-01 05:21:01,661 - INFO - Container for sphinx-doc__sphinx-8506 started: 86377b02be13e999117e59359d63979ccf018d8b98f882356c8d262c2835280b
+2026-12-01 05:21:01,661 - INFO - Skipping model patch for sphinx-doc__sphinx-8506 (--no-patch mode)
+2026-12-01 05:21:01,843 - INFO - Git diff before:
+
+2026-12-01 05:21:01,843 - INFO - Eval script for sphinx-doc__sphinx-8506 written to logs/run_evaluation/base-sphinx-doc__sphinx-8506-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8506/eval.sh; copying to container...
+2026-12-01 05:21:05,070 - INFO - Test runtime: 3.20 seconds
+2026-12-01 05:21:05,071 - INFO - Test output for sphinx-doc__sphinx-8506 written to logs/run_evaluation/base-sphinx-doc__sphinx-8506-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8506/test_output.txt
+2026-12-01 05:21:05,106 - INFO - Git diff after:
+
+2026-12-01 05:21:05,106 - INFO - Grading answer for sphinx-doc__sphinx-8506...
+2026-12-01 05:21:05,111 - INFO - report: {'sphinx-doc__sphinx-8506': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_domain_std.py::test_cmd_option_starting_with_bracket']}, 'PASS_TO_PASS': {'success': ['tests/test_domain_std.py::test_process_doc_handle_figure_caption', 'tests/test_domain_std.py::test_process_doc_handle_table_title', 'tests/test_domain_std.py::test_get_full_qualified_name', 'tests/test_domain_std.py::test_cmd_option_with_optional_value', 'tests/test_domain_std.py::test_glossary', 'tests/test_domain_std.py::test_glossary_warning', 'tests/test_domain_std.py::test_glossary_comment', 'tests/test_domain_std.py::test_glossary_comment2', 'tests/test_domain_std.py::test_glossary_sorted', 'tests/test_domain_std.py::test_glossary_alphanumeric', 'tests/test_domain_std.py::test_glossary_conflicted_labels', 'tests/test_domain_std.py::test_cmdoption', 'tests/test_domain_std.py::test_multiple_cmdoptions', 'tests/test_domain_std.py::test_disabled_docref'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8506: resolved: False
+2026-12-01 05:21:05,111 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8506.base-sphinx-doc__sphinx-8506-controls-60147695-20261201t051313...
+2026-12-01 05:21:20,230 - INFO - Container sweb.eval.sphinx-doc__sphinx-8506.base-sphinx-doc__sphinx-8506-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:21:20,230 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8506.base-sphinx-doc__sphinx-8506-controls-60147695-20261201t051313...
+2026-12-01 05:21:20,284 - INFO - Container sweb.eval.sphinx-doc__sphinx-8506.base-sphinx-doc__sphinx-8506-controls-60147695-20261201t051313 removed successfully.
