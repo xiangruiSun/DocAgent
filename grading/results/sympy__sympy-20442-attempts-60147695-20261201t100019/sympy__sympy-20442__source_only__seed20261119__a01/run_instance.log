@@ -1,0 +1,72 @@
+2026-12-01 10:07:55,028 - INFO - Creating container for sympy__sympy-20442...
+2026-12-01 10:07:58,173 - INFO - Container for sympy__sympy-20442 created: b0246edeb5f5270556f07547d64da2f3e07e25e05a2e834fb12188e7f2aa5f7a
+2026-12-01 10:07:58,268 - INFO - Container for sympy__sympy-20442 started: b0246edeb5f5270556f07547d64da2f3e07e25e05a2e834fb12188e7f2aa5f7a
+2026-12-01 10:07:58,269 - INFO - Intermediate patch for sympy__sympy-20442 written to logs/run_evaluation/sympy__sympy-20442__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-20442/patch.diff, now applying to container...
+2026-12-01 10:07:58,351 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:14: trailing whitespace.
+    
+/tmp/patch.diff:21: trailing whitespace.
+    
+Checking patch sympy/physics/units/util.py...
+warning: sympy/physics/units/util.py has type 100755, expected 100644
+Applied patch sympy/physics/units/util.py cleanly.
+warning: 2 lines add whitespace errors.
+
+2026-12-01 10:07:58,722 - INFO - Git diff before:
+diff --git a/sympy/physics/units/util.py b/sympy/physics/units/util.py
+index b03ed4cd88..1b9a89613e 100755
+--- a/sympy/physics/units/util.py
++++ b/sympy/physics/units/util.py
+@@ -105,6 +105,19 @@ def get_total_scale_factor(expr):
+     if depmat is None:
+         return expr
+ 
++    # Check if the conversion makes sense - if we're trying to convert to a unit
++    # that doesn't match the dimensions of the expression, return original
++    from sympy.physics.units.dimensions import Dimension
++    expr_dim = Dimension(unit_system.get_dimensional_expr(expr))
++    target_dims = [Dimension(unit_system.get_dimensional_expr(x)) for x in target_units]
++    
++    # If we have multiple target units and they don't all match the dimension of expr,
++    # return original expression to avoid combining orthogonal units
++    if len(target_units) > 1:
++        for target_dim in target_dims:
++            if expr_dim != target_dim:
++                return expr
++    
+     expr_scale_factor = get_total_scale_factor(expr)
+     return expr_scale_factor * Mul.fromiter((1/get_total_scale_factor(u) * u) ** p for u, p in zip(target_units, depmat))
+2026-12-01 10:07:58,723 - INFO - Eval script for sympy__sympy-20442 written to logs/run_evaluation/sympy__sympy-20442__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-20442/eval.sh; copying to container...
+2026-12-01 10:08:03,303 - INFO - Test runtime: 4.54 seconds
+2026-12-01 10:08:03,303 - INFO - Test output for sympy__sympy-20442 written to logs/run_evaluation/sympy__sympy-20442__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-20442/test_output.txt
+2026-12-01 10:08:03,346 - INFO - Git diff after:
+diff --git a/sympy/physics/units/util.py b/sympy/physics/units/util.py
+index b03ed4cd88..1b9a89613e 100755
+--- a/sympy/physics/units/util.py
++++ b/sympy/physics/units/util.py
+@@ -105,6 +105,19 @@ def get_total_scale_factor(expr):
+     if depmat is None:
+         return expr
+ 
++    # Check if the conversion makes sense - if we're trying to convert to a unit
++    # that doesn't match the dimensions of the expression, return original
++    from sympy.physics.units.dimensions import Dimension
++    expr_dim = Dimension(unit_system.get_dimensional_expr(expr))
++    target_dims = [Dimension(unit_system.get_dimensional_expr(x)) for x in target_units]
++    
++    # If we have multiple target units and they don't all match the dimension of expr,
++    # return original expression to avoid combining orthogonal units
++    if len(target_units) > 1:
++        for target_dim in target_dims:
++            if expr_dim != target_dim:
++                return expr
++    
+     expr_scale_factor = get_total_scale_factor(expr)
+     return expr_scale_factor * Mul.fromiter((1/get_total_scale_factor(u) * u) ** p for u, p in zip(target_units, depmat))
+2026-12-01 10:08:03,346 - INFO - Grading answer for sympy__sympy-20442...
+2026-12-01 10:08:03,348 - INFO - report: {'sympy__sympy-20442': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_convert_to']}, 'PASS_TO_PASS': {'success': ['test_str_repr', 'test_eq', 'test_Quantity_definition', 'test_abbrev', 'test_print', 'test_Quantity_eq', 'test_add_sub', 'test_quantity_abs', 'test_check_unit_consistency', 'test_mul_div', 'test_units', 'test_issue_quart', 'test_issue_5565', 'test_find_unit', 'test_Quantity_derivative', 'test_quantity_postprocessing', 'test_factor_and_dimension', 'test_dimensional_expr_of_derivative', 'test_get_dimensional_expr_with_function', 'test_eval_subs', 'test_issue_14932', 'test_issue_14547'], 'failure': ['test_binary_information', 'test_conversion_with_2_nonstandard_dimensions']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-20442: resolved: False
+2026-12-01 10:08:03,348 - INFO - Attempting to stop container sweb.eval.sympy__sympy-20442.sympy__sympy-20442__source_only__seed20261119__a01...
+2026-12-01 10:08:18,445 - INFO - Container sweb.eval.sympy__sympy-20442.sympy__sympy-20442__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:08:18,445 - INFO - Attempting to remove container sweb.eval.sympy__sympy-20442.sympy__sympy-20442__source_only__seed20261119__a01...
+2026-12-01 10:08:18,490 - INFO - Container sweb.eval.sympy__sympy-20442.sympy__sympy-20442__source_only__seed20261119__a01 removed successfully.
