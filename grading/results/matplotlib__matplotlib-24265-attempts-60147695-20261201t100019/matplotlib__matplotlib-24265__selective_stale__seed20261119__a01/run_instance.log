@@ -1,0 +1,61 @@
+2026-12-01 10:05:12,218 - INFO - Creating container for matplotlib__matplotlib-24265...
+2026-12-01 10:05:12,239 - INFO - Container for matplotlib__matplotlib-24265 created: d972b8529084a44246ca13d1d47cbb8baefaafd6d526983cdc62b79776accf27
+2026-12-01 10:05:12,315 - INFO - Container for matplotlib__matplotlib-24265 started: d972b8529084a44246ca13d1d47cbb8baefaafd6d526983cdc62b79776accf27
+2026-12-01 10:05:12,315 - INFO - Intermediate patch for matplotlib__matplotlib-24265 written to logs/run_evaluation/matplotlib__matplotlib-24265__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-24265/patch.diff, now applying to container...
+2026-12-01 10:05:12,380 - INFO - >>>>> Applied Patch:
+Checking patch lib/matplotlib/style/core.py...
+warning: lib/matplotlib/style/core.py has type 100755, expected 100644
+Applied patch lib/matplotlib/style/core.py cleanly.
+
+2026-12-01 10:05:13,212 - INFO - Git diff before:
+diff --git a/lib/matplotlib/style/core.py b/lib/matplotlib/style/core.py
+index fb0a5426e6..22b069f6ee 100755
+--- a/lib/matplotlib/style/core.py
++++ b/lib/matplotlib/style/core.py
+@@ -33,6 +33,8 @@ class __getattr__:
+ 
+ 
+ BASE_LIBRARY_PATH = os.path.join(mpl.get_data_path(), 'stylelib')
++print(f"Base library path: {BASE_LIBRARY_PATH}")
++print(f"Base library path: {BASE_LIBRARY_PATH}")
+ # Users may want multiple library paths, so store a list of paths.
+ USER_LIBRARY_PATHS = [os.path.join(mpl.get_configdir(), 'stylelib')]
+ STYLE_EXTENSION = 'mplstyle'
+@@ -259,3 +261,6 @@ def reload_library():
+ 
+ 
+ reload_library()
++
++# Debug: Print available styles
++print(f"Available styles: {available}")
+2026-12-01 10:05:13,212 - INFO - Eval script for matplotlib__matplotlib-24265 written to logs/run_evaluation/matplotlib__matplotlib-24265__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-24265/eval.sh; copying to container...
+2026-12-01 10:05:51,291 - INFO - Test runtime: 38.05 seconds
+2026-12-01 10:05:51,292 - INFO - Test output for matplotlib__matplotlib-24265 written to logs/run_evaluation/matplotlib__matplotlib-24265__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-24265/test_output.txt
+2026-12-01 10:05:51,330 - INFO - Git diff after:
+diff --git a/lib/matplotlib/style/core.py b/lib/matplotlib/style/core.py
+index fb0a5426e6..22b069f6ee 100755
+--- a/lib/matplotlib/style/core.py
++++ b/lib/matplotlib/style/core.py
+@@ -33,6 +33,8 @@ class __getattr__:
+ 
+ 
+ BASE_LIBRARY_PATH = os.path.join(mpl.get_data_path(), 'stylelib')
++print(f"Base library path: {BASE_LIBRARY_PATH}")
++print(f"Base library path: {BASE_LIBRARY_PATH}")
+ # Users may want multiple library paths, so store a list of paths.
+ USER_LIBRARY_PATHS = [os.path.join(mpl.get_configdir(), 'stylelib')]
+ STYLE_EXTENSION = 'mplstyle'
+@@ -259,3 +261,6 @@ def reload_library():
+ 
+ 
+ reload_library()
++
++# Debug: Print available styles
++print(f"Available styles: {available}")
+2026-12-01 10:05:51,330 - INFO - Grading answer for matplotlib__matplotlib-24265...
+2026-12-01 10:05:51,333 - INFO - report: {'matplotlib__matplotlib-24265': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_style.py::test_deprecated_seaborn_styles']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_style.py::test_invalid_rc_warning_includes_filename', 'lib/matplotlib/tests/test_style.py::test_available', 'lib/matplotlib/tests/test_style.py::test_use', 'lib/matplotlib/tests/test_style.py::test_use_url', 'lib/matplotlib/tests/test_style.py::test_single_path', 'lib/matplotlib/tests/test_style.py::test_context', 'lib/matplotlib/tests/test_style.py::test_context_with_dict', 'lib/matplotlib/tests/test_style.py::test_context_with_dict_after_namedstyle', 'lib/matplotlib/tests/test_style.py::test_context_with_dict_before_namedstyle', 'lib/matplotlib/tests/test_style.py::test_context_with_union_of_dict_and_namedstyle', 'lib/matplotlib/tests/test_style.py::test_context_with_badparam', 'lib/matplotlib/tests/test_style.py::test_alias[mpl20]', 'lib/matplotlib/tests/test_style.py::test_alias[mpl15]', 'lib/matplotlib/tests/test_style.py::test_xkcd_no_cm', 'lib/matplotlib/tests/test_style.py::test_xkcd_cm', 'lib/matplotlib/tests/test_style.py::test_up_to_date_blacklist'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-24265: resolved: False
+2026-12-01 10:05:51,334 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-24265.matplotlib__matplotlib-24265__selective_stale__seed20261119__a01...
+2026-12-01 10:06:06,432 - INFO - Container sweb.eval.matplotlib__matplotlib-24265.matplotlib__matplotlib-24265__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:06:06,432 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-24265.matplotlib__matplotlib-24265__selective_stale__seed20261119__a01...
+2026-12-01 10:06:06,452 - INFO - Container sweb.eval.matplotlib__matplotlib-24265.matplotlib__matplotlib-24265__selective_stale__seed20261119__a01 removed successfully.
