@@ -9,7 +9,7 @@
     "api_key_env": null,
     "temperature": 0,
     "seed": 20261119,
-    "num_ctx": 16384,
+    "num_ctx": 32768,
     "think": false,
     "location": "remote",
     "quantization": null

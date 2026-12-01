@@ -30,7 +30,7 @@ in its report, but it is cheaper to agree before starting.
 
 1. **The same commit of this repository.** Both pull the same commit before step 3.
 2. **`study.full.json` unchanged.** It fixes the dataset revision, the seed, the budget per session
-   (12 actions, 360 s) and the three-check limit. If you want to change any of them, change the file
+   (30 actions, 900 s) and the three-check limit. If you want to change any of them, change the file
    once, commit it, and have both people use that commit.
 3. **The same model.** Same model name and the same build. `qwen3-coder:30b` from Ollama on both
    sides is the same model wherever it runs. The Ollama build and a hosted API version of "the same"
@@ -53,7 +53,7 @@ online, independently.
 
 | Your situation | Backend file to start from | What to change |
 |---|---|---|
-| A GPU with about 20 GB of VRAM in this machine | `experiments/backends/backend.ollama-local.json` | Nothing. Run `ollama pull qwen3-coder:30b` first. |
+| A GPU with 24 GB of VRAM in this machine | `experiments/backends/backend.ollama-local.json` | Nothing. Run `ollama pull qwen3-coder:30b` first. |
 | No GPU, CPU only | `experiments/backends/backend.ollama-local.json` | Nothing in the file, but read the note on CPU below. |
 | A rented or remote GPU machine | `experiments/backends/backend.ollama-remote.json` | Put the machine's address in `base_url`, or open an SSH tunnel and use the local file. |
 | A hosted API, or your own vLLM / llama.cpp server | `experiments/backends/backend.openai-compatible.json` | `base_url`, `model`, and export the key in the variable named by `api_key_env`. |
@@ -72,8 +72,8 @@ all: only the name of the environment variable that holds it.
   `backend.ollama-local.json` unchanged. The harness and all files stay on your machine.
 
 **CPU only.** It works, and it is slow: a 30B model on CPU answers at a few tokens per second. The
-session budget is 360 s of wall-clock time, so on a slow machine sessions end because the clock ran
-out and not because the model used its 12 actions. That half would then not be comparable with a
+session budget is 900 s of wall-clock time, so on a slow machine sessions end because the clock ran
+out and not because the model used its 30 actions. That half would then not be comparable with a
 half run on a GPU. If either person has no GPU, the practical choices are a hosted or rented GPU
 for the model (the harness still runs on the CPU machine), or both people agreeing on a larger
 `time_s` in `study.full.json` before preparing.
@@ -229,7 +229,7 @@ time), so treat the totals as estimates.
 |---|---|---|
 | Prepare | 5 s for a small repository, 30 s for astropy, 83 s for Django on Windows; faster on Linux | 2 to 3 hours, plus the first download of the repositories (about 3 GB) |
 | Controls | about 1 minute of runner time | under an hour with parallel runners |
-| Solver: model time | about 80 s for the three arms with `qwen3-coder:30b` on a 24 GB GPU | 3 to 4 hours |
+| Solver: model time | about 80 s for the three arms with `qwen3-coder:30b` on a 24 GB GPU under the earlier 12-action budget; not yet measured with 30 actions | 3 to 4 hours at 12 actions, so plan for 6 to 8 at 30 |
 | Solver: unpacking the repository | 16 s for astropy, 43 s for matplotlib, 69 s for Django on Windows, once per issue | 1.5 to 2 hours on Windows, much less on Linux |
 | Grade patches | about 1.5 minutes of runner time | under an hour with parallel runners |
 
