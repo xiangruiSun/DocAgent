@@ -402,10 +402,10 @@ class FullRunTest(unittest.TestCase):
                 (base / "requests" / name / "predictions" / "p.jsonl").write_bytes(b"first line\r\nsecond line\n")
                 requests.append(base / "requests" / name)
             branch = grading.push_requests(requests, "grading/test-01", "origin", repo=work)
-            listed = git(base / "origin.git", "ls-tree", "-r", "--name-only", branch).splitlines()
+            listed = git(base, "--git-dir", str(base / "origin.git"), "ls-tree", "-r", "--name-only", branch).splitlines()
             self.assertIn("grading/requests/req-b/predictions/p.jsonl", listed)
             self.assertIn("experiments/grader.py", listed)
-            sent = subprocess.run(["git", "cat-file", "blob", f"{branch}:grading/requests/req-a/predictions/p.jsonl"], cwd=base / "origin.git", stdout=subprocess.PIPE, check=True).stdout
+            sent = subprocess.run(["git", "--git-dir", str(base / "origin.git"), "cat-file", "blob", f"{branch}:grading/requests/req-a/predictions/p.jsonl"], stdout=subprocess.PIPE, check=True).stdout
             self.assertEqual(sent, b"first line\r\nsecond line\n", "request files travel byte for byte")
             self.assertEqual(git(work, "status", "--porcelain"), "", "publishing touches neither the working tree nor the index")
             self.assertEqual(grading.collect(branch, ["req-a", "req-b"], base / "results", "origin", repo=work), [])
@@ -452,6 +452,40 @@ class FullRunTest(unittest.TestCase):
             self.assertEqual(report.primary_attempt(runs, "inst", "static_stale", "h")["attempt_id"], "inst__static_stale__seed1__a02")
             record(3, "completed_empty")  # a later attempt never replaces the first solver result
             self.assertEqual(report.primary_attempt(runs, "inst", "static_stale", "h")["attempt_id"], "inst__static_stale__seed1__a02")
+
+    def test_bare_clones_are_read_even_when_git_refuses_to_discover_them(self) -> None:
+        import os
+        from unittest import mock
+
+        from prlib import dataset
+
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            work = base / "work"
+            work.mkdir()
+
+            def git(cwd: Path, *args: str, when: str = "2020-01-01T00:00:00Z") -> str:
+                env = {**os.environ, "GIT_AUTHOR_DATE": when, "GIT_COMMITTER_DATE": when}
+                return subprocess.run(["git", "-c", "user.email=t@example.invalid", "-c", "user.name=t", *args], cwd=cwd, env=env, check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout.strip()
+
+            git(work, "init", "-q", "-b", "main")
+            (work / "a.py").write_bytes(b"x = 1\n")
+            git(work, "add", "-A")
+            git(work, "commit", "-q", "-m", "old")
+            (work / "a.py").write_bytes(b"x = 2\n")
+            git(work, "commit", "-q", "-am", "new", when="2020-03-01T00:00:00Z")
+            head = git(work, "rev-parse", "HEAD")
+            git(base, "clone", "-q", "--bare", str(work), "clone.git")
+            strict = {"GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": "safe.bareRepository", "GIT_CONFIG_VALUE_0": "explicit"}
+            with mock.patch.dict(os.environ, strict):
+                refused = subprocess.run(["git", "rev-parse", "HEAD"], cwd=base / "clone.git", stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                if refused.returncode == 0:
+                    self.skipTest("this git does not know safe.bareRepository")
+                revisions = dataset.resolve_revisions(base / "clone.git", head, 30)
+                digest = dataset.export_snapshot(base / "clone.git", head, base / "t.tar")
+            self.assertEqual(revisions["t"], head)
+            self.assertNotEqual(revisions["s"], head)
+            self.assertEqual(len(digest), 64)
 
     def test_a_shared_workspace_is_reused_only_when_git_confirms_it_is_clean(self) -> None:
         import tarfile
