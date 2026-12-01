@@ -18,9 +18,9 @@ troubleshooting table are in [experiments/paired_runs/FULL_RUN.md](../experiment
 1. **Same code.** Both work from the same commit of `main`. Write the commit hash in the table at
    the bottom before preparing. Do not pull new pipeline changes in the middle of a half.
 2. **Same settings.** Use `experiments/paired_runs/study.full.json` exactly as committed. It fixes
-   the dataset revision, the seed, 12 actions and 360 s per session, and 3 claim checks.
+   the dataset revision, the seed, 30 actions and 900 s per session, and 3 claim checks.
 3. **Same model.** `qwen3-coder:30b` from Ollama on both sides, temperature 0, seed 20261119,
-   context 16384. Where it runs (own GPU, rented GPU) does not matter; the model build does. Do not
+   context 32768. Where it runs (own GPU, rented GPU) does not matter; the model build does. Do not
    use a hosted API version on one side and Ollama on the other.
 4. **One backend file per half.** Do not edit it after the first real session.
 5. **Controls before solver.** Step 4 below must be graded before step 5 starts.
@@ -28,6 +28,11 @@ troubleshooting table are in [experiments/paired_runs/FULL_RUN.md](../experiment
    `--retry-infra` after the model endpoint was down.
 7. **No keys, addresses or machine paths in Git.** The backend copy lives in `experiments/out/`,
    which Git ignores.
+
+The budget was raised from 12 actions and 360 s after the trial and the five-issue run: half of
+those 24 sessions used all 12 actions and 9 ended with no patch. The context was raised from 16384
+to 32768 with it, because a 30-action conversation does not fit in 16384 tokens. Results from the
+five-issue run were made under the old budget and are not comparable with this study.
 
 ## 2. One-time setup (each person)
 
@@ -45,7 +50,7 @@ ollama pull qwen3-coder:30b
 
 | Where the model runs | Copy this file |
 |---|---|
-| GPU in your own machine (about 20 GB of VRAM) | `experiments/backends/backend.ollama-local.json` |
+| GPU in your own machine (24 GB of VRAM) | `experiments/backends/backend.ollama-local.json` |
 | Rented or remote GPU machine | `experiments/backends/backend.ollama-remote.json`, then set its address; or open an SSH tunnel and use the local file |
 
 Then check the machine. Every line must say `ok` or `info`:
