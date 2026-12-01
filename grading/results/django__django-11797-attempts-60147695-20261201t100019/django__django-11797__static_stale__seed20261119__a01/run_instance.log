@@ -1,0 +1,49 @@
+2026-12-01 10:02:00,986 - INFO - Creating container for django__django-11797...
+2026-12-01 10:02:04,349 - INFO - Container for django__django-11797 created: df9432748180f7ae49e2797f20a24847048043d466c49012dff622c69cb27bb9
+2026-12-01 10:02:04,511 - INFO - Container for django__django-11797 started: df9432748180f7ae49e2797f20a24847048043d466c49012dff622c69cb27bb9
+2026-12-01 10:02:04,511 - INFO - Intermediate patch for django__django-11797 written to logs/run_evaluation/django__django-11797__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-11797/patch.diff, now applying to container...
+2026-12-01 10:02:04,606 - INFO - >>>>> Applied Patch:
+Checking patch django/db/models/sql/where.py...
+warning: django/db/models/sql/where.py has type 100755, expected 100644
+Applied patch django/db/models/sql/where.py cleanly.
+
+2026-12-01 10:02:05,385 - INFO - Git diff before:
+diff --git a/django/db/models/sql/where.py b/django/db/models/sql/where.py
+index bf0828dc8b..8873338818 100755
+--- a/django/db/models/sql/where.py
++++ b/django/db/models/sql/where.py
+@@ -243,3 +243,9 @@ class SubqueryConstraint:
+         query.set_values(self.targets)
+         query_compiler = query.get_compiler(connection=connection)
+         return query_compiler.as_subquery_condition(self.alias, self.columns, compiler)
++
++    def get_group_by_cols(self, alias=None):
++        # Propagate group by columns from the subquery
++        if hasattr(self.query_object, 'group_by') and self.query_object.group_by:
++            return list(self.query_object.group_by)
++        return []
+2026-12-01 10:02:05,385 - INFO - Eval script for django__django-11797 written to logs/run_evaluation/django__django-11797__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-11797/eval.sh; copying to container...
+2026-12-01 10:02:11,629 - INFO - Test runtime: 6.19 seconds
+2026-12-01 10:02:11,630 - INFO - Test output for django__django-11797 written to logs/run_evaluation/django__django-11797__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-11797/test_output.txt
+2026-12-01 10:02:11,692 - INFO - Git diff after:
+diff --git a/django/db/models/sql/where.py b/django/db/models/sql/where.py
+index bf0828dc8b..8873338818 100755
+--- a/django/db/models/sql/where.py
++++ b/django/db/models/sql/where.py
+@@ -243,3 +243,9 @@ class SubqueryConstraint:
+         query.set_values(self.targets)
+         query_compiler = query.get_compiler(connection=connection)
+         return query_compiler.as_subquery_condition(self.alias, self.columns, compiler)
++
++    def get_group_by_cols(self, alias=None):
++        # Propagate group by columns from the subquery
++        if hasattr(self.query_object, 'group_by') and self.query_object.group_by:
++            return list(self.query_object.group_by)
++        return []
+2026-12-01 10:02:11,692 - INFO - Grading answer for django__django-11797...
+2026-12-01 10:02:11,697 - INFO - report: {'django__django-11797': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_exact_query_rhs_with_selected_columns (lookup.tests.LookupTests)']}, 'PASS_TO_PASS': {'success': ['test_chain_date_time_lookups (lookup.tests.LookupTests)', 'test_count (lookup.tests.LookupTests)', 'test_custom_field_none_rhs (lookup.tests.LookupTests)', 'Lookup.can_use_none_as_rhs=True allows None as a lookup value.', 'test_error_messages (lookup.tests.LookupTests)', 'test_escaping (lookup.tests.LookupTests)', 'test_exact_exists (lookup.tests.LookupTests)', 'Transforms are used for __exact=None.', 'test_exact_sliced_queryset_limit_one (lookup.tests.LookupTests)', 'test_exact_sliced_queryset_limit_one_offset (lookup.tests.LookupTests)', 'test_exact_sliced_queryset_not_limited_to_one (lookup.tests.LookupTests)', 'test_exclude (lookup.tests.LookupTests)', 'test_exists (lookup.tests.LookupTests)', 'test_get_next_previous_by (lookup.tests.LookupTests)', 'test_in (lookup.tests.LookupTests)', 'test_in_bulk (lookup.tests.LookupTests)', 'test_in_bulk_lots_of_ids (lookup.tests.LookupTests)', 'test_in_bulk_non_unique_field (lookup.tests.LookupTests)', 'test_in_bulk_with_field (lookup.tests.LookupTests)', 'test_in_different_database (lookup.tests.LookupTests)', 'test_in_keeps_value_ordering (lookup.tests.LookupTests)', 'test_iterator (lookup.tests.LookupTests)', 'test_lookup_collision (lookup.tests.LookupTests)', 'test_lookup_date_as_str (lookup.tests.LookupTests)', 'test_lookup_int_as_str (lookup.tests.LookupTests)', 'test_nested_outerref_lhs (lookup.tests.LookupTests)', 'test_none (lookup.tests.LookupTests)', 'test_nonfield_lookups (lookup.tests.LookupTests)', 'test_pattern_lookups_with_substr (lookup.tests.LookupTests)', 'test_regex (lookup.tests.LookupTests)', 'test_regex_backreferencing (lookup.tests.LookupTests)', 'test_regex_non_ascii (lookup.tests.LookupTests)', 'test_regex_non_string (lookup.tests.LookupTests)', 'test_regex_null (lookup.tests.LookupTests)', 'test_relation_nested_lookup_error (lookup.tests.LookupTests)', 'test_unsupported_lookups (lookup.tests.LookupTests)', 'test_values (lookup.tests.LookupTests)', 'test_values_list (lookup.tests.LookupTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-11797: resolved: False
+2026-12-01 10:02:11,698 - INFO - Attempting to stop container sweb.eval.django__django-11797.django__django-11797__static_stale__seed20261119__a01...
+2026-12-01 10:02:26,850 - INFO - Container sweb.eval.django__django-11797.django__django-11797__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:02:26,851 - INFO - Attempting to remove container sweb.eval.django__django-11797.django__django-11797__static_stale__seed20261119__a01...
+2026-12-01 10:02:26,906 - INFO - Container sweb.eval.django__django-11797.django__django-11797__static_stale__seed20261119__a01 removed successfully.
