@@ -1,0 +1,103 @@
+2026-12-01 10:10:34,056 - INFO - Creating container for sympy__sympy-21055...
+2026-12-01 10:10:34,088 - INFO - Container for sympy__sympy-21055 created: df6bf875e60e98e6cbf856d6d869da1ca8c4403597ec8ed4d68ac9f31f4f924f
+2026-12-01 10:10:34,187 - INFO - Container for sympy__sympy-21055 started: df6bf875e60e98e6cbf856d6d869da1ca8c4403597ec8ed4d68ac9f31f4f924f
+2026-12-01 10:10:34,187 - INFO - Intermediate patch for sympy__sympy-21055 written to logs/run_evaluation/sympy__sympy-21055__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-21055/patch.diff, now applying to container...
+2026-12-01 10:10:34,270 - INFO - >>>>> Applied Patch:
+Checking patch sympy/assumptions/refine.py...
+warning: sympy/assumptions/refine.py has type 100755, expected 100644
+Applied patch sympy/assumptions/refine.py cleanly.
+
+2026-12-01 10:10:34,639 - INFO - Git diff before:
+diff --git a/sympy/assumptions/refine.py b/sympy/assumptions/refine.py
+index e1f97190c0..3d7e39b6be 100755
+--- a/sympy/assumptions/refine.py
++++ b/sympy/assumptions/refine.py
+@@ -350,6 +350,29 @@ def refine_sign(expr, assumptions):
+     return expr
+ 
+ 
++def refine_arg(expr, assumptions):
++    """
++    Handler for the argument function.
++
++    Examples
++    ========
++
++    >>> from sympy.assumptions.refine import refine_arg
++    >>> from sympy import Q, arg
++    >>> from sympy.abc import x
++    >>> refine_arg(arg(x), Q.positive(x))
++    0
++    >>> refine_arg(arg(x), Q.negative(x))
++    pi
++    """
++    arg_val = expr.args[0]
++    if ask(Q.real(arg_val) & Q.positive(arg_val), assumptions):
++        return S.Zero
++    elif ask(Q.real(arg_val) & Q.negative(arg_val), assumptions):
++        return S.Pi
++    return expr
++
++
+ def refine_matrixelement(expr, assumptions):
+     """
+     Handler for symmetric part.
+@@ -380,5 +403,6 @@ def refine_matrixelement(expr, assumptions):
+     're': refine_re,
+     'im': refine_im,
+     'sign': refine_sign,
++    'arg': refine_arg,
+     'MatrixElement': refine_matrixelement
+ }  # type: Dict[str, Callable[[Expr, Boolean], Expr]]
+2026-12-01 10:10:34,639 - INFO - Eval script for sympy__sympy-21055 written to logs/run_evaluation/sympy__sympy-21055__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-21055/eval.sh; copying to container...
+2026-12-01 10:10:40,969 - INFO - Test runtime: 6.29 seconds
+2026-12-01 10:10:40,970 - INFO - Test output for sympy__sympy-21055 written to logs/run_evaluation/sympy__sympy-21055__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-21055/test_output.txt
+2026-12-01 10:10:41,014 - INFO - Git diff after:
+diff --git a/sympy/assumptions/refine.py b/sympy/assumptions/refine.py
+index e1f97190c0..3d7e39b6be 100755
+--- a/sympy/assumptions/refine.py
++++ b/sympy/assumptions/refine.py
+@@ -350,6 +350,29 @@ def refine_sign(expr, assumptions):
+     return expr
+ 
+ 
++def refine_arg(expr, assumptions):
++    """
++    Handler for the argument function.
++
++    Examples
++    ========
++
++    >>> from sympy.assumptions.refine import refine_arg
++    >>> from sympy import Q, arg
++    >>> from sympy.abc import x
++    >>> refine_arg(arg(x), Q.positive(x))
++    0
++    >>> refine_arg(arg(x), Q.negative(x))
++    pi
++    """
++    arg_val = expr.args[0]
++    if ask(Q.real(arg_val) & Q.positive(arg_val), assumptions):
++        return S.Zero
++    elif ask(Q.real(arg_val) & Q.negative(arg_val), assumptions):
++        return S.Pi
++    return expr
++
++
+ def refine_matrixelement(expr, assumptions):
+     """
+     Handler for symmetric part.
+@@ -380,5 +403,6 @@ def refine_matrixelement(expr, assumptions):
+     're': refine_re,
+     'im': refine_im,
+     'sign': refine_sign,
++    'arg': refine_arg,
+     'MatrixElement': refine_matrixelement
+ }  # type: Dict[str, Callable[[Expr, Boolean], Expr]]
+2026-12-01 10:10:41,014 - INFO - Grading answer for sympy__sympy-21055...
+2026-12-01 10:10:41,015 - INFO - report: {'sympy__sympy-21055': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_arg'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_Abs', 'test_pow1', 'test_pow2', 'test_exp', 'test_Piecewise', 'test_atan2', 'test_re', 'test_im', 'test_complex', 'test_sign', 'test_func_args', 'test_eval_refine', 'test_refine_issue_12724'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-21055: resolved: True
+2026-12-01 10:10:41,015 - INFO - Attempting to stop container sweb.eval.sympy__sympy-21055.sympy__sympy-21055__static_stale__seed20261119__a01...
+2026-12-01 10:10:56,182 - INFO - Container sweb.eval.sympy__sympy-21055.sympy__sympy-21055__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:56,182 - INFO - Attempting to remove container sweb.eval.sympy__sympy-21055.sympy__sympy-21055__static_stale__seed20261119__a01...
+2026-12-01 10:10:56,264 - INFO - Container sweb.eval.sympy__sympy-21055.sympy__sympy-21055__static_stale__seed20261119__a01 removed successfully.
