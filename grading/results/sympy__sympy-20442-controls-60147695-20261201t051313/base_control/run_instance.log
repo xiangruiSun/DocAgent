@@ -1,0 +1,18 @@
+2026-12-01 05:23:29,845 - INFO - Creating container for sympy__sympy-20442...
+2026-12-01 05:23:36,992 - INFO - Container for sympy__sympy-20442 created: 2f7ad4350e9c7d003a8ef93f165e6f35c56ecaabf9180dc9b41736b9ef5ebfdf
+2026-12-01 05:23:37,080 - INFO - Container for sympy__sympy-20442 started: 2f7ad4350e9c7d003a8ef93f165e6f35c56ecaabf9180dc9b41736b9ef5ebfdf
+2026-12-01 05:23:37,080 - INFO - Skipping model patch for sympy__sympy-20442 (--no-patch mode)
+2026-12-01 05:23:37,400 - INFO - Git diff before:
+
+2026-12-01 05:23:37,401 - INFO - Eval script for sympy__sympy-20442 written to logs/run_evaluation/base-sympy__sympy-20442-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-20442/eval.sh; copying to container...
+2026-12-01 05:23:41,180 - INFO - Test runtime: 3.74 seconds
+2026-12-01 05:23:41,181 - INFO - Test output for sympy__sympy-20442 written to logs/run_evaluation/base-sympy__sympy-20442-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-20442/test_output.txt
+2026-12-01 05:23:41,219 - INFO - Git diff after:
+
+2026-12-01 05:23:41,219 - INFO - Grading answer for sympy__sympy-20442...
+2026-12-01 05:23:41,221 - INFO - report: {'sympy__sympy-20442': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_convert_to']}, 'PASS_TO_PASS': {'success': ['test_str_repr', 'test_eq', 'test_Quantity_definition', 'test_abbrev', 'test_print', 'test_Quantity_eq', 'test_add_sub', 'test_quantity_abs', 'test_check_unit_consistency', 'test_mul_div', 'test_units', 'test_issue_quart', 'test_issue_5565', 'test_find_unit', 'test_Quantity_derivative', 'test_quantity_postprocessing', 'test_factor_and_dimension', 'test_dimensional_expr_of_derivative', 'test_get_dimensional_expr_with_function', 'test_binary_information', 'test_conversion_with_2_nonstandard_dimensions', 'test_eval_subs', 'test_issue_14932', 'test_issue_14547'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-20442: resolved: False
+2026-12-01 05:23:41,221 - INFO - Attempting to stop container sweb.eval.sympy__sympy-20442.base-sympy__sympy-20442-controls-60147695-20261201t051313...
+2026-12-01 05:23:56,358 - INFO - Container sweb.eval.sympy__sympy-20442.base-sympy__sympy-20442-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:23:56,358 - INFO - Attempting to remove container sweb.eval.sympy__sympy-20442.base-sympy__sympy-20442-controls-60147695-20261201t051313...
+2026-12-01 05:23:56,432 - INFO - Container sweb.eval.sympy__sympy-20442.base-sympy__sympy-20442-controls-60147695-20261201t051313 removed successfully.
