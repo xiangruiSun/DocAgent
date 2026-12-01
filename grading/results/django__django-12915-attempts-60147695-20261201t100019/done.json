@@ -1,0 +1,56 @@
+{
+  "request_id": "django__django-12915-attempts-60147695-20261201t100019",
+  "instance_id": "django__django-12915",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15983,
+    "MemAvailable": 14667
+  },
+  "disk_free_gb_start": 82.2,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000288",
+  "github_run": "46622463400",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-12915:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.django_1776_django-12915:latest",
+  "image_pull_s": 13.1,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.django_1776_django-12915@sha256:cb8a11360b096bcd0ca966751371b7d83479127afcdd69bc4522456a9ce97451\"] sha256:cb8a11360b096bcd0ca966751371b7d83479127afcdd69bc4522456a9ce97451",
+  "items": {
+    "django__django-12915__source_only__seed20261119__a01": {
+      "run_id": "django__django-12915__source_only__seed20261119__a01",
+      "elapsed_s": 31.9,
+      "error": null,
+      "resolved": true
+    },
+    "django__django-12915__static_stale__seed20261119__a01": {
+      "run_id": "django__django-12915__static_stale__seed20261119__a01",
+      "elapsed_s": 23.8,
+      "error": null,
+      "resolved": true
+    },
+    "django__django-12915__selective_stale__seed20261119__a01": {
+      "run_id": "django__django-12915__selective_stale__seed20261119__a01",
+      "elapsed_s": 23.8,
+      "error": null,
+      "resolved": true
+    }
+  },
+  "elapsed_s": 94.0,
+  "memory_mb_end": {
+    "MemTotal": 15983,
+    "MemAvailable": 14794
+  },
+  "disk_free_gb_end": 80.3,
+  "finished_at": "2026-12-01T10:09:26Z"
+}
