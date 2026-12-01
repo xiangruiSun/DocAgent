@@ -1,0 +1,71 @@
+2026-12-01 10:07:10,723 - INFO - Creating container for matplotlib__matplotlib-18869...
+2026-12-01 10:07:10,752 - INFO - Container for matplotlib__matplotlib-18869 created: 6e16bfa218d556792d0a0c2d073c921f5946b9581dcf3c43353c59c93a42a60a
+2026-12-01 10:07:10,908 - INFO - Container for matplotlib__matplotlib-18869 started: 6e16bfa218d556792d0a0c2d073c921f5946b9581dcf3c43353c59c93a42a60a
+2026-12-01 10:07:10,908 - INFO - Intermediate patch for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-18869/patch.diff, now applying to container...
+2026-12-01 10:07:10,985 - INFO - >>>>> Applied Patch:
+Checking patch lib/matplotlib/__init__.py...
+warning: lib/matplotlib/__init__.py has type 100755, expected 100644
+Applied patch lib/matplotlib/__init__.py cleanly.
+
+2026-12-01 10:07:11,859 - INFO - Git diff before:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..27c49e1a0 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -148,6 +148,22 @@ def __getattr__(name):
+         else:  # Get the version from the _version.py setuptools_scm file.
+             __version__ = _version.version
+         return __version__
++    elif name == "version_info":
++        # Create a comparable version info tuple
++        import re
++        # Parse version string into tuple for comparison
++        # Handle various version formats (e.g., "3.5.0", "3.5.0rc1", "3.5.0.post1")
++        version_str = __version__  # This will be available from the first access
++        if not version_str:
++            # Fallback if no version string is found
++            return (0, 0, 0)
++        # Extract numeric parts and convert to tuple of integers
++        version_parts = re.split(r'[^\d]+', version_str)
++        try:
++            return tuple(int(x) for x in version_parts if x)
++        except ValueError:
++            # If parsing fails, return a safe fallback
++            return (0, 0, 0)
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+2026-12-01 10:07:11,859 - INFO - Eval script for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-18869/eval.sh; copying to container...
+2026-12-01 10:07:21,341 - INFO - Test runtime: 9.44 seconds
+2026-12-01 10:07:21,342 - INFO - Test output for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-18869/test_output.txt
+2026-12-01 10:07:21,389 - INFO - Git diff after:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..27c49e1a0 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -148,6 +148,22 @@ def __getattr__(name):
+         else:  # Get the version from the _version.py setuptools_scm file.
+             __version__ = _version.version
+         return __version__
++    elif name == "version_info":
++        # Create a comparable version info tuple
++        import re
++        # Parse version string into tuple for comparison
++        # Handle various version formats (e.g., "3.5.0", "3.5.0rc1", "3.5.0.post1")
++        version_str = __version__  # This will be available from the first access
++        if not version_str:
++            # Fallback if no version string is found
++            return (0, 0, 0)
++        # Extract numeric parts and convert to tuple of integers
++        version_parts = re.split(r'[^\d]+', version_str)
++        try:
++            return tuple(int(x) for x in version_parts if x)
++        except ValueError:
++            # If parsing fails, return a safe fallback
++            return (0, 0, 0)
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+2026-12-01 10:07:21,389 - INFO - Grading answer for matplotlib__matplotlib-18869...
+2026-12-01 10:07:21,393 - INFO - report: {'matplotlib__matplotlib-18869': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0-version_tuple0]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0rc2-version_tuple1]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.dev820+g6768ef8c4c-version_tuple2]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.post820+g6768ef8c4c-version_tuple3]']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_matplotlib.py::test_importable_with_no_home', 'lib/matplotlib/tests/test_matplotlib.py::test_use_doc_standard_backends', 'lib/matplotlib/tests/test_matplotlib.py::test_importable_with__OO'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-18869: resolved: False
+2026-12-01 10:07:21,393 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__selective_stale__seed20261119__a01...
+2026-12-01 10:07:36,717 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:36,717 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__selective_stale__seed20261119__a01...
+2026-12-01 10:07:36,816 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__selective_stale__seed20261119__a01 removed successfully.

@@ -1,0 +1,115 @@
+2026-12-01 10:06:42,884 - INFO - Creating container for matplotlib__matplotlib-18869...
+2026-12-01 10:06:42,920 - INFO - Container for matplotlib__matplotlib-18869 created: a0e84794f101b56328ee20dd51278035c3572094e177531f6cff749a4a838194
+2026-12-01 10:06:43,061 - INFO - Container for matplotlib__matplotlib-18869 started: a0e84794f101b56328ee20dd51278035c3572094e177531f6cff749a4a838194
+2026-12-01 10:06:43,062 - INFO - Intermediate patch for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/matplotlib__matplotlib-18869/patch.diff, now applying to container...
+2026-12-01 10:06:43,144 - INFO - >>>>> Applied Patch:
+Checking patch lib/matplotlib/__init__.py...
+warning: lib/matplotlib/__init__.py has type 100755, expected 100644
+Applied patch lib/matplotlib/__init__.py cleanly.
+
+2026-12-01 10:06:44,049 - INFO - Git diff before:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..eea272421 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -130,23 +130,28 @@ __bibtex__ = r"""@Article{Hunter:2007,
+ }"""
+ 
+ 
++# Get the version from _version.py setuptools_scm file.
++try:
++    __version__ = _version.version
++except ImportError:
++    # Fallback for when _version.py is not available (e.g., in development)
++    import setuptools_scm
++    root = Path(__file__).resolve().parents[2]
++    if (root / ".git").exists() and not (root / ".git/shallow").exists():
++        __version__ = setuptools_scm.get_version(
++            root=root,
++            version_scheme="post-release",
++            local_scheme="node-and-date",
++            fallback_version="0.0.0",
++        )
++    else:
++        __version__ = "0.0.0"
++
++# Add version_info tuple for easy comparison
++version_info = tuple(int(x) for x in __version__.split('.') if x.isdigit())
++
+ def __getattr__(name):
+     if name == "__version__":
+-        import setuptools_scm
+-        global __version__  # cache it.
+-        # Only shell out to a git subprocess if really needed, and not on a
+-        # shallow clone, such as those used by CI, as the latter would trigger
+-        # a warning from setuptools_scm.
+-        root = Path(__file__).resolve().parents[2]
+-        if (root / ".git").exists() and not (root / ".git/shallow").exists():
+-            __version__ = setuptools_scm.get_version(
+-                root=root,
+-                version_scheme="post-release",
+-                local_scheme="node-and-date",
+-                fallback_version=_version.version,
+-            )
+-        else:  # Get the version from the _version.py setuptools_scm file.
+-            __version__ = _version.version
+         return __version__
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+2026-12-01 10:06:44,049 - INFO - Eval script for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/matplotlib__matplotlib-18869/eval.sh; copying to container...
+2026-12-01 10:06:54,586 - INFO - Test runtime: 10.49 seconds
+2026-12-01 10:06:54,586 - INFO - Test output for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/matplotlib__matplotlib-18869/test_output.txt
+2026-12-01 10:06:54,635 - INFO - Git diff after:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..eea272421 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -130,23 +130,28 @@ __bibtex__ = r"""@Article{Hunter:2007,
+ }"""
+ 
+ 
++# Get the version from _version.py setuptools_scm file.
++try:
++    __version__ = _version.version
++except ImportError:
++    # Fallback for when _version.py is not available (e.g., in development)
++    import setuptools_scm
++    root = Path(__file__).resolve().parents[2]
++    if (root / ".git").exists() and not (root / ".git/shallow").exists():
++        __version__ = setuptools_scm.get_version(
++            root=root,
++            version_scheme="post-release",
++            local_scheme="node-and-date",
++            fallback_version="0.0.0",
++        )
++    else:
++        __version__ = "0.0.0"
++
++# Add version_info tuple for easy comparison
++version_info = tuple(int(x) for x in __version__.split('.') if x.isdigit())
++
+ def __getattr__(name):
+     if name == "__version__":
+-        import setuptools_scm
+-        global __version__  # cache it.
+-        # Only shell out to a git subprocess if really needed, and not on a
+-        # shallow clone, such as those used by CI, as the latter would trigger
+-        # a warning from setuptools_scm.
+-        root = Path(__file__).resolve().parents[2]
+-        if (root / ".git").exists() and not (root / ".git/shallow").exists():
+-            __version__ = setuptools_scm.get_version(
+-                root=root,
+-                version_scheme="post-release",
+-                local_scheme="node-and-date",
+-                fallback_version=_version.version,
+-            )
+-        else:  # Get the version from the _version.py setuptools_scm file.
+-            __version__ = _version.version
+         return __version__
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+2026-12-01 10:06:54,635 - INFO - Grading answer for matplotlib__matplotlib-18869...
+2026-12-01 10:06:54,639 - INFO - report: {'matplotlib__matplotlib-18869': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0-version_tuple0]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0rc2-version_tuple1]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.dev820+g6768ef8c4c-version_tuple2]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.post820+g6768ef8c4c-version_tuple3]']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_matplotlib.py::test_importable_with_no_home', 'lib/matplotlib/tests/test_matplotlib.py::test_use_doc_standard_backends', 'lib/matplotlib/tests/test_matplotlib.py::test_importable_with__OO'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-18869: resolved: False
+2026-12-01 10:06:54,639 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01...
+2026-12-01 10:07:09,979 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:09,979 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01...
+2026-12-01 10:07:10,171 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01 removed successfully.
