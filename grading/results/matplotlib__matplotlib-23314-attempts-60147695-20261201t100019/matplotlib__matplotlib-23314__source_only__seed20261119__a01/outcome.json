@@ -1,0 +1,7 @@
+{
+  "name": "matplotlib__matplotlib-23314__source_only__seed20261119__a01",
+  "run_id": "matplotlib__matplotlib-23314__source_only__seed20261119__a01",
+  "skipped_empty": true,
+  "report": null,
+  "note": "the official harness does not run tests for an empty prediction; recorded as an observed solver failure"
+}
