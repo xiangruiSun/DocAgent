@@ -1,0 +1,126 @@
+2026-12-01 10:10:16,316 - INFO - Creating container for pydata__xarray-4248...
+2026-12-01 10:10:21,573 - INFO - Container for pydata__xarray-4248 created: 96addcaa851ec81db3585e939ed634063036fb78332341ddec683234f7ca6ab3
+2026-12-01 10:10:21,645 - INFO - Container for pydata__xarray-4248 started: 96addcaa851ec81db3585e939ed634063036fb78332341ddec683234f7ca6ab3
+2026-12-01 10:10:21,645 - INFO - Intermediate patch for pydata__xarray-4248 written to logs/run_evaluation/pydata__xarray-4248__source_only__seed20261119__a01/qwen3-coder-30b__source_only/pydata__xarray-4248/patch.diff, now applying to container...
+2026-12-01 10:10:21,707 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:34: trailing whitespace.
+    
+Checking patch xarray/core/formatting.py...
+warning: xarray/core/formatting.py has type 100755, expected 100644
+Applied patch xarray/core/formatting.py cleanly.
+warning: 1 line adds whitespace errors.
+
+2026-12-01 10:10:21,770 - INFO - Git diff before:
+diff --git a/xarray/core/formatting.py b/xarray/core/formatting.py
+index 28eaae5f..26babb7f 100755
+--- a/xarray/core/formatting.py
++++ b/xarray/core/formatting.py
+@@ -324,6 +324,46 @@ def summarize_coord(name: Hashable, var, col_width: int):
+     return summarize_variable(name, var.variable, col_width, marker)
+ 
+ 
++def _get_units_from_attrs(attrs):
++    """Extract units from variable attributes."""
++    if "units" in attrs:
++        units = attrs["units"]
++        # Handle common unit formats
++        if isinstance(units, str) and units.strip():
++            return f", in {units}"
++    return ""
++
++
++def summarize_variable(
++    name: Hashable, var, col_width: int, marker: str = " ", max_width: int = None
++):
++    """Summarize a variable in one line, e.g., for the Dataset.__repr__."""
++    if max_width is None:
++        max_width_options = OPTIONS["display_width"]
++        if not isinstance(max_width_options, int):
++            raise TypeError(f"`max_width` value of `{max_width}` is not a valid int")
++        else:
++            max_width = max_width_options
++    first_col = pretty_print(f"  {marker} {name} ", col_width)
++    if var.dims:
++        dims_str = "({}) ".format(", ".join(map(str, var.dims)))
++    else:
++        dims_str = ""
++    
++    # Add units information if available
++    units_info = _get_units_from_attrs(var.attrs)
++    front_str = f"{first_col}{dims_str}{var.dtype}{units_info} "
++
++    values_width = max_width - len(front_str)
++    values_str = inline_variable_array_repr(var, values_width)
++
++    return front_str + values_str
++
++
++def summarize_datavar(name, var, col_width):
++    return summarize_variable(name, var.variable, col_width)
++
++
+ def summarize_attr(key, value, col_width=None):
+     """Summary for __repr__ - use ``X.attrs[key]`` for full value."""
+     # Indent key and add ':', then right-pad if col_width is not None
+2026-12-01 10:10:21,770 - INFO - Eval script for pydata__xarray-4248 written to logs/run_evaluation/pydata__xarray-4248__source_only__seed20261119__a01/qwen3-coder-30b__source_only/pydata__xarray-4248/eval.sh; copying to container...
+2026-12-01 10:10:25,870 - INFO - Test runtime: 4.07 seconds
+2026-12-01 10:10:25,871 - INFO - Test output for pydata__xarray-4248 written to logs/run_evaluation/pydata__xarray-4248__source_only__seed20261119__a01/qwen3-coder-30b__source_only/pydata__xarray-4248/test_output.txt
+2026-12-01 10:10:25,903 - INFO - Git diff after:
+diff --git a/xarray/core/formatting.py b/xarray/core/formatting.py
+index 28eaae5f..26babb7f 100755
+--- a/xarray/core/formatting.py
++++ b/xarray/core/formatting.py
+@@ -324,6 +324,46 @@ def summarize_coord(name: Hashable, var, col_width: int):
+     return summarize_variable(name, var.variable, col_width, marker)
+ 
+ 
++def _get_units_from_attrs(attrs):
++    """Extract units from variable attributes."""
++    if "units" in attrs:
++        units = attrs["units"]
++        # Handle common unit formats
++        if isinstance(units, str) and units.strip():
++            return f", in {units}"
++    return ""
++
++
++def summarize_variable(
++    name: Hashable, var, col_width: int, marker: str = " ", max_width: int = None
++):
++    """Summarize a variable in one line, e.g., for the Dataset.__repr__."""
++    if max_width is None:
++        max_width_options = OPTIONS["display_width"]
++        if not isinstance(max_width_options, int):
++            raise TypeError(f"`max_width` value of `{max_width}` is not a valid int")
++        else:
++            max_width = max_width_options
++    first_col = pretty_print(f"  {marker} {name} ", col_width)
++    if var.dims:
++        dims_str = "({}) ".format(", ".join(map(str, var.dims)))
++    else:
++        dims_str = ""
++    
++    # Add units information if available
++    units_info = _get_units_from_attrs(var.attrs)
++    front_str = f"{first_col}{dims_str}{var.dtype}{units_info} "
++
++    values_width = max_width - len(front_str)
++    values_str = inline_variable_array_repr(var, values_width)
++
++    return front_str + values_str
++
++
++def summarize_datavar(name, var, col_width):
++    return summarize_variable(name, var.variable, col_width)
++
++
+ def summarize_attr(key, value, col_width=None):
+     """Summary for __repr__ - use ``X.attrs[key]`` for full value."""
+     # Indent key and add ':', then right-pad if col_width is not None
+2026-12-01 10:10:25,903 - INFO - Grading answer for pydata__xarray-4248...
+2026-12-01 10:10:25,904 - INFO - report: {'pydata__xarray-4248': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['xarray/tests/test_formatting.py::test_inline_variable_array_repr_custom_repr']}, 'PASS_TO_PASS': {'success': ['xarray/tests/test_formatting.py::TestFormatting::test_get_indexer_at_least_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_first_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_last_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_last_item', 'xarray/tests/test_formatting.py::TestFormatting::test_format_item', 'xarray/tests/test_formatting.py::TestFormatting::test_format_items', 'xarray/tests/test_formatting.py::TestFormatting::test_format_array_flat', 'xarray/tests/test_formatting.py::TestFormatting::test_pretty_print', 'xarray/tests/test_formatting.py::TestFormatting::test_maybe_truncate', 'xarray/tests/test_formatting.py::TestFormatting::test_format_timestamp_out_of_bounds', 'xarray/tests/test_formatting.py::TestFormatting::test_attribute_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_array_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_attrs_repr_with_array', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_dataset_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_array_repr', 'xarray/tests/test_formatting.py::test_set_numpy_options', 'xarray/tests/test_formatting.py::test_short_numpy_repr', 'xarray/tests/test_formatting.py::test_large_array_repr_length'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for pydata__xarray-4248: resolved: False
+2026-12-01 10:10:25,904 - INFO - Attempting to stop container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__source_only__seed20261119__a01...
+2026-12-01 10:10:40,995 - INFO - Container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:40,995 - INFO - Attempting to remove container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__source_only__seed20261119__a01...
+2026-12-01 10:10:41,012 - INFO - Container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__source_only__seed20261119__a01 removed successfully.

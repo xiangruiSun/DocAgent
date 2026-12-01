@@ -1,0 +1,130 @@
+2026-12-01 10:10:41,387 - INFO - Creating container for pydata__xarray-4248...
+2026-12-01 10:10:41,408 - INFO - Container for pydata__xarray-4248 created: 3f15610cdd00f99c9e717959758dea09808687672f8534ad4bf5e83b0e3b2ebf
+2026-12-01 10:10:41,476 - INFO - Container for pydata__xarray-4248 started: 3f15610cdd00f99c9e717959758dea09808687672f8534ad4bf5e83b0e3b2ebf
+2026-12-01 10:10:41,476 - INFO - Intermediate patch for pydata__xarray-4248 written to logs/run_evaluation/pydata__xarray-4248__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pydata__xarray-4248/patch.diff, now applying to container...
+2026-12-01 10:10:41,536 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:32: trailing whitespace.
+    
+/tmp/patch.diff:42: trailing whitespace.
+    
+/tmp/patch.diff:47: trailing whitespace.
+    
+Checking patch xarray/core/formatting.py...
+warning: xarray/core/formatting.py has type 100755, expected 100644
+Applied patch xarray/core/formatting.py cleanly.
+warning: 3 lines add whitespace errors.
+
+2026-12-01 10:10:41,600 - INFO - Git diff before:
+diff --git a/xarray/core/formatting.py b/xarray/core/formatting.py
+index 28eaae5f..85b29f52 100755
+--- a/xarray/core/formatting.py
++++ b/xarray/core/formatting.py
+@@ -269,7 +269,7 @@ def inline_variable_array_repr(var, max_width):
+ 
+ 
+ def summarize_variable(
+-    name: Hashable, var, col_width: int, marker: str = " ", max_width: int = None
++    name: Hashable, var, col_width: int, marker: str = " ", max_width: int = None, unit_str: str = ""
+ ):
+     """Summarize a variable in one line, e.g., for the Dataset.__repr__."""
+     if max_width is None:
+@@ -288,7 +288,7 @@ def summarize_variable(
+     values_width = max_width - len(front_str)
+     values_str = inline_variable_array_repr(var, values_width)
+ 
+-    return front_str + values_str
++    return front_str + unit_str + " " + values_str
+ 
+ 
+ def _summarize_coord_multiindex(coord, col_width, marker):
+@@ -306,7 +306,12 @@ def _summarize_coord_levels(coord, col_width, marker="-"):
+ 
+ 
+ def summarize_datavar(name, var, col_width):
+-    return summarize_variable(name, var.variable, col_width)
++    # Check for units in attributes
++    unit_str = ""
++    if hasattr(var, 'attrs') and 'units' in var.attrs:
++        unit_str = f", in {var.attrs['units']}"
++    
++    return summarize_variable(name, var.variable, col_width, unit_str=unit_str)
+ 
+ 
+ def summarize_coord(name: Hashable, var, col_width: int):
+@@ -321,7 +326,13 @@ def summarize_coord(name: Hashable, var, col_width: int):
+                     _summarize_coord_levels(coord, col_width),
+                 ]
+             )
+-    return summarize_variable(name, var.variable, col_width, marker)
++    
++    # Check for units in attributes
++    unit_str = ""
++    if hasattr(var, 'attrs') and 'units' in var.attrs:
++        unit_str = f", in {var.attrs['units']}"
++    
++    return summarize_variable(name, var.variable, col_width, marker, unit_str=unit_str)
+ 
+ 
+ def summarize_attr(key, value, col_width=None):
+2026-12-01 10:10:41,600 - INFO - Eval script for pydata__xarray-4248 written to logs/run_evaluation/pydata__xarray-4248__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pydata__xarray-4248/eval.sh; copying to container...
+2026-12-01 10:10:45,710 - INFO - Test runtime: 4.08 seconds
+2026-12-01 10:10:45,711 - INFO - Test output for pydata__xarray-4248 written to logs/run_evaluation/pydata__xarray-4248__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pydata__xarray-4248/test_output.txt
+2026-12-01 10:10:45,743 - INFO - Git diff after:
+diff --git a/xarray/core/formatting.py b/xarray/core/formatting.py
+index 28eaae5f..85b29f52 100755
+--- a/xarray/core/formatting.py
++++ b/xarray/core/formatting.py
+@@ -269,7 +269,7 @@ def inline_variable_array_repr(var, max_width):
+ 
+ 
+ def summarize_variable(
+-    name: Hashable, var, col_width: int, marker: str = " ", max_width: int = None
++    name: Hashable, var, col_width: int, marker: str = " ", max_width: int = None, unit_str: str = ""
+ ):
+     """Summarize a variable in one line, e.g., for the Dataset.__repr__."""
+     if max_width is None:
+@@ -288,7 +288,7 @@ def summarize_variable(
+     values_width = max_width - len(front_str)
+     values_str = inline_variable_array_repr(var, values_width)
+ 
+-    return front_str + values_str
++    return front_str + unit_str + " " + values_str
+ 
+ 
+ def _summarize_coord_multiindex(coord, col_width, marker):
+@@ -306,7 +306,12 @@ def _summarize_coord_levels(coord, col_width, marker="-"):
+ 
+ 
+ def summarize_datavar(name, var, col_width):
+-    return summarize_variable(name, var.variable, col_width)
++    # Check for units in attributes
++    unit_str = ""
++    if hasattr(var, 'attrs') and 'units' in var.attrs:
++        unit_str = f", in {var.attrs['units']}"
++    
++    return summarize_variable(name, var.variable, col_width, unit_str=unit_str)
+ 
+ 
+ def summarize_coord(name: Hashable, var, col_width: int):
+@@ -321,7 +326,13 @@ def summarize_coord(name: Hashable, var, col_width: int):
+                     _summarize_coord_levels(coord, col_width),
+                 ]
+             )
+-    return summarize_variable(name, var.variable, col_width, marker)
++    
++    # Check for units in attributes
++    unit_str = ""
++    if hasattr(var, 'attrs') and 'units' in var.attrs:
++        unit_str = f", in {var.attrs['units']}"
++    
++    return summarize_variable(name, var.variable, col_width, marker, unit_str=unit_str)
+ 
+ 
+ def summarize_attr(key, value, col_width=None):
+2026-12-01 10:10:45,743 - INFO - Grading answer for pydata__xarray-4248...
+2026-12-01 10:10:45,744 - INFO - report: {'pydata__xarray-4248': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['xarray/tests/test_formatting.py::test_inline_variable_array_repr_custom_repr']}, 'PASS_TO_PASS': {'success': ['xarray/tests/test_formatting.py::TestFormatting::test_get_indexer_at_least_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_first_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_last_n_items', 'xarray/tests/test_formatting.py::TestFormatting::test_last_item', 'xarray/tests/test_formatting.py::TestFormatting::test_format_item', 'xarray/tests/test_formatting.py::TestFormatting::test_format_items', 'xarray/tests/test_formatting.py::TestFormatting::test_format_array_flat', 'xarray/tests/test_formatting.py::TestFormatting::test_pretty_print', 'xarray/tests/test_formatting.py::TestFormatting::test_maybe_truncate', 'xarray/tests/test_formatting.py::TestFormatting::test_format_timestamp_out_of_bounds', 'xarray/tests/test_formatting.py::TestFormatting::test_attribute_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_attrs_repr_with_array', 'xarray/tests/test_formatting.py::TestFormatting::test_array_repr', 'xarray/tests/test_formatting.py::test_set_numpy_options', 'xarray/tests/test_formatting.py::test_short_numpy_repr', 'xarray/tests/test_formatting.py::test_large_array_repr_length'], 'failure': ['xarray/tests/test_formatting.py::TestFormatting::test_diff_array_repr', 'xarray/tests/test_formatting.py::TestFormatting::test_diff_dataset_repr']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for pydata__xarray-4248: resolved: False
+2026-12-01 10:10:45,744 - INFO - Attempting to stop container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__static_stale__seed20261119__a01...
+2026-12-01 10:11:00,845 - INFO - Container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:11:00,845 - INFO - Attempting to remove container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__static_stale__seed20261119__a01...
+2026-12-01 10:11:00,861 - INFO - Container sweb.eval.pydata__xarray-4248.pydata__xarray-4248__static_stale__seed20261119__a01 removed successfully.
