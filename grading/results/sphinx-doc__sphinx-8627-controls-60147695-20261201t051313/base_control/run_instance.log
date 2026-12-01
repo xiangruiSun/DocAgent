@@ -1,0 +1,18 @@
+2026-12-01 05:21:21,100 - INFO - Creating container for sphinx-doc__sphinx-8627...
+2026-12-01 05:21:26,438 - INFO - Container for sphinx-doc__sphinx-8627 created: 16eee6267769be2ca926e30f5690165f2ce6aa5c233074f1f5b92f5fdc99e004
+2026-12-01 05:21:26,506 - INFO - Container for sphinx-doc__sphinx-8627 started: 16eee6267769be2ca926e30f5690165f2ce6aa5c233074f1f5b92f5fdc99e004
+2026-12-01 05:21:26,506 - INFO - Skipping model patch for sphinx-doc__sphinx-8627 (--no-patch mode)
+2026-12-01 05:21:26,665 - INFO - Git diff before:
+
+2026-12-01 05:21:26,665 - INFO - Eval script for sphinx-doc__sphinx-8627 written to logs/run_evaluation/base-sphinx-doc__sphinx-8627-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8627/eval.sh; copying to container...
+2026-12-01 05:21:28,831 - INFO - Test runtime: 2.13 seconds
+2026-12-01 05:21:28,832 - INFO - Test output for sphinx-doc__sphinx-8627 written to logs/run_evaluation/base-sphinx-doc__sphinx-8627-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8627/test_output.txt
+2026-12-01 05:21:28,866 - INFO - Git diff after:
+
+2026-12-01 05:21:28,866 - INFO - Grading answer for sphinx-doc__sphinx-8627...
+2026-12-01 05:21:28,868 - INFO - report: {'sphinx-doc__sphinx-8627': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_util_typing.py::test_restify', 'tests/test_util_typing.py::test_stringify']}, 'PASS_TO_PASS': {'success': ['tests/test_util_typing.py::test_restify_type_hints_containers', 'tests/test_util_typing.py::test_restify_type_hints_Callable', 'tests/test_util_typing.py::test_restify_type_hints_Union', 'tests/test_util_typing.py::test_restify_type_hints_typevars', 'tests/test_util_typing.py::test_restify_type_hints_custom_class', 'tests/test_util_typing.py::test_restify_type_hints_alias', 'tests/test_util_typing.py::test_restify_type_ForwardRef', 'tests/test_util_typing.py::test_restify_broken_type_hints', 'tests/test_util_typing.py::test_stringify_type_hints_containers', 'tests/test_util_typing.py::test_stringify_Annotated', 'tests/test_util_typing.py::test_stringify_type_hints_string', 'tests/test_util_typing.py::test_stringify_type_hints_Callable', 'tests/test_util_typing.py::test_stringify_type_hints_Union', 'tests/test_util_typing.py::test_stringify_type_hints_typevars', 'tests/test_util_typing.py::test_stringify_type_hints_custom_class', 'tests/test_util_typing.py::test_stringify_type_hints_alias', 'tests/test_util_typing.py::test_stringify_broken_type_hints'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8627: resolved: False
+2026-12-01 05:21:28,868 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8627.base-sphinx-doc__sphinx-8627-controls-60147695-20261201t051313...
+2026-12-01 05:21:43,940 - INFO - Container sweb.eval.sphinx-doc__sphinx-8627.base-sphinx-doc__sphinx-8627-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:21:43,940 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8627.base-sphinx-doc__sphinx-8627-controls-60147695-20261201t051313...
+2026-12-01 05:21:43,955 - INFO - Container sweb.eval.sphinx-doc__sphinx-8627.base-sphinx-doc__sphinx-8627-controls-60147695-20261201t051313 removed successfully.
