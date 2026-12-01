@@ -1,0 +1,18 @@
+2026-12-01 05:23:14,655 - INFO - Creating container for django__django-11049...
+2026-12-01 05:23:14,874 - INFO - Container for django__django-11049 created: d9061f4c7039d59fb21014ddc901e2c241553755bfead120c9a561d64d4c8e26
+2026-12-01 05:23:14,988 - INFO - Container for django__django-11049 started: d9061f4c7039d59fb21014ddc901e2c241553755bfead120c9a561d64d4c8e26
+2026-12-01 05:23:14,988 - INFO - Skipping model patch for django__django-11049 (--no-patch mode)
+2026-12-01 05:23:15,764 - INFO - Git diff before:
+
+2026-12-01 05:23:15,764 - INFO - Eval script for django__django-11049 written to logs/run_evaluation/base-django__django-11049-controls-60147695-20261201t051313/base-control-no-patch/django__django-11049/eval.sh; copying to container...
+2026-12-01 05:23:21,932 - INFO - Test runtime: 6.12 seconds
+2026-12-01 05:23:21,934 - INFO - Test output for django__django-11049 written to logs/run_evaluation/base-django__django-11049-controls-60147695-20261201t051313/base-control-no-patch/django__django-11049/test_output.txt
+2026-12-01 05:23:21,997 - INFO - Git diff after:
+
+2026-12-01 05:23:21,997 - INFO - Grading answer for django__django-11049...
+2026-12-01 05:23:22,003 - INFO - report: {'django__django-11049': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_invalid_string (model_fields.test_durationfield.TestValidation)']}, 'PASS_TO_PASS': {'success': ['test_dumping (model_fields.test_durationfield.TestSerialization)', 'test_loading (model_fields.test_durationfield.TestSerialization)', 'test_formfield (model_fields.test_durationfield.TestFormField)', 'test_exact (model_fields.test_durationfield.TestQuerying)', 'test_gt (model_fields.test_durationfield.TestQuerying)', 'test_create_empty (model_fields.test_durationfield.TestSaveLoad)', 'test_fractional_seconds (model_fields.test_durationfield.TestSaveLoad)', 'test_simple_roundtrip (model_fields.test_durationfield.TestSaveLoad)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-11049: resolved: False
+2026-12-01 05:23:22,003 - INFO - Attempting to stop container sweb.eval.django__django-11049.base-django__django-11049-controls-60147695-20261201t051313...
+2026-12-01 05:23:37,157 - INFO - Container sweb.eval.django__django-11049.base-django__django-11049-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:23:37,157 - INFO - Attempting to remove container sweb.eval.django__django-11049.base-django__django-11049-controls-60147695-20261201t051313...
+2026-12-01 05:23:37,219 - INFO - Container sweb.eval.django__django-11049.base-django__django-11049-controls-60147695-20261201t051313 removed successfully.
