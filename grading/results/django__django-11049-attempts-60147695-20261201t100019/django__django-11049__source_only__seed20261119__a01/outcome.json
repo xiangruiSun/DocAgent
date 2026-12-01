@@ -1,0 +1,49 @@
+{
+  "name": "django__django-11049__source_only__seed20261119__a01",
+  "run_id": "django__django-11049__source_only__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__source_only",
+  "arm": "source_only",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_invalid_string (model_fields.test_durationfield.TestValidation)"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_dumping (model_fields.test_durationfield.TestSerialization)",
+          "test_loading (model_fields.test_durationfield.TestSerialization)",
+          "test_formfield (model_fields.test_durationfield.TestFormField)",
+          "test_exact (model_fields.test_durationfield.TestQuerying)",
+          "test_gt (model_fields.test_durationfield.TestQuerying)",
+          "test_create_empty (model_fields.test_durationfield.TestSaveLoad)",
+          "test_fractional_seconds (model_fields.test_durationfield.TestSaveLoad)",
+          "test_simple_roundtrip (model_fields.test_durationfield.TestSaveLoad)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:10:24,192 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:10:31,291 - INFO - Test runtime: 6.26 seconds"
+  ],
+  "elapsed_s": 23.3
+}

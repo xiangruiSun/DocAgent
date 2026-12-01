@@ -1,0 +1,53 @@
+2026-12-01 10:10:23,752 - INFO - Creating container for django__django-11049...
+2026-12-01 10:10:23,977 - INFO - Container for django__django-11049 created: ad10c9a89dcd42ca57da6f988902e2a66daf087d22754d5029daea748a558c5c
+2026-12-01 10:10:24,098 - INFO - Container for django__django-11049 started: ad10c9a89dcd42ca57da6f988902e2a66daf087d22754d5029daea748a558c5c
+2026-12-01 10:10:24,098 - INFO - Intermediate patch for django__django-11049 written to logs/run_evaluation/django__django-11049__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-11049/patch.diff, now applying to container...
+2026-12-01 10:10:24,192 - INFO - >>>>> Applied Patch:
+Checking patch django/db/models/fields/__init__.py...
+warning: django/db/models/fields/__init__.py has type 100755, expected 100644
+Applied patch django/db/models/fields/__init__.py cleanly.
+
+2026-12-01 10:10:24,980 - INFO - Git diff before:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+index f32ce64629..af95c66204 100755
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -1587,9 +1587,10 @@ class DurationField(Field):
+     empty_strings_allowed = False
+     default_error_messages = {
+         'invalid': _("'%(value)s' value has an invalid format. It must be in "
+-                     "[DD] [HH:[MM:]]ss[.uuuuuu] format.")
++                     "[DD] [[HH:]MM:]ss[.uuuuuu] format.")
+     }
+     description = _("Duration")
++    help_text = _("Enter a duration in the format [DD] [[HH:]MM:]ss[.uuuuuu].")
+ 
+     def get_internal_type(self):
+         return "DurationField"
+2026-12-01 10:10:24,980 - INFO - Eval script for django__django-11049 written to logs/run_evaluation/django__django-11049__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-11049/eval.sh; copying to container...
+2026-12-01 10:10:31,291 - INFO - Test runtime: 6.26 seconds
+2026-12-01 10:10:31,292 - INFO - Test output for django__django-11049 written to logs/run_evaluation/django__django-11049__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-11049/test_output.txt
+2026-12-01 10:10:31,354 - INFO - Git diff after:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+index f32ce64629..af95c66204 100755
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -1587,9 +1587,10 @@ class DurationField(Field):
+     empty_strings_allowed = False
+     default_error_messages = {
+         'invalid': _("'%(value)s' value has an invalid format. It must be in "
+-                     "[DD] [HH:[MM:]]ss[.uuuuuu] format.")
++                     "[DD] [[HH:]MM:]ss[.uuuuuu] format.")
+     }
+     description = _("Duration")
++    help_text = _("Enter a duration in the format [DD] [[HH:]MM:]ss[.uuuuuu].")
+ 
+     def get_internal_type(self):
+         return "DurationField"
+2026-12-01 10:10:31,354 - INFO - Grading answer for django__django-11049...
+2026-12-01 10:10:31,360 - INFO - report: {'django__django-11049': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_invalid_string (model_fields.test_durationfield.TestValidation)'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_dumping (model_fields.test_durationfield.TestSerialization)', 'test_loading (model_fields.test_durationfield.TestSerialization)', 'test_formfield (model_fields.test_durationfield.TestFormField)', 'test_exact (model_fields.test_durationfield.TestQuerying)', 'test_gt (model_fields.test_durationfield.TestQuerying)', 'test_create_empty (model_fields.test_durationfield.TestSaveLoad)', 'test_fractional_seconds (model_fields.test_durationfield.TestSaveLoad)', 'test_simple_roundtrip (model_fields.test_durationfield.TestSaveLoad)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-11049: resolved: True
+2026-12-01 10:10:31,360 - INFO - Attempting to stop container sweb.eval.django__django-11049.django__django-11049__source_only__seed20261119__a01...
+2026-12-01 10:10:46,507 - INFO - Container sweb.eval.django__django-11049.django__django-11049__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:46,507 - INFO - Attempting to remove container sweb.eval.django__django-11049.django__django-11049__source_only__seed20261119__a01...
+2026-12-01 10:10:46,565 - INFO - Container sweb.eval.django__django-11049.django__django-11049__source_only__seed20261119__a01 removed successfully.
