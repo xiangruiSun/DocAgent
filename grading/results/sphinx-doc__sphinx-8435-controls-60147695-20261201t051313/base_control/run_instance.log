@@ -1,0 +1,18 @@
+2026-12-01 05:20:24,124 - INFO - Creating container for sphinx-doc__sphinx-8435...
+2026-12-01 05:20:27,448 - INFO - Container for sphinx-doc__sphinx-8435 created: ff8d68f5333dde1e6bed5a34c5dc67a7dea772a178862f1aa0bc1a8206583d68
+2026-12-01 05:20:27,544 - INFO - Container for sphinx-doc__sphinx-8435 started: ff8d68f5333dde1e6bed5a34c5dc67a7dea772a178862f1aa0bc1a8206583d68
+2026-12-01 05:20:27,544 - INFO - Skipping model patch for sphinx-doc__sphinx-8435 (--no-patch mode)
+2026-12-01 05:20:27,753 - INFO - Git diff before:
+
+2026-12-01 05:20:27,753 - INFO - Eval script for sphinx-doc__sphinx-8435 written to logs/run_evaluation/base-sphinx-doc__sphinx-8435-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8435/eval.sh; copying to container...
+2026-12-01 05:20:31,807 - INFO - Test runtime: 4.01 seconds
+2026-12-01 05:20:31,808 - INFO - Test output for sphinx-doc__sphinx-8435 written to logs/run_evaluation/base-sphinx-doc__sphinx-8435-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8435/test_output.txt
+2026-12-01 05:20:31,849 - INFO - Git diff after:
+
+2026-12-01 05:20:31,849 - INFO - Grading answer for sphinx-doc__sphinx-8435...
+2026-12-01 05:20:31,855 - INFO - report: {'sphinx-doc__sphinx-8435': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_ext_autodoc_configs.py::test_autodoc_type_aliases']}, 'PASS_TO_PASS': {'success': ['tests/test_ext_autodoc_configs.py::test_autoclass_content_class', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_init', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_both', 'tests/test_ext_autodoc_configs.py::test_autodoc_inherit_docstrings', 'tests/test_ext_autodoc_configs.py::test_autodoc_docstring_signature', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_and_docstring_signature_class', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_and_docstring_signature_init', 'tests/test_ext_autodoc_configs.py::test_autoclass_content_and_docstring_signature_both', 'tests/test_ext_autodoc_configs.py::test_mocked_module_imports', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_signature', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_none', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_none_for_overload', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_description', 'tests/test_ext_autodoc_configs.py::test_autodoc_typehints_description_for_invalid_node', 'tests/test_ext_autodoc_configs.py::test_autodoc_default_options', 'tests/test_ext_autodoc_configs.py::test_autodoc_default_options_with_values'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8435: resolved: False
+2026-12-01 05:20:31,855 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8435.base-sphinx-doc__sphinx-8435-controls-60147695-20261201t051313...
+2026-12-01 05:20:46,955 - INFO - Container sweb.eval.sphinx-doc__sphinx-8435.base-sphinx-doc__sphinx-8435-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:20:46,955 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8435.base-sphinx-doc__sphinx-8435-controls-60147695-20261201t051313...
+2026-12-01 05:20:46,987 - INFO - Container sweb.eval.sphinx-doc__sphinx-8435.base-sphinx-doc__sphinx-8435-controls-60147695-20261201t051313 removed successfully.
