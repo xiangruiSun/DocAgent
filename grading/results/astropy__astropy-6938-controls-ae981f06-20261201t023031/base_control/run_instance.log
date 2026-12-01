@@ -1,0 +1,18 @@
+2026-12-01 02:31:44,949 - INFO - Creating container for astropy__astropy-6938...
+2026-12-01 02:31:48,235 - INFO - Container for astropy__astropy-6938 created: c272cf81c0caba19c8cd96950b94b802682a8001c814533225375b24b7ac2eff
+2026-12-01 02:31:48,411 - INFO - Container for astropy__astropy-6938 started: c272cf81c0caba19c8cd96950b94b802682a8001c814533225375b24b7ac2eff
+2026-12-01 02:31:48,411 - INFO - Skipping model patch for astropy__astropy-6938 (--no-patch mode)
+2026-12-01 02:31:48,792 - INFO - Git diff before:
+
+2026-12-01 02:31:48,793 - INFO - Eval script for astropy__astropy-6938 written to logs/run_evaluation/base-astropy__astropy-6938-controls-ae981f06-20261201t023031/base-control-no-patch/astropy__astropy-6938/eval.sh; copying to container...
+2026-12-01 02:31:55,533 - INFO - Test runtime: 6.69 seconds
+2026-12-01 02:31:55,534 - INFO - Test output for astropy__astropy-6938 written to logs/run_evaluation/base-astropy__astropy-6938-controls-ae981f06-20261201t023031/base-control-no-patch/astropy__astropy-6938/test_output.txt
+2026-12-01 02:31:55,586 - INFO - Git diff after:
+
+2026-12-01 02:31:55,586 - INFO - Grading answer for astropy__astropy-6938...
+2026-12-01 02:31:55,589 - INFO - report: {'astropy__astropy-6938': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data', 'astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table']}, 'PASS_TO_PASS': {'success': ['astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_sample_file', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_image_create', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data_auto_rescale', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_uint16_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_groups_hdu_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_open_with_no_keywords', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_writeto_convenience', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_hdu_writeto', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_datasum_only', 'astropy/io/fits/tests/test_table.py::test_regression_scalar_indexing'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for astropy__astropy-6938: resolved: False
+2026-12-01 02:31:55,589 - INFO - Attempting to stop container sweb.eval.astropy__astropy-6938.base-astropy__astropy-6938-controls-ae981f06-20261201t023031...
+2026-12-01 02:32:10,713 - INFO - Container sweb.eval.astropy__astropy-6938.base-astropy__astropy-6938-controls-ae981f06-20261201t023031 stopped successfully.
+2026-12-01 02:32:10,713 - INFO - Attempting to remove container sweb.eval.astropy__astropy-6938.base-astropy__astropy-6938-controls-ae981f06-20261201t023031...
+2026-12-01 02:32:10,751 - INFO - Container sweb.eval.astropy__astropy-6938.base-astropy__astropy-6938-controls-ae981f06-20261201t023031 removed successfully.
