@@ -1,0 +1,18 @@
+2026-12-01 05:21:49,232 - INFO - Creating container for sympy__sympy-22714...
+2026-12-01 05:21:56,209 - INFO - Container for sympy__sympy-22714 created: c560ab5cebf8c8fe5027b1077df77fa3cb223f5e11ca72dc118fc32ff9100f0e
+2026-12-01 05:21:56,299 - INFO - Container for sympy__sympy-22714 started: c560ab5cebf8c8fe5027b1077df77fa3cb223f5e11ca72dc118fc32ff9100f0e
+2026-12-01 05:21:56,299 - INFO - Skipping model patch for sympy__sympy-22714 (--no-patch mode)
+2026-12-01 05:21:56,636 - INFO - Git diff before:
+
+2026-12-01 05:21:56,637 - INFO - Eval script for sympy__sympy-22714 written to logs/run_evaluation/base-sympy__sympy-22714-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-22714/eval.sh; copying to container...
+2026-12-01 05:22:02,272 - INFO - Test runtime: 5.60 seconds
+2026-12-01 05:22:02,273 - INFO - Test output for sympy__sympy-22714 written to logs/run_evaluation/base-sympy__sympy-22714-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-22714/test_output.txt
+2026-12-01 05:22:02,309 - INFO - Git diff after:
+
+2026-12-01 05:22:02,309 - INFO - Grading answer for sympy__sympy-22714...
+2026-12-01 05:22:02,310 - INFO - report: {'sympy__sympy-22714': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_22684']}, 'PASS_TO_PASS': {'success': ['test_point', 'test_point3D', 'test_Point2D', 'test_issue_9214', 'test_issue_11617', 'test_transform', 'test_concyclic_doctest_bug', 'test_arguments', 'test_unit', 'test_dot', 'test__normalize_dimension'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-22714: resolved: False
+2026-12-01 05:22:02,310 - INFO - Attempting to stop container sweb.eval.sympy__sympy-22714.base-sympy__sympy-22714-controls-60147695-20261201t051313...
+2026-12-01 05:22:17,464 - INFO - Container sweb.eval.sympy__sympy-22714.base-sympy__sympy-22714-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:22:17,464 - INFO - Attempting to remove container sweb.eval.sympy__sympy-22714.base-sympy__sympy-22714-controls-60147695-20261201t051313...
+2026-12-01 05:22:17,552 - INFO - Container sweb.eval.sympy__sympy-22714.base-sympy__sympy-22714-controls-60147695-20261201t051313 removed successfully.
