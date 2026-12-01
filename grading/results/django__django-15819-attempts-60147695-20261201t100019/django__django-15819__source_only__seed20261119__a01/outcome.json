@@ -1,0 +1,59 @@
+{
+  "name": "django__django-15819__source_only__seed20261119__a01",
+  "run_id": "django__django-15819__source_only__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__source_only",
+  "arm": "source_only",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_same_relations (inspectdb.tests.InspectDBTestCase)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_composite_primary_key (inspectdb.tests.InspectDBTransactionalTests)",
+          "inspectdb --include-views creates models for database views.",
+          "test_attribute_name_not_python_keyword (inspectdb.tests.InspectDBTestCase)",
+          "test_char_field_db_collation (inspectdb.tests.InspectDBTestCase)",
+          "Introspection of columns with a custom field (#21090)",
+          "Introspection of column names consist/start with digits (#16536/#17676)",
+          "Test introspection of various Django field types",
+          "test_foreign_key_to_field (inspectdb.tests.InspectDBTestCase)",
+          "Introspection errors should not crash the command, and the error should",
+          "test_json_field (inspectdb.tests.InspectDBTestCase)",
+          "By default the command generates models with `Meta.managed = False`.",
+          "Introspection of column names containing special characters,",
+          "test_stealth_table_name_filter_option (inspectdb.tests.InspectDBTestCase)",
+          "Introspection of table names containing special characters,",
+          "inspectdb can inspect a subset of tables by passing the table names as",
+          "test_table_with_func_unique_constraint (inspectdb.tests.InspectDBTestCase)",
+          "test_text_field_db_collation (inspectdb.tests.InspectDBTestCase)",
+          "test_unique_together_meta (inspectdb.tests.InspectDBTestCase)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:07:17,839 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:07:24,289 - INFO - Test runtime: 5.72 seconds"
+  ],
+  "elapsed_s": 33.7
+}

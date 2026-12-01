@@ -1,0 +1,112 @@
+2026-12-01 10:07:06,509 - INFO - Creating container for django__django-15819...
+2026-12-01 10:07:17,326 - INFO - Container for django__django-15819 created: 5f3bcb54ccb6951ff66b29e32ecf1cd1d62fefcf3e7ab9ceaf6baf6b8d7e6b71
+2026-12-01 10:07:17,762 - INFO - Container for django__django-15819 started: 5f3bcb54ccb6951ff66b29e32ecf1cd1d62fefcf3e7ab9ceaf6baf6b8d7e6b71
+2026-12-01 10:07:17,762 - INFO - Intermediate patch for django__django-15819 written to logs/run_evaluation/django__django-15819__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-15819/patch.diff, now applying to container...
+2026-12-01 10:07:17,839 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:18: trailing whitespace.
+                        
+/tmp/patch.diff:25: trailing whitespace.
+                            
+/tmp/patch.diff:34: trailing whitespace.
+                            
+/tmp/patch.diff:38: trailing whitespace.
+                        
+Checking patch django/core/management/commands/inspectdb.py...
+warning: django/core/management/commands/inspectdb.py has type 100755, expected 100644
+Applied patch django/core/management/commands/inspectdb.py cleanly.
+warning: 4 lines add whitespace errors.
+
+2026-12-01 10:07:18,532 - INFO - Git diff before:
+diff --git a/django/core/management/commands/inspectdb.py b/django/core/management/commands/inspectdb.py
+index f33bcbdccf..979d9af1a1 100755
+--- a/django/core/management/commands/inspectdb.py
++++ b/django/core/management/commands/inspectdb.py
+@@ -133,6 +133,8 @@ class Command(BaseCommand):
+                 known_models.append(table2model(table_name))
+                 used_column_names = []  # Holds column names used in the table so far
+                 column_to_field_name = {}  # Maps column names to names of model fields
++                # Keep track of foreign key fields for each related model to avoid reverse accessor clashes
++                related_fields = {}
+                 for row in table_description:
+                     comment_notes = (
+                         []
+@@ -182,6 +184,27 @@ class Command(BaseCommand):
+                             if ref_db_table == table_name
+                             else table2model(ref_db_table)
+                         )
++                        
++                        # Check if we need to add related_name to avoid reverse accessor clashes
++                        if rel_to != "self":
++                            # For foreign keys to other models, check if there are existing fields pointing to this model
++                            if rel_to not in related_fields:
++                                related_fields[rel_to] = []
++                            related_fields[rel_to].append(att_name)
++                            
++                            # If this is the second field pointing to the same model, add related_name
++                            if len(related_fields[rel_to]) > 1:
++                                extra_params["related_name"] = att_name
++                        else:
++                            # For self-referential foreign keys, check if there are existing self-referential fields
++                            if "self" not in related_fields:
++                                related_fields["self"] = []
++                            related_fields["self"].append(att_name)
++                            
++                            # If this is the second self-referential field, add related_name
++                            if len(related_fields["self"]) > 1:
++                                extra_params["related_name"] = att_name
++                        
+                         if rel_to in known_models:
+                             field_type = "%s(%s" % (rel_type, rel_to)
+                         else:
+2026-12-01 10:07:18,533 - INFO - Eval script for django__django-15819 written to logs/run_evaluation/django__django-15819__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-15819/eval.sh; copying to container...
+2026-12-01 10:07:24,289 - INFO - Test runtime: 5.72 seconds
+2026-12-01 10:07:24,290 - INFO - Test output for django__django-15819 written to logs/run_evaluation/django__django-15819__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-15819/test_output.txt
+2026-12-01 10:07:24,342 - INFO - Git diff after:
+diff --git a/django/core/management/commands/inspectdb.py b/django/core/management/commands/inspectdb.py
+index f33bcbdccf..979d9af1a1 100755
+--- a/django/core/management/commands/inspectdb.py
++++ b/django/core/management/commands/inspectdb.py
+@@ -133,6 +133,8 @@ class Command(BaseCommand):
+                 known_models.append(table2model(table_name))
+                 used_column_names = []  # Holds column names used in the table so far
+                 column_to_field_name = {}  # Maps column names to names of model fields
++                # Keep track of foreign key fields for each related model to avoid reverse accessor clashes
++                related_fields = {}
+                 for row in table_description:
+                     comment_notes = (
+                         []
+@@ -182,6 +184,27 @@ class Command(BaseCommand):
+                             if ref_db_table == table_name
+                             else table2model(ref_db_table)
+                         )
++                        
++                        # Check if we need to add related_name to avoid reverse accessor clashes
++                        if rel_to != "self":
++                            # For foreign keys to other models, check if there are existing fields pointing to this model
++                            if rel_to not in related_fields:
++                                related_fields[rel_to] = []
++                            related_fields[rel_to].append(att_name)
++                            
++                            # If this is the second field pointing to the same model, add related_name
++                            if len(related_fields[rel_to]) > 1:
++                                extra_params["related_name"] = att_name
++                        else:
++                            # For self-referential foreign keys, check if there are existing self-referential fields
++                            if "self" not in related_fields:
++                                related_fields["self"] = []
++                            related_fields["self"].append(att_name)
++                            
++                            # If this is the second self-referential field, add related_name
++                            if len(related_fields["self"]) > 1:
++                                extra_params["related_name"] = att_name
++                        
+                         if rel_to in known_models:
+                             field_type = "%s(%s" % (rel_type, rel_to)
+                         else:
+2026-12-01 10:07:24,342 - INFO - Grading answer for django__django-15819...
+2026-12-01 10:07:24,347 - INFO - report: {'django__django-15819': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_same_relations (inspectdb.tests.InspectDBTestCase)']}, 'PASS_TO_PASS': {'success': ['test_composite_primary_key (inspectdb.tests.InspectDBTransactionalTests)', 'inspectdb --include-views creates models for database views.', 'test_attribute_name_not_python_keyword (inspectdb.tests.InspectDBTestCase)', 'test_char_field_db_collation (inspectdb.tests.InspectDBTestCase)', 'Introspection of columns with a custom field (#21090)', 'Introspection of column names consist/start with digits (#16536/#17676)', 'Test introspection of various Django field types', 'test_foreign_key_to_field (inspectdb.tests.InspectDBTestCase)', 'Introspection errors should not crash the command, and the error should', 'test_json_field (inspectdb.tests.InspectDBTestCase)', 'By default the command generates models with `Meta.managed = False`.', 'Introspection of column names containing special characters,', 'test_stealth_table_name_filter_option (inspectdb.tests.InspectDBTestCase)', 'Introspection of table names containing special characters,', 'inspectdb can inspect a subset of tables by passing the table names as', 'test_table_with_func_unique_constraint (inspectdb.tests.InspectDBTestCase)', 'test_text_field_db_collation (inspectdb.tests.InspectDBTestCase)', 'test_unique_together_meta (inspectdb.tests.InspectDBTestCase)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15819: resolved: False
+2026-12-01 10:07:24,348 - INFO - Attempting to stop container sweb.eval.django__django-15819.django__django-15819__source_only__seed20261119__a01...
+2026-12-01 10:07:39,507 - INFO - Container sweb.eval.django__django-15819.django__django-15819__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:39,507 - INFO - Attempting to remove container sweb.eval.django__django-15819.django__django-15819__source_only__seed20261119__a01...
+2026-12-01 10:07:39,580 - INFO - Container sweb.eval.django__django-15819.django__django-15819__source_only__seed20261119__a01 removed successfully.
