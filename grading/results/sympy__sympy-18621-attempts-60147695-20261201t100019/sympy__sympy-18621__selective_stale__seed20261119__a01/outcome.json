@@ -1,0 +1,57 @@
+{
+  "name": "sympy__sympy-18621__selective_stale__seed20261119__a01",
+  "run_id": "sympy__sympy-18621__selective_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__selective_stale",
+  "arm": "selective_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_issue_18618"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_bc_matmul",
+          "test_bc_matadd",
+          "test_bc_transpose",
+          "test_bc_dist_diag",
+          "test_block_plus_ident",
+          "test_BlockMatrix",
+          "test_block_collapse_explicit_matrices",
+          "test_issue_17624",
+          "test_BlockMatrix_trace",
+          "test_BlockMatrix_Determinant",
+          "test_squareBlockMatrix",
+          "test_BlockDiagMatrix",
+          "test_reblock_2x2",
+          "test_deblock"
+        ],
+        "failure": [
+          "test_blockcut"
+        ]
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:10:58,206 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:11:02,042 - INFO - Test runtime: 3.45 seconds"
+  ],
+  "elapsed_s": 20.0
+}

@@ -1,0 +1,61 @@
+2026-12-01 10:10:37,868 - INFO - Creating container for sympy__sympy-18621...
+2026-12-01 10:10:37,960 - INFO - Container for sympy__sympy-18621 created: e3a6fb7b65afa626b0f29f057c47006abd4077c9ae84a2c3963f900df32bd1ed
+2026-12-01 10:10:38,056 - INFO - Container for sympy__sympy-18621 started: e3a6fb7b65afa626b0f29f057c47006abd4077c9ae84a2c3963f900df32bd1ed
+2026-12-01 10:10:38,056 - INFO - Intermediate patch for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-18621/patch.diff, now applying to container...
+2026-12-01 10:10:38,138 - INFO - >>>>> Applied Patch:
+Checking patch sympy/matrices/expressions/blockmatrix.py...
+warning: sympy/matrices/expressions/blockmatrix.py has type 100755, expected 100644
+Applied patch sympy/matrices/expressions/blockmatrix.py cleanly.
+
+2026-12-01 10:10:38,480 - INFO - Git diff before:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 11aebbc59f..bc2cdee3a6 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -244,7 +244,14 @@ def _entry(self, i, j, **kwargs):
+                 break
+             else:
+                 j -= numcols
+-        return self.blocks[row_block, col_block][i, j]
++        block = self.blocks[row_block, col_block]
++        # Handle the case where block is a single matrix (not a matrix-like object)
++        if hasattr(block, 'rows') and hasattr(block, 'cols'):
++            return block[i, j]
++        else:
++            # This handles the case when we have a One or other scalar-like objects
++            # which should not happen in BlockDiagMatrix with actual matrices
++            return block
+ 
+     @property
+     def is_Identity(self):
+2026-12-01 10:10:38,481 - INFO - Eval script for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-18621/eval.sh; copying to container...
+2026-12-01 10:10:41,981 - INFO - Test runtime: 3.46 seconds
+2026-12-01 10:10:41,981 - INFO - Test output for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-18621/test_output.txt
+2026-12-01 10:10:42,025 - INFO - Git diff after:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 11aebbc59f..bc2cdee3a6 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -244,7 +244,14 @@ def _entry(self, i, j, **kwargs):
+                 break
+             else:
+                 j -= numcols
+-        return self.blocks[row_block, col_block][i, j]
++        block = self.blocks[row_block, col_block]
++        # Handle the case where block is a single matrix (not a matrix-like object)
++        if hasattr(block, 'rows') and hasattr(block, 'cols'):
++            return block[i, j]
++        else:
++            # This handles the case when we have a One or other scalar-like objects
++            # which should not happen in BlockDiagMatrix with actual matrices
++            return block
+ 
+     @property
+     def is_Identity(self):
+2026-12-01 10:10:42,025 - INFO - Grading answer for sympy__sympy-18621...
+2026-12-01 10:10:42,026 - INFO - report: {'sympy__sympy-18621': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_18618']}, 'PASS_TO_PASS': {'success': ['test_bc_matmul', 'test_bc_matadd', 'test_bc_transpose', 'test_bc_dist_diag', 'test_block_plus_ident', 'test_BlockMatrix', 'test_block_collapse_explicit_matrices', 'test_issue_17624', 'test_BlockMatrix_trace', 'test_BlockMatrix_Determinant', 'test_squareBlockMatrix', 'test_BlockDiagMatrix', 'test_blockcut', 'test_reblock_2x2', 'test_deblock'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-18621: resolved: False
+2026-12-01 10:10:42,027 - INFO - Attempting to stop container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__static_stale__seed20261119__a01...
+2026-12-01 10:10:57,233 - INFO - Container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:57,233 - INFO - Attempting to remove container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__static_stale__seed20261119__a01...
+2026-12-01 10:10:57,313 - INFO - Container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__static_stale__seed20261119__a01 removed successfully.

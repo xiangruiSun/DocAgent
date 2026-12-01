@@ -1,0 +1,59 @@
+2026-12-01 10:10:57,839 - INFO - Creating container for sympy__sympy-18621...
+2026-12-01 10:10:57,876 - INFO - Container for sympy__sympy-18621 created: 403e7392ddb326543d3f0fa89745ecc82b0c66bbbc112f08b541f17fcea06ccc
+2026-12-01 10:10:58,121 - INFO - Container for sympy__sympy-18621 started: 403e7392ddb326543d3f0fa89745ecc82b0c66bbbc112f08b541f17fcea06ccc
+2026-12-01 10:10:58,121 - INFO - Intermediate patch for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-18621/patch.diff, now applying to container...
+2026-12-01 10:10:58,206 - INFO - >>>>> Applied Patch:
+Checking patch sympy/matrices/expressions/blockmatrix.py...
+warning: sympy/matrices/expressions/blockmatrix.py has type 100755, expected 100644
+Applied patch sympy/matrices/expressions/blockmatrix.py cleanly.
+
+2026-12-01 10:10:58,549 - INFO - Git diff before:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 11aebbc59f..bfda37347f 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -235,12 +235,12 @@ def transpose(self):
+     def _entry(self, i, j, **kwargs):
+         # Find row entry
+         for row_block, numrows in enumerate(self.rowblocksizes):
+-            if (i < numrows) != False:
++            if i < numrows:
+                 break
+             else:
+                 i -= numrows
+         for col_block, numcols in enumerate(self.colblocksizes):
+-            if (j < numcols) != False:
++            if j < numcols:
+                 break
+             else:
+                 j -= numcols
+2026-12-01 10:10:58,549 - INFO - Eval script for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-18621/eval.sh; copying to container...
+2026-12-01 10:11:02,042 - INFO - Test runtime: 3.45 seconds
+2026-12-01 10:11:02,042 - INFO - Test output for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-18621/test_output.txt
+2026-12-01 10:11:02,087 - INFO - Git diff after:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 11aebbc59f..bfda37347f 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -235,12 +235,12 @@ def transpose(self):
+     def _entry(self, i, j, **kwargs):
+         # Find row entry
+         for row_block, numrows in enumerate(self.rowblocksizes):
+-            if (i < numrows) != False:
++            if i < numrows:
+                 break
+             else:
+                 i -= numrows
+         for col_block, numcols in enumerate(self.colblocksizes):
+-            if (j < numcols) != False:
++            if j < numcols:
+                 break
+             else:
+                 j -= numcols
+2026-12-01 10:11:02,088 - INFO - Grading answer for sympy__sympy-18621...
+2026-12-01 10:11:02,089 - INFO - report: {'sympy__sympy-18621': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_18618']}, 'PASS_TO_PASS': {'success': ['test_bc_matmul', 'test_bc_matadd', 'test_bc_transpose', 'test_bc_dist_diag', 'test_block_plus_ident', 'test_BlockMatrix', 'test_block_collapse_explicit_matrices', 'test_issue_17624', 'test_BlockMatrix_trace', 'test_BlockMatrix_Determinant', 'test_squareBlockMatrix', 'test_BlockDiagMatrix', 'test_reblock_2x2', 'test_deblock'], 'failure': ['test_blockcut']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-18621: resolved: False
+2026-12-01 10:11:02,089 - INFO - Attempting to stop container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__selective_stale__seed20261119__a01...
+2026-12-01 10:11:17,258 - INFO - Container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:11:17,258 - INFO - Attempting to remove container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__selective_stale__seed20261119__a01...
+2026-12-01 10:11:17,336 - INFO - Container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__selective_stale__seed20261119__a01 removed successfully.

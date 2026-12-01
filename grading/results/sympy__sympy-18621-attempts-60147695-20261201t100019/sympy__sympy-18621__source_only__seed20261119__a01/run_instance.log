@@ -1,0 +1,57 @@
+2026-12-01 10:10:16,942 - INFO - Creating container for sympy__sympy-18621...
+2026-12-01 10:10:17,695 - INFO - Container for sympy__sympy-18621 created: 21b037a4c21d4d582547ea383a1c1089c1635cd0ed6ec6e1caab3dbbbf36a61b
+2026-12-01 10:10:17,852 - INFO - Container for sympy__sympy-18621 started: 21b037a4c21d4d582547ea383a1c1089c1635cd0ed6ec6e1caab3dbbbf36a61b
+2026-12-01 10:10:17,852 - INFO - Intermediate patch for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-18621/patch.diff, now applying to container...
+2026-12-01 10:10:17,951 - INFO - >>>>> Applied Patch:
+Checking patch sympy/matrices/expressions/blockmatrix.py...
+warning: sympy/matrices/expressions/blockmatrix.py has type 100755, expected 100644
+Applied patch sympy/matrices/expressions/blockmatrix.py cleanly.
+
+2026-12-01 10:10:18,295 - INFO - Git diff before:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 11aebbc59f..845b57cc1b 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -244,7 +244,12 @@ def _entry(self, i, j, **kwargs):
+                 break
+             else:
+                 j -= numcols
+-        return self.blocks[row_block, col_block][i, j]
++        block = self.blocks[row_block, col_block]
++        # Handle case where block is a scalar One object (single element case)
++        from sympy.core.numbers import One
++        if isinstance(block, One):
++            return block
++        return block[i, j]
+ 
+     @property
+     def is_Identity(self):
+2026-12-01 10:10:18,295 - INFO - Eval script for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-18621/eval.sh; copying to container...
+2026-12-01 10:10:22,024 - INFO - Test runtime: 3.69 seconds
+2026-12-01 10:10:22,025 - INFO - Test output for sympy__sympy-18621 written to logs/run_evaluation/sympy__sympy-18621__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sympy__sympy-18621/test_output.txt
+2026-12-01 10:10:22,070 - INFO - Git diff after:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 11aebbc59f..845b57cc1b 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -244,7 +244,12 @@ def _entry(self, i, j, **kwargs):
+                 break
+             else:
+                 j -= numcols
+-        return self.blocks[row_block, col_block][i, j]
++        block = self.blocks[row_block, col_block]
++        # Handle case where block is a scalar One object (single element case)
++        from sympy.core.numbers import One
++        if isinstance(block, One):
++            return block
++        return block[i, j]
+ 
+     @property
+     def is_Identity(self):
+2026-12-01 10:10:22,070 - INFO - Grading answer for sympy__sympy-18621...
+2026-12-01 10:10:22,072 - INFO - report: {'sympy__sympy-18621': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_18618']}, 'PASS_TO_PASS': {'success': ['test_bc_matmul', 'test_bc_matadd', 'test_bc_transpose', 'test_bc_dist_diag', 'test_block_plus_ident', 'test_BlockMatrix', 'test_block_collapse_explicit_matrices', 'test_issue_17624', 'test_BlockMatrix_trace', 'test_BlockMatrix_Determinant', 'test_squareBlockMatrix', 'test_BlockDiagMatrix', 'test_blockcut', 'test_reblock_2x2', 'test_deblock'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-18621: resolved: False
+2026-12-01 10:10:22,072 - INFO - Attempting to stop container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__source_only__seed20261119__a01...
+2026-12-01 10:10:37,244 - INFO - Container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:37,245 - INFO - Attempting to remove container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__source_only__seed20261119__a01...
+2026-12-01 10:10:37,324 - INFO - Container sweb.eval.sympy__sympy-18621.sympy__sympy-18621__source_only__seed20261119__a01 removed successfully.
