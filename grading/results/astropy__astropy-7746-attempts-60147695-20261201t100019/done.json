@@ -1,0 +1,56 @@
+{
+  "request_id": "astropy__astropy-7746-attempts-60147695-20261201t100019",
+  "instance_id": "astropy__astropy-7746",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15983,
+    "MemAvailable": 15051
+  },
+  "disk_free_gb_start": 86.1,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000269",
+  "github_run": "46622232698",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.astropy_1776_astropy-7746:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7746:latest",
+  "image_pull_s": 20.2,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.astropy_1776_astropy-7746@sha256:8b0a5d3e7a868fb494f1bf1f4d82f7ecca662a5fe9094de4950de921163138fb\"] sha256:8b0a5d3e7a868fb494f1bf1f4d82f7ecca662a5fe9094de4950de921163138fb",
+  "items": {
+    "astropy__astropy-7746__source_only__seed20261119__a01": {
+      "run_id": "astropy__astropy-7746__source_only__seed20261119__a01",
+      "elapsed_s": 24.7,
+      "error": null,
+      "resolved": false
+    },
+    "astropy__astropy-7746__static_stale__seed20261119__a01": {
+      "run_id": "astropy__astropy-7746__static_stale__seed20261119__a01",
+      "elapsed_s": 22.0,
+      "error": null,
+      "resolved": false
+    },
+    "astropy__astropy-7746__selective_stale__seed20261119__a01": {
+      "run_id": "astropy__astropy-7746__selective_stale__seed20261119__a01",
+      "elapsed_s": 22.1,
+      "error": null,
+      "resolved": false
+    }
+  },
+  "elapsed_s": 91.4,
+  "memory_mb_end": {
+    "MemTotal": 15983,
+    "MemAvailable": 14845
+  },
+  "disk_free_gb_end": 82.2,
+  "finished_at": "2026-12-01T10:02:35Z"
+}
