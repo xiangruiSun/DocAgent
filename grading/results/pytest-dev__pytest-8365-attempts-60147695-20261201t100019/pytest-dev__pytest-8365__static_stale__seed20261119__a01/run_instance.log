@@ -1,0 +1,61 @@
+2026-12-01 10:06:40,917 - INFO - Creating container for pytest-dev__pytest-8365...
+2026-12-01 10:06:40,939 - INFO - Container for pytest-dev__pytest-8365 created: f9b2acd1a4592c2aa61ed4efe30990ba6e88b9f25dc141476a4345fbcb7800bf
+2026-12-01 10:06:41,011 - INFO - Container for pytest-dev__pytest-8365 started: f9b2acd1a4592c2aa61ed4efe30990ba6e88b9f25dc141476a4345fbcb7800bf
+2026-12-01 10:06:41,011 - INFO - Intermediate patch for pytest-dev__pytest-8365 written to logs/run_evaluation/pytest-dev__pytest-8365__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-8365/patch.diff, now applying to container...
+2026-12-01 10:06:41,079 - INFO - >>>>> Applied Patch:
+Checking patch src/_pytest/tmpdir.py...
+warning: src/_pytest/tmpdir.py has type 100755, expected 100644
+Applied patch src/_pytest/tmpdir.py cleanly.
+
+2026-12-01 10:06:41,147 - INFO - Git diff before:
+diff --git a/src/_pytest/tmpdir.py b/src/_pytest/tmpdir.py
+index 29c7e19d7..4dc125cbc 100755
+--- a/src/_pytest/tmpdir.py
++++ b/src/_pytest/tmpdir.py
+@@ -152,9 +152,15 @@ def get_user() -> Optional[str]:
+     """Return the current user name, or None if getuser() does not work
+     in the current environment (see #1010)."""
+     import getpass
++    import re
+ 
+     try:
+-        return getpass.getuser()
++        user = getpass.getuser()
++        if user is not None:
++            # Sanitize user name for use as directory name
++            # Replace invalid characters with underscore
++            user = re.sub(r'[<>:"/\\|?*]', '_', user)
++        return user
+     except (ImportError, KeyError):
+         return None
+2026-12-01 10:06:41,147 - INFO - Eval script for pytest-dev__pytest-8365 written to logs/run_evaluation/pytest-dev__pytest-8365__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-8365/eval.sh; copying to container...
+2026-12-01 10:06:44,402 - INFO - Test runtime: 3.22 seconds
+2026-12-01 10:06:44,402 - INFO - Test output for pytest-dev__pytest-8365 written to logs/run_evaluation/pytest-dev__pytest-8365__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-8365/test_output.txt
+2026-12-01 10:06:44,435 - INFO - Git diff after:
+diff --git a/src/_pytest/tmpdir.py b/src/_pytest/tmpdir.py
+index 29c7e19d7..4dc125cbc 100755
+--- a/src/_pytest/tmpdir.py
++++ b/src/_pytest/tmpdir.py
+@@ -152,9 +152,15 @@ def get_user() -> Optional[str]:
+     """Return the current user name, or None if getuser() does not work
+     in the current environment (see #1010)."""
+     import getpass
++    import re
+ 
+     try:
+-        return getpass.getuser()
++        user = getpass.getuser()
++        if user is not None:
++            # Sanitize user name for use as directory name
++            # Replace invalid characters with underscore
++            user = re.sub(r'[<>:"/\\|?*]', '_', user)
++        return user
+     except (ImportError, KeyError):
+         return None
+2026-12-01 10:06:44,435 - INFO - Grading answer for pytest-dev__pytest-8365...
+2026-12-01 10:06:44,436 - INFO - report: {'pytest-dev__pytest-8365': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['testing/test_tmpdir.py::test_tmp_path_factory_handles_invalid_dir_characters']}, 'PASS_TO_PASS': {'success': ['testing/test_tmpdir.py::TestTempdirHandler::test_mktemp', 'testing/test_tmpdir.py::TestTempdirHandler::test_tmppath_relative_basetemp_absolute', 'testing/test_tmpdir.py::test_get_user_uid_not_found', 'testing/test_tmpdir.py::TestNumberedDir::test_make', 'testing/test_tmpdir.py::TestNumberedDir::test_cleanup_lock_create', 'testing/test_tmpdir.py::TestNumberedDir::test_lock_register_cleanup_removal', 'testing/test_tmpdir.py::TestNumberedDir::test_cleanup_keep', 'testing/test_tmpdir.py::TestNumberedDir::test_cleanup_locked', 'testing/test_tmpdir.py::TestNumberedDir::test_cleanup_ignores_symlink', 'testing/test_tmpdir.py::TestNumberedDir::test_removal_accepts_lock', 'testing/test_tmpdir.py::TestRmRf::test_rm_rf', 'testing/test_tmpdir.py::TestRmRf::test_rm_rf_with_read_only_file', 'testing/test_tmpdir.py::TestRmRf::test_rm_rf_with_read_only_directory', 'testing/test_tmpdir.py::TestRmRf::test_on_rm_rf_error', 'testing/test_tmpdir.py::test_tmpdir_equals_tmp_path', 'testing/test_tmpdir.py::test_tmpdir_fixture', 'testing/test_tmpdir.py::TestConfigTmpdir::test_getbasetemp_custom_removes_old', 'testing/test_tmpdir.py::test_mktemp[mypath-True]', 'testing/test_tmpdir.py::test_mktemp[/mypath1-False]', 'testing/test_tmpdir.py::test_mktemp[./mypath1-True]', 'testing/test_tmpdir.py::test_mktemp[../mypath3-False]', 'testing/test_tmpdir.py::test_mktemp[../../mypath4-False]', 'testing/test_tmpdir.py::test_mktemp[mypath5/..-False]', 'testing/test_tmpdir.py::test_mktemp[mypath6/../mypath6-True]', 'testing/test_tmpdir.py::test_mktemp[mypath7/../mypath7/..-False]', 'testing/test_tmpdir.py::test_tmpdir_always_is_realpath', 'testing/test_tmpdir.py::test_tmp_path_always_is_realpath', 'testing/test_tmpdir.py::test_tmpdir_too_long_on_parametrization', 'testing/test_tmpdir.py::test_tmpdir_factory', 'testing/test_tmpdir.py::test_tmpdir_fallback_tox_env', 'testing/test_tmpdir.py::test_tmpdir_fallback_uid_not_found', 'testing/test_tmpdir.py::test_basetemp_with_read_only_files'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for pytest-dev__pytest-8365: resolved: False
+2026-12-01 10:06:44,436 - INFO - Attempting to stop container sweb.eval.pytest-dev__pytest-8365.pytest-dev__pytest-8365__static_stale__seed20261119__a01...
+2026-12-01 10:06:59,515 - INFO - Container sweb.eval.pytest-dev__pytest-8365.pytest-dev__pytest-8365__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:06:59,515 - INFO - Attempting to remove container sweb.eval.pytest-dev__pytest-8365.pytest-dev__pytest-8365__static_stale__seed20261119__a01...
+2026-12-01 10:06:59,534 - INFO - Container sweb.eval.pytest-dev__pytest-8365.pytest-dev__pytest-8365__static_stale__seed20261119__a01 removed successfully.
