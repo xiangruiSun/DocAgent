@@ -1,0 +1,47 @@
+2026-12-01 10:09:16,398 - INFO - Creating container for sympy__sympy-24102...
+2026-12-01 10:09:16,431 - INFO - Container for sympy__sympy-24102 created: dd7ad3c188ba9c0f8a2807faa9715e49db84601825b77e500f39bf58dea051ce
+2026-12-01 10:09:16,517 - INFO - Container for sympy__sympy-24102 started: dd7ad3c188ba9c0f8a2807faa9715e49db84601825b77e500f39bf58dea051ce
+2026-12-01 10:09:16,518 - INFO - Intermediate patch for sympy__sympy-24102 written to logs/run_evaluation/sympy__sympy-24102__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-24102/patch.diff, now applying to container...
+2026-12-01 10:09:16,591 - INFO - >>>>> Applied Patch:
+Checking patch sympy/parsing/mathematica.py...
+warning: sympy/parsing/mathematica.py has type 100755, expected 100644
+Applied patch sympy/parsing/mathematica.py cleanly.
+
+2026-12-01 10:09:16,941 - INFO - Git diff before:
+diff --git a/sympy/parsing/mathematica.py b/sympy/parsing/mathematica.py
+index 7ea14ce33a..948ef210c6 100755
+--- a/sympy/parsing/mathematica.py
++++ b/sympy/parsing/mathematica.py
+@@ -586,7 +586,7 @@ def parse(self, s):
+         "##": lambda: ["SlotSequence", "1"],
+     }
+ 
+-    _literal = r"[A-Za-z][A-Za-z0-9]*"
++    _literal = r"[\w][\w\d]*"
+     _number = r"(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)"
+ 
+     _enclosure_open = ["(", "[", "[[", "{"]
+2026-12-01 10:09:16,941 - INFO - Eval script for sympy__sympy-24102 written to logs/run_evaluation/sympy__sympy-24102__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-24102/eval.sh; copying to container...
+2026-12-01 10:09:20,069 - INFO - Test runtime: 3.09 seconds
+2026-12-01 10:09:20,070 - INFO - Test output for sympy__sympy-24102 written to logs/run_evaluation/sympy__sympy-24102__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-24102/test_output.txt
+2026-12-01 10:09:20,112 - INFO - Git diff after:
+diff --git a/sympy/parsing/mathematica.py b/sympy/parsing/mathematica.py
+index 7ea14ce33a..948ef210c6 100755
+--- a/sympy/parsing/mathematica.py
++++ b/sympy/parsing/mathematica.py
+@@ -586,7 +586,7 @@ def parse(self, s):
+         "##": lambda: ["SlotSequence", "1"],
+     }
+ 
+-    _literal = r"[A-Za-z][A-Za-z0-9]*"
++    _literal = r"[\w][\w\d]*"
+     _number = r"(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)"
+ 
+     _enclosure_open = ["(", "[", "[[", "{"]
+2026-12-01 10:09:20,112 - INFO - Grading answer for sympy__sympy-24102...
+2026-12-01 10:09:20,113 - INFO - report: {'sympy__sympy-24102': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_mathematica', 'test_parser_mathematica_tokenizer']}, 'PASS_TO_PASS': {'success': [], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-24102: resolved: False
+2026-12-01 10:09:20,113 - INFO - Attempting to stop container sweb.eval.sympy__sympy-24102.sympy__sympy-24102__selective_stale__seed20261119__a01...
+2026-12-01 10:09:35,255 - INFO - Container sweb.eval.sympy__sympy-24102.sympy__sympy-24102__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:35,256 - INFO - Attempting to remove container sweb.eval.sympy__sympy-24102.sympy__sympy-24102__selective_stale__seed20261119__a01...
+2026-12-01 10:09:35,331 - INFO - Container sweb.eval.sympy__sympy-24102.sympy__sympy-24102__selective_stale__seed20261119__a01 removed successfully.
