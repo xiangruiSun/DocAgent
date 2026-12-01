@@ -1,0 +1,38 @@
+2026-12-01 10:09:53,308 - INFO - Creating container for django__django-16408...
+2026-12-01 10:10:01,814 - INFO - Container for django__django-16408 created: 1b70d059f432f2984864094aac6356157886673154283c844d5da6b4f8d7af5d
+2026-12-01 10:10:01,916 - INFO - Container for django__django-16408 started: 1b70d059f432f2984864094aac6356157886673154283c844d5da6b4f8d7af5d
+2026-12-01 10:10:01,916 - INFO - Intermediate patch for django__django-16408 written to logs/run_evaluation/django__django-16408__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-16408/patch.diff, now applying to container...
+2026-12-01 10:10:01,997 - INFO - >>>>> Applied Patch:
+Checking patch tests/known_related_objects/tests.py...
+warning: tests/known_related_objects/tests.py has type 100755, expected 100644
+Applied patch tests/known_related_objects/tests.py cleanly.
+
+2026-12-01 10:10:02,709 - INFO - Git diff before:
+diff --git a/tests/known_related_objects/tests.py b/tests/known_related_objects/tests.py
+index 6080da3838..f3ba12e25c 100755
+--- a/tests/known_related_objects/tests.py
++++ b/tests/known_related_objects/tests.py
+@@ -164,3 +164,10 @@ class ExistingRelatedInstancesTests(TestCase):
+             )
+             self.assertIs(ps[0], ps[0].pool_1.poolstyle)
+             self.assertIs(ps[0], ps[0].pool_2.another_style)
++
++    def test_wrong_select_related(self):
++        with self.assertNumQueries(3):
++            p = list(PoolStyle.objects.annotate(
++                tournament_pool=FilteredRelation('pool__tournament__pool'),
++                ).select_related('tournament_pool'))
++            self.assertEqual(p[0].pool.tournament, p[0].tournament_pool.tournament)
+2026-12-01 10:10:02,709 - INFO - Eval script for django__django-16408 written to logs/run_evaluation/django__django-16408__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-16408/eval.sh; copying to container...
+2026-12-01 10:10:07,999 - INFO - Test runtime: 5.25 seconds
+2026-12-01 10:10:08,000 - INFO - Test output for django__django-16408 written to logs/run_evaluation/django__django-16408__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-16408/test_output.txt
+2026-12-01 10:10:08,054 - INFO - Git diff after:
+
+2026-12-01 10:10:08,054 - INFO - Git diff changed after running eval script
+2026-12-01 10:10:08,054 - INFO - Grading answer for django__django-16408...
+2026-12-01 10:10:08,060 - INFO - report: {'django__django-16408': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_multilevel_reverse_fk_cyclic_select_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_multilevel_reverse_fk_cyclic_select_related)', 'test_multilevel_reverse_fk_select_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_multilevel_reverse_fk_select_related)']}, 'PASS_TO_PASS': {'success': ['test_foreign_key (known_related_objects.tests.ExistingRelatedInstancesTests.test_foreign_key)', 'test_foreign_key_multiple_prefetch (known_related_objects.tests.ExistingRelatedInstancesTests.test_foreign_key_multiple_prefetch)', 'test_foreign_key_prefetch_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_foreign_key_prefetch_related)', 'test_one_to_one (known_related_objects.tests.ExistingRelatedInstancesTests.test_one_to_one)', 'test_one_to_one_multi_prefetch_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_one_to_one_multi_prefetch_related)', 'test_one_to_one_multi_select_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_one_to_one_multi_select_related)', 'test_one_to_one_prefetch_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_one_to_one_prefetch_related)', 'test_one_to_one_select_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_one_to_one_select_related)', 'test_queryset_and (known_related_objects.tests.ExistingRelatedInstancesTests.test_queryset_and)', 'test_queryset_or (known_related_objects.tests.ExistingRelatedInstancesTests.test_queryset_or)', 'test_queryset_or_different_cached_items (known_related_objects.tests.ExistingRelatedInstancesTests.test_queryset_or_different_cached_items)', 'test_queryset_or_only_one_with_precache (known_related_objects.tests.ExistingRelatedInstancesTests.test_queryset_or_only_one_with_precache)', 'test_reverse_fk_select_related_multiple (known_related_objects.tests.ExistingRelatedInstancesTests.test_reverse_fk_select_related_multiple)', 'test_reverse_one_to_one (known_related_objects.tests.ExistingRelatedInstancesTests.test_reverse_one_to_one)', 'test_reverse_one_to_one_multi_prefetch_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_reverse_one_to_one_multi_prefetch_related)', 'test_reverse_one_to_one_multi_select_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_reverse_one_to_one_multi_select_related)', 'test_reverse_one_to_one_prefetch_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_reverse_one_to_one_prefetch_related)', 'test_reverse_one_to_one_select_related (known_related_objects.tests.ExistingRelatedInstancesTests.test_reverse_one_to_one_select_related)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-16408: resolved: False
+2026-12-01 10:10:08,060 - INFO - Attempting to stop container sweb.eval.django__django-16408.django__django-16408__source_only__seed20261119__a01...
+2026-12-01 10:10:23,454 - INFO - Container sweb.eval.django__django-16408.django__django-16408__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:23,454 - INFO - Attempting to remove container sweb.eval.django__django-16408.django__django-16408__source_only__seed20261119__a01...
+2026-12-01 10:10:23,528 - INFO - Container sweb.eval.django__django-16408.django__django-16408__source_only__seed20261119__a01 removed successfully.
