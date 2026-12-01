@@ -1,0 +1,43 @@
+{
+  "controls": [],
+  "created_at": "2026-12-01T10:00:22Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "django__django-11283",
+  "manifest_hash": "601476958e62ae278b1b2830208a9b9f61edc67c0ba914169aa5e34abc4d875c",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "source_only",
+      "attempt_id": "django__django-11283__source_only__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/01-source_only.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__source_only",
+      "patch_sha256": "ccc553663ace53a587f7332f961467c3c32c569aa1f24e0536c68d77142b56bc",
+      "run_id": "django__django-11283__source_only__seed20261119__a01"
+    },
+    {
+      "arm": "static_stale",
+      "attempt_id": "django__django-11283__static_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/02-static_stale.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__static_stale",
+      "patch_sha256": "de8b869fb5b009d0bfd58dff4094092cbe39dca8fd6c9888c50682c39a3a3a22",
+      "run_id": "django__django-11283__static_stale__seed20261119__a01"
+    },
+    {
+      "arm": "selective_stale",
+      "attempt_id": "django__django-11283__selective_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/03-selective_stale.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__selective_stale",
+      "patch_sha256": "f4355262cdcd900bfa078b9de15beebddfcd11b50a7f6a23e58c905fd1ea8dcf",
+      "run_id": "django__django-11283__selective_stale__seed20261119__a01"
+    }
+  ],
+  "request_id": "django__django-11283-attempts-60147695-20261201t100019",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
