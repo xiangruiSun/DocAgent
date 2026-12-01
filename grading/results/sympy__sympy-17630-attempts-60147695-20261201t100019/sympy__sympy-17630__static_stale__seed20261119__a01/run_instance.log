@@ -1,0 +1,97 @@
+2026-12-01 10:12:51,178 - INFO - Creating container for sympy__sympy-17630...
+2026-12-01 10:12:58,364 - INFO - Container for sympy__sympy-17630 created: e44b9453a290b1159d6a520e7eb3a919c0c6019b6dc118e0bf791d2eab667398
+2026-12-01 10:12:58,459 - INFO - Container for sympy__sympy-17630 started: e44b9453a290b1159d6a520e7eb3a919c0c6019b6dc118e0bf791d2eab667398
+2026-12-01 10:12:58,459 - INFO - Intermediate patch for sympy__sympy-17630 written to logs/run_evaluation/sympy__sympy-17630__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-17630/patch.diff, now applying to container...
+2026-12-01 10:12:58,521 - INFO - >>>>> Applied Patch:
+Checking patch sympy/matrices/expressions/blockmatrix.py...
+warning: sympy/matrices/expressions/blockmatrix.py has type 100755, expected 100644
+Applied patch sympy/matrices/expressions/blockmatrix.py cleanly.
+
+2026-12-01 10:12:58,790 - INFO - Git diff before:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 95302a05ca..b3e656b14d 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -148,11 +148,31 @@ def blocks(self):
+ 
+     @property
+     def rowblocksizes(self):
+-        return [self.blocks[i, 0].rows for i in range(self.blockshape[0])]
++        from sympy.core.numbers import Zero
++        rowblocksizes = []
++        for i in range(self.blockshape[0]):
++            block = self.blocks[i, 0]
++            if isinstance(block, Zero):
++                # For Zero objects, we need to determine the row size
++                # This happens when blocks are multiplied and result in scalar zeros
++                rowblocksizes.append(0)
++            else:
++                rowblocksizes.append(block.rows)
++        return rowblocksizes
+ 
+     @property
+     def colblocksizes(self):
+-        return [self.blocks[0, i].cols for i in range(self.blockshape[1])]
++        from sympy.core.numbers import Zero
++        colblocksizes = []
++        for i in range(self.blockshape[1]):
++            block = self.blocks[0, i]
++            if isinstance(block, Zero):
++                # For Zero objects, we need to determine the column size
++                # This happens when blocks are multiplied and result in scalar zeros
++                colblocksizes.append(0)
++            else:
++                colblocksizes.append(block.cols)
++        return colblocksizes
+ 
+     def structurally_equal(self, other):
+         return (isinstance(other, BlockMatrix)
+2026-12-01 10:12:58,790 - INFO - Eval script for sympy__sympy-17630 written to logs/run_evaluation/sympy__sympy-17630__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-17630/eval.sh; copying to container...
+2026-12-01 10:13:01,636 - INFO - Test runtime: 2.81 seconds
+2026-12-01 10:13:01,637 - INFO - Test output for sympy__sympy-17630 written to logs/run_evaluation/sympy__sympy-17630__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-17630/test_output.txt
+2026-12-01 10:13:01,674 - INFO - Git diff after:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index 95302a05ca..b3e656b14d 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -148,11 +148,31 @@ def blocks(self):
+ 
+     @property
+     def rowblocksizes(self):
+-        return [self.blocks[i, 0].rows for i in range(self.blockshape[0])]
++        from sympy.core.numbers import Zero
++        rowblocksizes = []
++        for i in range(self.blockshape[0]):
++            block = self.blocks[i, 0]
++            if isinstance(block, Zero):
++                # For Zero objects, we need to determine the row size
++                # This happens when blocks are multiplied and result in scalar zeros
++                rowblocksizes.append(0)
++            else:
++                rowblocksizes.append(block.rows)
++        return rowblocksizes
+ 
+     @property
+     def colblocksizes(self):
+-        return [self.blocks[0, i].cols for i in range(self.blockshape[1])]
++        from sympy.core.numbers import Zero
++        colblocksizes = []
++        for i in range(self.blockshape[1]):
++            block = self.blocks[0, i]
++            if isinstance(block, Zero):
++                # For Zero objects, we need to determine the column size
++                # This happens when blocks are multiplied and result in scalar zeros
++                colblocksizes.append(0)
++            else:
++                colblocksizes.append(block.cols)
++        return colblocksizes
+ 
+     def structurally_equal(self, other):
+         return (isinstance(other, BlockMatrix)
+2026-12-01 10:13:01,674 - INFO - Grading answer for sympy__sympy-17630...
+2026-12-01 10:13:01,676 - INFO - report: {'sympy__sympy-17630': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_issue_17624', 'test_zero_matrix_add']}, 'PASS_TO_PASS': {'success': ['test_bc_matmul', 'test_bc_matadd', 'test_bc_transpose', 'test_bc_dist_diag', 'test_block_plus_ident', 'test_BlockMatrix', 'test_block_collapse_explicit_matrices', 'test_BlockMatrix_trace', 'test_BlockMatrix_Determinant', 'test_squareBlockMatrix', 'test_BlockDiagMatrix', 'test_blockcut', 'test_reblock_2x2', 'test_deblock', 'test_sort_key', 'test_matadd_sympify', 'test_matadd_of_matrices', 'test_doit_args', 'test_generic_identity'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-17630: resolved: False
+2026-12-01 10:13:01,676 - INFO - Attempting to stop container sweb.eval.sympy__sympy-17630.sympy__sympy-17630__static_stale__seed20261119__a01...
+2026-12-01 10:13:16,827 - INFO - Container sweb.eval.sympy__sympy-17630.sympy__sympy-17630__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:13:16,827 - INFO - Attempting to remove container sweb.eval.sympy__sympy-17630.sympy__sympy-17630__static_stale__seed20261119__a01...
+2026-12-01 10:13:16,907 - INFO - Container sweb.eval.sympy__sympy-17630.sympy__sympy-17630__static_stale__seed20261119__a01 removed successfully.
