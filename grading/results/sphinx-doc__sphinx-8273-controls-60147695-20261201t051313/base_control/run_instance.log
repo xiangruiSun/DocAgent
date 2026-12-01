@@ -1,0 +1,18 @@
+2026-12-01 05:19:48,623 - INFO - Creating container for sphinx-doc__sphinx-8273...
+2026-12-01 05:19:53,953 - INFO - Container for sphinx-doc__sphinx-8273 created: 427f5f3710f9d452c1a8fed5f9d170c8f73662c2a1929bfbb7584dfe17cd38cd
+2026-12-01 05:19:54,020 - INFO - Container for sphinx-doc__sphinx-8273 started: 427f5f3710f9d452c1a8fed5f9d170c8f73662c2a1929bfbb7584dfe17cd38cd
+2026-12-01 05:19:54,020 - INFO - Skipping model patch for sphinx-doc__sphinx-8273 (--no-patch mode)
+2026-12-01 05:19:54,180 - INFO - Git diff before:
+
+2026-12-01 05:19:54,180 - INFO - Eval script for sphinx-doc__sphinx-8273 written to logs/run_evaluation/base-sphinx-doc__sphinx-8273-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8273/eval.sh; copying to container...
+2026-12-01 05:19:56,967 - INFO - Test runtime: 2.75 seconds
+2026-12-01 05:19:56,968 - INFO - Test output for sphinx-doc__sphinx-8273 written to logs/run_evaluation/base-sphinx-doc__sphinx-8273-controls-60147695-20261201t051313/base-control-no-patch/sphinx-doc__sphinx-8273/test_output.txt
+2026-12-01 05:19:57,002 - INFO - Git diff after:
+
+2026-12-01 05:19:57,002 - INFO - Grading answer for sphinx-doc__sphinx-8273...
+2026-12-01 05:19:57,007 - INFO - report: {'sphinx-doc__sphinx-8273': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_build_manpage.py::test_man_make_section_directory']}, 'PASS_TO_PASS': {'success': ['tests/test_build_manpage.py::test_all', 'tests/test_build_manpage.py::test_default_man_pages', 'tests/test_build_manpage.py::test_rubric'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8273: resolved: False
+2026-12-01 05:19:57,007 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8273.base-sphinx-doc__sphinx-8273-controls-60147695-20261201t051313...
+2026-12-01 05:20:12,087 - INFO - Container sweb.eval.sphinx-doc__sphinx-8273.base-sphinx-doc__sphinx-8273-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:20:12,087 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8273.base-sphinx-doc__sphinx-8273-controls-60147695-20261201t051313...
+2026-12-01 05:20:12,107 - INFO - Container sweb.eval.sphinx-doc__sphinx-8273.base-sphinx-doc__sphinx-8273-controls-60147695-20261201t051313 removed successfully.
