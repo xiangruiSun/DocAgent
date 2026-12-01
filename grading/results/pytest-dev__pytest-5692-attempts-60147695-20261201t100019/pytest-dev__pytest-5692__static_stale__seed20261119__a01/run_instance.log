@@ -1,0 +1,61 @@
+2026-12-01 10:05:25,849 - INFO - Creating container for pytest-dev__pytest-5692...
+2026-12-01 10:05:25,884 - INFO - Container for pytest-dev__pytest-5692 created: 92d63f689d0700a6360788ec8f38da44d90710294cd60bd4490f68170e78b0a3
+2026-12-01 10:05:25,975 - INFO - Container for pytest-dev__pytest-5692 started: 92d63f689d0700a6360788ec8f38da44d90710294cd60bd4490f68170e78b0a3
+2026-12-01 10:05:25,975 - INFO - Intermediate patch for pytest-dev__pytest-5692 written to logs/run_evaluation/pytest-dev__pytest-5692__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-5692/patch.diff, now applying to container...
+2026-12-01 10:05:26,050 - INFO - >>>>> Applied Patch:
+Checking patch src/_pytest/junitxml.py...
+warning: src/_pytest/junitxml.py has type 100755, expected 100644
+Applied patch src/_pytest/junitxml.py cleanly.
+
+2026-12-01 10:05:26,127 - INFO - Git diff before:
+diff --git a/src/_pytest/junitxml.py b/src/_pytest/junitxml.py
+index 15c630b1d..ec5317956 100755
+--- a/src/_pytest/junitxml.py
++++ b/src/_pytest/junitxml.py
+@@ -657,6 +657,15 @@ class LogXML:
+         )
+         logfile.write('<?xml version="1.0" encoding="utf-8"?>')
+ 
++        # Add hostname and timestamp as properties to the testsuite element
++        self.add_global_property("timestamp", time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(self.suite_start_time)))
++        try:
++            import socket
++            hostname = socket.gethostname()
++        except Exception:
++            hostname = "unknown"
++        self.add_global_property("hostname", hostname)
++
+         suite_node = Junit.testsuite(
+             self._get_global_properties_node(),
+             [x.to_xml() for x in self.node_reporters_ordered],
+2026-12-01 10:05:26,127 - INFO - Eval script for pytest-dev__pytest-5692 written to logs/run_evaluation/pytest-dev__pytest-5692__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-5692/eval.sh; copying to container...
+2026-12-01 10:05:31,190 - INFO - Test runtime: 5.02 seconds
+2026-12-01 10:05:31,190 - INFO - Test output for pytest-dev__pytest-5692 written to logs/run_evaluation/pytest-dev__pytest-5692__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-5692/test_output.txt
+2026-12-01 10:05:31,229 - INFO - Git diff after:
+diff --git a/src/_pytest/junitxml.py b/src/_pytest/junitxml.py
+index 15c630b1d..ec5317956 100755
+--- a/src/_pytest/junitxml.py
++++ b/src/_pytest/junitxml.py
+@@ -657,6 +657,15 @@ class LogXML:
+         )
+         logfile.write('<?xml version="1.0" encoding="utf-8"?>')
+ 
++        # Add hostname and timestamp as properties to the testsuite element
++        self.add_global_property("timestamp", time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(self.suite_start_time)))
++        try:
++            import socket
++            hostname = socket.gethostname()
++        except Exception:
++            hostname = "unknown"
++        self.add_global_property("hostname", hostname)
++
+         suite_node = Junit.testsuite(
+             self._get_global_properties_node(),
+             [x.to_xml() for x in self.node_reporters_ordered],
+2026-12-01 10:05:31,229 - INFO - Grading answer for pytest-dev__pytest-5692...
+2026-12-01 10:05:31,232 - INFO - report: {'pytest-dev__pytest-5692': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['testing/test_junitxml.py::TestPython::test_hostname_in_xml', 'testing/test_junitxml.py::TestPython::test_timestamp_in_xml']}, 'PASS_TO_PASS': {'success': ['testing/test_junitxml.py::test_mangle_test_address', 'testing/test_junitxml.py::test_dont_configure_on_slaves', 'testing/test_junitxml.py::test_invalid_xml_escape', 'testing/test_junitxml.py::test_logxml_path_expansion', 'testing/test_junitxml.py::TestPython::test_summing_simple', 'testing/test_junitxml.py::TestPython::test_summing_simple_with_errors', 'testing/test_junitxml.py::TestPython::test_timing_function', 'testing/test_junitxml.py::TestPython::test_junit_duration_report[call]', 'testing/test_junitxml.py::TestPython::test_junit_duration_report[total]', 'testing/test_junitxml.py::TestPython::test_setup_error', 'testing/test_junitxml.py::TestPython::test_teardown_error', 'testing/test_junitxml.py::TestPython::test_call_failure_teardown_error', 'testing/test_junitxml.py::TestPython::test_skip_contains_name_reason', 'testing/test_junitxml.py::TestPython::test_mark_skip_contains_name_reason', 'testing/test_junitxml.py::TestPython::test_mark_skipif_contains_name_reason', 'testing/test_junitxml.py::TestPython::test_mark_skip_doesnt_capture_output', 'testing/test_junitxml.py::TestPython::test_classname_instance', 'testing/test_junitxml.py::TestPython::test_classname_nested_dir', 'testing/test_junitxml.py::TestPython::test_internal_error', 'testing/test_junitxml.py::TestPython::test_failure_function[no]', 'testing/test_junitxml.py::TestPython::test_failure_function[system-out]', 'testing/test_junitxml.py::TestPython::test_failure_function[system-err]', 'testing/test_junitxml.py::TestPython::test_failure_verbose_message', 'testing/test_junitxml.py::TestPython::test_failure_escape', 'testing/test_junitxml.py::TestPython::test_junit_prefixing', 'testing/test_junitxml.py::TestPython::test_xfailure_function', 'testing/test_junitxml.py::TestPython::test_xfailure_marker', 'testing/test_junitxml.py::TestPython::test_xfail_captures_output_once', 'testing/test_junitxml.py::TestPython::test_xfailure_xpass', 'testing/test_junitxml.py::TestPython::test_xfailure_xpass_strict', 'testing/test_junitxml.py::TestPython::test_collect_error', 'testing/test_junitxml.py::TestPython::test_unicode', 'testing/test_junitxml.py::TestPython::test_assertion_binchars', 'testing/test_junitxml.py::TestPython::test_pass_captures_stdout', 'testing/test_junitxml.py::TestPython::test_pass_captures_stderr', 'testing/test_junitxml.py::TestPython::test_setup_error_captures_stdout', 'testing/test_junitxml.py::TestPython::test_setup_error_captures_stderr', 'testing/test_junitxml.py::TestPython::test_avoid_double_stdout', 'testing/test_junitxml.py::TestNonPython::test_summing_simple', 'testing/test_junitxml.py::test_nullbyte', 'testing/test_junitxml.py::test_nullbyte_replace', 'testing/test_junitxml.py::test_logxml_changingdir', 'testing/test_junitxml.py::test_logxml_makedir', 'testing/test_junitxml.py::test_logxml_check_isdir', 'testing/test_junitxml.py::test_escaped_parametrized_names_xml', 'testing/test_junitxml.py::test_double_colon_split_function_issue469', 'testing/test_junitxml.py::test_double_colon_split_method_issue469', 'testing/test_junitxml.py::test_unicode_issue368', 'testing/test_junitxml.py::test_record_property', 'testing/test_junitxml.py::test_record_property_same_name', 'testing/test_junitxml.py::test_record_fixtures_without_junitxml[record_property]', 'testing/test_junitxml.py::test_record_fixtures_without_junitxml[record_xml_attribute]', 'testing/test_junitxml.py::test_record_attribute', 'testing/test_junitxml.py::test_record_fixtures_xunit2[record_xml_attribute]', 'testing/test_junitxml.py::test_record_fixtures_xunit2[record_property]', 'testing/test_junitxml.py::test_root_testsuites_tag', 'testing/test_junitxml.py::test_runs_twice', 'testing/test_junitxml.py::test_fancy_items_regression', 'testing/test_junitxml.py::test_url_property', 'testing/test_junitxml.py::test_record_testsuite_property', 'testing/test_junitxml.py::test_record_testsuite_property_junit_disabled', 'testing/test_junitxml.py::test_record_testsuite_property_type_checking[True]', 'testing/test_junitxml.py::test_record_testsuite_property_type_checking[False]', 'testing/test_junitxml.py::test_set_suite_name[my_suite]', 'testing/test_junitxml.py::test_set_suite_name[]', 'testing/test_junitxml.py::test_escaped_skipreason_issue3533', 'testing/test_junitxml.py::test_logging_passing_tests_disabled_does_not_log_test_output'], 'failure': ['testing/test_junitxml.py::test_global_properties']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for pytest-dev__pytest-5692: resolved: False
+2026-12-01 10:05:31,232 - INFO - Attempting to stop container sweb.eval.pytest-dev__pytest-5692.pytest-dev__pytest-5692__static_stale__seed20261119__a01...
+2026-12-01 10:05:46,349 - INFO - Container sweb.eval.pytest-dev__pytest-5692.pytest-dev__pytest-5692__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:05:46,349 - INFO - Attempting to remove container sweb.eval.pytest-dev__pytest-5692.pytest-dev__pytest-5692__static_stale__seed20261119__a01...
+2026-12-01 10:05:46,457 - INFO - Container sweb.eval.pytest-dev__pytest-5692.pytest-dev__pytest-5692__static_stale__seed20261119__a01 removed successfully.
