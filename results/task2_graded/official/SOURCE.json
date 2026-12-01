@@ -1,0 +1,165 @@
+{
+  "pytest-11143-attempts": {
+    "files": {
+      "done.json": "81478b451c5409db97b6c7aaccf9ed853056a7b5650e59caa82b6fe56f7e7d5b",
+      "pytest-dev__pytest-11143__selective_stale__seed20261119__a01/outcome.json": "71df1368d4414af443dfe515301d66608266ce2e1240c8ae3b0ac75caae81005",
+      "pytest-dev__pytest-11143__selective_stale__seed20261119__a01/report.json": "b6a439147d9eb5a7159cf7a8bb3504415aaf6b580e5dfd30fc7f9c6dc26468b3",
+      "pytest-dev__pytest-11143__selective_stale__seed20261119__a01/run_instance.log": "d72512914287767a3ca1b6b71e0d9cd308bbec93bf242ad95026f998327d1544",
+      "pytest-dev__pytest-11143__selective_stale__seed20261119__a01/test_output.txt": "54985d86ddc1b950b8247d190f6bc8e6728107b5d2a838dc3891bc15d05fbc83",
+      "pytest-dev__pytest-11143__source_only__seed20261119__a01/outcome.json": "f4b3fbbaa1897227e27826fac3edaeb8adb5e4873c6f53a8f1f51733b5869d5f",
+      "pytest-dev__pytest-11143__source_only__seed20261119__a01/report.json": "b6a439147d9eb5a7159cf7a8bb3504415aaf6b580e5dfd30fc7f9c6dc26468b3",
+      "pytest-dev__pytest-11143__source_only__seed20261119__a01/run_instance.log": "55de3291459954c1d61af170a798c4c8f39e82b4b83287fba3cbb33fb75f58c7",
+      "pytest-dev__pytest-11143__source_only__seed20261119__a01/test_output.txt": "4e21b49246bfae174b92dbd45db92578f795b160a72a60e9183ec7531a3fcf13",
+      "pytest-dev__pytest-11143__static_stale__seed20261119__a01/outcome.json": "496bb5b883603f3619a7071d1a8999ec3db56295733524942395e6b8a5c0f400",
+      "pytest-dev__pytest-11143__static_stale__seed20261119__a01/report.json": "b6a439147d9eb5a7159cf7a8bb3504415aaf6b580e5dfd30fc7f9c6dc26468b3",
+      "pytest-dev__pytest-11143__static_stale__seed20261119__a01/run_instance.log": "dacecfafecf438e53274fc69a9cc3ea19f38a431bbb6e130cb7179de84abe02a",
+      "pytest-dev__pytest-11143__static_stale__seed20261119__a01/test_output.txt": "00660b019f8ba51f88d7940ab0f8c9e4878b8fa6fb434faf46335081df2aa4ad"
+    },
+    "grading_branch": "grading/task2-pytest-dev__pytest-11143",
+    "grading_commit": "74ccd71d820b42b6cb88662bb64523575b5781d2",
+    "request_id": "pytest-dev__pytest-11143-attempts-e958c27c-20261128t215300"
+  },
+  "pytest-11143-controls": {
+    "files": {
+      "base_control/outcome.json": "0adeafa1259dbe9a8e0de058efa56234cd5f60655cbf4fbea215781fb2bd1864",
+      "base_control/report.json": "624f9b4d09f220b98b24670386235dc1d8503f9619bbe5e666c9c71e2ed4e531",
+      "base_control/run_instance.log": "a9e572b58bc4acb272ba5c00d8c33aebcb314b4ca91c82bd0db6c426acde0729",
+      "base_control/test_output.txt": "5bf83ef07abd8b0b81601620eb65ca890af88e3039eea2664ab512b655b39a9c",
+      "done.json": "e9d139e41e0631b86c7c8bfdcefc090ee54668ad35b6943a14afcce09e972362",
+      "gold_control/outcome.json": "0c6266f649ae560576c39f8cd8993ff5d5c60e1dcff09a2c4e81de271253cc37",
+      "gold_control/report.json": "b6a439147d9eb5a7159cf7a8bb3504415aaf6b580e5dfd30fc7f9c6dc26468b3",
+      "gold_control/test_output.txt": "0346efc722e59f1b2c298b66e909a1fdad672f2eb165e155a78133ce30dc5284"
+    },
+    "grading_branch": "grading/task2-pytest-dev__pytest-11143",
+    "grading_commit": "74ccd71d820b42b6cb88662bb64523575b5781d2",
+    "request_id": "pytest-dev__pytest-11143-controls-e958c27c-20261128t215300"
+  },
+  "pytest-7373-attempts": {
+    "files": {
+      "done.json": "32bdabeee47ace998e3b18b508f249d8935bfc1c40697e2e080cdd79c86c5e89",
+      "pytest-dev__pytest-7373__selective_stale__seed20261119__a01/outcome.json": "f282f17e2dc1558c932e9cdf49dd7aafa0b1579550696adbfee269e1cffa333e",
+      "pytest-dev__pytest-7373__selective_stale__seed20261119__a01/report.json": "92e999fb2aa2fde4aded92d9c89f99df2970bdba1ea443be4912951d3189ea39",
+      "pytest-dev__pytest-7373__selective_stale__seed20261119__a01/run_instance.log": "d6320c373264fdc3268f7a86c18ec36b7259576ffc39f82846861803f72d5ca4",
+      "pytest-dev__pytest-7373__selective_stale__seed20261119__a01/test_output.txt": "5050ddbf852f3616db8dce47a761d3e43627f88941be5ef53389d3e92be1f699",
+      "pytest-dev__pytest-7373__source_only__seed20261119__a01/outcome.json": "fa70cd377de8058317bbd189e3f7290d05df3fc95094fad3901721ed14cc01bb",
+      "pytest-dev__pytest-7373__source_only__seed20261119__a01/report.json": "92e999fb2aa2fde4aded92d9c89f99df2970bdba1ea443be4912951d3189ea39",
+      "pytest-dev__pytest-7373__source_only__seed20261119__a01/run_instance.log": "1cfac4e9ca0a53756668c2f571e1806f5aef6fb81df974dab525a22575d80b1b",
+      "pytest-dev__pytest-7373__source_only__seed20261119__a01/test_output.txt": "433392f9d31b2f4521156f49519240ae3361e676a5a26fdde82d6757bb303990",
+      "pytest-dev__pytest-7373__static_stale__seed20261119__a01/outcome.json": "097ee6c777c0ff45df75adccd1c41f5fc4f9cf7cb4103d68a0be838686b13384",
+      "pytest-dev__pytest-7373__static_stale__seed20261119__a01/report.json": "92e999fb2aa2fde4aded92d9c89f99df2970bdba1ea443be4912951d3189ea39",
+      "pytest-dev__pytest-7373__static_stale__seed20261119__a01/run_instance.log": "83f36aaadec9a87242dd0350e7c9efe168b96bdd9c6d20e197d9c94f7f927867",
+      "pytest-dev__pytest-7373__static_stale__seed20261119__a01/test_output.txt": "1cc670541840266dd65f338103c652278b3fe0a4038a3de717a20cbd154a1ab4"
+    },
+    "grading_branch": "grading/task2-pytest-dev__pytest-7373",
+    "grading_commit": "d5c1d26cdf27bc4d58c1beab06f208d086e3d43a",
+    "request_id": "pytest-dev__pytest-7373-attempts-e958c27c-20261128t215300"
+  },
+  "pytest-7373-controls": {
+    "files": {
+      "base_control/outcome.json": "91a2797c1e25aa9cede8866ea7a4ac2443418c4c606aaa029c34e6f0f8350c1b",
+      "base_control/report.json": "35bbd799965624af84a643c4af605b3046e859c324f894e06d5b0287ae6f7378",
+      "base_control/run_instance.log": "b9df8f835a08c0527b84c56a89cf13c1c386fd4d6f6599e35c4b4d456a6b0c04",
+      "base_control/test_output.txt": "4efc734d6d1991a5f9e4d3248340cd99ea0e5d3cf3d0b3d883c70ec51d8c987d",
+      "done.json": "47c2790b0ee3a260c72e05f20138ea519541f95cab938d2094fcb0f4ca6f585d",
+      "gold_control/outcome.json": "c98fa2ce8c9ab6025b93e7daa30fcfe93875c0efe251cfd74604f1fab322c76b",
+      "gold_control/report.json": "92e999fb2aa2fde4aded92d9c89f99df2970bdba1ea443be4912951d3189ea39",
+      "gold_control/test_output.txt": "7f301e9e6a4b158f53c7ca2143aaa6f78a97fc15f8150fb61ac08a09292b51e3"
+    },
+    "grading_branch": "grading/task2-pytest-dev__pytest-7373",
+    "grading_commit": "d5c1d26cdf27bc4d58c1beab06f208d086e3d43a",
+    "request_id": "pytest-dev__pytest-7373-controls-e958c27c-20261128t215300"
+  },
+  "pytest-7432-attempts": {
+    "files": {
+      "done.json": "ce64b36815aad763a755370f01835e2f876787688d9c0fbf60ad71964c4cd8e9",
+      "pytest-dev__pytest-7432__selective_stale__seed20261119__a01/outcome.json": "5666bb5b743ae70d7c6175eedba50ab3a76e61b31b430e4d40f0fa23db64ec0e",
+      "pytest-dev__pytest-7432__selective_stale__seed20261119__a01/report.json": "939a9ee797b9f4c7f309a9b49c3e22fe86e74bb8274fdabeeebeeb2618702ac0",
+      "pytest-dev__pytest-7432__selective_stale__seed20261119__a01/run_instance.log": "f1ec05c1bee109884f112e6efc886fc6979658970818bf3a26d04d4c54e52d06",
+      "pytest-dev__pytest-7432__selective_stale__seed20261119__a01/test_output.txt": "471279ad2c14ae271c2fb15b66036e84514e520a647f00e39b25b2ba60b761d2",
+      "pytest-dev__pytest-7432__source_only__seed20261119__a01/outcome.json": "973b6f72e457fa44e1aa485d5bc0caecc1d2cfe4e1df02d24a99fc169b43bc6d",
+      "pytest-dev__pytest-7432__static_stale__seed20261119__a01/outcome.json": "5be8685afaf75d8815ff990f67fdcf76b2884c654c939ef9308706bb58d72aa6",
+      "pytest-dev__pytest-7432__static_stale__seed20261119__a01/report.json": "9392f3671aab60b5ab3cd1a6257bd63b30c00a8d255d4ea1ab3016e5bc01c137",
+      "pytest-dev__pytest-7432__static_stale__seed20261119__a01/run_instance.log": "19c52f7ade6172cbe1c2b6d8fddd6ac7957b644fed3cc09936275a26372314ad",
+      "pytest-dev__pytest-7432__static_stale__seed20261119__a01/test_output.txt": "f11ba0d50cc3de9acff0f797fcc1fb5dfaafa575c609568bc4fe09d1ca8428fc"
+    },
+    "grading_branch": "grading/task2-pytest-dev__pytest-7432",
+    "grading_commit": "00e6f2faafa4db99bb4710a1830fad58cd0f8aa0",
+    "request_id": "pytest-dev__pytest-7432-attempts-e958c27c-20261128t215300"
+  },
+  "pytest-7432-controls": {
+    "files": {
+      "base_control/outcome.json": "761452debb842f28489853e2967bf3f6e46cdb0adb2385b23b01e7088943f26a",
+      "base_control/report.json": "9392f3671aab60b5ab3cd1a6257bd63b30c00a8d255d4ea1ab3016e5bc01c137",
+      "base_control/run_instance.log": "ffb3b09e51c0d6de73fbae577754fabbf273e4b7fa13c95c99f5f33222d19e0d",
+      "base_control/test_output.txt": "56033546f7ed4a380a1ec924ec97f9ac98d06446d76ef688d7f8154c1c99a671",
+      "done.json": "a6c4442b6459a3289bb8aa85300d60388cb78aa3ef96189f36bc3a305d252061",
+      "gold_control/outcome.json": "b53abbce747899748452e17680c6d187d89c715ed04a165263889af37e2703b3",
+      "gold_control/report.json": "9782e8ee213098e3440c998fed2e85b47f7afec5515ffe2f9789275af613f50f",
+      "gold_control/test_output.txt": "22c960dfc506ce9f23b445b6c453eb19a70b153b4f825b705603b1c62ad51c2c"
+    },
+    "grading_branch": "grading/task2-pytest-dev__pytest-7432",
+    "grading_commit": "00e6f2faafa4db99bb4710a1830fad58cd0f8aa0",
+    "request_id": "pytest-dev__pytest-7432-controls-e958c27c-20261128t215300"
+  },
+  "sphinx-8801-attempts": {
+    "files": {
+      "done.json": "0a2fab23609a7e7ded743766fe5531f067b1ab370af724a172b4e26e4c154d60",
+      "sphinx-doc__sphinx-8801__selective_stale__seed20261119__a01/outcome.json": "b864c669b22370db1d53b62c136caf5b14cfcabc548438b8af69a8587e265685",
+      "sphinx-doc__sphinx-8801__source_only__seed20261119__a01/outcome.json": "c7f20f2413737eeb2f0497c23829c73dd2d4bd8a653e8ed8b7c2876d189e9e14",
+      "sphinx-doc__sphinx-8801__static_stale__seed20261119__a01/outcome.json": "4d995fc5dc1a35f4aedcb06c6322cc9c02e47bd139b044658bf03ffd9a252475"
+    },
+    "grading_branch": "grading/task2-sphinx-doc__sphinx-8801",
+    "grading_commit": "e543c94951938e09c90df9c17e25d25c9db4faa6",
+    "request_id": "sphinx-doc__sphinx-8801-attempts-e958c27c-20261128t215300"
+  },
+  "sphinx-8801-controls": {
+    "files": {
+      "base_control/outcome.json": "27f7879c2c3296f0b0d0dfc88882eb02bb0292a9ce60fc8e03dc62409f77e198",
+      "base_control/report.json": "c4f4ad4285bbf53a2a73ece2f05c72cd83d36cac7518c406c15a4988d594ebd6",
+      "base_control/run_instance.log": "5ff73d3034673b3ed1b47f79f0a4c03bbc5d1e34786aafe4941de810c9a92ccb",
+      "base_control/test_output.txt": "6dd2a7eb775c64c5851b143af79db5cfce898283369b1a3ec5786d0615ebed09",
+      "done.json": "9e4cbe2da558b8be5b36f8ea8153d770219e9b8ea1bccad5f4d56470233287ef",
+      "gold_control/outcome.json": "a7b6a43129696f592fd2a51a959379d92737d922a23454b91d04544077f5a599",
+      "gold_control/report.json": "bf28573125ba2fbc13f84d0c6218fe3c8a67755891eeb4aa5a0a86cefbafe717",
+      "gold_control/test_output.txt": "1f61299b2c9a81dda9cac2a911d1ba96729d7a1565cdc868d2a05e721e707d2b"
+    },
+    "grading_branch": "grading/task2-sphinx-doc__sphinx-8801",
+    "grading_commit": "e543c94951938e09c90df9c17e25d25c9db4faa6",
+    "request_id": "sphinx-doc__sphinx-8801-controls-e958c27c-20261128t215300"
+  },
+  "sympy-12454-attempts": {
+    "files": {
+      "done.json": "a40dd907b7a53df1398ba56715cfed38aa62d6d1f6e74da7d3321de9116494b0",
+      "sympy__sympy-12454__selective_stale__seed20261119__a01/outcome.json": "e237c9a19582b7de3c323d7e2f073e7163e75d35885ed2144ed3d8ad1de8fea4",
+      "sympy__sympy-12454__selective_stale__seed20261119__a01/report.json": "0a392a14074ccb4db2cf7d0fc8812dc0e02f085fd623b657e42c2d3f92bc53e1",
+      "sympy__sympy-12454__selective_stale__seed20261119__a01/run_instance.log": "fcbc70da86a9027fa5e4e79e12f2ae4842e55dcc0eaa04d702658a63bb682247",
+      "sympy__sympy-12454__selective_stale__seed20261119__a01/test_output.txt": "3e6f9ee0f713300edcacaa91f39f8b5b26e78135b1f078d6c1f7252bffbcc077",
+      "sympy__sympy-12454__source_only__seed20261119__a01/outcome.json": "5a7af9f115f767957626389ce72ecb9dcebca1c8c90f4f6a17ccc8085d5f3350",
+      "sympy__sympy-12454__source_only__seed20261119__a01/report.json": "964a41be1b0541c743b7b5abe6cb34402207553fcc77563b83300ac559ca0eda",
+      "sympy__sympy-12454__source_only__seed20261119__a01/run_instance.log": "694fb2a2b254816f0a51510d78698b1efe43ba1451bb6c667ccaaf76ce944a02",
+      "sympy__sympy-12454__source_only__seed20261119__a01/test_output.txt": "ce84498e020f8e391334f58bfe3e409045d6d531dac0f3918ecb8ffa5cec2491",
+      "sympy__sympy-12454__static_stale__seed20261119__a01/outcome.json": "23ba2fe3dbee74a5ba45926b995785e7b18b751f38ce3453411f348233cbcd25",
+      "sympy__sympy-12454__static_stale__seed20261119__a01/report.json": "964a41be1b0541c743b7b5abe6cb34402207553fcc77563b83300ac559ca0eda",
+      "sympy__sympy-12454__static_stale__seed20261119__a01/run_instance.log": "cbf6cce0c5df9b7103071e5a2dd397b3ecf0b4b713607db7d1052a05508369d3",
+      "sympy__sympy-12454__static_stale__seed20261119__a01/test_output.txt": "3db528e937e6312258681f2b6dd55cec3096e3617f94057e1676a2135f05bae2"
+    },
+    "grading_branch": "grading/task2-sympy__sympy-12454",
+    "grading_commit": "9291ba446e58720313646e0dff5939d5d3885bfa",
+    "request_id": "sympy__sympy-12454-attempts-e958c27c-20261128t215300"
+  },
+  "sympy-12454-controls": {
+    "files": {
+      "base_control/outcome.json": "23514d2152024aac2c06c386130d57ddfb1a8e24b67a91f7c9d050ce1fb9518e",
+      "base_control/report.json": "060a2dfd4cf12d63c7c9a3c3b3c8d61b54b6ba4bb6ddbb82b477b2d5e2a0da1c",
+      "base_control/run_instance.log": "fbf6ffd2e77bba9ef9c29f0fd05fa1de27cbd42231ade2f3ef1a5bc580e9a8e7",
+      "base_control/test_output.txt": "7170ca434439a75af670488ba6a30d0b6b7466a565691b596718c47bd5c58bf2",
+      "done.json": "ae5560a7f5ce98331f6359b58d35eac7b156580dc8be6e2e7c44430c1d4078ae",
+      "gold_control/outcome.json": "d1640420bd46ac76fc1fb8eaf85ed71be7b52863488f313ea1d08e8a0da9d38d",
+      "gold_control/report.json": "9794eff899bc0ac5fabb67450a9f783b92980c0847c8af1d40b0092c95f274a0",
+      "gold_control/test_output.txt": "da00a9b10323e15fea379aeb2dd663d97e059e219614eb1cafba98d4667255f8"
+    },
+    "grading_branch": "grading/task2-sympy__sympy-12454",
+    "grading_commit": "9291ba446e58720313646e0dff5939d5d3885bfa",
+    "request_id": "sympy__sympy-12454-controls-e958c27c-20261128t215300"
+  }
+}

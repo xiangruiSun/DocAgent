@@ -7,7 +7,8 @@ is under `experiments/`; the requirements are under `docs/requirements/`.
 |---|---|---|
 | `task1/` | Task 1: four staleness case studies (C01 to C04) on `qwen3:8b`, three rounds, blind and checked arms, with source audit. Start at `README_FOR_XIANGRUI.md`. | Second-human review pending. No source-only arm. |
 | `task1_stale_info/` | Task 1 stale-information track: three repair cases (S01 to S03) on `qwen3:8b`, three rounds, source-only, blind and checked arms. Start at `README.md`. | Second-human review pending. |
-| `task2/` | Task 2: one pilot and four held-out SWE-bench Lite issues on `qwen3-coder:30b`, three arms, 15 live sessions. Start at `READ_FIRST_UNGRADED.txt`. | **Not graded.** Evaluator controls were deferred and relevance annotations are empty. |
+| `task2/` | Task 2: one pilot and four held-out SWE-bench Lite issues on `qwen3-coder:30b`, three arms, 15 live sessions. Start at `READ_FIRST_UNGRADED.txt`. | Solver sessions only, as handed in before grading. The grades are in `task2_graded/`. |
+| `task2_graded/` | Task 2 completed: official SWE-bench controls and grades for the 15 sessions, relevance annotations and the rebuilt report. Start at `README.md`. | Graded. All controls passed; paired static/selective difference is 0 on four held-out issues. Relevance annotation awaits human review. |
 
 The one-issue pipeline validation is separate, under `experiments/pilot_results/`. Figures for three
 representative cases are under `docs/figures/`.
@@ -21,6 +22,8 @@ representative cases are under `docs/figures/`.
   total) are LFS objects. Install Git LFS and run `git lfs pull` to fetch them; without it they
   appear as small pointer files. Nothing else in Task 2 needs them to be read.
 - **`task1/` and `task2/` are unmodified copies** of the teammates' packages.
+- **`task2_graded/official/` is the grader's output byte for byte**; `SOURCE.json` there records
+  the checksum and source commit of every file.
 - **`task1_stale_info/` has machine-specific values replaced** with `<package>`, `<repo>`,
   `<python>`, `<temp>`, `<home>` and `<host>`, and its checksum file was regenerated after that.
   The clone cache it was run from is not included.
