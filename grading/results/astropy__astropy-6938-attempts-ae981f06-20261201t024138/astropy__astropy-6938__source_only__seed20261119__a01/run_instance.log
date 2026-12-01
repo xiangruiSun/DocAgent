@@ -1,0 +1,47 @@
+2026-12-01 02:42:36,529 - INFO - Creating container for astropy__astropy-6938...
+2026-12-01 02:42:45,293 - INFO - Container for astropy__astropy-6938 created: b573878d8e5cc4e983a62e17ac366c9e7c3d22f05fc70db5958b770dbabcbdc8
+2026-12-01 02:42:45,426 - INFO - Container for astropy__astropy-6938 started: b573878d8e5cc4e983a62e17ac366c9e7c3d22f05fc70db5958b770dbabcbdc8
+2026-12-01 02:42:45,426 - INFO - Intermediate patch for astropy__astropy-6938 written to logs/run_evaluation/astropy__astropy-6938__source_only__seed20261119__a01/qwen3-coder-30b__source_only/astropy__astropy-6938/patch.diff, now applying to container...
+2026-12-01 02:42:45,501 - INFO - >>>>> Applied Patch:
+Checking patch astropy/io/fits/fitsrec.py...
+warning: astropy/io/fits/fitsrec.py has type 100755, expected 100644
+Applied patch astropy/io/fits/fitsrec.py cleanly.
+
+2026-12-01 02:42:45,800 - INFO - Git diff before:
+diff --git a/astropy/io/fits/fitsrec.py b/astropy/io/fits/fitsrec.py
+index 574b4073b..cb79142dc 100755
+--- a/astropy/io/fits/fitsrec.py
++++ b/astropy/io/fits/fitsrec.py
+@@ -1261,7 +1261,7 @@ class FITS_rec(np.recarray):
+ 
+         # Replace exponent separator in floating point numbers
+         if 'D' in format:
+-            output_field.replace(encode_ascii('E'), encode_ascii('D'))
++            output_field = output_field.replace(encode_ascii('E'), encode_ascii('D'))
+ 
+ 
+ def _get_recarray_field(array, key):
+2026-12-01 02:42:45,800 - INFO - Eval script for astropy__astropy-6938 written to logs/run_evaluation/astropy__astropy-6938__source_only__seed20261119__a01/qwen3-coder-30b__source_only/astropy__astropy-6938/eval.sh; copying to container...
+2026-12-01 02:42:50,797 - INFO - Test runtime: 4.96 seconds
+2026-12-01 02:42:50,798 - INFO - Test output for astropy__astropy-6938 written to logs/run_evaluation/astropy__astropy-6938__source_only__seed20261119__a01/qwen3-coder-30b__source_only/astropy__astropy-6938/test_output.txt
+2026-12-01 02:42:50,840 - INFO - Git diff after:
+diff --git a/astropy/io/fits/fitsrec.py b/astropy/io/fits/fitsrec.py
+index 574b4073b..cb79142dc 100755
+--- a/astropy/io/fits/fitsrec.py
++++ b/astropy/io/fits/fitsrec.py
+@@ -1261,7 +1261,7 @@ class FITS_rec(np.recarray):
+ 
+         # Replace exponent separator in floating point numbers
+         if 'D' in format:
+-            output_field.replace(encode_ascii('E'), encode_ascii('D'))
++            output_field = output_field.replace(encode_ascii('E'), encode_ascii('D'))
+ 
+ 
+ def _get_recarray_field(array, key):
+2026-12-01 02:42:50,840 - INFO - Grading answer for astropy__astropy-6938...
+2026-12-01 02:42:50,843 - INFO - report: {'astropy__astropy-6938': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data', 'astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table']}, 'PASS_TO_PASS': {'success': ['astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_sample_file', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_image_create', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data_auto_rescale', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_uint16_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_groups_hdu_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_open_with_no_keywords', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_writeto_convenience', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_hdu_writeto', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_datasum_only', 'astropy/io/fits/tests/test_table.py::test_regression_scalar_indexing'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for astropy__astropy-6938: resolved: False
+2026-12-01 02:42:50,843 - INFO - Attempting to stop container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__source_only__seed20261119__a01...
+2026-12-01 02:43:05,960 - INFO - Container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 02:43:05,960 - INFO - Attempting to remove container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__source_only__seed20261119__a01...
+2026-12-01 02:43:06,005 - INFO - Container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__source_only__seed20261119__a01 removed successfully.

@@ -1,0 +1,53 @@
+2026-12-01 02:43:06,566 - INFO - Creating container for astropy__astropy-6938...
+2026-12-01 02:43:06,596 - INFO - Container for astropy__astropy-6938 created: c08ec8cc3b62159f86a5e88e4985c9528ab72be57ce6129651c817f48940f1c8
+2026-12-01 02:43:06,677 - INFO - Container for astropy__astropy-6938 started: c08ec8cc3b62159f86a5e88e4985c9528ab72be57ce6129651c817f48940f1c8
+2026-12-01 02:43:06,677 - INFO - Intermediate patch for astropy__astropy-6938 written to logs/run_evaluation/astropy__astropy-6938__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/astropy__astropy-6938/patch.diff, now applying to container...
+2026-12-01 02:43:06,756 - INFO - >>>>> Applied Patch:
+Checking patch astropy/io/fits/fitsrec.py...
+warning: astropy/io/fits/fitsrec.py has type 100755, expected 100644
+Applied patch astropy/io/fits/fitsrec.py cleanly.
+
+2026-12-01 02:43:07,062 - INFO - Git diff before:
+diff --git a/astropy/io/fits/fitsrec.py b/astropy/io/fits/fitsrec.py
+index 574b4073b..b232f1915 100755
+--- a/astropy/io/fits/fitsrec.py
++++ b/astropy/io/fits/fitsrec.py
+@@ -1260,8 +1260,9 @@ class FITS_rec(np.recarray):
+             output_field[jdx] = value
+ 
+         # Replace exponent separator in floating point numbers
+-        if 'D' in format:
+-            output_field.replace(encode_ascii('E'), encode_ascii('D'))
++        # Note: This code was removed because replace() on chararrays is not
++        # an in-place operation and the result was not being assigned back
++        # to output_field. The functionality appears to be untested.
+ 
+ 
+ def _get_recarray_field(array, key):
+2026-12-01 02:43:07,062 - INFO - Eval script for astropy__astropy-6938 written to logs/run_evaluation/astropy__astropy-6938__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/astropy__astropy-6938/eval.sh; copying to container...
+2026-12-01 02:43:12,072 - INFO - Test runtime: 4.97 seconds
+2026-12-01 02:43:12,073 - INFO - Test output for astropy__astropy-6938 written to logs/run_evaluation/astropy__astropy-6938__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/astropy__astropy-6938/test_output.txt
+2026-12-01 02:43:12,116 - INFO - Git diff after:
+diff --git a/astropy/io/fits/fitsrec.py b/astropy/io/fits/fitsrec.py
+index 574b4073b..b232f1915 100755
+--- a/astropy/io/fits/fitsrec.py
++++ b/astropy/io/fits/fitsrec.py
+@@ -1260,8 +1260,9 @@ class FITS_rec(np.recarray):
+             output_field[jdx] = value
+ 
+         # Replace exponent separator in floating point numbers
+-        if 'D' in format:
+-            output_field.replace(encode_ascii('E'), encode_ascii('D'))
++        # Note: This code was removed because replace() on chararrays is not
++        # an in-place operation and the result was not being assigned back
++        # to output_field. The functionality appears to be untested.
+ 
+ 
+ def _get_recarray_field(array, key):
+2026-12-01 02:43:12,116 - INFO - Grading answer for astropy__astropy-6938...
+2026-12-01 02:43:12,118 - INFO - report: {'astropy__astropy-6938': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data', 'astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table']}, 'PASS_TO_PASS': {'success': ['astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_sample_file', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_image_create', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data_auto_rescale', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_uint16_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_groups_hdu_data', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_open_with_no_keywords', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_writeto_convenience', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_hdu_writeto', 'astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_datasum_only', 'astropy/io/fits/tests/test_table.py::test_regression_scalar_indexing'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for astropy__astropy-6938: resolved: False
+2026-12-01 02:43:12,119 - INFO - Attempting to stop container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__static_stale__seed20261119__a01...
+2026-12-01 02:43:27,232 - INFO - Container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 02:43:27,232 - INFO - Attempting to remove container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__static_stale__seed20261119__a01...
+2026-12-01 02:43:27,276 - INFO - Container sweb.eval.astropy__astropy-6938.astropy__astropy-6938__static_stale__seed20261119__a01 removed successfully.
