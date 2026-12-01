@@ -1,0 +1,66 @@
+2026-12-01 10:09:10,814 - INFO - Creating container for sympy__sympy-22005...
+2026-12-01 10:09:10,846 - INFO - Container for sympy__sympy-22005 created: 1a0a4894530f448005124daca93be84b9537c458657aaf3a73a824b4476eb1d9
+2026-12-01 10:09:10,934 - INFO - Container for sympy__sympy-22005 started: 1a0a4894530f448005124daca93be84b9537c458657aaf3a73a824b4476eb1d9
+2026-12-01 10:09:10,934 - INFO - Intermediate patch for sympy__sympy-22005 written to logs/run_evaluation/sympy__sympy-22005__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-22005/patch.diff, now applying to container...
+2026-12-01 10:09:11,016 - INFO - >>>>> Applied Patch:
+Checking patch sympy/solvers/polysys.py...
+warning: sympy/solvers/polysys.py has type 100755, expected 100644
+Checking patch sympy/solvers/tests/test_polysys.py...
+warning: sympy/solvers/tests/test_polysys.py has type 100755, expected 100644
+Applied patch sympy/solvers/polysys.py cleanly.
+Applied patch sympy/solvers/tests/test_polysys.py cleanly.
+
+2026-12-01 10:09:11,395 - INFO - Git diff before:
+diff --git a/sympy/solvers/polysys.py b/sympy/solvers/polysys.py
+index b9809fd4e9..674322d4eb 100755
+--- a/sympy/solvers/polysys.py
++++ b/sympy/solvers/polysys.py
+@@ -240,7 +240,7 @@ def _solve_reduced_system(system, gens, entry=False):
+ 
+         univariate = list(filter(_is_univariate, basis))
+ 
+-        if len(univariate) == 1:
++        if len(univariate) == 1 and len(gens) == 1:
+             f = univariate.pop()
+         else:
+             raise NotImplementedError(filldedent('''
+diff --git a/sympy/solvers/tests/test_polysys.py b/sympy/solvers/tests/test_polysys.py
+index 58419f8762..9e674a6fe6 100755
+--- a/sympy/solvers/tests/test_polysys.py
++++ b/sympy/solvers/tests/test_polysys.py
+@@ -48,6 +48,10 @@ def test_solve_poly_system():
+     raises(NotImplementedError, lambda: solve_poly_system(
+         [z, -2*x*y**2 + x + y**2*z, y**2*(-z - 4) + 2]))
+     raises(PolynomialError, lambda: solve_poly_system([1/x], x))
++    raises(NotImplementedError, lambda: solve_poly_system(
++        Poly(x - 1, x, y), (x, y)))
++    raises(NotImplementedError, lambda: solve_poly_system(
++        Poly(y - 1, x, y), (x, y)))
+ 
+ 
+ def test_solve_biquadratic():
+2026-12-01 10:09:11,395 - INFO - Eval script for sympy__sympy-22005 written to logs/run_evaluation/sympy__sympy-22005__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-22005/eval.sh; copying to container...
+2026-12-01 10:09:16,960 - INFO - Test runtime: 5.52 seconds
+2026-12-01 10:09:16,961 - INFO - Test output for sympy__sympy-22005 written to logs/run_evaluation/sympy__sympy-22005__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-22005/test_output.txt
+2026-12-01 10:09:17,004 - INFO - Git diff after:
+diff --git a/sympy/solvers/polysys.py b/sympy/solvers/polysys.py
+index b9809fd4e9..674322d4eb 100755
+--- a/sympy/solvers/polysys.py
++++ b/sympy/solvers/polysys.py
+@@ -240,7 +240,7 @@ def _solve_reduced_system(system, gens, entry=False):
+ 
+         univariate = list(filter(_is_univariate, basis))
+ 
+-        if len(univariate) == 1:
++        if len(univariate) == 1 and len(gens) == 1:
+             f = univariate.pop()
+         else:
+             raise NotImplementedError(filldedent('''
+2026-12-01 10:09:17,004 - INFO - Git diff changed after running eval script
+2026-12-01 10:09:17,004 - INFO - Grading answer for sympy__sympy-22005...
+2026-12-01 10:09:17,006 - INFO - report: {'sympy__sympy-22005': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_solve_poly_system']}, 'PASS_TO_PASS': {'success': ['test_solve_biquadratic', 'test_solve_triangulated'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-22005: resolved: False
+2026-12-01 10:09:17,006 - INFO - Attempting to stop container sweb.eval.sympy__sympy-22005.sympy__sympy-22005__static_stale__seed20261119__a01...
+2026-12-01 10:09:32,107 - INFO - Container sweb.eval.sympy__sympy-22005.sympy__sympy-22005__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:32,107 - INFO - Attempting to remove container sweb.eval.sympy__sympy-22005.sympy__sympy-22005__static_stale__seed20261119__a01...
+2026-12-01 10:09:32,148 - INFO - Container sweb.eval.sympy__sympy-22005.sympy__sympy-22005__static_stale__seed20261119__a01 removed successfully.
