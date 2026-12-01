@@ -1,0 +1,18 @@
+2026-12-01 05:21:56,233 - INFO - Creating container for sympy__sympy-24152...
+2026-12-01 05:21:56,972 - INFO - Container for sympy__sympy-24152 created: 7eb03dcc10d8fccba40c7560333d9557b60bc3561132a6f6335f0a8bb545b25c
+2026-12-01 05:21:57,063 - INFO - Container for sympy__sympy-24152 started: 7eb03dcc10d8fccba40c7560333d9557b60bc3561132a6f6335f0a8bb545b25c
+2026-12-01 05:21:57,063 - INFO - Skipping model patch for sympy__sympy-24152 (--no-patch mode)
+2026-12-01 05:21:57,397 - INFO - Git diff before:
+
+2026-12-01 05:21:57,397 - INFO - Eval script for sympy__sympy-24152 written to logs/run_evaluation/base-sympy__sympy-24152-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-24152/eval.sh; copying to container...
+2026-12-01 05:22:00,405 - INFO - Test runtime: 2.97 seconds
+2026-12-01 05:22:00,406 - INFO - Test output for sympy__sympy-24152 written to logs/run_evaluation/base-sympy__sympy-24152-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-24152/test_output.txt
+2026-12-01 05:22:00,442 - INFO - Git diff after:
+
+2026-12-01 05:22:00,442 - INFO - Grading answer for sympy__sympy-24152...
+2026-12-01 05:22:00,444 - INFO - report: {'sympy__sympy-24152': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_tensor_product_expand']}, 'PASS_TO_PASS': {'success': ['test_sparse_matrices', 'test_tensor_product_dagger', 'test_tensor_product_abstract', 'test_tensor_product_commutator', 'test_tensor_product_simp', 'test_issue_5923'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-24152: resolved: False
+2026-12-01 05:22:00,444 - INFO - Attempting to stop container sweb.eval.sympy__sympy-24152.base-sympy__sympy-24152-controls-60147695-20261201t051313...
+2026-12-01 05:22:15,599 - INFO - Container sweb.eval.sympy__sympy-24152.base-sympy__sympy-24152-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:22:15,599 - INFO - Attempting to remove container sweb.eval.sympy__sympy-24152.base-sympy__sympy-24152-controls-60147695-20261201t051313...
+2026-12-01 05:22:15,754 - INFO - Container sweb.eval.sympy__sympy-24152.base-sympy__sympy-24152-controls-60147695-20261201t051313 removed successfully.

@@ -1,0 +1,46 @@
+{
+  "name": "gold_control",
+  "run_id": "gold-sympy__sympy-24152-controls-60147695-20261201t051313",
+  "model_name_or_path": "gold",
+  "mode": "harness main(predictions_path='gold')",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_tensor_product_expand"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_sparse_matrices",
+          "test_tensor_product_dagger",
+          "test_tensor_product_abstract",
+          "test_tensor_product_commutator",
+          "test_tensor_product_simp",
+          "test_issue_5923"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:22:16,317 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 05:22:19,621 - INFO - Test runtime: 2.95 seconds"
+  ],
+  "elapsed_s": 19.6
+}
