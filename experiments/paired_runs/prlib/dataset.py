@@ -109,15 +109,23 @@ def ensure_clone(repo: str, cache_dir: Path) -> Path:
     return target
 
 
+def bare(clone: Path) -> tuple[str, ...]:
+    """Name a bare clone explicitly: git refuses to discover one when safe.bareRepository is set to explicit.
+
+    An ordinary repository with a working tree (the smoke fixture) needs nothing extra.
+    """
+    return ("--git-dir", str(clone)) if (clone / "HEAD").is_file() and (clone / "objects").is_dir() else ()
+
+
 def commit_date(clone: Path, revision: str) -> datetime:
-    return datetime.fromtimestamp(int(git(clone, "show", "-s", "--format=%ct", revision)), tz=timezone.utc)
+    return datetime.fromtimestamp(int(git(clone, *bare(clone), "show", "-s", "--format=%ct", revision)), tz=timezone.utc)
 
 
 def resolve_revisions(clone: Path, base_commit: str, min_age_days: int) -> dict:
     """t is the benchmark's pre-fix commit; s is the nearest first-parent ancestor at least min_age_days older."""
     t_date = commit_date(clone, base_commit)
     cutoff = t_date - timedelta(days=min_age_days)
-    s = git(clone, "rev-list", "--first-parent", "-1", f"--before={int(cutoff.timestamp())}", base_commit)
+    s = git(clone, *bare(clone), "rev-list", "--first-parent", "-1", f"--before={int(cutoff.timestamp())}", base_commit)
     if not s:
         raise BenchError(f"no first-parent ancestor at least {min_age_days} days before {base_commit}")
     s_date = commit_date(clone, s)
@@ -133,7 +141,7 @@ def export_snapshot(clone: Path, revision: str, tar_path: Path) -> str:
     """
     if not tar_path.is_file():
         tar_path.parent.mkdir(parents=True, exist_ok=True)
-        listing = subprocess.run(["git", "ls-tree", "-r", "-z", revision], cwd=clone, stdout=subprocess.PIPE, check=True).stdout
+        listing = subprocess.run(["git", *bare(clone), "ls-tree", "-r", "-z", revision], cwd=clone, stdout=subprocess.PIPE, check=True).stdout
         entries, skipped = [], []
         for item in listing.split(b"\0"):
             if not item:
@@ -145,7 +153,7 @@ def export_snapshot(clone: Path, revision: str, tar_path: Path) -> str:
                 continue
             entries.append((mode, oid, name.decode("utf-8")))
         temp = tar_path.with_suffix(".part")
-        reader = subprocess.Popen(["git", "cat-file", "--batch"], cwd=clone, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        reader = subprocess.Popen(["git", *bare(clone), "cat-file", "--batch"], cwd=clone, stdin=subprocess.PIPE, stdout=subprocess.PIPE)
         try:
             with tarfile.open(temp, "w") as archive:
                 for mode, oid, name in sorted(entries, key=lambda e: e[2]):
