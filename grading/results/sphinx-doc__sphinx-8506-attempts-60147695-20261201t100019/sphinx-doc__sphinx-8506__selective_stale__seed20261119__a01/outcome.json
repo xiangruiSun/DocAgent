@@ -1,0 +1,56 @@
+{
+  "name": "sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01",
+  "run_id": "sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__selective_stale",
+  "arm": "selective_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "tests/test_domain_std.py::test_cmd_option_starting_with_bracket"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "tests/test_domain_std.py::test_process_doc_handle_figure_caption",
+          "tests/test_domain_std.py::test_process_doc_handle_table_title",
+          "tests/test_domain_std.py::test_get_full_qualified_name",
+          "tests/test_domain_std.py::test_glossary",
+          "tests/test_domain_std.py::test_glossary_warning",
+          "tests/test_domain_std.py::test_glossary_comment",
+          "tests/test_domain_std.py::test_glossary_comment2",
+          "tests/test_domain_std.py::test_glossary_sorted",
+          "tests/test_domain_std.py::test_glossary_alphanumeric",
+          "tests/test_domain_std.py::test_glossary_conflicted_labels",
+          "tests/test_domain_std.py::test_cmdoption",
+          "tests/test_domain_std.py::test_multiple_cmdoptions",
+          "tests/test_domain_std.py::test_disabled_docref"
+        ],
+        "failure": [
+          "tests/test_domain_std.py::test_cmd_option_with_optional_value"
+        ]
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:06:35,113 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:06:38,991 - INFO - Test runtime: 3.62 seconds"
+  ],
+  "elapsed_s": 19.8
+}

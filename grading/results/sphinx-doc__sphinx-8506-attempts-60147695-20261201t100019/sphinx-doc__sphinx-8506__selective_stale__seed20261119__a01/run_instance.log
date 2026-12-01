@@ -1,0 +1,533 @@
+2026-12-01 10:06:34,906 - INFO - Creating container for sphinx-doc__sphinx-8506...
+2026-12-01 10:06:34,933 - INFO - Container for sphinx-doc__sphinx-8506 created: b720ac4350d6e0204227a2283ec5b03ee6096d54ebb96d4faed74c3ceb7fa7c3
+2026-12-01 10:06:35,025 - INFO - Container for sphinx-doc__sphinx-8506 started: b720ac4350d6e0204227a2283ec5b03ee6096d54ebb96d4faed74c3ceb7fa7c3
+2026-12-01 10:06:35,025 - INFO - Intermediate patch for sphinx-doc__sphinx-8506 written to logs/run_evaluation/sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sphinx-doc__sphinx-8506/patch.diff, now applying to container...
+2026-12-01 10:06:35,113 - INFO - >>>>> Applied Patch:
+Checking patch sphinx/domains/std.py...
+warning: sphinx/domains/std.py has type 100755, expected 100644
+Checking patch sphinx/py.typed...
+warning: sphinx/py.typed has type 100755, expected 100644
+Checking patch tests/__init__.py...
+warning: tests/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-apidoc-pep420/a/b/e/__init__.py...
+warning: tests/roots/test-apidoc-pep420/a/b/e/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py...
+warning: tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py...
+warning: tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-apidoc-toc/mypackage/__init__.py...
+warning: tests/roots/test-apidoc-toc/mypackage/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-apidoc-toc/mypackage/resource/__init__.py...
+warning: tests/roots/test-apidoc-toc/mypackage/resource/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-builder-dirhtml/conf.py...
+warning: tests/roots/test-builder-dirhtml/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-default_role/conf.py...
+warning: tests/roots/test-default_role/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-directives-raw/conf.py...
+warning: tests/roots/test-directives-raw/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-docutilsconf/conf.py...
+warning: tests/roots/test-docutilsconf/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-docutilsconf/docutils.conf...
+warning: tests/roots/test-docutilsconf/docutils.conf has type 100755, expected 100644
+Checking patch tests/roots/test-domain-py-xref-warning/conf.py...
+warning: tests/roots/test-domain-py-xref-warning/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-autodoc/bug2437/__init__.py...
+warning: tests/roots/test-ext-autodoc/bug2437/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-autosummary-recursive/package/__init__.py...
+warning: tests/roots/test-ext-autosummary-recursive/package/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-autosummary-recursive/package/package/__init__.py...
+warning: tests/roots/test-ext-autosummary-recursive/package/package/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-autosummary-recursive/package2/__init__.py...
+warning: tests/roots/test-ext-autosummary-recursive/package2/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py...
+warning: tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-math-simple/conf.py...
+warning: tests/roots/test-ext-math-simple/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-ext-math/conf.py...
+warning: tests/roots/test-ext-math/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-gettext-template/index.rst...
+warning: tests/roots/test-gettext-template/index.rst has type 100755, expected 100644
+Checking patch tests/roots/test-glossary/conf.py...
+warning: tests/roots/test-glossary/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/extra/.htaccess...
+warning: tests/roots/test-html_assets/extra/.htaccess has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/extra/.htpasswd...
+warning: tests/roots/test-html_assets/extra/.htpasswd has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/extra/css/style.css...
+warning: tests/roots/test-html_assets/extra/css/style.css has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/extra/index.rst...
+warning: tests/roots/test-html_assets/extra/index.rst has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/extra/subdir/.htaccess...
+warning: tests/roots/test-html_assets/extra/subdir/.htaccess has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/extra/subdir/.htpasswd...
+warning: tests/roots/test-html_assets/extra/subdir/.htpasswd has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/.htaccess...
+warning: tests/roots/test-html_assets/static/.htaccess has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/.htpasswd...
+warning: tests/roots/test-html_assets/static/.htpasswd has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/css/style.css...
+warning: tests/roots/test-html_assets/static/css/style.css has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/index.rst...
+warning: tests/roots/test-html_assets/static/index.rst has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/js/custom.js...
+warning: tests/roots/test-html_assets/static/js/custom.js has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/subdir/.htaccess...
+warning: tests/roots/test-html_assets/static/subdir/.htaccess has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/static/subdir/.htpasswd...
+warning: tests/roots/test-html_assets/static/subdir/.htpasswd has type 100755, expected 100644
+Checking patch tests/roots/test-html_assets/subdir/_build/index.html...
+warning: tests/roots/test-html_assets/subdir/_build/index.html has type 100755, expected 100644
+Checking patch tests/roots/test-html_scaled_image_link/conf.py...
+warning: tests/roots/test-html_scaled_image_link/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-html_style/_static/default.css...
+warning: tests/roots/test-html_style/_static/default.css has type 100755, expected 100644
+Checking patch tests/roots/test-images/conf.py...
+warning: tests/roots/test-images/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-index_on_title/conf.py...
+warning: tests/roots/test-index_on_title/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-inheritance/dummy/__init__.py...
+warning: tests/roots/test-inheritance/dummy/__init__.py has type 100755, expected 100644
+Checking patch tests/roots/test-latex-index/conf.py...
+warning: tests/roots/test-latex-index/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-latex-labels/conf.py...
+warning: tests/roots/test-latex-labels/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-latex-table/conf.py...
+warning: tests/roots/test-latex-table/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-latex-unicode/conf.py...
+warning: tests/roots/test-latex-unicode/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-metadata/conf.py...
+warning: tests/roots/test-metadata/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-nested-enumerated-list/conf.py...
+warning: tests/roots/test-nested-enumerated-list/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-nested-tables/conf.py...
+warning: tests/roots/test-nested-tables/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-reST-code-block/conf.py...
+warning: tests/roots/test-reST-code-block/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-roles-download/dummy.dat...
+warning: tests/roots/test-roles-download/dummy.dat has type 100755, expected 100644
+Checking patch tests/roots/test-smartquotes/conf.py...
+warning: tests/roots/test-smartquotes/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-toctree-duplicated/conf.py...
+warning: tests/roots/test-toctree-duplicated/conf.py has type 100755, expected 100644
+Checking patch tests/roots/test-toctree/conf.py...
+warning: tests/roots/test-toctree/conf.py has type 100755, expected 100644
+Checking patch utils/__init__.py...
+warning: utils/__init__.py has type 100755, expected 100644
+Applied patch sphinx/domains/std.py cleanly.
+Applied patch sphinx/py.typed cleanly.
+Applied patch tests/__init__.py cleanly.
+Applied patch tests/roots/test-apidoc-pep420/a/b/e/__init__.py cleanly.
+Applied patch tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py cleanly.
+Applied patch tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py cleanly.
+Applied patch tests/roots/test-apidoc-toc/mypackage/__init__.py cleanly.
+Applied patch tests/roots/test-apidoc-toc/mypackage/resource/__init__.py cleanly.
+Applied patch tests/roots/test-builder-dirhtml/conf.py cleanly.
+Applied patch tests/roots/test-default_role/conf.py cleanly.
+Applied patch tests/roots/test-directives-raw/conf.py cleanly.
+Applied patch tests/roots/test-docutilsconf/conf.py cleanly.
+Applied patch tests/roots/test-docutilsconf/docutils.conf cleanly.
+Applied patch tests/roots/test-domain-py-xref-warning/conf.py cleanly.
+Applied patch tests/roots/test-ext-autodoc/bug2437/__init__.py cleanly.
+Applied patch tests/roots/test-ext-autosummary-recursive/package/__init__.py cleanly.
+Applied patch tests/roots/test-ext-autosummary-recursive/package/package/__init__.py cleanly.
+Applied patch tests/roots/test-ext-autosummary-recursive/package2/__init__.py cleanly.
+Applied patch tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py cleanly.
+Applied patch tests/roots/test-ext-math-simple/conf.py cleanly.
+Applied patch tests/roots/test-ext-math/conf.py cleanly.
+Applied patch tests/roots/test-gettext-template/index.rst cleanly.
+Applied patch tests/roots/test-glossary/conf.py cleanly.
+Applied patch tests/roots/test-html_assets/extra/.htaccess cleanly.
+Applied patch tests/roots/test-html_assets/extra/.htpasswd cleanly.
+Applied patch tests/roots/test-html_assets/extra/css/style.css cleanly.
+Applied patch tests/roots/test-html_assets/extra/index.rst cleanly.
+Applied patch tests/roots/test-html_assets/extra/subdir/.htaccess cleanly.
+Applied patch tests/roots/test-html_assets/extra/subdir/.htpasswd cleanly.
+Applied patch tests/roots/test-html_assets/static/.htaccess cleanly.
+Applied patch tests/roots/test-html_assets/static/.htpasswd cleanly.
+Applied patch tests/roots/test-html_assets/static/css/style.css cleanly.
+Applied patch tests/roots/test-html_assets/static/index.rst cleanly.
+Applied patch tests/roots/test-html_assets/static/js/custom.js cleanly.
+Applied patch tests/roots/test-html_assets/static/subdir/.htaccess cleanly.
+Applied patch tests/roots/test-html_assets/static/subdir/.htpasswd cleanly.
+Applied patch tests/roots/test-html_assets/subdir/_build/index.html cleanly.
+Applied patch tests/roots/test-html_scaled_image_link/conf.py cleanly.
+Applied patch tests/roots/test-html_style/_static/default.css cleanly.
+Applied patch tests/roots/test-images/conf.py cleanly.
+Applied patch tests/roots/test-index_on_title/conf.py cleanly.
+Applied patch tests/roots/test-inheritance/dummy/__init__.py cleanly.
+Applied patch tests/roots/test-latex-index/conf.py cleanly.
+Applied patch tests/roots/test-latex-labels/conf.py cleanly.
+Applied patch tests/roots/test-latex-table/conf.py cleanly.
+Applied patch tests/roots/test-latex-unicode/conf.py cleanly.
+Applied patch tests/roots/test-metadata/conf.py cleanly.
+Applied patch tests/roots/test-nested-enumerated-list/conf.py cleanly.
+Applied patch tests/roots/test-nested-tables/conf.py cleanly.
+Applied patch tests/roots/test-reST-code-block/conf.py cleanly.
+Applied patch tests/roots/test-roles-download/dummy.dat cleanly.
+Applied patch tests/roots/test-smartquotes/conf.py cleanly.
+Applied patch tests/roots/test-toctree-duplicated/conf.py cleanly.
+Applied patch tests/roots/test-toctree/conf.py cleanly.
+Applied patch utils/__init__.py cleanly.
+
+2026-12-01 10:06:35,329 - INFO - Git diff before:
+diff --git a/sphinx/domains/std.py b/sphinx/domains/std.py
+index c87217c56..bc6dde0b8 100755
+--- a/sphinx/domains/std.py
++++ b/sphinx/domains/std.py
+@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
+ 
+ 
+ # RE for option descriptions
+-option_desc_re = re.compile(r'((?:/|--|-|\+)?[^\s=[]+)(=?\s*.*)')
++option_desc_re = re.compile(r'((?:/|--|-|\+)?[^\s]+)(=?\s*.*)')
+ # RE for grammar tokens
+ token_re = re.compile(r'`(\w+)`', re.U)
+ 
+diff --git a/sphinx/py.typed b/sphinx/py.typed
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/__init__.py b/tests/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-pep420/a/b/e/__init__.py b/tests/roots/test-apidoc-pep420/a/b/e/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py b/tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py b/tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-toc/mypackage/__init__.py b/tests/roots/test-apidoc-toc/mypackage/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-toc/mypackage/resource/__init__.py b/tests/roots/test-apidoc-toc/mypackage/resource/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-builder-dirhtml/conf.py b/tests/roots/test-builder-dirhtml/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-default_role/conf.py b/tests/roots/test-default_role/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-directives-raw/conf.py b/tests/roots/test-directives-raw/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-docutilsconf/conf.py b/tests/roots/test-docutilsconf/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-docutilsconf/docutils.conf b/tests/roots/test-docutilsconf/docutils.conf
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-domain-py-xref-warning/conf.py b/tests/roots/test-domain-py-xref-warning/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autodoc/bug2437/__init__.py b/tests/roots/test-ext-autodoc/bug2437/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autosummary-recursive/package/__init__.py b/tests/roots/test-ext-autosummary-recursive/package/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autosummary-recursive/package/package/__init__.py b/tests/roots/test-ext-autosummary-recursive/package/package/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autosummary-recursive/package2/__init__.py b/tests/roots/test-ext-autosummary-recursive/package2/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py b/tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-math-simple/conf.py b/tests/roots/test-ext-math-simple/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-math/conf.py b/tests/roots/test-ext-math/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-gettext-template/index.rst b/tests/roots/test-gettext-template/index.rst
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-glossary/conf.py b/tests/roots/test-glossary/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/.htaccess b/tests/roots/test-html_assets/extra/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/.htpasswd b/tests/roots/test-html_assets/extra/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/css/style.css b/tests/roots/test-html_assets/extra/css/style.css
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/index.rst b/tests/roots/test-html_assets/extra/index.rst
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/subdir/.htaccess b/tests/roots/test-html_assets/extra/subdir/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/subdir/.htpasswd b/tests/roots/test-html_assets/extra/subdir/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/.htaccess b/tests/roots/test-html_assets/static/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/.htpasswd b/tests/roots/test-html_assets/static/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/css/style.css b/tests/roots/test-html_assets/static/css/style.css
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/index.rst b/tests/roots/test-html_assets/static/index.rst
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/js/custom.js b/tests/roots/test-html_assets/static/js/custom.js
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/subdir/.htaccess b/tests/roots/test-html_assets/static/subdir/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/subdir/.htpasswd b/tests/roots/test-html_assets/static/subdir/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/subdir/_build/index.html b/tests/roots/test-html_assets/subdir/_build/index.html
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_scaled_image_link/conf.py b/tests/roots/test-html_scaled_image_link/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_style/_static/default.css b/tests/roots/test-html_style/_static/default.css
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-images/conf.py b/tests/roots/test-images/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-index_on_title/conf.py b/tests/roots/test-index_on_title/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-inheritance/dummy/__init__.py b/tests/roots/test-inheritance/dummy/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-index/conf.py b/tests/roots/test-latex-index/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-labels/conf.py b/tests/roots/test-latex-labels/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-table/conf.py b/tests/roots/test-latex-table/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-unicode/conf.py b/tests/roots/test-latex-unicode/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-metadata/conf.py b/tests/roots/test-metadata/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-nested-enumerated-list/conf.py b/tests/roots/test-nested-enumerated-list/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-nested-tables/conf.py b/tests/roots/test-nested-tables/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-reST-code-block/conf.py b/tests/roots/test-reST-code-block/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-roles-download/dummy.dat b/tests/roots/test-roles-download/dummy.dat
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-smartquotes/conf.py b/tests/roots/test-smartquotes/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-toctree-duplicated/conf.py b/tests/roots/test-toctree-duplicated/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-toctree/conf.py b/tests/roots/test-toctree/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/utils/__init__.py b/utils/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+2026-12-01 10:06:35,329 - INFO - Eval script for sphinx-doc__sphinx-8506 written to logs/run_evaluation/sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sphinx-doc__sphinx-8506/eval.sh; copying to container...
+2026-12-01 10:06:38,991 - INFO - Test runtime: 3.62 seconds
+2026-12-01 10:06:38,991 - INFO - Test output for sphinx-doc__sphinx-8506 written to logs/run_evaluation/sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sphinx-doc__sphinx-8506/test_output.txt
+2026-12-01 10:06:39,035 - INFO - Git diff after:
+diff --git a/sphinx/domains/std.py b/sphinx/domains/std.py
+index c87217c56..bc6dde0b8 100755
+--- a/sphinx/domains/std.py
++++ b/sphinx/domains/std.py
+@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
+ 
+ 
+ # RE for option descriptions
+-option_desc_re = re.compile(r'((?:/|--|-|\+)?[^\s=[]+)(=?\s*.*)')
++option_desc_re = re.compile(r'((?:/|--|-|\+)?[^\s]+)(=?\s*.*)')
+ # RE for grammar tokens
+ token_re = re.compile(r'`(\w+)`', re.U)
+ 
+diff --git a/sphinx/py.typed b/sphinx/py.typed
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/__init__.py b/tests/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-pep420/a/b/e/__init__.py b/tests/roots/test-apidoc-pep420/a/b/e/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py b/tests/roots/test-apidoc-subpackage-in-toc/parent/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py b/tests/roots/test-apidoc-subpackage-in-toc/parent/child/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-toc/mypackage/__init__.py b/tests/roots/test-apidoc-toc/mypackage/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-apidoc-toc/mypackage/resource/__init__.py b/tests/roots/test-apidoc-toc/mypackage/resource/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-builder-dirhtml/conf.py b/tests/roots/test-builder-dirhtml/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-default_role/conf.py b/tests/roots/test-default_role/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-directives-raw/conf.py b/tests/roots/test-directives-raw/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-docutilsconf/conf.py b/tests/roots/test-docutilsconf/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-docutilsconf/docutils.conf b/tests/roots/test-docutilsconf/docutils.conf
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-domain-py-xref-warning/conf.py b/tests/roots/test-domain-py-xref-warning/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autodoc/bug2437/__init__.py b/tests/roots/test-ext-autodoc/bug2437/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autosummary-recursive/package/__init__.py b/tests/roots/test-ext-autosummary-recursive/package/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autosummary-recursive/package/package/__init__.py b/tests/roots/test-ext-autosummary-recursive/package/package/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-autosummary-recursive/package2/__init__.py b/tests/roots/test-ext-autosummary-recursive/package2/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py b/tests/roots/test-ext-doctest-with-autodoc/dir/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-math-simple/conf.py b/tests/roots/test-ext-math-simple/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-ext-math/conf.py b/tests/roots/test-ext-math/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-gettext-template/index.rst b/tests/roots/test-gettext-template/index.rst
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-glossary/conf.py b/tests/roots/test-glossary/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/.htaccess b/tests/roots/test-html_assets/extra/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/.htpasswd b/tests/roots/test-html_assets/extra/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/css/style.css b/tests/roots/test-html_assets/extra/css/style.css
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/index.rst b/tests/roots/test-html_assets/extra/index.rst
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/subdir/.htaccess b/tests/roots/test-html_assets/extra/subdir/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/extra/subdir/.htpasswd b/tests/roots/test-html_assets/extra/subdir/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/.htaccess b/tests/roots/test-html_assets/static/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/.htpasswd b/tests/roots/test-html_assets/static/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/css/style.css b/tests/roots/test-html_assets/static/css/style.css
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/index.rst b/tests/roots/test-html_assets/static/index.rst
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/js/custom.js b/tests/roots/test-html_assets/static/js/custom.js
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/subdir/.htaccess b/tests/roots/test-html_assets/static/subdir/.htaccess
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/static/subdir/.htpasswd b/tests/roots/test-html_assets/static/subdir/.htpasswd
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_assets/subdir/_build/index.html b/tests/roots/test-html_assets/subdir/_build/index.html
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_scaled_image_link/conf.py b/tests/roots/test-html_scaled_image_link/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-html_style/_static/default.css b/tests/roots/test-html_style/_static/default.css
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-images/conf.py b/tests/roots/test-images/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-index_on_title/conf.py b/tests/roots/test-index_on_title/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-inheritance/dummy/__init__.py b/tests/roots/test-inheritance/dummy/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-index/conf.py b/tests/roots/test-latex-index/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-labels/conf.py b/tests/roots/test-latex-labels/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-table/conf.py b/tests/roots/test-latex-table/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-latex-unicode/conf.py b/tests/roots/test-latex-unicode/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-metadata/conf.py b/tests/roots/test-metadata/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-nested-enumerated-list/conf.py b/tests/roots/test-nested-enumerated-list/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-nested-tables/conf.py b/tests/roots/test-nested-tables/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-reST-code-block/conf.py b/tests/roots/test-reST-code-block/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-roles-download/dummy.dat b/tests/roots/test-roles-download/dummy.dat
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-smartquotes/conf.py b/tests/roots/test-smartquotes/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-toctree-duplicated/conf.py b/tests/roots/test-toctree-duplicated/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/tests/roots/test-toctree/conf.py b/tests/roots/test-toctree/conf.py
+deleted file mode 100755
+index e69de29bb..000000000
+diff --git a/utils/__init__.py b/utils/__init__.py
+deleted file mode 100755
+index e69de29bb..000000000
+2026-12-01 10:06:39,035 - INFO - Grading answer for sphinx-doc__sphinx-8506...
+2026-12-01 10:06:39,041 - INFO - report: {'sphinx-doc__sphinx-8506': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_domain_std.py::test_cmd_option_starting_with_bracket']}, 'PASS_TO_PASS': {'success': ['tests/test_domain_std.py::test_process_doc_handle_figure_caption', 'tests/test_domain_std.py::test_process_doc_handle_table_title', 'tests/test_domain_std.py::test_get_full_qualified_name', 'tests/test_domain_std.py::test_glossary', 'tests/test_domain_std.py::test_glossary_warning', 'tests/test_domain_std.py::test_glossary_comment', 'tests/test_domain_std.py::test_glossary_comment2', 'tests/test_domain_std.py::test_glossary_sorted', 'tests/test_domain_std.py::test_glossary_alphanumeric', 'tests/test_domain_std.py::test_glossary_conflicted_labels', 'tests/test_domain_std.py::test_cmdoption', 'tests/test_domain_std.py::test_multiple_cmdoptions', 'tests/test_domain_std.py::test_disabled_docref'], 'failure': ['tests/test_domain_std.py::test_cmd_option_with_optional_value']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8506: resolved: False
+2026-12-01 10:06:39,041 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01...
+2026-12-01 10:06:54,176 - INFO - Container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:06:54,176 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01...
+2026-12-01 10:06:54,234 - INFO - Container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__selective_stale__seed20261119__a01 removed successfully.

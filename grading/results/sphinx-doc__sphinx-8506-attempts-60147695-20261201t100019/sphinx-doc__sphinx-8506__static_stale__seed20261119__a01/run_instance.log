@@ -1,0 +1,45 @@
+2026-12-01 10:06:06,123 - INFO - Creating container for sphinx-doc__sphinx-8506...
+2026-12-01 10:06:14,977 - INFO - Container for sphinx-doc__sphinx-8506 created: a5eecea16498ad50f651c1cd38d1d739998109697702cc03a3915fdbed1e5d6e
+2026-12-01 10:06:15,080 - INFO - Container for sphinx-doc__sphinx-8506 started: a5eecea16498ad50f651c1cd38d1d739998109697702cc03a3915fdbed1e5d6e
+2026-12-01 10:06:15,080 - INFO - Intermediate patch for sphinx-doc__sphinx-8506 written to logs/run_evaluation/sphinx-doc__sphinx-8506__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sphinx-doc__sphinx-8506/patch.diff, now applying to container...
+2026-12-01 10:06:15,159 - INFO - >>>>> Applied Patch:
+Checking patch sphinx/domains/std.py...
+warning: sphinx/domains/std.py has type 100755, expected 100644
+Applied patch sphinx/domains/std.py cleanly.
+
+2026-12-01 10:06:15,373 - INFO - Git diff before:
+diff --git a/sphinx/domains/std.py b/sphinx/domains/std.py
+index c87217c56..5d4fdeb75 100755
+--- a/sphinx/domains/std.py
++++ b/sphinx/domains/std.py
+@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
+ 
+ 
+ # RE for option descriptions
+-option_desc_re = re.compile(r'((?:/|--|-|\+)?[^\s=[]+)(=?\s*.*)')
++option_desc_re = re.compile(r'(.+?)(=?\s*.*)')
+ # RE for grammar tokens
+ token_re = re.compile(r'`(\w+)`', re.U)
+2026-12-01 10:06:15,373 - INFO - Eval script for sphinx-doc__sphinx-8506 written to logs/run_evaluation/sphinx-doc__sphinx-8506__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sphinx-doc__sphinx-8506/eval.sh; copying to container...
+2026-12-01 10:06:19,096 - INFO - Test runtime: 3.68 seconds
+2026-12-01 10:06:19,096 - INFO - Test output for sphinx-doc__sphinx-8506 written to logs/run_evaluation/sphinx-doc__sphinx-8506__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sphinx-doc__sphinx-8506/test_output.txt
+2026-12-01 10:06:19,138 - INFO - Git diff after:
+diff --git a/sphinx/domains/std.py b/sphinx/domains/std.py
+index c87217c56..5d4fdeb75 100755
+--- a/sphinx/domains/std.py
++++ b/sphinx/domains/std.py
+@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
+ 
+ 
+ # RE for option descriptions
+-option_desc_re = re.compile(r'((?:/|--|-|\+)?[^\s=[]+)(=?\s*.*)')
++option_desc_re = re.compile(r'(.+?)(=?\s*.*)')
+ # RE for grammar tokens
+ token_re = re.compile(r'`(\w+)`', re.U)
+2026-12-01 10:06:19,138 - INFO - Grading answer for sphinx-doc__sphinx-8506...
+2026-12-01 10:06:19,145 - INFO - report: {'sphinx-doc__sphinx-8506': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_domain_std.py::test_cmd_option_starting_with_bracket']}, 'PASS_TO_PASS': {'success': ['tests/test_domain_std.py::test_process_doc_handle_figure_caption', 'tests/test_domain_std.py::test_process_doc_handle_table_title', 'tests/test_domain_std.py::test_get_full_qualified_name', 'tests/test_domain_std.py::test_glossary', 'tests/test_domain_std.py::test_glossary_warning', 'tests/test_domain_std.py::test_glossary_comment', 'tests/test_domain_std.py::test_glossary_comment2', 'tests/test_domain_std.py::test_glossary_sorted', 'tests/test_domain_std.py::test_glossary_alphanumeric', 'tests/test_domain_std.py::test_glossary_conflicted_labels', 'tests/test_domain_std.py::test_disabled_docref'], 'failure': ['tests/test_domain_std.py::test_cmd_option_with_optional_value', 'tests/test_domain_std.py::test_cmdoption', 'tests/test_domain_std.py::test_multiple_cmdoptions']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-8506: resolved: False
+2026-12-01 10:06:19,146 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__static_stale__seed20261119__a01...
+2026-12-01 10:06:34,347 - INFO - Container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:06:34,347 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__static_stale__seed20261119__a01...
+2026-12-01 10:06:34,410 - INFO - Container sweb.eval.sphinx-doc__sphinx-8506.sphinx-doc__sphinx-8506__static_stale__seed20261119__a01 removed successfully.
