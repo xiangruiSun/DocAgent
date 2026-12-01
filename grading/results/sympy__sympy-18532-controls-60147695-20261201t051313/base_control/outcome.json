@@ -1,0 +1,70 @@
+{
+  "name": "base_control",
+  "run_id": "base-sympy__sympy-18532-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_sizeof",
+          "test_atoms"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_alignof",
+          "test_CommaOperator",
+          "test_goto_Label",
+          "test_PreDecrement",
+          "test_PostDecrement",
+          "test_PreIncrement",
+          "test_PostIncrement",
+          "test_struct",
+          "test__aresame",
+          "test_structure",
+          "test_equality",
+          "test_matches_basic",
+          "test_has",
+          "test_subs",
+          "test_subs_with_unicode_symbols",
+          "test_free_symbols_empty",
+          "test_doit",
+          "test_S",
+          "test_xreplace",
+          "test_preorder_traversal",
+          "test_sorted_args",
+          "test_call",
+          "test_rewrite",
+          "test_literal_evalf_is_number_is_zero_is_comparable",
+          "test_as_Basic",
+          "test_atomic",
+          "test_as_dummy",
+          "test_canonical_variables"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:21:12,873 - INFO - Skipping model patch for sympy__sympy-18532 (--no-patch mode)",
+    "2026-12-01 05:21:15,964 - INFO - Test runtime: 2.77 seconds"
+  ],
+  "elapsed_s": 19.1
+}

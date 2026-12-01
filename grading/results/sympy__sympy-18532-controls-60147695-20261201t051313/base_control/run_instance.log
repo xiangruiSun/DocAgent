@@ -1,0 +1,18 @@
+2026-12-01 05:21:12,200 - INFO - Creating container for sympy__sympy-18532...
+2026-12-01 05:21:12,790 - INFO - Container for sympy__sympy-18532 created: c9c84ad3688ec4b18f3a58e452f48bfd49b727c225a11b04844d2512fe3e61b3
+2026-12-01 05:21:12,873 - INFO - Container for sympy__sympy-18532 started: c9c84ad3688ec4b18f3a58e452f48bfd49b727c225a11b04844d2512fe3e61b3
+2026-12-01 05:21:12,873 - INFO - Skipping model patch for sympy__sympy-18532 (--no-patch mode)
+2026-12-01 05:21:13,154 - INFO - Git diff before:
+
+2026-12-01 05:21:13,154 - INFO - Eval script for sympy__sympy-18532 written to logs/run_evaluation/base-sympy__sympy-18532-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-18532/eval.sh; copying to container...
+2026-12-01 05:21:15,964 - INFO - Test runtime: 2.77 seconds
+2026-12-01 05:21:15,964 - INFO - Test output for sympy__sympy-18532 written to logs/run_evaluation/base-sympy__sympy-18532-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-18532/test_output.txt
+2026-12-01 05:21:16,002 - INFO - Git diff after:
+
+2026-12-01 05:21:16,002 - INFO - Grading answer for sympy__sympy-18532...
+2026-12-01 05:21:16,004 - INFO - report: {'sympy__sympy-18532': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_sizeof', 'test_atoms']}, 'PASS_TO_PASS': {'success': ['test_alignof', 'test_CommaOperator', 'test_goto_Label', 'test_PreDecrement', 'test_PostDecrement', 'test_PreIncrement', 'test_PostIncrement', 'test_struct', 'test__aresame', 'test_structure', 'test_equality', 'test_matches_basic', 'test_has', 'test_subs', 'test_subs_with_unicode_symbols', 'test_free_symbols_empty', 'test_doit', 'test_S', 'test_xreplace', 'test_preorder_traversal', 'test_sorted_args', 'test_call', 'test_rewrite', 'test_literal_evalf_is_number_is_zero_is_comparable', 'test_as_Basic', 'test_atomic', 'test_as_dummy', 'test_canonical_variables'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-18532: resolved: False
+2026-12-01 05:21:16,004 - INFO - Attempting to stop container sweb.eval.sympy__sympy-18532.base-sympy__sympy-18532-controls-60147695-20261201t051313...
+2026-12-01 05:21:31,148 - INFO - Container sweb.eval.sympy__sympy-18532.base-sympy__sympy-18532-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:21:31,148 - INFO - Attempting to remove container sweb.eval.sympy__sympy-18532.base-sympy__sympy-18532-controls-60147695-20261201t051313...
+2026-12-01 05:21:31,289 - INFO - Container sweb.eval.sympy__sympy-18532.base-sympy__sympy-18532-controls-60147695-20261201t051313 removed successfully.
