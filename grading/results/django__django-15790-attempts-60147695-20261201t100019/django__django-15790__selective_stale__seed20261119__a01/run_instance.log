@@ -1,0 +1,71 @@
+2026-12-01 10:05:03,444 - INFO - Creating container for django__django-15790...
+2026-12-01 10:05:03,476 - INFO - Container for django__django-15790 created: b8a00d3980cf15c62582c6246b4924d2010c955cc527f38990ca54a0df46e5e6
+2026-12-01 10:05:03,555 - INFO - Container for django__django-15790 started: b8a00d3980cf15c62582c6246b4924d2010c955cc527f38990ca54a0df46e5e6
+2026-12-01 10:05:03,556 - INFO - Intermediate patch for django__django-15790 written to logs/run_evaluation/django__django-15790__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-15790/patch.diff, now applying to container...
+2026-12-01 10:05:03,625 - INFO - >>>>> Applied Patch:
+Checking patch django/core/checks/templates.py...
+warning: django/core/checks/templates.py has type 100755, expected 100644
+Applied patch django/core/checks/templates.py cleanly.
+
+2026-12-01 10:05:04,178 - INFO - Git diff before:
+diff --git a/django/core/checks/templates.py b/django/core/checks/templates.py
+index 5214276987..b9b7d1b2ab 100755
+--- a/django/core/checks/templates.py
++++ b/django/core/checks/templates.py
+@@ -52,13 +52,19 @@ def check_for_template_tags_with_the_same_name(app_configs, **kwargs):
+     errors = []
+     libraries = defaultdict(list)
+ 
++    # Collect custom libraries from OPTIONS
++    all_custom_libraries = set()
+     for conf in settings.TEMPLATES:
+         custom_libraries = conf.get("OPTIONS", {}).get("libraries", {})
+         for module_name, module_path in custom_libraries.items():
+             libraries[module_name].append(module_path)
++            all_custom_libraries.add(module_name)
+ 
++    # Collect discovered template tag modules, but exclude those that are explicitly defined as custom
+     for module_name, module_path in get_template_tag_modules():
+-        libraries[module_name].append(module_path)
++        # Only add discovered libraries if they're not explicitly defined in OPTIONS
++        if module_name not in all_custom_libraries:
++            libraries[module_name].append(module_path)
+ 
+     for library_name, items in libraries.items():
+         if len(items) > 1:
+2026-12-01 10:05:04,179 - INFO - Eval script for django__django-15790 written to logs/run_evaluation/django__django-15790__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-15790/eval.sh; copying to container...
+2026-12-01 10:05:08,854 - INFO - Test runtime: 4.64 seconds
+2026-12-01 10:05:08,855 - INFO - Test output for django__django-15790 written to logs/run_evaluation/django__django-15790__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-15790/test_output.txt
+2026-12-01 10:05:08,902 - INFO - Git diff after:
+diff --git a/django/core/checks/templates.py b/django/core/checks/templates.py
+index 5214276987..b9b7d1b2ab 100755
+--- a/django/core/checks/templates.py
++++ b/django/core/checks/templates.py
+@@ -52,13 +52,19 @@ def check_for_template_tags_with_the_same_name(app_configs, **kwargs):
+     errors = []
+     libraries = defaultdict(list)
+ 
++    # Collect custom libraries from OPTIONS
++    all_custom_libraries = set()
+     for conf in settings.TEMPLATES:
+         custom_libraries = conf.get("OPTIONS", {}).get("libraries", {})
+         for module_name, module_path in custom_libraries.items():
+             libraries[module_name].append(module_path)
++            all_custom_libraries.add(module_name)
+ 
++    # Collect discovered template tag modules, but exclude those that are explicitly defined as custom
+     for module_name, module_path in get_template_tag_modules():
+-        libraries[module_name].append(module_path)
++        # Only add discovered libraries if they're not explicitly defined in OPTIONS
++        if module_name not in all_custom_libraries:
++            libraries[module_name].append(module_path)
+ 
+     for library_name, items in libraries.items():
+         if len(items) > 1:
+2026-12-01 10:05:08,902 - INFO - Grading answer for django__django-15790...
+2026-12-01 10:05:08,908 - INFO - report: {'django__django-15790': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_template_tags_same_library_in_installed_apps_libraries (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)'], 'failure': []}, 'PASS_TO_PASS': {'success': ['Error if template loaders are specified and APP_DIRS is True.', 'test_app_dirs_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)', 'test_loaders_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)', 'test_string_if_invalid_both_are_strings (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_string_if_invalid_first_is_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_string_if_invalid_not_specified (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_string_if_invalid_not_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_template_tags_with_different_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_different_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_same_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_same_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)'], 'failure': ['test_template_tags_with_same_library_name_and_module_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15790: resolved: False
+2026-12-01 10:05:08,908 - INFO - Attempting to stop container sweb.eval.django__django-15790.django__django-15790__selective_stale__seed20261119__a01...
+2026-12-01 10:05:24,068 - INFO - Container sweb.eval.django__django-15790.django__django-15790__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:05:24,068 - INFO - Attempting to remove container sweb.eval.django__django-15790.django__django-15790__selective_stale__seed20261119__a01...
+2026-12-01 10:05:24,138 - INFO - Container sweb.eval.django__django-15790.django__django-15790__selective_stale__seed20261119__a01 removed successfully.

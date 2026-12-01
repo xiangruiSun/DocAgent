@@ -1,0 +1,54 @@
+{
+  "name": "django__django-15790__selective_stale__seed20261119__a01",
+  "run_id": "django__django-15790__selective_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__selective_stale",
+  "arm": "selective_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_template_tags_same_library_in_installed_apps_libraries (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "Error if template loaders are specified and APP_DIRS is True.",
+          "test_app_dirs_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)",
+          "test_loaders_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)",
+          "test_string_if_invalid_both_are_strings (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_string_if_invalid_first_is_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_string_if_invalid_not_specified (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_string_if_invalid_not_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)",
+          "test_template_tags_with_different_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_different_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_same_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)",
+          "test_template_tags_with_same_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)"
+        ],
+        "failure": [
+          "test_template_tags_with_same_library_name_and_module_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)"
+        ]
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:05:03,625 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:05:08,854 - INFO - Test runtime: 4.64 seconds"
+  ],
+  "elapsed_s": 21.4
+}

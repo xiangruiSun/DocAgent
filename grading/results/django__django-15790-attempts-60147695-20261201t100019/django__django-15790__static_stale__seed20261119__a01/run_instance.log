@@ -1,0 +1,84 @@
+2026-12-01 10:04:41,119 - INFO - Creating container for django__django-15790...
+2026-12-01 10:04:42,136 - INFO - Container for django__django-15790 created: a5a4b9803a840a2fa845daea8004a9f246c27a88c7b98adea4dab9847acbf4e0
+2026-12-01 10:04:42,222 - INFO - Container for django__django-15790 started: a5a4b9803a840a2fa845daea8004a9f246c27a88c7b98adea4dab9847acbf4e0
+2026-12-01 10:04:42,222 - INFO - Intermediate patch for django__django-15790 written to logs/run_evaluation/django__django-15790__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15790/patch.diff, now applying to container...
+2026-12-01 10:04:42,294 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:11: trailing whitespace.
+    
+Checking patch django/core/checks/templates.py...
+warning: django/core/checks/templates.py has type 100755, expected 100644
+Applied patch django/core/checks/templates.py cleanly.
+warning: 1 line adds whitespace errors.
+
+2026-12-01 10:04:42,859 - INFO - Git diff before:
+diff --git a/django/core/checks/templates.py b/django/core/checks/templates.py
+index 5214276987..173d9d38f6 100755
+--- a/django/core/checks/templates.py
++++ b/django/core/checks/templates.py
+@@ -52,16 +52,25 @@ def check_for_template_tags_with_the_same_name(app_configs, **kwargs):
+     errors = []
+     libraries = defaultdict(list)
+ 
++    # Track which libraries come from OPTIONS vs discovered modules
++    options_libraries = {}
++    
+     for conf in settings.TEMPLATES:
+         custom_libraries = conf.get("OPTIONS", {}).get("libraries", {})
+         for module_name, module_path in custom_libraries.items():
+             libraries[module_name].append(module_path)
++            options_libraries[module_name] = module_path
+ 
++    # Add discovered libraries
+     for module_name, module_path in get_template_tag_modules():
+         libraries[module_name].append(module_path)
+ 
++    # Check for actual duplicates (not just same names from different sources)
+     for library_name, items in libraries.items():
+         if len(items) > 1:
++            # If all items are the same (i.e., same path), it's not a real duplicate
++            if len(set(items)) == 1:
++                continue
+             errors.append(
+                 Error(
+                     E003.msg.format(
+2026-12-01 10:04:42,859 - INFO - Eval script for django__django-15790 written to logs/run_evaluation/django__django-15790__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15790/eval.sh; copying to container...
+2026-12-01 10:04:47,561 - INFO - Test runtime: 4.66 seconds
+2026-12-01 10:04:47,562 - INFO - Test output for django__django-15790 written to logs/run_evaluation/django__django-15790__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15790/test_output.txt
+2026-12-01 10:04:47,609 - INFO - Git diff after:
+diff --git a/django/core/checks/templates.py b/django/core/checks/templates.py
+index 5214276987..173d9d38f6 100755
+--- a/django/core/checks/templates.py
++++ b/django/core/checks/templates.py
+@@ -52,16 +52,25 @@ def check_for_template_tags_with_the_same_name(app_configs, **kwargs):
+     errors = []
+     libraries = defaultdict(list)
+ 
++    # Track which libraries come from OPTIONS vs discovered modules
++    options_libraries = {}
++    
+     for conf in settings.TEMPLATES:
+         custom_libraries = conf.get("OPTIONS", {}).get("libraries", {})
+         for module_name, module_path in custom_libraries.items():
+             libraries[module_name].append(module_path)
++            options_libraries[module_name] = module_path
+ 
++    # Add discovered libraries
+     for module_name, module_path in get_template_tag_modules():
+         libraries[module_name].append(module_path)
+ 
++    # Check for actual duplicates (not just same names from different sources)
+     for library_name, items in libraries.items():
+         if len(items) > 1:
++            # If all items are the same (i.e., same path), it's not a real duplicate
++            if len(set(items)) == 1:
++                continue
+             errors.append(
+                 Error(
+                     E003.msg.format(
+2026-12-01 10:04:47,609 - INFO - Grading answer for django__django-15790...
+2026-12-01 10:04:47,615 - INFO - report: {'django__django-15790': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_template_tags_same_library_in_installed_apps_libraries (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)'], 'failure': []}, 'PASS_TO_PASS': {'success': ['Error if template loaders are specified and APP_DIRS is True.', 'test_app_dirs_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)', 'test_loaders_removed (check_framework.test_templates.CheckTemplateSettingsAppDirsTest)', 'test_string_if_invalid_both_are_strings (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_string_if_invalid_first_is_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_string_if_invalid_not_specified (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_string_if_invalid_not_string (check_framework.test_templates.CheckTemplateStringIfInvalidTest)', 'test_template_tags_with_different_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_different_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_same_library_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_same_library_name_and_module_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)', 'test_template_tags_with_same_name (check_framework.test_templates.CheckTemplateTagLibrariesWithSameName)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15790: resolved: True
+2026-12-01 10:04:47,615 - INFO - Attempting to stop container sweb.eval.django__django-15790.django__django-15790__static_stale__seed20261119__a01...
+2026-12-01 10:05:02,765 - INFO - Container sweb.eval.django__django-15790.django__django-15790__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:05:02,765 - INFO - Attempting to remove container sweb.eval.django__django-15790.django__django-15790__static_stale__seed20261119__a01...
+2026-12-01 10:05:02,841 - INFO - Container sweb.eval.django__django-15790.django__django-15790__static_stale__seed20261119__a01 removed successfully.
