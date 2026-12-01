@@ -1,0 +1,18 @@
+2026-12-01 05:21:58,258 - INFO - Creating container for sympy__sympy-15678...
+2026-12-01 05:21:58,363 - INFO - Container for sympy__sympy-15678 created: 06572727e3043f08ba8c6cd983773616a1bb7523e8e52046a4cad44e554e3cf8
+2026-12-01 05:21:58,480 - INFO - Container for sympy__sympy-15678 started: 06572727e3043f08ba8c6cd983773616a1bb7523e8e52046a4cad44e554e3cf8
+2026-12-01 05:21:58,480 - INFO - Skipping model patch for sympy__sympy-15678 (--no-patch mode)
+2026-12-01 05:21:58,832 - INFO - Git diff before:
+
+2026-12-01 05:21:58,833 - INFO - Eval script for sympy__sympy-15678 written to logs/run_evaluation/base-sympy__sympy-15678-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-15678/eval.sh; copying to container...
+2026-12-01 05:22:08,967 - INFO - Test runtime: 10.09 seconds
+2026-12-01 05:22:08,968 - INFO - Test output for sympy__sympy-15678 written to logs/run_evaluation/base-sympy__sympy-15678-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-15678/test_output.txt
+2026-12-01 05:22:09,016 - INFO - Git diff after:
+
+2026-12-01 05:22:09,016 - INFO - Grading answer for sympy__sympy-15678...
+2026-12-01 05:22:09,018 - INFO - report: {'sympy__sympy-15678': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_idiff']}, 'PASS_TO_PASS': {'success': ['test_intersection', 'test_convex_hull', 'test_centroid'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-15678: resolved: False
+2026-12-01 05:22:09,018 - INFO - Attempting to stop container sweb.eval.sympy__sympy-15678.base-sympy__sympy-15678-controls-60147695-20261201t051313...
+2026-12-01 05:22:24,144 - INFO - Container sweb.eval.sympy__sympy-15678.base-sympy__sympy-15678-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:22:24,144 - INFO - Attempting to remove container sweb.eval.sympy__sympy-15678.base-sympy__sympy-15678-controls-60147695-20261201t051313...
+2026-12-01 05:22:24,201 - INFO - Container sweb.eval.sympy__sympy-15678.base-sympy__sympy-15678-controls-60147695-20261201t051313 removed successfully.
