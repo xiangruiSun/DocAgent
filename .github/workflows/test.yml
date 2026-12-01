@@ -2,6 +2,9 @@ name: Test
 
 on:
   push:
+    # Grading branches are main plus request files. Testing each one would put six jobs per
+    # branch in front of the grading jobs during a full run.
+    branches-ignore: ["grading/**"]
   pull_request:
 
 jobs:
