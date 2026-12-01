@@ -1,0 +1,50 @@
+{
+  "request_id": "psf__requests-2674-controls-60147695-20261201t051313",
+  "instance_id": "psf__requests-2674",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15982,
+    "MemAvailable": 14919
+  },
+  "disk_free_gb_start": 70.6,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000245",
+  "github_run": "46581370728",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.psf_1776_requests-2674:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.psf_1776_requests-2674:latest",
+  "image_pull_s": 8.2,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.psf_1776_requests-2674@sha256:0b80f823b65adecd8d8e26c139d636260de360e4676db18030925650dc22cca8\"] sha256:0b80f823b65adecd8d8e26c139d636260de360e4676db18030925650dc22cca8",
+  "items": {
+    "base_control": {
+      "run_id": "base-psf__requests-2674-controls-60147695-20261201t051313",
+      "elapsed_s": 38.9,
+      "error": null,
+      "resolved": false
+    },
+    "gold_control": {
+      "run_id": "gold-psf__requests-2674-controls-60147695-20261201t051313",
+      "elapsed_s": 32.6,
+      "error": null,
+      "resolved": false
+    }
+  },
+  "elapsed_s": 81.4,
+  "memory_mb_end": {
+    "MemTotal": 15982,
+    "MemAvailable": 14755
+  },
+  "disk_free_gb_end": 69.0,
+  "finished_at": "2026-12-01T05:19:31Z"
+}
