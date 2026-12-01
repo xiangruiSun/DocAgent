@@ -1,0 +1,18 @@
+2026-12-01 05:16:06,234 - INFO - Creating container for django__django-14672...
+2026-12-01 05:16:15,173 - INFO - Container for django__django-14672 created: 90d2b1b1ec0e3d4f3194038e4422c841f5f4768a3a56aea2bfc3817e5bab77e3
+2026-12-01 05:16:15,272 - INFO - Container for django__django-14672 started: 90d2b1b1ec0e3d4f3194038e4422c841f5f4768a3a56aea2bfc3817e5bab77e3
+2026-12-01 05:16:15,272 - INFO - Skipping model patch for django__django-14672 (--no-patch mode)
+2026-12-01 05:16:15,963 - INFO - Git diff before:
+
+2026-12-01 05:16:15,963 - INFO - Eval script for django__django-14672 written to logs/run_evaluation/base-django__django-14672-controls-60147695-20261201t051313/base-control-no-patch/django__django-14672/eval.sh; copying to container...
+2026-12-01 05:16:21,419 - INFO - Test runtime: 5.41 seconds
+2026-12-01 05:16:21,420 - INFO - Test output for django__django-14672 written to logs/run_evaluation/base-django__django-14672-controls-60147695-20261201t051313/base-control-no-patch/django__django-14672/test_output.txt
+2026-12-01 05:16:21,471 - INFO - Git diff after:
+
+2026-12-01 05:16:21,471 - INFO - Grading answer for django__django-14672...
+2026-12-01 05:16:21,695 - INFO - report: {'django__django-14672': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': False, 'resolved': False, 'infra_failure': False}}
+Result for django__django-14672: resolved: False
+2026-12-01 05:16:21,696 - INFO - Attempting to stop container sweb.eval.django__django-14672.base-django__django-14672-controls-60147695-20261201t051313...
+2026-12-01 05:16:36,852 - INFO - Container sweb.eval.django__django-14672.base-django__django-14672-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:16:36,852 - INFO - Attempting to remove container sweb.eval.django__django-14672.base-django__django-14672-controls-60147695-20261201t051313...
+2026-12-01 05:16:36,927 - INFO - Container sweb.eval.django__django-14672.base-django__django-14672-controls-60147695-20261201t051313 removed successfully.
