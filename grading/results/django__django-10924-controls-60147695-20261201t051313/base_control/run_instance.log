@@ -1,0 +1,18 @@
+2026-12-01 05:22:18,852 - INFO - Creating container for django__django-10924...
+2026-12-01 05:22:22,247 - INFO - Container for django__django-10924 created: e8b6752ad37236567362e25391fd53399d1185b7dba0967080aa043d3e8aca51
+2026-12-01 05:22:22,430 - INFO - Container for django__django-10924 started: e8b6752ad37236567362e25391fd53399d1185b7dba0967080aa043d3e8aca51
+2026-12-01 05:22:22,430 - INFO - Skipping model patch for django__django-10924 (--no-patch mode)
+2026-12-01 05:22:23,196 - INFO - Git diff before:
+
+2026-12-01 05:22:23,196 - INFO - Eval script for django__django-10924 written to logs/run_evaluation/base-django__django-10924-controls-60147695-20261201t051313/base-control-no-patch/django__django-10924/eval.sh; copying to container...
+2026-12-01 05:22:29,477 - INFO - Test runtime: 6.23 seconds
+2026-12-01 05:22:29,478 - INFO - Test output for django__django-10924 written to logs/run_evaluation/base-django__django-10924-controls-60147695-20261201t051313/base-control-no-patch/django__django-10924/test_output.txt
+2026-12-01 05:22:29,539 - INFO - Git diff after:
+
+2026-12-01 05:22:29,539 - INFO - Grading answer for django__django-10924...
+2026-12-01 05:22:29,545 - INFO - report: {'django__django-10924': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_callable_path (model_fields.test_filepathfield.FilePathFieldTests)']}, 'PASS_TO_PASS': {'success': ['test_path (model_fields.test_filepathfield.FilePathFieldTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-10924: resolved: False
+2026-12-01 05:22:29,545 - INFO - Attempting to stop container sweb.eval.django__django-10924.base-django__django-10924-controls-60147695-20261201t051313...
+2026-12-01 05:22:44,692 - INFO - Container sweb.eval.django__django-10924.base-django__django-10924-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:22:44,693 - INFO - Attempting to remove container sweb.eval.django__django-10924.base-django__django-10924-controls-60147695-20261201t051313...
+2026-12-01 05:22:44,750 - INFO - Container sweb.eval.django__django-10924.base-django__django-10924-controls-60147695-20261201t051313 removed successfully.
