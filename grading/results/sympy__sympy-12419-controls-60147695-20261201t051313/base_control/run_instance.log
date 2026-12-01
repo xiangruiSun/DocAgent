@@ -1,0 +1,18 @@
+2026-12-01 05:20:21,538 - INFO - Creating container for sympy__sympy-12419...
+2026-12-01 05:20:24,593 - INFO - Container for sympy__sympy-12419 created: 74f24bd5229047e16e818a5524942a72a445730d924381221e4d17453965de6d
+2026-12-01 05:20:24,714 - INFO - Container for sympy__sympy-12419 started: 74f24bd5229047e16e818a5524942a72a445730d924381221e4d17453965de6d
+2026-12-01 05:20:24,714 - INFO - Skipping model patch for sympy__sympy-12419 (--no-patch mode)
+2026-12-01 05:20:24,998 - INFO - Git diff before:
+
+2026-12-01 05:20:24,999 - INFO - Eval script for sympy__sympy-12419 written to logs/run_evaluation/base-sympy__sympy-12419-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-12419/eval.sh; copying to container...
+2026-12-01 05:20:28,919 - INFO - Test runtime: 3.87 seconds
+2026-12-01 05:20:28,920 - INFO - Test output for sympy__sympy-12419 written to logs/run_evaluation/base-sympy__sympy-12419-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-12419/test_output.txt
+2026-12-01 05:20:28,970 - INFO - Git diff after:
+
+2026-12-01 05:20:28,970 - INFO - Grading answer for sympy__sympy-12419...
+2026-12-01 05:20:28,972 - INFO - report: {'sympy__sympy-12419': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_Identity']}, 'PASS_TO_PASS': {'success': ['test_shape', 'test_matexpr', 'test_subs', 'test_ZeroMatrix', 'test_ZeroMatrix_doit', 'test_Identity_doit', 'test_addition', 'test_multiplication', 'test_MatPow', 'test_MatrixSymbol', 'test_dense_conversion', 'test_free_symbols', 'test_zero_matmul', 'test_matadd_simplify', 'test_matmul_simplify', 'test_invariants', 'test_indexing', 'test_single_indexing', 'test_MatrixElement_commutative', 'test_MatrixSymbol_determinant', 'test_MatrixElement_diff', 'test_MatrixElement_doit', 'test_identity_powers', 'test_Zero_power', 'test_matrixelement_diff'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-12419: resolved: False
+2026-12-01 05:20:28,972 - INFO - Attempting to stop container sweb.eval.sympy__sympy-12419.base-sympy__sympy-12419-controls-60147695-20261201t051313...
+2026-12-01 05:20:44,094 - INFO - Container sweb.eval.sympy__sympy-12419.base-sympy__sympy-12419-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:20:44,094 - INFO - Attempting to remove container sweb.eval.sympy__sympy-12419.base-sympy__sympy-12419-controls-60147695-20261201t051313...
+2026-12-01 05:20:44,147 - INFO - Container sweb.eval.sympy__sympy-12419.base-sympy__sympy-12419-controls-60147695-20261201t051313 removed successfully.
