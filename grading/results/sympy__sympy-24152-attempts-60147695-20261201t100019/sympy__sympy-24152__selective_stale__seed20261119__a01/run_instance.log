@@ -1,0 +1,57 @@
+2026-12-01 10:10:42,383 - INFO - Creating container for sympy__sympy-24152...
+2026-12-01 10:10:42,407 - INFO - Container for sympy__sympy-24152 created: fcb533b2b2376ec8a2d938fa3879c3602d888ad1145bdf5a30923e0dbc8a1505
+2026-12-01 10:10:42,476 - INFO - Container for sympy__sympy-24152 started: fcb533b2b2376ec8a2d938fa3879c3602d888ad1145bdf5a30923e0dbc8a1505
+2026-12-01 10:10:42,476 - INFO - Intermediate patch for sympy__sympy-24152 written to logs/run_evaluation/sympy__sympy-24152__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-24152/patch.diff, now applying to container...
+2026-12-01 10:10:42,538 - INFO - >>>>> Applied Patch:
+Checking patch sympy/physics/quantum/tensorproduct.py...
+warning: sympy/physics/quantum/tensorproduct.py has type 100755, expected 100644
+Applied patch sympy/physics/quantum/tensorproduct.py cleanly.
+
+2026-12-01 10:10:42,844 - INFO - Git diff before:
+diff --git a/sympy/physics/quantum/tensorproduct.py b/sympy/physics/quantum/tensorproduct.py
+index 78accaf295..27b2df132e 100755
+--- a/sympy/physics/quantum/tensorproduct.py
++++ b/sympy/physics/quantum/tensorproduct.py
+@@ -246,9 +246,10 @@ def _eval_expand_tensorproduct(self, **hints):
+             if isinstance(args[i], Add):
+                 for aa in args[i].args:
+                     tp = TensorProduct(*args[:i] + (aa,) + args[i + 1:])
+-                    if isinstance(tp, TensorProduct):
+-                        tp = tp._eval_expand_tensorproduct()
+-                    add_args.append(tp)
++                    c_part, nc_part = tp.args_cnc()
++                    if len(nc_part) == 1 and isinstance(nc_part[0], TensorProduct):
++                        nc_part = (nc_part[0]._eval_expand_tensorproduct(), )
++                    add_args.append(Mul(*c_part)*Mul(*nc_part))
+                 break
+ 
+         if add_args:
+2026-12-01 10:10:42,845 - INFO - Eval script for sympy__sympy-24152 written to logs/run_evaluation/sympy__sympy-24152__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-24152/eval.sh; copying to container...
+2026-12-01 10:10:45,773 - INFO - Test runtime: 2.90 seconds
+2026-12-01 10:10:45,773 - INFO - Test output for sympy__sympy-24152 written to logs/run_evaluation/sympy__sympy-24152__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/sympy__sympy-24152/test_output.txt
+2026-12-01 10:10:45,808 - INFO - Git diff after:
+diff --git a/sympy/physics/quantum/tensorproduct.py b/sympy/physics/quantum/tensorproduct.py
+index 78accaf295..27b2df132e 100755
+--- a/sympy/physics/quantum/tensorproduct.py
++++ b/sympy/physics/quantum/tensorproduct.py
+@@ -246,9 +246,10 @@ def _eval_expand_tensorproduct(self, **hints):
+             if isinstance(args[i], Add):
+                 for aa in args[i].args:
+                     tp = TensorProduct(*args[:i] + (aa,) + args[i + 1:])
+-                    if isinstance(tp, TensorProduct):
+-                        tp = tp._eval_expand_tensorproduct()
+-                    add_args.append(tp)
++                    c_part, nc_part = tp.args_cnc()
++                    if len(nc_part) == 1 and isinstance(nc_part[0], TensorProduct):
++                        nc_part = (nc_part[0]._eval_expand_tensorproduct(), )
++                    add_args.append(Mul(*c_part)*Mul(*nc_part))
+                 break
+ 
+         if add_args:
+2026-12-01 10:10:45,808 - INFO - Grading answer for sympy__sympy-24152...
+2026-12-01 10:10:45,809 - INFO - report: {'sympy__sympy-24152': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_tensor_product_expand'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_sparse_matrices', 'test_tensor_product_dagger', 'test_tensor_product_abstract', 'test_tensor_product_commutator', 'test_tensor_product_simp', 'test_issue_5923'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-24152: resolved: True
+2026-12-01 10:10:45,809 - INFO - Attempting to stop container sweb.eval.sympy__sympy-24152.sympy__sympy-24152__selective_stale__seed20261119__a01...
+2026-12-01 10:11:00,895 - INFO - Container sweb.eval.sympy__sympy-24152.sympy__sympy-24152__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:11:00,895 - INFO - Attempting to remove container sweb.eval.sympy__sympy-24152.sympy__sympy-24152__selective_stale__seed20261119__a01...
+2026-12-01 10:11:00,915 - INFO - Container sweb.eval.sympy__sympy-24152.sympy__sympy-24152__selective_stale__seed20261119__a01 removed successfully.

@@ -1,0 +1,47 @@
+{
+  "name": "sympy__sympy-24152__source_only__seed20261119__a01",
+  "run_id": "sympy__sympy-24152__source_only__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__source_only",
+  "arm": "source_only",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_tensor_product_expand"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_sparse_matrices",
+          "test_tensor_product_dagger",
+          "test_tensor_product_abstract",
+          "test_tensor_product_commutator",
+          "test_tensor_product_simp",
+          "test_issue_5923"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:10:04,739 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:10:07,903 - INFO - Test runtime: 2.83 seconds"
+  ],
+  "elapsed_s": 18.9
+}
