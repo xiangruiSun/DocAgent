@@ -1,0 +1,18 @@
+2026-12-01 05:20:41,075 - INFO - Creating container for sympy__sympy-12481...
+2026-12-01 05:20:46,155 - INFO - Container for sympy__sympy-12481 created: 6cbd8d5bcf6600434dd3243b5cba1f7a21168095f669d01d352ca994675f27b0
+2026-12-01 05:20:46,230 - INFO - Container for sympy__sympy-12481 started: 6cbd8d5bcf6600434dd3243b5cba1f7a21168095f669d01d352ca994675f27b0
+2026-12-01 05:20:46,230 - INFO - Skipping model patch for sympy__sympy-12481 (--no-patch mode)
+2026-12-01 05:20:46,409 - INFO - Git diff before:
+
+2026-12-01 05:20:46,410 - INFO - Eval script for sympy__sympy-12481 written to logs/run_evaluation/base-sympy__sympy-12481-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-12481/eval.sh; copying to container...
+2026-12-01 05:20:48,703 - INFO - Test runtime: 2.26 seconds
+2026-12-01 05:20:48,704 - INFO - Test output for sympy__sympy-12481 written to logs/run_evaluation/base-sympy__sympy-12481-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-12481/test_output.txt
+2026-12-01 05:20:48,737 - INFO - Git diff after:
+
+2026-12-01 05:20:48,737 - INFO - Grading answer for sympy__sympy-12481...
+2026-12-01 05:20:48,739 - INFO - report: {'sympy__sympy-12481': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_args']}, 'PASS_TO_PASS': {'success': ['test_Permutation', 'test_josephus', 'test_ranking', 'test_mul', 'test_Cycle', 'test_from_sequence', 'test_printing_cyclic'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-12481: resolved: False
+2026-12-01 05:20:48,739 - INFO - Attempting to stop container sweb.eval.sympy__sympy-12481.base-sympy__sympy-12481-controls-60147695-20261201t051313...
+2026-12-01 05:21:03,819 - INFO - Container sweb.eval.sympy__sympy-12481.base-sympy__sympy-12481-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:21:03,819 - INFO - Attempting to remove container sweb.eval.sympy__sympy-12481.base-sympy__sympy-12481-controls-60147695-20261201t051313...
+2026-12-01 05:21:03,947 - INFO - Container sweb.eval.sympy__sympy-12481.base-sympy__sympy-12481-controls-60147695-20261201t051313 removed successfully.
