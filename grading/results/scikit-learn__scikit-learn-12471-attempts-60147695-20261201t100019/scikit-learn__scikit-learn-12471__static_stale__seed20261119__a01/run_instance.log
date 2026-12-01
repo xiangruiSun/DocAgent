@@ -1,0 +1,74 @@
+2026-12-01 10:09:29,290 - INFO - Creating container for scikit-learn__scikit-learn-12471...
+2026-12-01 10:09:29,324 - INFO - Container for scikit-learn__scikit-learn-12471 created: 403d5862ddfe38583d3eeac21f0122f91669c5aa60baedecb41356b7b0762934
+2026-12-01 10:09:29,413 - INFO - Container for scikit-learn__scikit-learn-12471 started: 403d5862ddfe38583d3eeac21f0122f91669c5aa60baedecb41356b7b0762934
+2026-12-01 10:09:29,413 - INFO - Intermediate patch for scikit-learn__scikit-learn-12471 written to logs/run_evaluation/scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/scikit-learn__scikit-learn-12471/patch.diff, now applying to container...
+2026-12-01 10:09:29,494 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:10: trailing whitespace.
+                    if (hasattr(Xi, 'dtype') and Xi.dtype == np.object and 
+/tmp/patch.diff:15: trailing whitespace.
+                            if (hasattr(Xi, 'dtype') and Xi.dtype == np.object and 
+Checking patch sklearn/preprocessing/_encoders.py...
+warning: sklearn/preprocessing/_encoders.py has type 100755, expected 100644
+Applied patch sklearn/preprocessing/_encoders.py cleanly.
+warning: 2 lines add whitespace errors.
+
+2026-12-01 10:09:29,691 - INFO - Git diff before:
+diff --git a/sklearn/preprocessing/_encoders.py b/sklearn/preprocessing/_encoders.py
+index 1e05aba59..4714facd1 100755
+--- a/sklearn/preprocessing/_encoders.py
++++ b/sklearn/preprocessing/_encoders.py
+@@ -111,6 +111,19 @@ class _BaseEncoder(BaseEstimator, TransformerMixin):
+                     # removed later.
+                     X_mask[:, i] = valid_mask
+                     Xi = Xi.copy()
++                    # Ensure we don't have memory truncation issues with string arrays
++                    if (hasattr(Xi, 'dtype') and Xi.dtype == np.object and 
++                        len(self.categories_[i]) > 0):
++                        first_cat = self.categories_[i][0]
++                        if isinstance(first_cat, str) and hasattr(Xi, 'dtype'):
++                            # Check if we need to convert to object array to avoid truncation
++                            if (hasattr(Xi, 'dtype') and Xi.dtype == np.object and 
++                                len(Xi) > 0):
++                                # Ensure the array can hold the longest string
++                                max_len = max(len(str(x)) for x in Xi)
++                                if len(first_cat) > max_len:
++                                    # Convert to object array with sufficient capacity
++                                    Xi = np.array(Xi, dtype=object)
+                     Xi[~valid_mask] = self.categories_[i][0]
+             _, encoded = _encode(Xi, self.categories_[i], encode=True)
+             X_int[:, i] = encoded
+2026-12-01 10:09:29,692 - INFO - Eval script for scikit-learn__scikit-learn-12471 written to logs/run_evaluation/scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/scikit-learn__scikit-learn-12471/eval.sh; copying to container...
+2026-12-01 10:09:32,932 - INFO - Test runtime: 3.20 seconds
+2026-12-01 10:09:32,932 - INFO - Test output for scikit-learn__scikit-learn-12471 written to logs/run_evaluation/scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/scikit-learn__scikit-learn-12471/test_output.txt
+2026-12-01 10:09:32,977 - INFO - Git diff after:
+diff --git a/sklearn/preprocessing/_encoders.py b/sklearn/preprocessing/_encoders.py
+index 1e05aba59..4714facd1 100755
+--- a/sklearn/preprocessing/_encoders.py
++++ b/sklearn/preprocessing/_encoders.py
+@@ -111,6 +111,19 @@ class _BaseEncoder(BaseEstimator, TransformerMixin):
+                     # removed later.
+                     X_mask[:, i] = valid_mask
+                     Xi = Xi.copy()
++                    # Ensure we don't have memory truncation issues with string arrays
++                    if (hasattr(Xi, 'dtype') and Xi.dtype == np.object and 
++                        len(self.categories_[i]) > 0):
++                        first_cat = self.categories_[i][0]
++                        if isinstance(first_cat, str) and hasattr(Xi, 'dtype'):
++                            # Check if we need to convert to object array to avoid truncation
++                            if (hasattr(Xi, 'dtype') and Xi.dtype == np.object and 
++                                len(Xi) > 0):
++                                # Ensure the array can hold the longest string
++                                max_len = max(len(str(x)) for x in Xi)
++                                if len(first_cat) > max_len:
++                                    # Convert to object array with sufficient capacity
++                                    Xi = np.array(Xi, dtype=object)
+                     Xi[~valid_mask] = self.categories_[i][0]
+             _, encoded = _encode(Xi, self.categories_[i], encode=True)
+             X_int[:, i] = encoded
+2026-12-01 10:09:32,977 - INFO - Grading answer for scikit-learn__scikit-learn-12471...
+2026-12-01 10:09:32,980 - INFO - report: {'scikit-learn__scikit-learn-12471': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_handle_unknown_strings']}, 'PASS_TO_PASS': {'success': ['sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_sparse', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dense', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_deprecationwarnings', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_force_new_behaviour', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_categorical_features', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_handle_unknown', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_not_fitted', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_no_categorical_features', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[int32-int32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[int32-float32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[int32-float64]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[float32-int32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[float32-float32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[float32-float64]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[float64-int32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[float64-float32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype[float64-float64]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype_pandas[int32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype_pandas[float32]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_dtype_pandas[float64]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_set_params', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder[mixed]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder[numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder[object]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_inverse', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_categories[mixed]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_categories[numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_categories[object]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_categories[string]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_specified_categories[object]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_specified_categories[numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_specified_categories[object-string-cat]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_unsorted_categories', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_specified_categories_mixed_columns', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_pandas', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_feature_names', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_feature_names_unicode', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_raise_missing[error-numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_raise_missing[error-object]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_raise_missing[ignore-numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_raise_missing[ignore-object]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder[mixed]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder[numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder[object]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_specified_categories[object]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_specified_categories[numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_specified_categories[object-string-cat]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_inverse', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_raise_missing[numeric]', 'sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_raise_missing[object]', 'sklearn/preprocessing/tests/test_encoders.py::test_encoder_dtypes', 'sklearn/preprocessing/tests/test_encoders.py::test_encoder_dtypes_pandas', 'sklearn/preprocessing/tests/test_encoders.py::test_one_hot_encoder_warning'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for scikit-learn__scikit-learn-12471: resolved: False
+2026-12-01 10:09:32,980 - INFO - Attempting to stop container sweb.eval.scikit-learn__scikit-learn-12471.scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01...
+2026-12-01 10:09:48,094 - INFO - Container sweb.eval.scikit-learn__scikit-learn-12471.scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:48,094 - INFO - Attempting to remove container sweb.eval.scikit-learn__scikit-learn-12471.scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01...
+2026-12-01 10:09:48,127 - INFO - Container sweb.eval.scikit-learn__scikit-learn-12471.scikit-learn__scikit-learn-12471__static_stale__seed20261119__a01 removed successfully.
