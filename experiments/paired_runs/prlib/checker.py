@@ -21,16 +21,30 @@ CHECKER_VERSION = "experimental-claim-checker-1"
 LEGEND = "\nCheck legend: [checked: supported] was confirmed in the current source; [repaired] was rewritten from the current source; [omitted] could not be confirmed; [unchecked] and unmarked claims were not checked.\n"
 
 
-def check_claim(claim: dict, tree: Path) -> dict:
+def current_facts(path: Path, cache: dict | None) -> tuple[dict | None, str | None]:
+    """(facts, None) or (None, error name) for one current file. With a cache, each file is parsed once."""
+    key = str(path)
+    if cache is not None and key in cache:
+        return cache[key]
+    try:
+        value = (file_facts(path.read_text(encoding="utf-8")), None)
+    except (SyntaxError, UnicodeDecodeError, ValueError) as exc:
+        value = (None, type(exc).__name__)
+    if cache is not None:
+        cache[key] = value
+    return value
+
+
+def check_claim(claim: dict, tree: Path, cache: dict | None = None) -> dict:
+    """One claim against the current source. `cache` only saves repeated parsing of the same file; verdicts do not change."""
     predicate = claim["predicate"]
     path = tree / predicate["path"]
     base = {"claim_id": claim["claim_id"], "path": predicate["path"], "symbol": claim["symbol"], "old_text": claim["text"], "repair_text": None, "line": None}
     if not path.is_file():
         return {**base, "status": "unresolved", "evidence": "recorded file is absent at the current revision; a missing file does not show where the symbol went"}
-    try:
-        facts = file_facts(path.read_text(encoding="utf-8"))
-    except (SyntaxError, UnicodeDecodeError, ValueError) as exc:
-        return {**base, "status": "unresolved", "evidence": f"current file could not be parsed ({type(exc).__name__})"}
+    facts, error = current_facts(path, cache)
+    if error:
+        return {**base, "status": "unresolved", "evidence": f"current file could not be parsed ({error})"}
     if predicate["type"] == "signature":
         entries = facts["signature"].get(predicate["qualname"], [])
         if not entries:

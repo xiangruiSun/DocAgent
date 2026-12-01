@@ -14,6 +14,9 @@ Two independent packages and a thin layer that joins them. Requirements live in
 
 Neither package imports the other. They meet only through the files described below.
 
+To run every SWE-bench Lite issue, split between two people on local or online compute, follow
+[paired_runs/FULL_RUN.md](paired_runs/FULL_RUN.md).
+
 ## Quick checks (no key, no network, no Docker)
 
 ```bash

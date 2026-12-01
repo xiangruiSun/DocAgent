@@ -1,0 +1,15 @@
+{
+  "_comment": "Model behind an OpenAI-compatible API: a hosted provider, or your own vLLM, llama.cpp or LM Studio server. Set base_url to the provider's /v1 address and model to the provider's id for the model. Put the key in an environment variable and write the NAME of that variable in api_key_env; never put a key in this file. A hosted model is usually served at a different quantization from the Ollama build, so two halves that mix this backend with an Ollama backend are not the same solver: `combine` reports that.",
+  "name": "qwen3-coder-30b-api",
+  "command": ["{python}", "{experiments}/backends/toolloop_agent.py"],
+  "settings": {
+    "api_style": "openai",
+    "base_url": "https://PROVIDER_HOST/v1",
+    "model": "PROVIDER_MODEL_ID",
+    "api_key_env": "DOCAGENT_API_KEY",
+    "temperature": 0,
+    "seed": 20261119,
+    "location": "hosted",
+    "quantization": null
+  }
+}

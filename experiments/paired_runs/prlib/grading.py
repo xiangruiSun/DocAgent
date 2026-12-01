@@ -9,7 +9,9 @@ in the grader store, which no solver workspace can reach.
 
 from __future__ import annotations
 
+import hashlib
 import json
+import os
 import shutil
 import subprocess
 import tempfile
@@ -32,10 +34,10 @@ def build_request(manifest: dict, manifest_hash: str, instance_id: str, request_
     if request_dir.exists():
         raise BenchError(f"grading request already exists: {request_dir}")
     predictions = []
-    for attempt in attempts:
+    for position, attempt in enumerate(attempts, 1):
         patch = Path(attempt["patch_path"]).read_bytes().decode("utf-8", errors="replace")
         record = {"instance_id": instance_id, "model_name_or_path": safe_id(f"{attempt['backend_name']}__{attempt['arm']}"), "model_patch": patch}
-        name = f"predictions/{attempt['attempt_id']}.jsonl"
+        name = f"predictions/{position:02d}-{safe_id(attempt['arm'])}.jsonl"  # short on purpose: the attempt id is in request.json
         write_atomic(request_dir / name, json.dumps(record, ensure_ascii=False) + "\n")
         predictions.append({"attempt_id": attempt["attempt_id"], "arm": attempt["arm"], "run_id": safe_id(attempt["attempt_id"]).lower(), "file": name, "model_name_or_path": record["model_name_or_path"], "empty": not patch.strip(), "patch_sha256": attempt["patch_sha256"]})
     request = {
@@ -48,6 +50,17 @@ def build_request(manifest: dict, manifest_hash: str, instance_id: str, request_
     return request_dir
 
 
+def result_dir(results_root: Path, request_id: str) -> Path:
+    """Where the reports of one request are kept locally.
+
+    The folder name is a short hash of the request id, because the attempt folders inside it are
+    long and Windows stops at 260 characters; the full id is in the folder's done.json. A folder
+    written under the full id by an earlier version is still found.
+    """
+    legacy = results_root / request_id
+    return legacy if legacy.is_dir() else results_root / ("r-" + hashlib.sha256(request_id.encode("utf-8")).hexdigest()[:16])
+
+
 def run_local(request_dir: Path, results_dir: Path) -> None:
     """Run the official harness on this host. Needs Docker and the pinned swebench package."""
     import sys
@@ -57,42 +70,84 @@ def run_local(request_dir: Path, results_dir: Path) -> None:
     run([sys.executable, str(EXPERIMENTS_DIR / "grader" / "remote_grade.py"), "--request", str(request_dir / "request.json"), "--out", str(results_dir)], check=True)
 
 
-def push_request(request_dir: Path, remote: str = "origin") -> str:
-    """Publish the request on its own branch so the grading workflow picks it up. Explicit opt-in only."""
-    request_id = request_dir.name
-    branch = f"grading/{request_id}"
-    if git(REPO_ROOT, "status", "--porcelain", "--", "experiments", ".github"):
+def _git(repo: Path, *args: str, env: dict | None = None, input_text: str | None = None, timeout: float = 600) -> str:
+    done = run(["git", *args], cwd=repo, env=env, timeout=timeout, input_text=input_text)
+    if done.returncode != 0:
+        raise BenchError(f"git {' '.join(args[:2])} failed: {(done.stderr or done.stdout).strip()[-300:]}")
+    return done.stdout.strip()
+
+
+def push_requests(request_dirs: list[Path], branch: str, remote: str = "origin", repo: Path = REPO_ROOT) -> str:
+    """Publish grading requests on one branch so the grading workflow picks them up. Explicit opt-in only.
+
+    The branch is the current commit plus `grading/requests/<request id>/...`. It is built with a
+    temporary index: nothing is checked out, the working tree is not touched and no long path is
+    created. Request files are stored byte for byte.
+    """
+    if not request_dirs:
+        raise BenchError("no grading request to publish")
+    if _git(repo, "status", "--porcelain", "--", "experiments", ".github"):
         raise BenchError("commit the pipeline before pushing a grading request: the runner executes the committed grader")
-    with tempfile.TemporaryDirectory(prefix="grading-wt-") as temp:
-        tree = Path(temp) / "wt"
-        git(REPO_ROOT, "worktree", "add", "-q", "-b", branch, str(tree), "HEAD")
-        try:
-            shutil.copytree(request_dir, tree / "grading" / "requests" / request_id)
-            git(tree, "add", "-A", "grading")
-            git(tree, "commit", "-q", "-m", f"Grading request {request_id}")
-            run(["git", "push", "-q", remote, branch], cwd=tree, check=True, timeout=300)
-        finally:
-            git(REPO_ROOT, "worktree", "remove", "--force", str(tree), check=False)
+    base = _git(repo, "rev-parse", "HEAD")
+    with tempfile.TemporaryDirectory(prefix="grading-index-") as temp:
+        env = {**os.environ, "GIT_INDEX_FILE": str(Path(temp) / "index")}
+        if run(["git", "config", "--get", "user.email"], cwd=repo).returncode != 0:  # commit-tree needs an identity
+            identity = {"NAME": "docagent-bench", "EMAIL": "docagent-bench@users.noreply.github.com"}
+            env.update({f"GIT_{role}_{field}": value for role in ("AUTHOR", "COMMITTER") for field, value in identity.items()})
+        _git(repo, "read-tree", base, env=env)
+        entries = []
+        for request_dir in request_dirs:
+            for path in sorted(p for p in request_dir.rglob("*") if p.is_file()):
+                blob = _git(repo, "hash-object", "-w", "--no-filters", str(path))
+                entries.append(f"100644 blob {blob}" + chr(9) + f"grading/requests/{request_dir.name}/{path.relative_to(request_dir).as_posix()}")
+        # NUL-terminated on purpose: a text pipe on Windows turns a line feed into CR LF, and git then drops the entry.
+        _git(repo, "update-index", "-z", "--add", "--index-info", env=env, input_text="".join(entry + chr(0) for entry in entries))
+        tree = _git(repo, "write-tree", env=env)
+        staged = set(_git(repo, "ls-tree", "-r", "--name-only", tree, "--", "grading/requests").splitlines())
+        missing = [entry.split(chr(9), 1)[1] for entry in entries if entry.split(chr(9), 1)[1] not in staged]
+        if missing:
+            raise BenchError(f"{len(missing)} request files were not staged, for example {missing[0]}")
+        commit = _git(repo, "commit-tree", tree, "-p", base, "-m", f"Grading requests: {len(request_dirs)} on {branch}", env=env)
+        _git(repo, "push", "-q", remote, f"{commit}:refs/heads/{branch}")
     return branch
 
 
-def fetch_results(request_id: str, results_root: Path, remote: str = "origin", wait_s: float = 0, poll_s: float = 30) -> Path | None:
+def push_request(request_dir: Path, remote: str = "origin") -> str:
+    """Publish one request on its own branch."""
+    return push_requests([request_dir], f"grading/{request_dir.name}", remote)
+
+
+def collect(branch: str, request_ids: list[str], results_root: Path, remote: str = "origin", repo: Path = REPO_ROOT) -> list[str]:
+    """Copy finished reports for these requests from one grading branch. Returns the ids that were finished."""
+    ref = f"refs/remotes/{remote}/{branch}"
+    if run(["git", "fetch", "-q", remote, f"+refs/heads/{branch}:{ref}"], cwd=repo, timeout=600).returncode != 0:
+        return []
+    blobs: dict[str, dict[str, str]] = {}
+    for row in run(["git", "ls-tree", "-r", ref, "--", "grading/results"], cwd=repo).stdout.splitlines():
+        meta, _, name = row.partition(chr(9))
+        request_id, _, rest = name[len("grading/results/"):].partition("/")
+        blobs.setdefault(request_id, {})[rest] = meta.split()[2]
+    finished = []
+    for request_id in request_ids:
+        files = blobs.get(request_id) or {}
+        if "done.json" not in files:
+            continue
+        # Read by object id: a ref:path form can fail on long names. Everything is read before anything is
+        # written, and done.json is written last, so a partial copy is never mistaken for a finished one.
+        data = {rest: subprocess.run(["git", "cat-file", "blob", oid], cwd=repo, stdout=subprocess.PIPE, check=True).stdout for rest, oid in files.items()}
+        target = result_dir(results_root, request_id)
+        for rest in sorted(data, key=lambda item: item == "done.json"):
+            write_atomic(target / rest, data[rest])
+        finished.append(request_id)
+    return finished
+
+
+def fetch_results(request_id: str, results_root: Path, remote: str = "origin", wait_s: float = 0, poll_s: float = 30, branch: str | None = None) -> Path | None:
     """Copy the official reports from the grading branch into the grader store. Returns None while pending."""
-    branch = f"grading/{request_id}"
-    prefix = f"grading/results/{request_id}/"
     deadline = time.monotonic() + wait_s
     while True:
-        run(["git", "fetch", "-q", remote, f"+refs/heads/{branch}:refs/remotes/{remote}/{branch}"], cwd=REPO_ROOT, timeout=300)
-        ref = f"refs/remotes/{remote}/{branch}"
-        listing = run(["git", "ls-tree", "-r", "--name-only", ref, prefix], cwd=REPO_ROOT).stdout.splitlines()
-        if prefix + "done.json" in listing:
-            target = results_root / request_id
-            # cat-file, not show: `git show ref:path` first stats that string as a file name and fails on long paths.
-            # Everything is read before anything is written, and done.json is written last, so a partial copy is never mistaken for a finished one.
-            files = {name: subprocess.run(["git", "cat-file", "blob", f"{ref}:{name}"], cwd=REPO_ROOT, stdout=subprocess.PIPE, check=True).stdout for name in listing}
-            for name in sorted(files, key=lambda item: item.endswith("/done.json")):
-                write_atomic(target / name[len(prefix):], files[name])
-            return target
+        if collect(branch or f"grading/{request_id}", [request_id], results_root, remote):
+            return result_dir(results_root, request_id)
         if time.monotonic() >= deadline:
             return None
         time.sleep(poll_s)

@@ -41,6 +41,16 @@ def tree_hash(root: Path) -> str:
     return sha256_bytes("\n".join(sorted(rows)).encode("utf-8"))
 
 
+def restore_snapshot(workspace: Path, commit: str) -> Path | None:
+    """Return the workspace to its one committed tree. None when that cannot be confirmed."""
+    reset = run(["git", "-c", "core.autocrlf=false", "reset", "-q", "--hard", commit], cwd=workspace)
+    cleaned = run(["git", "clean", "-q", "-fdx"], cwd=workspace)
+    head = run(["git", "rev-parse", "HEAD"], cwd=workspace)
+    status = run(["git", "-c", "core.autocrlf=false", "status", "--porcelain", "--ignored"], cwd=workspace)
+    confirmed = reset.returncode == cleaned.returncode == status.returncode == 0 and head.stdout.strip() == commit and not status.stdout.strip()
+    return workspace if confirmed else None
+
+
 def launch_backend(backend: dict, request: dict, attempt_dir: Path, deadline_s: float) -> dict:
     """Start the adapter as an argument array and enforce the deadline on its whole process tree."""
     role = request["role"]
@@ -73,10 +83,13 @@ def existing_attempts(runs_dir: Path, instance_id: str, arm: str) -> list[dict]:
     return [read_json(p) for p in sorted(base.glob("*/state.json"))] if base.is_dir() else []
 
 
-def plan_attempt(runs_dir: Path, key: dict, new_block: bool = False) -> tuple[str | None, int]:
-    """Resume rule. Returns (attempt_id to skip, next attempt number)."""
+def plan_attempt(runs_dir: Path, key: dict, new_block: bool = False, retry_infra: bool = False) -> tuple[str | None, int]:
+    """Resume rule. Returns (attempt_id to skip, next attempt number).
+
+    With retry_infra, an attempt that ended with an infrastructure error does not count as done.
+    """
     states = existing_attempts(runs_dir, key["instance_id"], key["arm"])
-    number = 1
+    number, done = 1, None
     for state in states:
         number = max(number, state["key"]["attempt"] + 1)
         same_manifest = state["key"]["manifest_hash"] == key["manifest_hash"]
@@ -85,15 +98,57 @@ def plan_attempt(runs_dir: Path, key: dict, new_block: bool = False) -> tuple[st
         if state["key"]["solver_config_hash"] != key["solver_config_hash"] and not new_block:
             raise BenchError(f"{key['instance_id']}/{key['arm']} already has an attempt under a different solver configuration; rerun every arm of this issue with --new-block instead of mixing configurations")
         if state["status"] in TERMINAL and state["key"]["solver_config_hash"] == key["solver_config_hash"] and state["key"]["seed"] == key["seed"]:
-            return state["attempt_id"], number
-    return None, number
+            if retry_infra and state["status"] == "infra_error":
+                continue
+            done = done or state["attempt_id"]
+    return done, number
 
 
-def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backend: dict, prepared: Path, runs_dir: Path, work_root: Path, new_block: bool = False) -> dict:
+def workspace_slot(work_root: Path, runs_dir: Path, name: str) -> Path:
+    """A short folder name: repository paths are long and Windows stops at 260 characters.
+
+    The runs folder is part of the name, so two studies on one machine never share a workspace.
+    """
+    return work_root / sha256_bytes(f"{runs_dir.resolve()}|{name}".encode("utf-8"))[:12]
+
+
+def open_workspace(slot: Path, issue: dict, reuse: bool) -> tuple[Path, str, str, bool]:
+    """A clean pre-fix workspace as (path, tree hash, commit, reused).
+
+    A fresh one is unpacked from the snapshot, hashed and compared with the manifest. With reuse,
+    the workspace left by the previous arm of the same issue is taken instead when git confirms it
+    is back at its one commit with nothing modified, untracked or ignored; otherwise it is rebuilt.
+    """
+    workspace, marker = slot / "ws", slot / "workspace.json"
+    if reuse and marker.is_file():
+        try:
+            saved = read_json(marker)
+        except (OSError, ValueError):
+            saved = {}
+        if saved.get("instance_id") == issue["instance_id"] and saved.get("tree_t_sha256") == issue["tree_t_sha256"] and saved.get("commit") and restore_snapshot(workspace, saved["commit"]):
+            return workspace, saved["tree_t_sha256"], saved["commit"], True
+    if slot.exists():
+        remove_tree(slot)
+    extract_tar(Path(issue["snapshot_t"]), workspace)
+    base_tree = tree_hash(workspace)
+    commit = init_snapshot_repo(workspace, "pre-fix snapshot")
+    if base_tree != issue["tree_t_sha256"]:
+        raise BenchError("workspace does not match the prepared pre-fix snapshot")
+    if reuse:
+        write_json(marker, {"instance_id": issue["instance_id"], "tree_t_sha256": base_tree, "commit": commit})
+    return workspace, base_tree, commit, False
+
+
+def drop_workspace(work_root: Path, runs_dir: Path) -> None:
+    """Delete the workspace shared by the arms of one issue."""
+    remove_tree(workspace_slot(work_root, runs_dir, "shared"))
+
+
+def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backend: dict, prepared: Path, runs_dir: Path, work_root: Path, new_block: bool = False, retry_infra: bool = False, reuse_workspace: bool = False) -> dict:
     limits = manifest["limits"]
     seed = manifest["seed"]
     key = {"manifest_hash": manifest_hash, "instance_id": issue["instance_id"], "arm": arm, "solver_config_hash": solver_config_hash(backend, limits), "seed": seed}
-    done, number = plan_attempt(runs_dir, key, new_block)
+    done, number = plan_attempt(runs_dir, key, new_block, retry_infra)
     if done:
         return {"attempt_id": done, "skipped": True, "reason": "terminal state already recorded; no new paid call"}
     key["attempt"] = number
@@ -104,14 +159,8 @@ def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backe
     write_json(attempt_dir / "state.json", state)
 
     issue_dir = prepared / issue["instance_id"]
-    workspace = work_root / attempt_id / "ws"
-    if workspace.parent.exists():
-        remove_tree(workspace.parent)
-    extract_tar(Path(issue["snapshot_t"]), workspace)
-    base_tree = tree_hash(workspace)
-    init_snapshot_repo(workspace, "pre-fix snapshot")
-    if base_tree != issue["tree_t_sha256"]:
-        raise BenchError("workspace does not match the prepared pre-fix snapshot")
+    slot = workspace_slot(work_root, runs_dir, "shared" if reuse_workspace else attempt_id)
+    workspace, base_tree, base_commit, workspace_reused = open_workspace(slot, issue, reuse_workspace)
 
     ledger = Ledger(attempt_dir / "ledger.jsonl", {"run_id": attempt_id, "arm": arm})
     issue_text = (issue_dir / "issue.md").read_text(encoding="utf-8")
@@ -197,12 +246,17 @@ def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backe
         write_atomic(attempt_dir / "patch.diff", patch_raw)
         apply_check = {"ok": None, "detail": "no patch"}
         if patch.strip():
-            clean = work_root / attempt_id / "apply_check"
-            extract_tar(Path(issue["snapshot_t"]), clean)
-            init_snapshot_repo(clean, "pre-fix snapshot")
+            # The patch is saved, so the workspace can go back to its committed pre-fix tree and serve as the
+            # clean copy. If that cannot be confirmed, a fresh copy is unpacked as before.
+            clean = restore_snapshot(workspace, base_commit)
+            if clean is None:
+                clean = slot / "apply_check"
+                extract_tar(Path(issue["snapshot_t"]), clean)
+                init_snapshot_repo(clean, "pre-fix snapshot")
             applied = run(["git", "-c", "core.autocrlf=false", "apply", "--check", str(attempt_dir / "patch.diff")], cwd=clean)
             apply_check = {"ok": applied.returncode == 0, "detail": applied.stderr.strip()[:300] or "applies cleanly to a fresh pre-fix snapshot"}
-            remove_tree(clean)
+            if clean != workspace:
+                remove_tree(clean)
 
     implementer = roles["implementer"]
     planner = roles["planner"]
@@ -228,7 +282,7 @@ def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backe
         "is_live": bool(live) and all(v is True for v in live),
         "backend": {"name": backend.get("name"), **(implementer.get("backend") or planner.get("backend") or {})},
         "capabilities": implementer.get("capabilities") or planner.get("capabilities") or {},
-        "workspace_tree_sha256": base_tree, "generated_documents_in_workspace": 0,
+        "workspace_tree_sha256": base_tree, "workspace_reused_after_verified_restore": workspace_reused, "generated_documents_in_workspace": 0,
         "packet": packet_info, "checks": {k: v for k, v in (check_report or {}).items() if k != "text"} or None,
         "handoff": {"bytes": handoff_path.stat().st_size if handoff_path.is_file() else 0, "truncated": handoff_truncated, "byte_cap": manifest["planner"]["handoff_bytes"]},
         "roles": {name: {k: r.get(k) for k in ("status", "exit_reason", "error", "actions", "refused_after_limit", "elapsed_ms", "wall_ms", "exit_code", "usage")} for name, r in roles.items()},
@@ -241,5 +295,6 @@ def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backe
     write_json(attempt_dir / "summary.json", summary)
     state.update(status=status, finished_at=summary["finished_at"])
     write_json(attempt_dir / "state.json", state)
-    remove_tree(work_root / attempt_id)
+    if not reuse_workspace:  # a shared workspace is deleted by the caller once the issue's arms are done
+        remove_tree(slot)
     return summary

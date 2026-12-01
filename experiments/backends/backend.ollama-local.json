@@ -1,0 +1,17 @@
+{
+  "_comment": "Model served by Ollama on this machine. The same file works with a GPU or on CPU only; Ollama decides where the model runs. `bench.py doctor --backend <this file> --live` shows how much of the model is on the GPU and how fast it answers. Pull the model first: ollama pull qwen3-coder:30b (about 19 GB, needs about 20 GB of VRAM to run fully on a GPU).",
+  "name": "qwen3-coder-30b",
+  "command": ["{python}", "{experiments}/backends/toolloop_agent.py"],
+  "settings": {
+    "api_style": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen3-coder:30b",
+    "api_key_env": null,
+    "temperature": 0,
+    "seed": 20261119,
+    "num_ctx": 16384,
+    "think": false,
+    "location": "local",
+    "quantization": null
+  }
+}

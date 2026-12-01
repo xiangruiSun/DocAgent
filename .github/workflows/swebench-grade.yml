@@ -1,8 +1,10 @@
 name: SWE-bench official grading
 
 # Runs the official SWE-bench harness for grading requests pushed on a
-# grading/<request-id> branch, then commits the harness reports back to that
-# branch. Nothing here runs on main or on pull requests.
+# grading/<name> branch, then commits the harness reports back to that
+# branch. One branch may carry several requests; they are graded one after
+# another and each report is published as soon as it exists, so a job that
+# stops early loses nothing. Nothing here runs on main or on pull requests.
 
 on:
   push:
@@ -20,7 +22,7 @@ concurrency:
 jobs:
   grade:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,10 +34,17 @@ jobs:
           python -m pip install --quiet "git+https://github.com/SWE-bench/SWE-bench@${REV}"
       - name: Grade pending requests with one worker
         run: |
+          git config user.name "swebench-grader"
+          git config user.email "swebench-grader@users.noreply.github.com"
           for request in grading/requests/*/request.json; do
             id=$(basename "$(dirname "$request")")
             if [ ! -f "grading/results/$id/done.json" ]; then
-              python experiments/grader/remote_grade.py --request "$request" --out "grading/results/$id"
+              python experiments/grader/remote_grade.py --request "$request" --out "grading/results/$id" || echo "grader stopped early for $id"
+              git add -A grading/results
+              git diff --cached --quiet || git commit --quiet -m "Official SWE-bench reports for $id"
+              git push --quiet || echo "push failed for $id; the last step retries"
+              free_gb=$(df --output=avail -BG . | tail -n 1 | tr -dc '0-9')
+              if [ "${free_gb:-0}" -lt 30 ]; then docker system prune --all --force > /dev/null; fi
             fi
           done
       - name: Publish the harness reports
