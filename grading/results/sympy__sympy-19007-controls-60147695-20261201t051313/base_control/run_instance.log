@@ -1,0 +1,18 @@
+2026-12-01 05:18:44,137 - INFO - Creating container for sympy__sympy-19007...
+2026-12-01 05:18:47,303 - INFO - Container for sympy__sympy-19007 created: 1b03976e9e1439f7bf53cdf1a454ff96b8a479c10f081c11b2c779f08ebcb1e0
+2026-12-01 05:18:47,428 - INFO - Container for sympy__sympy-19007 started: 1b03976e9e1439f7bf53cdf1a454ff96b8a479c10f081c11b2c779f08ebcb1e0
+2026-12-01 05:18:47,428 - INFO - Skipping model patch for sympy__sympy-19007 (--no-patch mode)
+2026-12-01 05:18:47,862 - INFO - Git diff before:
+
+2026-12-01 05:18:47,863 - INFO - Eval script for sympy__sympy-19007 written to logs/run_evaluation/base-sympy__sympy-19007-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-19007/eval.sh; copying to container...
+2026-12-01 05:18:52,287 - INFO - Test runtime: 4.37 seconds
+2026-12-01 05:18:52,288 - INFO - Test output for sympy__sympy-19007 written to logs/run_evaluation/base-sympy__sympy-19007-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-19007/test_output.txt
+2026-12-01 05:18:52,341 - INFO - Git diff after:
+
+2026-12-01 05:18:52,341 - INFO - Grading answer for sympy__sympy-19007...
+2026-12-01 05:18:52,343 - INFO - report: {'sympy__sympy-19007': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_block_index_symbolic', 'test_block_index_symbolic_nonzero', 'test_block_index_large']}, 'PASS_TO_PASS': {'success': ['test_bc_matmul', 'test_bc_matadd', 'test_bc_transpose', 'test_bc_dist_diag', 'test_block_plus_ident', 'test_BlockMatrix', 'test_block_collapse_explicit_matrices', 'test_issue_17624', 'test_issue_18618', 'test_BlockMatrix_trace', 'test_BlockMatrix_Determinant', 'test_squareBlockMatrix', 'test_BlockDiagMatrix', 'test_blockcut', 'test_reblock_2x2', 'test_deblock', 'test_symbolic_indexing', 'test_add_index', 'test_mul_index', 'test_pow_index', 'test_transpose_index', 'test_Identity_index', 'test_block_index', 'test_slicing', 'test_errors', 'test_matrix_expression_to_indices'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-19007: resolved: False
+2026-12-01 05:18:52,343 - INFO - Attempting to stop container sweb.eval.sympy__sympy-19007.base-sympy__sympy-19007-controls-60147695-20261201t051313...
+2026-12-01 05:19:07,475 - INFO - Container sweb.eval.sympy__sympy-19007.base-sympy__sympy-19007-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:19:07,475 - INFO - Attempting to remove container sweb.eval.sympy__sympy-19007.base-sympy__sympy-19007-controls-60147695-20261201t051313...
+2026-12-01 05:19:07,534 - INFO - Container sweb.eval.sympy__sympy-19007.base-sympy__sympy-19007-controls-60147695-20261201t051313 removed successfully.
