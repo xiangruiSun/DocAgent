@@ -1,0 +1,18 @@
+2026-12-01 05:20:43,934 - INFO - Creating container for sympy__sympy-21055...
+2026-12-01 05:20:44,638 - INFO - Container for sympy__sympy-21055 created: ea1f427a1f0ce49c22f998b0a92c359a58e9e81f3ee39f6bd783a12e32c14a81
+2026-12-01 05:20:44,741 - INFO - Container for sympy__sympy-21055 started: ea1f427a1f0ce49c22f998b0a92c359a58e9e81f3ee39f6bd783a12e32c14a81
+2026-12-01 05:20:44,741 - INFO - Skipping model patch for sympy__sympy-21055 (--no-patch mode)
+2026-12-01 05:20:45,095 - INFO - Git diff before:
+
+2026-12-01 05:20:45,095 - INFO - Eval script for sympy__sympy-21055 written to logs/run_evaluation/base-sympy__sympy-21055-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-21055/eval.sh; copying to container...
+2026-12-01 05:20:50,802 - INFO - Test runtime: 5.67 seconds
+2026-12-01 05:20:50,802 - INFO - Test output for sympy__sympy-21055 written to logs/run_evaluation/base-sympy__sympy-21055-controls-60147695-20261201t051313/base-control-no-patch/sympy__sympy-21055/test_output.txt
+2026-12-01 05:20:50,843 - INFO - Git diff after:
+
+2026-12-01 05:20:50,843 - INFO - Grading answer for sympy__sympy-21055...
+2026-12-01 05:20:50,844 - INFO - report: {'sympy__sympy-21055': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_arg']}, 'PASS_TO_PASS': {'success': ['test_Abs', 'test_pow1', 'test_pow2', 'test_exp', 'test_Piecewise', 'test_atan2', 'test_re', 'test_im', 'test_complex', 'test_sign', 'test_func_args', 'test_eval_refine', 'test_refine_issue_12724'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-21055: resolved: False
+2026-12-01 05:20:50,844 - INFO - Attempting to stop container sweb.eval.sympy__sympy-21055.base-sympy__sympy-21055-controls-60147695-20261201t051313...
+2026-12-01 05:21:06,224 - INFO - Container sweb.eval.sympy__sympy-21055.base-sympy__sympy-21055-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:21:06,224 - INFO - Attempting to remove container sweb.eval.sympy__sympy-21055.base-sympy__sympy-21055-controls-60147695-20261201t051313...
+2026-12-01 05:21:06,306 - INFO - Container sweb.eval.sympy__sympy-21055.base-sympy__sympy-21055-controls-60147695-20261201t051313 removed successfully.
