@@ -1,0 +1,43 @@
+{
+  "controls": [],
+  "created_at": "2026-12-01T10:00:19Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "mwaskom__seaborn-3407",
+  "manifest_hash": "601476958e62ae278b1b2830208a9b9f61edc67c0ba914169aa5e34abc4d875c",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "source_only",
+      "attempt_id": "mwaskom__seaborn-3407__source_only__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/01-source_only.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__source_only",
+      "patch_sha256": "1bde082961cde281d61fb4539e88d460d6e7f7e493206ab04c8c2a8fecf1cbac",
+      "run_id": "mwaskom__seaborn-3407__source_only__seed20261119__a01"
+    },
+    {
+      "arm": "static_stale",
+      "attempt_id": "mwaskom__seaborn-3407__static_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/02-static_stale.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__static_stale",
+      "patch_sha256": "cfe7bab78b802d8c3b12f5d767268dcfce7c0d3ae46fe663536a0550706dacfb",
+      "run_id": "mwaskom__seaborn-3407__static_stale__seed20261119__a01"
+    },
+    {
+      "arm": "selective_stale",
+      "attempt_id": "mwaskom__seaborn-3407__selective_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/03-selective_stale.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__selective_stale",
+      "patch_sha256": "ffb24d4fc3ebfe9fcee15fc7ae27723a7723df7a77e88d1f897706065d41f3fd",
+      "run_id": "mwaskom__seaborn-3407__selective_stale__seed20261119__a01"
+    }
+  ],
+  "request_id": "mwaskom__seaborn-3407-attempts-60147695-20261201t100019",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
