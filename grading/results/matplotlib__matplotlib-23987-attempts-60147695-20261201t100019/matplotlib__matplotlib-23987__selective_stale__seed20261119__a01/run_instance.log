@@ -1,0 +1,90 @@
+2026-12-01 10:05:02,166 - INFO - Creating container for matplotlib__matplotlib-23987...
+2026-12-01 10:05:02,194 - INFO - Container for matplotlib__matplotlib-23987 created: e211c832a6b205017d16b58307c67a273210c72bf74da90c61423200222aa6ef
+2026-12-01 10:05:02,287 - INFO - Container for matplotlib__matplotlib-23987 started: e211c832a6b205017d16b58307c67a273210c72bf74da90c61423200222aa6ef
+2026-12-01 10:05:02,287 - INFO - Intermediate patch for matplotlib__matplotlib-23987 written to logs/run_evaluation/matplotlib__matplotlib-23987__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-23987/patch.diff, now applying to container...
+2026-12-01 10:05:02,366 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:19: trailing whitespace.
+            if (hasattr(self, '_constrained_layout_set') and 
+/tmp/patch.diff:20: trailing whitespace.
+                not self._constrained_layout_set and 
+Checking patch lib/matplotlib/figure.py...
+warning: lib/matplotlib/figure.py has type 100755, expected 100644
+Applied patch lib/matplotlib/figure.py cleanly.
+warning: 2 lines add whitespace errors.
+
+2026-12-01 10:05:03,273 - INFO - Git diff before:
+diff --git a/lib/matplotlib/figure.py b/lib/matplotlib/figure.py
+index 5bbb786984..59e2921832 100755
+--- a/lib/matplotlib/figure.py
++++ b/lib/matplotlib/figure.py
+@@ -1311,11 +1311,22 @@ default: %(va)s
+         """
+         if (self.get_layout_engine() is not None and
+                 not self.get_layout_engine().adjust_compatible):
+-            _api.warn_external(
+-                "This figure was using a layout engine that is "
+-                "incompatible with subplots_adjust and/or tight_layout; "
+-                "not calling subplots_adjust.")
+-            return
++            # Check if this was explicitly set to constrained layout or if it's a default
++            # If the user explicitly set constrained_layout=False, don't warn
++            layout_engine = self.get_layout_engine()
++            # If we're using a constrained layout engine and it's not compatible,
++            # but the user explicitly disabled constrained layout, don't warn
++            if (hasattr(self, '_constrained_layout_set') and 
++                not self._constrained_layout_set and 
++                isinstance(layout_engine, ConstrainedLayoutEngine)):
++                # User explicitly set constrained_layout=False, so don't warn
++                pass
++            else:
++                _api.warn_external(
++                    "This figure was using a layout engine that is "
++                    "incompatible with subplots_adjust and/or tight_layout; "
++                    "not calling subplots_adjust.")
++                return
+         self.subplotpars.update(left, bottom, right, top, wspace, hspace)
+         for ax in self.axes:
+             if hasattr(ax, 'get_subplotspec'):
+2026-12-01 10:05:03,274 - INFO - Eval script for matplotlib__matplotlib-23987 written to logs/run_evaluation/matplotlib__matplotlib-23987__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-23987/eval.sh; copying to container...
+2026-12-01 10:05:16,721 - INFO - Test runtime: 13.41 seconds
+2026-12-01 10:05:16,722 - INFO - Test output for matplotlib__matplotlib-23987 written to logs/run_evaluation/matplotlib__matplotlib-23987__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/matplotlib__matplotlib-23987/test_output.txt
+2026-12-01 10:05:16,770 - INFO - Git diff after:
+diff --git a/lib/matplotlib/figure.py b/lib/matplotlib/figure.py
+index 5bbb786984..59e2921832 100755
+--- a/lib/matplotlib/figure.py
++++ b/lib/matplotlib/figure.py
+@@ -1311,11 +1311,22 @@ default: %(va)s
+         """
+         if (self.get_layout_engine() is not None and
+                 not self.get_layout_engine().adjust_compatible):
+-            _api.warn_external(
+-                "This figure was using a layout engine that is "
+-                "incompatible with subplots_adjust and/or tight_layout; "
+-                "not calling subplots_adjust.")
+-            return
++            # Check if this was explicitly set to constrained layout or if it's a default
++            # If the user explicitly set constrained_layout=False, don't warn
++            layout_engine = self.get_layout_engine()
++            # If we're using a constrained layout engine and it's not compatible,
++            # but the user explicitly disabled constrained layout, don't warn
++            if (hasattr(self, '_constrained_layout_set') and 
++                not self._constrained_layout_set and 
++                isinstance(layout_engine, ConstrainedLayoutEngine)):
++                # User explicitly set constrained_layout=False, so don't warn
++                pass
++            else:
++                _api.warn_external(
++                    "This figure was using a layout engine that is "
++                    "incompatible with subplots_adjust and/or tight_layout; "
++                    "not calling subplots_adjust.")
++                return
+         self.subplotpars.update(left, bottom, right, top, wspace, hspace)
+         for ax in self.axes:
+             if hasattr(ax, 'get_subplotspec'):
+2026-12-01 10:05:16,770 - INFO - Grading answer for matplotlib__matplotlib-23987...
+2026-12-01 10:05:16,773 - INFO - report: {'matplotlib__matplotlib-23987': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_constrainedlayout.py::test_set_constrained_layout[False-False]']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout1[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout2[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout3[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout4[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout5[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout6[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_identical_subgridspec', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout7', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout8[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout9[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout10[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout11[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout11rat[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout12[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout13[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout14[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout15[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout16[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout17[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout18', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout19', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout20', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout21', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout22', 'lib/matplotlib/tests/test_constrainedlayout.py::test_constrained_layout23', 'lib/matplotlib/tests/test_constrainedlayout.py::test_colorbar_location[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_hidden_axes', 'lib/matplotlib/tests/test_constrainedlayout.py::test_colorbar_align', 'lib/matplotlib/tests/test_constrainedlayout.py::test_colorbars_no_overlapV[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_colorbars_no_overlapH[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_manually_set_position', 'lib/matplotlib/tests/test_constrainedlayout.py::test_bboxtight[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_bbox[png]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_align_labels', 'lib/matplotlib/tests/test_constrainedlayout.py::test_suplabels', 'lib/matplotlib/tests/test_constrainedlayout.py::test_gridspec_addressing', 'lib/matplotlib/tests/test_constrainedlayout.py::test_discouraged_api', 'lib/matplotlib/tests/test_constrainedlayout.py::test_kwargs', 'lib/matplotlib/tests/test_constrainedlayout.py::test_rect', 'lib/matplotlib/tests/test_constrainedlayout.py::test_set_constrained_layout[True-True]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_set_constrained_layout[arg2-True]', 'lib/matplotlib/tests/test_constrainedlayout.py::test_set_constrained_layout[arg3-True]'], 'failure': ['lib/matplotlib/tests/test_constrainedlayout.py::test_compressed1']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-23987: resolved: False
+2026-12-01 10:05:16,773 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-23987.matplotlib__matplotlib-23987__selective_stale__seed20261119__a01...
+2026-12-01 10:05:32,038 - INFO - Container sweb.eval.matplotlib__matplotlib-23987.matplotlib__matplotlib-23987__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:05:32,038 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-23987.matplotlib__matplotlib-23987__selective_stale__seed20261119__a01...
+2026-12-01 10:05:32,085 - INFO - Container sweb.eval.matplotlib__matplotlib-23987.matplotlib__matplotlib-23987__selective_stale__seed20261119__a01 removed successfully.
