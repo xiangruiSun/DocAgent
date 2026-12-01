@@ -1,0 +1,96 @@
+2026-12-01 10:09:38,882 - INFO - Creating container for sphinx-doc__sphinx-10325...
+2026-12-01 10:09:38,928 - INFO - Container for sphinx-doc__sphinx-10325 created: 48ddccd6b5aa5ba53658bd0b8d2451a902173be5be44b5537cfc4c1dc32ecb82
+2026-12-01 10:09:39,050 - INFO - Container for sphinx-doc__sphinx-10325 started: 48ddccd6b5aa5ba53658bd0b8d2451a902173be5be44b5537cfc4c1dc32ecb82
+2026-12-01 10:09:39,051 - INFO - Intermediate patch for sphinx-doc__sphinx-10325 written to logs/run_evaluation/sphinx-doc__sphinx-10325__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sphinx-doc__sphinx-10325/patch.diff, now applying to container...
+2026-12-01 10:09:39,127 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:30: trailing whitespace.
+                
+Checking patch sphinx/ext/autodoc/__init__.py...
+warning: sphinx/ext/autodoc/__init__.py has type 100755, expected 100644
+Applied patch sphinx/ext/autodoc/__init__.py cleanly.
+warning: 1 line adds whitespace errors.
+
+2026-12-01 10:09:39,363 - INFO - Git diff before:
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 62631f7ff..ca657838f 100755
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -113,6 +113,9 @@ def inherited_members_option(arg: Any) -> Union[object, Set[str]]:
+     """Used to convert the :members: option to auto directives."""
+     if arg in (None, True):
+         return 'object'
++    elif isinstance(arg, str):
++        # Split string by comma to support multiple class names
++        return [x.strip() for x in arg.split(',') if x.strip()]
+     else:
+         return arg
+ 
+@@ -681,8 +684,20 @@ class Documenter:
+         """
+         def is_filtered_inherited_member(name: str, obj: Any) -> bool:
+             if inspect.isclass(self.object):
++                # Handle both single class name and list of class names
++                inherited_members = self.options.inherited_members
++                if inherited_members == 'object':
++                    # Default behavior - document all inherited members
++                    return False
++                elif isinstance(inherited_members, str):
++                    # Single class name
++                    target_classes = [inherited_members]
++                else:
++                    # Multiple class names (list/tuple/set)
++                    target_classes = list(inherited_members)
++                
+                 for cls in self.object.__mro__:
+-                    if cls.__name__ == self.options.inherited_members and cls != self.object:
++                    if cls.__name__ in target_classes and cls != self.object:
+                         # given member is a member of specified *super class*
+                         return True
+                     elif name in cls.__dict__:
+2026-12-01 10:09:39,364 - INFO - Eval script for sphinx-doc__sphinx-10325 written to logs/run_evaluation/sphinx-doc__sphinx-10325__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sphinx-doc__sphinx-10325/eval.sh; copying to container...
+2026-12-01 10:09:42,477 - INFO - Test runtime: 3.07 seconds
+2026-12-01 10:09:42,477 - INFO - Test output for sphinx-doc__sphinx-10325 written to logs/run_evaluation/sphinx-doc__sphinx-10325__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sphinx-doc__sphinx-10325/test_output.txt
+2026-12-01 10:09:42,519 - INFO - Git diff after:
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 62631f7ff..ca657838f 100755
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -113,6 +113,9 @@ def inherited_members_option(arg: Any) -> Union[object, Set[str]]:
+     """Used to convert the :members: option to auto directives."""
+     if arg in (None, True):
+         return 'object'
++    elif isinstance(arg, str):
++        # Split string by comma to support multiple class names
++        return [x.strip() for x in arg.split(',') if x.strip()]
+     else:
+         return arg
+ 
+@@ -681,8 +684,20 @@ class Documenter:
+         """
+         def is_filtered_inherited_member(name: str, obj: Any) -> bool:
+             if inspect.isclass(self.object):
++                # Handle both single class name and list of class names
++                inherited_members = self.options.inherited_members
++                if inherited_members == 'object':
++                    # Default behavior - document all inherited members
++                    return False
++                elif isinstance(inherited_members, str):
++                    # Single class name
++                    target_classes = [inherited_members]
++                else:
++                    # Multiple class names (list/tuple/set)
++                    target_classes = list(inherited_members)
++                
+                 for cls in self.object.__mro__:
+-                    if cls.__name__ == self.options.inherited_members and cls != self.object:
++                    if cls.__name__ in target_classes and cls != self.object:
+                         # given member is a member of specified *super class*
+                         return True
+                     elif name in cls.__dict__:
+2026-12-01 10:09:42,520 - INFO - Grading answer for sphinx-doc__sphinx-10325...
+2026-12-01 10:09:42,521 - INFO - report: {'sphinx-doc__sphinx-10325': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['tests/test_ext_autodoc_automodule.py::test_automodule_inherited_members'], 'failure': []}, 'PASS_TO_PASS': {'success': ['tests/test_ext_autodoc_automodule.py::test_empty_all', 'tests/test_ext_autodoc_automodule.py::test_automodule', 'tests/test_ext_autodoc_automodule.py::test_automodule_undoc_members', 'tests/test_ext_autodoc_automodule.py::test_automodule_special_members', 'tests/test_ext_autodoc_automodule.py::test_subclass_of_mocked_object'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-10325: resolved: True
+2026-12-01 10:09:42,521 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__static_stale__seed20261119__a01...
+2026-12-01 10:09:57,737 - INFO - Container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:57,737 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__static_stale__seed20261119__a01...
+2026-12-01 10:09:57,805 - INFO - Container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__static_stale__seed20261119__a01 removed successfully.

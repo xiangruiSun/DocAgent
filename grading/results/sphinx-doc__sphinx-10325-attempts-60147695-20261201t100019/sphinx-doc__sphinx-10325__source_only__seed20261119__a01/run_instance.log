@@ -1,0 +1,143 @@
+2026-12-01 10:09:11,875 - INFO - Creating container for sphinx-doc__sphinx-10325...
+2026-12-01 10:09:19,478 - INFO - Container for sphinx-doc__sphinx-10325 created: f4229fe6fd5a7bc4648cc215505a133b298e151218f440ba0e6fcbe3b2e25caa
+2026-12-01 10:09:19,574 - INFO - Container for sphinx-doc__sphinx-10325 started: f4229fe6fd5a7bc4648cc215505a133b298e151218f440ba0e6fcbe3b2e25caa
+2026-12-01 10:09:19,575 - INFO - Intermediate patch for sphinx-doc__sphinx-10325 written to logs/run_evaluation/sphinx-doc__sphinx-10325__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sphinx-doc__sphinx-10325/patch.diff, now applying to container...
+2026-12-01 10:09:19,653 - INFO - >>>>> Applied Patch:
+Checking patch sphinx/ext/autodoc/__init__.py...
+warning: sphinx/ext/autodoc/__init__.py has type 100755, expected 100644
+Applied patch sphinx/ext/autodoc/__init__.py cleanly.
+
+2026-12-01 10:09:19,882 - INFO - Git diff before:
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 62631f7ff..55dd7bb6a 100755
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -114,7 +114,13 @@ def inherited_members_option(arg: Any) -> Union[object, Set[str]]:
+     if arg in (None, True):
+         return 'object'
+     else:
+-        return arg
++        # Support both single class name and list of class names
++        if isinstance(arg, str):
++            return arg
++        elif isinstance(arg, (list, tuple)):
++            return set(arg)
++        else:
++            return arg
+ 
+ 
+ def member_order_option(arg: Any) -> Optional[str]:
+@@ -681,16 +687,32 @@ class Documenter:
+         """
+         def is_filtered_inherited_member(name: str, obj: Any) -> bool:
+             if inspect.isclass(self.object):
+-                for cls in self.object.__mro__:
+-                    if cls.__name__ == self.options.inherited_members and cls != self.object:
+-                        # given member is a member of specified *super class*
+-                        return True
+-                    elif name in cls.__dict__:
+-                        return False
+-                    elif name in self.get_attr(cls, '__annotations__', {}):
+-                        return False
+-                    elif isinstance(obj, ObjectMember) and obj.class_ is cls:
+-                        return False
++                # Handle both single class name and set of class names
++                inherited_members = self.options.inherited_members
++                if isinstance(inherited_members, set):
++                    # Multiple classes to ignore
++                    for cls in self.object.__mro__:
++                        if cls != self.object and cls.__name__ in inherited_members:
++                            # given member is a member of specified *super class*
++                            return True
++                        elif name in cls.__dict__:
++                            return False
++                        elif name in self.get_attr(cls, '__annotations__', {}):
++                            return False
++                        elif isinstance(obj, ObjectMember) and obj.class_ is cls:
++                            return False
++                else:
++                    # Single class to ignore (backward compatibility)
++                    for cls in self.object.__mro__:
++                        if cls.__name__ == inherited_members and cls != self.object:
++                            # given member is a member of specified *super class*
++                            return True
++                        elif name in cls.__dict__:
++                            return False
++                        elif name in self.get_attr(cls, '__annotations__', {}):
++                            return False
++                        elif isinstance(obj, ObjectMember) and obj.class_ is cls:
++                            return False
+ 
+             return False
+2026-12-01 10:09:19,882 - INFO - Eval script for sphinx-doc__sphinx-10325 written to logs/run_evaluation/sphinx-doc__sphinx-10325__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sphinx-doc__sphinx-10325/eval.sh; copying to container...
+2026-12-01 10:09:23,121 - INFO - Test runtime: 3.20 seconds
+2026-12-01 10:09:23,122 - INFO - Test output for sphinx-doc__sphinx-10325 written to logs/run_evaluation/sphinx-doc__sphinx-10325__source_only__seed20261119__a01/qwen3-coder-30b__source_only/sphinx-doc__sphinx-10325/test_output.txt
+2026-12-01 10:09:23,164 - INFO - Git diff after:
+diff --git a/sphinx/ext/autodoc/__init__.py b/sphinx/ext/autodoc/__init__.py
+index 62631f7ff..55dd7bb6a 100755
+--- a/sphinx/ext/autodoc/__init__.py
++++ b/sphinx/ext/autodoc/__init__.py
+@@ -114,7 +114,13 @@ def inherited_members_option(arg: Any) -> Union[object, Set[str]]:
+     if arg in (None, True):
+         return 'object'
+     else:
+-        return arg
++        # Support both single class name and list of class names
++        if isinstance(arg, str):
++            return arg
++        elif isinstance(arg, (list, tuple)):
++            return set(arg)
++        else:
++            return arg
+ 
+ 
+ def member_order_option(arg: Any) -> Optional[str]:
+@@ -681,16 +687,32 @@ class Documenter:
+         """
+         def is_filtered_inherited_member(name: str, obj: Any) -> bool:
+             if inspect.isclass(self.object):
+-                for cls in self.object.__mro__:
+-                    if cls.__name__ == self.options.inherited_members and cls != self.object:
+-                        # given member is a member of specified *super class*
+-                        return True
+-                    elif name in cls.__dict__:
+-                        return False
+-                    elif name in self.get_attr(cls, '__annotations__', {}):
+-                        return False
+-                    elif isinstance(obj, ObjectMember) and obj.class_ is cls:
+-                        return False
++                # Handle both single class name and set of class names
++                inherited_members = self.options.inherited_members
++                if isinstance(inherited_members, set):
++                    # Multiple classes to ignore
++                    for cls in self.object.__mro__:
++                        if cls != self.object and cls.__name__ in inherited_members:
++                            # given member is a member of specified *super class*
++                            return True
++                        elif name in cls.__dict__:
++                            return False
++                        elif name in self.get_attr(cls, '__annotations__', {}):
++                            return False
++                        elif isinstance(obj, ObjectMember) and obj.class_ is cls:
++                            return False
++                else:
++                    # Single class to ignore (backward compatibility)
++                    for cls in self.object.__mro__:
++                        if cls.__name__ == inherited_members and cls != self.object:
++                            # given member is a member of specified *super class*
++                            return True
++                        elif name in cls.__dict__:
++                            return False
++                        elif name in self.get_attr(cls, '__annotations__', {}):
++                            return False
++                        elif isinstance(obj, ObjectMember) and obj.class_ is cls:
++                            return False
+ 
+             return False
+2026-12-01 10:09:23,164 - INFO - Grading answer for sphinx-doc__sphinx-10325...
+2026-12-01 10:09:23,166 - INFO - report: {'sphinx-doc__sphinx-10325': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/test_ext_autodoc_automodule.py::test_automodule_inherited_members']}, 'PASS_TO_PASS': {'success': ['tests/test_ext_autodoc_automodule.py::test_empty_all', 'tests/test_ext_autodoc_automodule.py::test_automodule', 'tests/test_ext_autodoc_automodule.py::test_automodule_undoc_members', 'tests/test_ext_autodoc_automodule.py::test_automodule_special_members', 'tests/test_ext_autodoc_automodule.py::test_subclass_of_mocked_object'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sphinx-doc__sphinx-10325: resolved: False
+2026-12-01 10:09:23,166 - INFO - Attempting to stop container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__source_only__seed20261119__a01...
+2026-12-01 10:09:38,305 - INFO - Container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:38,305 - INFO - Attempting to remove container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__source_only__seed20261119__a01...
+2026-12-01 10:09:38,361 - INFO - Container sweb.eval.sphinx-doc__sphinx-10325.sphinx-doc__sphinx-10325__source_only__seed20261119__a01 removed successfully.

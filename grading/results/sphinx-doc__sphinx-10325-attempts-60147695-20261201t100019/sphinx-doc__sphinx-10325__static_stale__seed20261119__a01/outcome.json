@@ -1,0 +1,46 @@
+{
+  "name": "sphinx-doc__sphinx-10325__static_stale__seed20261119__a01",
+  "run_id": "sphinx-doc__sphinx-10325__static_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__static_stale",
+  "arm": "static_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "tests/test_ext_autodoc_automodule.py::test_automodule_inherited_members"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "tests/test_ext_autodoc_automodule.py::test_empty_all",
+          "tests/test_ext_autodoc_automodule.py::test_automodule",
+          "tests/test_ext_autodoc_automodule.py::test_automodule_undoc_members",
+          "tests/test_ext_autodoc_automodule.py::test_automodule_special_members",
+          "tests/test_ext_autodoc_automodule.py::test_subclass_of_mocked_object"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:09:39,127 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:09:42,477 - INFO - Test runtime: 3.07 seconds"
+  ],
+  "elapsed_s": 19.4
+}
