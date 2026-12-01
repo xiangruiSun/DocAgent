@@ -1,0 +1,69 @@
+2026-12-01 10:03:41,159 - INFO - Creating container for matplotlib__matplotlib-22835...
+2026-12-01 10:03:47,811 - INFO - Container for matplotlib__matplotlib-22835 created: bf9ed85c69abe95efb186d0d50653ff527755e8ae4cb014e69b2bb50866c1048
+2026-12-01 10:03:47,907 - INFO - Container for matplotlib__matplotlib-22835 started: bf9ed85c69abe95efb186d0d50653ff527755e8ae4cb014e69b2bb50866c1048
+2026-12-01 10:03:47,907 - INFO - Intermediate patch for matplotlib__matplotlib-22835 written to logs/run_evaluation/matplotlib__matplotlib-22835__source_only__seed20261119__a02/qwen3-coder-30b__source_only/matplotlib__matplotlib-22835/patch.diff, now applying to container...
+2026-12-01 10:03:47,984 - INFO - >>>>> Applied Patch:
+Checking patch lib/matplotlib/artist.py...
+warning: lib/matplotlib/artist.py has type 100755, expected 100644
+Applied patch lib/matplotlib/artist.py cleanly.
+
+2026-12-01 10:03:48,998 - INFO - Git diff before:
+diff --git a/lib/matplotlib/artist.py b/lib/matplotlib/artist.py
+index 1f33b9d3ec..a709dd1dc7 100755
+--- a/lib/matplotlib/artist.py
++++ b/lib/matplotlib/artist.py
+@@ -1304,10 +1304,15 @@ class Artist:
+             normed = self.norm(data)
+             if np.isfinite(normed):
+                 # Midpoints of neighboring color intervals.
+-                neighbors = self.norm.inverse(
+-                    (int(self.norm(data) * n) + np.array([0, 1])) / n)
+-                delta = abs(neighbors - data).max()
+-                g_sig_digits = cbook._g_sig_digits(data, delta)
++                try:
++                    neighbors = self.norm.inverse(
++                        (int(self.norm(data) * n) + np.array([0, 1])) / n)
++                    delta = abs(neighbors - data).max()
++                    g_sig_digits = cbook._g_sig_digits(data, delta)
++                except ValueError:
++                    # BoundaryNorm and other non-invertible norms
++                    # cannot compute neighbors, so use default formatting.
++                    g_sig_digits = 3
+             else:
+                 g_sig_digits = 3  # Consistent with default below.
+             return "[{:-#.{}g}]".format(data, g_sig_digits)
+2026-12-01 10:03:48,999 - INFO - Eval script for matplotlib__matplotlib-22835 written to logs/run_evaluation/matplotlib__matplotlib-22835__source_only__seed20261119__a02/qwen3-coder-30b__source_only/matplotlib__matplotlib-22835/eval.sh; copying to container...
+2026-12-01 10:03:56,809 - INFO - Test runtime: 7.77 seconds
+2026-12-01 10:03:56,811 - INFO - Test output for matplotlib__matplotlib-22835 written to logs/run_evaluation/matplotlib__matplotlib-22835__source_only__seed20261119__a02/qwen3-coder-30b__source_only/matplotlib__matplotlib-22835/test_output.txt
+2026-12-01 10:03:56,856 - INFO - Git diff after:
+diff --git a/lib/matplotlib/artist.py b/lib/matplotlib/artist.py
+index 1f33b9d3ec..a709dd1dc7 100755
+--- a/lib/matplotlib/artist.py
++++ b/lib/matplotlib/artist.py
+@@ -1304,10 +1304,15 @@ class Artist:
+             normed = self.norm(data)
+             if np.isfinite(normed):
+                 # Midpoints of neighboring color intervals.
+-                neighbors = self.norm.inverse(
+-                    (int(self.norm(data) * n) + np.array([0, 1])) / n)
+-                delta = abs(neighbors - data).max()
+-                g_sig_digits = cbook._g_sig_digits(data, delta)
++                try:
++                    neighbors = self.norm.inverse(
++                        (int(self.norm(data) * n) + np.array([0, 1])) / n)
++                    delta = abs(neighbors - data).max()
++                    g_sig_digits = cbook._g_sig_digits(data, delta)
++                except ValueError:
++                    # BoundaryNorm and other non-invertible norms
++                    # cannot compute neighbors, so use default formatting.
++                    g_sig_digits = 3
+             else:
+                 g_sig_digits = 3  # Consistent with default below.
+             return "[{:-#.{}g}]".format(data, g_sig_digits)
+2026-12-01 10:03:56,856 - INFO - Grading answer for matplotlib__matplotlib-22835...
+2026-12-01 10:03:56,862 - INFO - report: {'matplotlib__matplotlib-22835': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_artist.py::test_format_cursor_data_BoundaryNorm']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_artist.py::test_patch_transform_of_none', 'lib/matplotlib/tests/test_artist.py::test_collection_transform_of_none', 'lib/matplotlib/tests/test_artist.py::test_clipping[png]', 'lib/matplotlib/tests/test_artist.py::test_clipping[pdf]', 'lib/matplotlib/tests/test_artist.py::test_clipping_zoom[png]', 'lib/matplotlib/tests/test_artist.py::test_cull_markers', 'lib/matplotlib/tests/test_artist.py::test_hatching[png]', 'lib/matplotlib/tests/test_artist.py::test_hatching[pdf]', 'lib/matplotlib/tests/test_artist.py::test_remove', 'lib/matplotlib/tests/test_artist.py::test_default_edges[png]', 'lib/matplotlib/tests/test_artist.py::test_properties', 'lib/matplotlib/tests/test_artist.py::test_setp', 'lib/matplotlib/tests/test_artist.py::test_None_zorder', 'lib/matplotlib/tests/test_artist.py::test_artist_inspector_get_valid_values[-unknown]', 'lib/matplotlib/tests/test_artist.py::test_artist_inspector_get_valid_values[ACCEPTS:', 'lib/matplotlib/tests/test_artist.py::test_artist_inspector_get_valid_values[..', 'lib/matplotlib/tests/test_artist.py::test_artist_inspector_get_valid_values[arg', 'lib/matplotlib/tests/test_artist.py::test_artist_inspector_get_valid_values[*arg', 'lib/matplotlib/tests/test_artist.py::test_artist_inspector_get_aliases', 'lib/matplotlib/tests/test_artist.py::test_set_alpha', 'lib/matplotlib/tests/test_artist.py::test_set_alpha_for_array', 'lib/matplotlib/tests/test_artist.py::test_callbacks', 'lib/matplotlib/tests/test_artist.py::test_set_signature', 'lib/matplotlib/tests/test_artist.py::test_set_is_overwritten'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-22835: resolved: False
+2026-12-01 10:03:56,862 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-22835.matplotlib__matplotlib-22835__source_only__seed20261119__a02...
+2026-12-01 10:04:12,021 - INFO - Container sweb.eval.matplotlib__matplotlib-22835.matplotlib__matplotlib-22835__source_only__seed20261119__a02 stopped successfully.
+2026-12-01 10:04:12,021 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-22835.matplotlib__matplotlib-22835__source_only__seed20261119__a02...
+2026-12-01 10:04:12,068 - INFO - Container sweb.eval.matplotlib__matplotlib-22835.matplotlib__matplotlib-22835__source_only__seed20261119__a02 removed successfully.
