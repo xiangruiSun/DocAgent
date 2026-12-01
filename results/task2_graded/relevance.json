@@ -1,0 +1,36 @@
+{
+  "_annotation": {
+    "annotator": "AI assistant (Claude), one pass, not yet reviewed by a human",
+    "date": "2026-11-30",
+    "sources_used": "the issue text in prepared/<instance>/issue.md, the pre-fix source at revision t, and prepared/<instance>/drift.json",
+    "sources_not_used": "the reference patch, the test patch and the official test output were not opened for this annotation",
+    "rule_paths": "a source path is relevant when the issue names it, or when the failure the issue describes runs through it in the pre-fix source",
+    "rule_claims": "a contradicted claim is relevant when its symbol is named in the issue, or is a member of a class named in the issue that the described failure executes",
+    "caveat": "these are public issues, so a language model may have seen their fixes during training; treat the annotation as provisional until a human reviewer confirms it"
+  },
+  "pytest-dev__pytest-11143": {
+    "paths": ["src/_pytest/assertion/rewrite.py"],
+    "claim_ids": [],
+    "basis": "The issue reports the assertion rewriter mistaking a leading number for a docstring. In the pre-fix source the docstring test is in AssertionRewriter.run and is_rewrite_disabled. The only contradicted claim in this file, K00254 (visit_NamedExpr), is not on that path."
+  },
+  "sympy__sympy-12454": {
+    "paths": ["sympy/matrices/matrices.py", "sympy/matrices/dense.py"],
+    "claim_ids": [],
+    "basis": "The issue names Matrix.is_upper and its traceback passes through dense.py __getitem__ and matrices.py extract and a2idx. No contradicted claim covers any of these symbols; the contradicted claims in both files describe unrelated methods that moved."
+  },
+  "pytest-dev__pytest-7373": {
+    "paths": ["src/_pytest/mark/evaluate.py"],
+    "claim_ids": ["K00740"],
+    "basis": "The issue names cached_eval and MarkEvaluator._istrue in _pytest/mark/evaluate.py. K00740 describes MarkEvaluator.__init__, which the failing path executes; its drift is the addition of type annotations only, so the stale text does not misstate the call."
+  },
+  "pytest-dev__pytest-7432": {
+    "paths": ["src/_pytest/skipping.py"],
+    "claim_ids": ["K01163"],
+    "basis": "The issue's hint names the pytest_runtest_makereport hook in src/_pytest/skipping.py. K01163 describes that hook; its drift is the addition of type annotations only."
+  },
+  "sphinx-doc__sphinx-8801": {
+    "paths": ["sphinx/ext/autodoc/__init__.py", "sphinx/ext/autodoc/importer.py"],
+    "claim_ids": ["K01671"],
+    "basis": "The issue names no symbol. In the pre-fix source the decision that a member is undocumented is made in Documenter.filter_members (has_doc and undoc_members), and inherited members are collected by get_class_members in importer.py. K01671 describes filter_members; it was neither routed nor exposed to the solver."
+  }
+}

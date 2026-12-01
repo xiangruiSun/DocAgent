@@ -1,0 +1,2088 @@
+{
+  "arm_totals": {
+    "selective_stale": {
+      "actions": 41,
+      "checks": 12,
+      "infra_error": 0,
+      "input_tokens": 228651,
+      "issues": 4,
+      "no_patch": 1,
+      "not_graded": 0,
+      "output_tokens": 8732,
+      "resolve_rate": 0.25,
+      "resolved": 1,
+      "solve_s": 95.2,
+      "unresolved_with_patch": 2
+    },
+    "source_only": {
+      "actions": 45,
+      "checks": 0,
+      "infra_error": 0,
+      "input_tokens": 168537,
+      "issues": 4,
+      "no_patch": 2,
+      "not_graded": 0,
+      "output_tokens": 6089,
+      "resolve_rate": 0.25,
+      "resolved": 1,
+      "solve_s": 66.1,
+      "unresolved_with_patch": 1
+    },
+    "static_stale": {
+      "actions": 32,
+      "checks": 0,
+      "infra_error": 0,
+      "input_tokens": 219985,
+      "issues": 4,
+      "no_patch": 1,
+      "not_graded": 0,
+      "output_tokens": 5939,
+      "resolve_rate": 0.25,
+      "resolved": 1,
+      "solve_s": 68.9,
+      "unresolved_with_patch": 2
+    }
+  },
+  "by_repo": {
+    "pytest-dev/pytest": {
+      "issues": 2,
+      "selective_stale": 1,
+      "source_only": 1,
+      "static_stale": 1
+    },
+    "sphinx-doc/sphinx": {
+      "issues": 1,
+      "selective_stale": 0,
+      "source_only": 0,
+      "static_stale": 0
+    },
+    "sympy/sympy": {
+      "issues": 1,
+      "selective_stale": 0,
+      "source_only": 0,
+      "static_stale": 0
+    }
+  },
+  "by_stratum": {
+    "not recorded": {
+      "both_resolved": 1,
+      "complete_pairs": 4,
+      "exact_sign_test_p": null,
+      "issues": 4,
+      "missing": 0,
+      "neither_resolved": 3,
+      "paired_difference": 0.0,
+      "selective_only": 0,
+      "sensitivity_if_missing_all_favour_selective": 0.0,
+      "sensitivity_if_missing_all_favour_static": 0.0,
+      "static_only": 0
+    }
+  },
+  "controls_summary": {
+    "no_report": 0,
+    "not_ok": 0,
+    "ok": 4
+  },
+  "generated_at": "2026-12-01T01:40:07Z",
+  "interpretation": "Counts, paired differences and traces only. With two to six issues one result moves the estimate a lot; no population-wide speed-up or significance claim. Pilot issues are development runs and are excluded from the paired table. Performance conclusions are pending the held-out study.",
+  "issues": [
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 12,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-11143__selective_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": 32,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 59,
+            "supported_rejected": 0,
+            "suspect_claims": 60
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 7,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "src/_pytest/assertion/rewrite.py"
+            ],
+            "handoff_overlap_ratio": 0.5,
+            "implementer_reads": 4,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 8,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 24.8,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8877,
+            "final_sha256": "00ccf56ae9dca39d2084ed23c9453d31e24ecf0ace8b8f71a0acfbde5b41b951",
+            "initial_bytes": 7863,
+            "initial_sha256": "2a2f7e4aa88148d89c9dddec8dc0b48c9ba743b7ca7dd74a00dc6931e54b237e"
+          },
+          "patch_bytes": 582,
+          "patch_sha256": "4648b74aafa492dc6851280af2d10716dda98aa6603b1167e492b48389cdc5c7",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 384996,
+            "host_peak_used_mb": 130601,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19611
+          },
+          "solve_ms": 18502,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 9
+            },
+            "events_total": 19,
+            "events_truncated": 0,
+            "events_written": 19,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 78317,
+            "output_tokens": 1402,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 10,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-11143__source_only__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 8,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "src/_pytest/assertion/rewrite.py"
+            ],
+            "handoff_overlap_ratio": 0.4,
+            "implementer_reads": 5,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 9,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 28.1,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 481,
+          "patch_sha256": "641a9e4c8dc8d520c237f487e8e27195f7d0a27705925cb083fc53034d5a034c",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 386244,
+            "host_peak_used_mb": 129354,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19611
+          },
+          "solve_ms": 12383,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 10
+            },
+            "events_total": 15,
+            "events_truncated": 0,
+            "events_written": 15,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 61246,
+            "output_tokens": 1149,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 12,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-11143__static_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 59,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 10,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "src/_pytest/assertion/rewrite.py"
+            ],
+            "handoff_overlap_ratio": 0.333,
+            "implementer_reads": 6,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 10,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 24.7,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7863,
+            "final_sha256": "2a2f7e4aa88148d89c9dddec8dc0b48c9ba743b7ca7dd74a00dc6931e54b237e",
+            "initial_bytes": 7863,
+            "initial_sha256": "2a2f7e4aa88148d89c9dddec8dc0b48c9ba743b7ca7dd74a00dc6931e54b237e"
+          },
+          "patch_bytes": 1090,
+          "patch_sha256": "d1233fdc0234357c910d21139786859ae7c5ff84291e140cc44b3fd57c094b73",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 387080,
+            "host_peak_used_mb": 128518,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19611
+          },
+          "solve_ms": 129280,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 12
+            },
+            "events_total": 19,
+            "events_truncated": 0,
+            "events_written": 19,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 113347,
+            "output_tokens": 1722,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 7,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "testing/test_assertrewrite.py::TestIssue11140::test_constant_not_picked_as_module_docstring"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 4,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 82.5,
+          "disk_free_gb_start": 82.5,
+          "docker": "29.4.2",
+          "elapsed_s": 51.0,
+          "finished_at": "2026-12-01T00:37:13Z",
+          "github_run": "46546270131",
+          "host": "runnervm3lb7s",
+          "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-11143:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-11143@sha256:e08ce142adec5ec985e867e910045734ec3c58fe174fc054c5f83855bed78fd4\"] sha256:e08ce142adec5ec985e867e910045734ec3c58fe174fc054c5f83855bed78fd4",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-11143:latest",
+          "image_pull_s": 0.3,
+          "instance_id": "pytest-dev__pytest-11143",
+          "items": {
+            "base_control": {
+              "elapsed_s": 24.3,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-pytest-dev__pytest-11143-controls-e958c27c-20261128t215300"
+            },
+            "gold_control": {
+              "elapsed_s": 24.9,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-pytest-dev__pytest-11143-controls-e958c27c-20261128t215300"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 14833,
+            "MemTotal": 15983
+          },
+          "memory_mb_start": {
+            "MemAvailable": 15013,
+            "MemTotal": 15983
+          },
+          "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "python": "3.11.18",
+          "request_id": "pytest-dev__pytest-11143-controls-e958c27c-20261128t215300",
+          "runner": "GitHub Actions 1000000185",
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "pytest-dev__pytest-11143",
+      "packet_sha256": "2a2f7e4aa88148d89c9dddec8dc0b48c9ba743b7ca7dd74a00dc6931e54b237e",
+      "repo": "pytest-dev/pytest",
+      "s": "b5ff089d2cc939b042c8ad7a6a0e1850fc169907",
+      "status": "pilot",
+      "stratum": null,
+      "t": "6995257cf470d2143ad1683824962de4071c0eb7",
+      "timing_ms": {
+        "build_memory": 204,
+        "prepare_total": 9924,
+        "route_and_check_freshness": 1383
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 10,
+          "apply_status": "applied",
+          "attempt_id": "sympy__sympy-12454__selective_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": 32,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 61,
+            "supported_rejected": 0,
+            "suspect_claims": 73
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 5,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sympy/matrices/matrices.py"
+            ],
+            "handoff_overlap_ratio": 0.667,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 6,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 36.1,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8199,
+            "final_sha256": "dd0e38438546fa475f4d855d7503b9aac8e443b0563dde5ec9f1ee39283b5bff",
+            "initial_bytes": 7016,
+            "initial_sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297"
+          },
+          "patch_bytes": 438,
+          "patch_sha256": "f9bc7867242071bea376ec563e5a2e1ba187cdf417e346a6af955f409220b89a",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 384354,
+            "host_peak_used_mb": 131244,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 16087,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 7
+            },
+            "events_total": 18,
+            "events_truncated": 0,
+            "events_written": 18,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 42400,
+            "output_tokens": 1601,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 9,
+          "apply_status": "applied",
+          "attempt_id": "sympy__sympy-12454__source_only__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 7,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sympy/matrices/matrices.py"
+            ],
+            "handoff_overlap_ratio": 0.6,
+            "implementer_reads": 5,
+            "implementer_reads_overlapping_planner": 3,
+            "reached_relevant_source": true,
+            "read_actions": 8,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 39.6,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 443,
+          "patch_sha256": "892a5cf76bec2901caacef35920b66b837a290d21294a007c14b889615c079b9",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 385095,
+            "host_peak_used_mb": 130503,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 11385,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 9
+            },
+            "events_total": 14,
+            "events_truncated": 0,
+            "events_written": 14,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 21346,
+            "output_tokens": 1217,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 7,
+          "apply_status": "applied",
+          "attempt_id": "sympy__sympy-12454__static_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 61,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 5,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sympy/matrices/matrices.py"
+            ],
+            "handoff_overlap_ratio": 0.667,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 6,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 36.2,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7016,
+            "final_sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297",
+            "initial_bytes": 7016,
+            "initial_sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297"
+          },
+          "patch_bytes": 443,
+          "patch_sha256": "892a5cf76bec2901caacef35920b66b837a290d21294a007c14b889615c079b9",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 383348,
+            "host_peak_used_mb": 132250,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 13512,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 7
+            },
+            "events_total": 14,
+            "events_truncated": 0,
+            "events_written": 14,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 39551,
+            "output_tokens": 1245,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 132,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "test_hessenberg",
+            "test_is_upper"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 4,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 82.4,
+          "disk_free_gb_start": 82.4,
+          "docker": "29.4.2",
+          "elapsed_s": 73.7,
+          "finished_at": "2026-12-01T00:38:08Z",
+          "github_run": "46546276659",
+          "host": "runnervm3lb7s",
+          "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-12454:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.sympy_1776_sympy-12454@sha256:2eea525d4f7b0399e7b9de20458e0499ab364d4780f51c6a8252d32190716640\"] sha256:2eea525d4f7b0399e7b9de20458e0499ab364d4780f51c6a8252d32190716640",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.sympy_1776_sympy-12454:latest",
+          "image_pull_s": 0.4,
+          "instance_id": "sympy__sympy-12454",
+          "items": {
+            "base_control": {
+              "elapsed_s": 35.3,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-sympy__sympy-12454-controls-e958c27c-20261128t215300"
+            },
+            "gold_control": {
+              "elapsed_s": 36.3,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-sympy__sympy-12454-controls-e958c27c-20261128t215300"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 14823,
+            "MemTotal": 15983
+          },
+          "memory_mb_start": {
+            "MemAvailable": 14998,
+            "MemTotal": 15983
+          },
+          "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "python": "3.11.18",
+          "request_id": "sympy__sympy-12454-controls-e958c27c-20261128t215300",
+          "runner": "GitHub Actions 1000000186",
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "sympy__sympy-12454",
+      "packet_sha256": "48f35d2e508fbd14e879b15fdfa68c218edc340618270f7965ccde7638482297",
+      "repo": "sympy/sympy",
+      "s": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+      "status": "held_out",
+      "stratum": null,
+      "t": "d3fcdb72bfcbb560eb45264ac1c03f359436edef",
+      "timing_ms": {
+        "build_memory": 1540,
+        "prepare_total": 89187,
+        "route_and_check_freshness": 67108
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 9,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-7373__selective_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": 4,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K00740",
+                "new": "signature `_pytest.mark.evaluate.MarkEvaluator.__init__(self, item: Item, name: str)`",
+                "old": "signature `_pytest.mark.evaluate.MarkEvaluator.__init__(self, item, name)`"
+              }
+            ],
+            "supported_exposed": 38,
+            "supported_rejected": 0,
+            "suspect_claims": 53
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "src/_pytest/mark/evaluate.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 4,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 22.4,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 1,
+            "eligible_contradicted": 1,
+            "exposed": 1,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 1
+          },
+          "packet": {
+            "final_bytes": 6624,
+            "final_sha256": "3f021b0e85dbf7f567c11c659d2a03361b79692cf1aeed0eae41977412346ac9",
+            "initial_bytes": 5676,
+            "initial_sha256": "9a8529eb2f71872604fa57f78a7e668759f54dfa106f14492da5ea44262bb400"
+          },
+          "patch_bytes": 1368,
+          "patch_sha256": "2ce8008e1d5ac3d1419e662830653946778c6ce19905ed5ecf33e3a28cbd8044",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 382125,
+            "host_peak_used_mb": 133473,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 21019,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 15,
+            "events_truncated": 0,
+            "events_written": 15,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 36996,
+            "output_tokens": 1983,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 12,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-7373__source_only__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 10,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 6,
+            "edited_paths": [
+              "src/_pytest/mark/evaluate.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": true,
+            "read_actions": 9,
+            "reads_until_first_relevant_source": 8,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 25.9,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 1
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 1005,
+          "patch_sha256": "25fabef0f172226da1f063ff0e090355983a9a5746386ba0517fe6586f9f603c",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 378045,
+            "host_peak_used_mb": 137553,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 18024,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 3,
+              "role_terminal": 2,
+              "tool_call": 12
+            },
+            "events_total": 19,
+            "events_truncated": 0,
+            "events_written": 19,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 37233,
+            "output_tokens": 1912,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 6,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-7373__static_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 38,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "src/_pytest/mark/evaluate.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 4,
+            "reads_until_first_relevant_source": 2,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 22.4,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 1,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 1
+          },
+          "packet": {
+            "final_bytes": 5676,
+            "final_sha256": "9a8529eb2f71872604fa57f78a7e668759f54dfa106f14492da5ea44262bb400",
+            "initial_bytes": 5676,
+            "initial_sha256": "9a8529eb2f71872604fa57f78a7e668759f54dfa106f14492da5ea44262bb400"
+          },
+          "patch_bytes": 1424,
+          "patch_sha256": "1ec01e32de7438a978ea75033fa85f98a76d77c35fd7633c1726dc07ade0a9fb",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 384039,
+            "host_peak_used_mb": 131559,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 17266,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 11,
+            "events_truncated": 0,
+            "events_written": 11,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 33132,
+            "output_tokens": 1737,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 498,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "testing/test_mark.py::TestFunctional::test_reevaluate_dynamic_expr"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 4,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 82.5,
+          "disk_free_gb_start": 82.5,
+          "docker": "29.4.2",
+          "elapsed_s": 46.8,
+          "finished_at": "2026-12-01T00:37:08Z",
+          "github_run": "46546284150",
+          "host": "runnervm3lb7s",
+          "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7373:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7373@sha256:f54aca361060d4daad66263a4233589286af074725785be8c893b7f30b697190\"] sha256:f54aca361060d4daad66263a4233589286af074725785be8c893b7f30b697190",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7373:latest",
+          "image_pull_s": 0.8,
+          "instance_id": "pytest-dev__pytest-7373",
+          "items": {
+            "base_control": {
+              "elapsed_s": 21.6,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-pytest-dev__pytest-7373-controls-e958c27c-20261128t215300"
+            },
+            "gold_control": {
+              "elapsed_s": 22.5,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-pytest-dev__pytest-7373-controls-e958c27c-20261128t215300"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 14833,
+            "MemTotal": 15983
+          },
+          "memory_mb_start": {
+            "MemAvailable": 14984,
+            "MemTotal": 15983
+          },
+          "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "python": "3.11.18",
+          "request_id": "pytest-dev__pytest-7373-controls-e958c27c-20261128t215300",
+          "runner": "GitHub Actions 1000000193",
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "pytest-dev__pytest-7373",
+      "packet_sha256": "9a8529eb2f71872604fa57f78a7e668759f54dfa106f14492da5ea44262bb400",
+      "repo": "pytest-dev/pytest",
+      "s": "f506682abeaad0c0252c6e46e8c7041fd2f87654",
+      "status": "held_out",
+      "stratum": null,
+      "t": "7b77fc086aab8b3a8ebc890200371884555eea1e",
+      "timing_ms": {
+        "build_memory": 181,
+        "prepare_total": 7647,
+        "route_and_check_freshness": 1292
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 10,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": 10,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K01157",
+                "new": "signature `_pytest.skipping.pytest_addoption(parser: Parser)`",
+                "old": "signature `_pytest.skipping.pytest_addoption(parser)`"
+              },
+              {
+                "claim_id": "K01158",
+                "new": "signature `_pytest.skipping.pytest_configure(config: Config)`",
+                "old": "signature `_pytest.skipping.pytest_configure(config)`"
+              },
+              {
+                "claim_id": "K01159",
+                "new": "signature `_pytest.skipping.pytest_runtest_setup(item: Item)`",
+                "old": "signature `_pytest.skipping.pytest_runtest_setup(item)`"
+              }
+            ],
+            "supported_exposed": 25,
+            "supported_rejected": 0,
+            "suspect_claims": 47
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 5,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "src/_pytest/skipping.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 3,
+            "reached_relevant_source": true,
+            "read_actions": 6,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 22.6,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 1,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 1
+          },
+          "packet": {
+            "final_bytes": 6718,
+            "final_sha256": "420b0ff99f89db8adf271f0528d5131ad59eda607d2b1853fd14016b464f7c0f",
+            "initial_bytes": 5809,
+            "initial_sha256": "2d11b732e31614231a7d0d2b30d75f41bdda8d8c8a15001c861d37e40a3436d5"
+          },
+          "patch_bytes": 593,
+          "patch_sha256": "015ce741c3f928dc7da6003067b9ae92d9979572035c10242f1bc8a95d3b421d",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 383536,
+            "host_peak_used_mb": 132062,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 39323,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 7
+            },
+            "events_total": 16,
+            "events_truncated": 0,
+            "events_written": 16,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 52134,
+            "output_tokens": 4091,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 12,
+          "apply_status": "not_run",
+          "attempt_id": "pytest-dev__pytest-7432__source_only__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 10,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 4,
+            "edited_paths": [
+              "src/_pytest/skipping.py"
+            ],
+            "handoff_overlap_ratio": 0.5,
+            "implementer_reads": 4,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 11,
+            "reads_until_first_relevant_source": 2,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 1
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 423953,
+            "host_peak_used_mb": 91645,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 23732,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 3,
+              "role_terminal": 2,
+              "tool_call": 12
+            },
+            "events_total": 19,
+            "events_truncated": 0,
+            "events_written": 19,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 59257,
+            "output_tokens": 2089,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 7,
+          "apply_status": "applied",
+          "attempt_id": "pytest-dev__pytest-7432__static_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 25,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 5,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "src/_pytest/skipping.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 3,
+            "reached_relevant_source": true,
+            "read_actions": 6,
+            "reads_until_first_relevant_source": 1,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "patch",
+          "grading_s": 26.0,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 1,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 1
+          },
+          "packet": {
+            "final_bytes": 5809,
+            "final_sha256": "2d11b732e31614231a7d0d2b30d75f41bdda8d8c8a15001c861d37e40a3436d5",
+            "initial_bytes": 5809,
+            "initial_sha256": "2d11b732e31614231a7d0d2b30d75f41bdda8d8c8a15001c861d37e40a3436d5"
+          },
+          "patch_bytes": 549,
+          "patch_sha256": "59497e94833e230839e175160f72a60b724a0a156fa03fd1208d71ace829d6cd",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 423215,
+            "host_peak_used_mb": 92383,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 19517,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 7
+            },
+            "events_total": 12,
+            "events_truncated": 0,
+            "events_written": 12,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 46350,
+            "output_tokens": 1699,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 550,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "testing/test_skipping.py::TestXFail::test_xfail_run_with_skip_mark[test_input1-expected1]"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 4,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 82.5,
+          "disk_free_gb_start": 82.5,
+          "docker": "29.4.2",
+          "elapsed_s": 47.3,
+          "finished_at": "2026-12-01T00:37:10Z",
+          "github_run": "46546290795",
+          "host": "runnervm3lb7s",
+          "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432@sha256:5ec7065f9477542610ea5137247539d8f1c9762112803b0690d5ccb2e64d2f07\"] sha256:5ec7065f9477542610ea5137247539d8f1c9762112803b0690d5ccb2e64d2f07",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432:latest",
+          "image_pull_s": 0.5,
+          "instance_id": "pytest-dev__pytest-7432",
+          "items": {
+            "base_control": {
+              "elapsed_s": 22.1,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-pytest-dev__pytest-7432-controls-e958c27c-20261128t215300"
+            },
+            "gold_control": {
+              "elapsed_s": 22.6,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-pytest-dev__pytest-7432-controls-e958c27c-20261128t215300"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 14840,
+            "MemTotal": 15983
+          },
+          "memory_mb_start": {
+            "MemAvailable": 15007,
+            "MemTotal": 15983
+          },
+          "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "python": "3.11.18",
+          "request_id": "pytest-dev__pytest-7432-controls-e958c27c-20261128t215300",
+          "runner": "GitHub Actions 1000000199",
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "pytest-dev__pytest-7432",
+      "packet_sha256": "2d11b732e31614231a7d0d2b30d75f41bdda8d8c8a15001c861d37e40a3436d5",
+      "repo": "pytest-dev/pytest",
+      "s": "e3190604efbb97608b0acb6f9b9cf44691a9e851",
+      "status": "held_out",
+      "stratum": null,
+      "t": "e6e300e729dd33956e5448d8be9a0b1540b4e53a",
+      "timing_ms": {
+        "build_memory": 147,
+        "prepare_total": 8908,
+        "route_and_check_freshness": 1739
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 12,
+          "apply_status": "not_run",
+          "attempt_id": "sphinx-doc__sphinx-8801__selective_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": 5,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 57,
+            "supported_rejected": 0,
+            "suspect_claims": 59
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 7,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.4,
+            "implementer_reads": 5,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": true,
+            "read_actions": 9,
+            "reads_until_first_relevant_source": 2,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8697,
+            "final_sha256": "69437632b2f40e3713a0dac3ac926bdf893cf2d64a7357d970186cdc9caec279",
+            "initial_bytes": 7696,
+            "initial_sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 421894,
+            "host_peak_used_mb": 93704,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 18774,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 3,
+              "role_terminal": 2,
+              "tool_call": 9
+            },
+            "events_total": 21,
+            "events_truncated": 0,
+            "events_written": 21,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 97121,
+            "output_tokens": 1057,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 12,
+          "apply_status": "not_run",
+          "attempt_id": "sphinx-doc__sphinx-8801__source_only__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 10,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 5,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": true,
+            "read_actions": 12,
+            "reads_until_first_relevant_source": 7,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 420727,
+            "host_peak_used_mb": 94871,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 12912,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 4,
+              "role_terminal": 2,
+              "tool_call": 12
+            },
+            "events_total": 20,
+            "events_truncated": 0,
+            "events_written": 20,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 50701,
+            "output_tokens": 871,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 12,
+          "apply_status": "not_run",
+          "attempt_id": "sphinx-doc__sphinx-8801__static_stale__seed20261119__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "ollama",
+            "location": "local",
+            "model": "qwen3-coder:30b",
+            "name": "qwen3-coder-30b-task2",
+            "parameter_size": "30.5B",
+            "quantization": "Q4_K_M",
+            "version": "ollama 0.40.19"
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 57,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 10,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 3,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.2,
+            "implementer_reads": 5,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": true,
+            "read_actions": 12,
+            "reads_until_first_relevant_source": 2,
+            "relevance_annotation": "present"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 1,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "present",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7696,
+            "final_sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524",
+            "initial_bytes": 7696,
+            "initial_sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 421978,
+            "host_peak_used_mb": 93620,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": 19623
+          },
+          "solve_ms": 18646,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 3,
+              "role_terminal": 2,
+              "tool_call": 12
+            },
+            "events_total": 20,
+            "events_truncated": 0,
+            "events_written": 20,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": null,
+            "input_tokens": 100952,
+            "output_tokens": 1258,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 83,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "tests/test_ext_autodoc_autoclass.py::test_uninitialized_attributes"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 4,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 82.3,
+          "disk_free_gb_start": 82.3,
+          "docker": "29.4.2",
+          "elapsed_s": 46.8,
+          "finished_at": "2026-12-01T00:37:03Z",
+          "github_run": "46546298936",
+          "host": "runnervm3lb7s",
+          "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8801:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8801@sha256:713ff4129c270f8a2e3db383a1090077c758dfcdd45c53ce3bcb86e1ae7ddae4\"] sha256:713ff4129c270f8a2e3db383a1090077c758dfcdd45c53ce3bcb86e1ae7ddae4",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8801:latest",
+          "image_pull_s": 0.6,
+          "instance_id": "sphinx-doc__sphinx-8801",
+          "items": {
+            "base_control": {
+              "elapsed_s": 25.4,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-sphinx-doc__sphinx-8801-controls-e958c27c-20261128t215300"
+            },
+            "gold_control": {
+              "elapsed_s": 19.1,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-sphinx-doc__sphinx-8801-controls-e958c27c-20261128t215300"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 14817,
+            "MemTotal": 15983
+          },
+          "memory_mb_start": {
+            "MemAvailable": 14545,
+            "MemTotal": 15983
+          },
+          "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "python": "3.11.18",
+          "request_id": "sphinx-doc__sphinx-8801-controls-e958c27c-20261128t215300",
+          "runner": "GitHub Actions 1000000205",
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "sphinx-doc__sphinx-8801",
+      "packet_sha256": "d54c1e2a942b3baa30fe7553658964aed136b79945c81f797156e7f7689df524",
+      "repo": "sphinx-doc/sphinx",
+      "s": "375fb52fe402d46d633e321ce8f20c1aa61c49b9",
+      "status": "held_out",
+      "stratum": null,
+      "t": "7ca279e33aebb60168d35e6be4ed059f4a68f2c1",
+      "timing_ms": {
+        "build_memory": 556,
+        "prepare_total": 58062,
+        "route_and_check_freshness": 5073
+      }
+    }
+  ],
+  "manifest_hash": "e958c27c1a0a3dd1e6f6b385f8b8c7e4f622e293f32f2b38297ffb11353f0530",
+  "model_calls_made_by_this_report": 0,
+  "primary_paired_success": {
+    "both_resolved": 1,
+    "complete_pairs": 4,
+    "controls_not_established": 0,
+    "exact_sign_test_p": null,
+    "held_out_issues": 4,
+    "issues": 4,
+    "missing": 0,
+    "neither_resolved": 3,
+    "paired_difference": 0.0,
+    "selective_only": 0,
+    "sensitivity_if_missing_all_favour_selective": 0.0,
+    "sensitivity_if_missing_all_favour_static": 0.0,
+    "static_only": 0
+  },
+  "study": {
+    "checker": {
+      "max_checks": 3,
+      "time_s": 45
+    },
+    "dataset": {
+      "name": "SWE-bench/SWE-bench_Lite",
+      "revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+      "split": "test"
+    },
+    "driver": {
+      "builder": "memory-builder-1",
+      "checker": "experimental-claim-checker-1",
+      "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5"
+    },
+    "evaluator": {
+      "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+      "swebench_version": "5.0.1"
+    },
+    "limits": {
+      "max_actions": 12,
+      "time_s": 360
+    },
+    "min_age_days": 30,
+    "packet": {
+      "doc_body_cap": 1500,
+      "max_bytes": 8000,
+      "max_docs": 5
+    },
+    "planner": {
+      "handoff_bytes": 600,
+      "max_actions": 2,
+      "time_s": 120
+    },
+    "seed": 20261119,
+    "shard": null
+  },
+  "unmeasured": [
+    "full current-source rebuild",
+    "released DocAgent review-and-sync workflow",
+    "fresh-memory arms",
+    "rebuild amortisation for H=1,5,20"
+  ]
+}
