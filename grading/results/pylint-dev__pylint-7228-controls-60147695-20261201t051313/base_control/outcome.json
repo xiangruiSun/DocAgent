@@ -1,0 +1,52 @@
+{
+  "name": "base_control",
+  "run_id": "base-pylint-dev__pylint-7228-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "tests/config/test_config.py::test_regex_error",
+          "tests/config/test_config.py::test_csv_regex_error"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "tests/config/test_config.py::test_can_read_toml_env_variable",
+          "tests/config/test_config.py::test_unknown_message_id",
+          "tests/config/test_config.py::test_unknown_option_name",
+          "tests/config/test_config.py::test_unknown_short_option_name",
+          "tests/config/test_config.py::test_unknown_confidence",
+          "tests/config/test_config.py::test_empty_confidence",
+          "tests/config/test_config.py::test_unknown_yes_no",
+          "tests/config/test_config.py::test_unknown_py_version",
+          "tests/config/test_config.py::test_short_verbose",
+          "tests/config/test_config.py::test_argument_separator"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:17:36,688 - INFO - Skipping model patch for pylint-dev__pylint-7228 (--no-patch mode)",
+    "2026-12-01 05:17:43,161 - INFO - Test runtime: 6.18 seconds"
+  ],
+  "elapsed_s": 29.8
+}

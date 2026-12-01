@@ -1,0 +1,50 @@
+{
+  "request_id": "pylint-dev__pylint-7228-controls-60147695-20261201t051313",
+  "instance_id": "pylint-dev__pylint-7228",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15983,
+    "MemAvailable": 14982
+  },
+  "disk_free_gb_start": 79.8,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000246",
+  "github_run": "46581377857",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_pylint-7228:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.pylint-dev_1776_pylint-7228:latest",
+  "image_pull_s": 10.3,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.pylint-dev_1776_pylint-7228@sha256:b3a905a9b866c0155cfd5af9ba55e19f1884b69eaf5b09ab4d82c1cce8b46088\"] sha256:b3a905a9b866c0155cfd5af9ba55e19f1884b69eaf5b09ab4d82c1cce8b46088",
+  "items": {
+    "base_control": {
+      "run_id": "base-pylint-dev__pylint-7228-controls-60147695-20261201t051313",
+      "elapsed_s": 29.8,
+      "error": null,
+      "resolved": false
+    },
+    "gold_control": {
+      "run_id": "gold-pylint-dev__pylint-7228-controls-60147695-20261201t051313",
+      "elapsed_s": 22.6,
+      "error": null,
+      "resolved": true
+    }
+  },
+  "elapsed_s": 64.4,
+  "memory_mb_end": {
+    "MemTotal": 15983,
+    "MemAvailable": 14782
+  },
+  "disk_free_gb_end": 78.1,
+  "finished_at": "2026-12-01T05:18:21Z"
+}

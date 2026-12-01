@@ -1,0 +1,18 @@
+2026-12-01 05:17:28,765 - INFO - Creating container for pylint-dev__pylint-7228...
+2026-12-01 05:17:36,576 - INFO - Container for pylint-dev__pylint-7228 created: e27a8a33acd715cb46435aca5a868bec8738de3c3ad08ba28a5ff065910873c5
+2026-12-01 05:17:36,688 - INFO - Container for pylint-dev__pylint-7228 started: e27a8a33acd715cb46435aca5a868bec8738de3c3ad08ba28a5ff065910873c5
+2026-12-01 05:17:36,688 - INFO - Skipping model patch for pylint-dev__pylint-7228 (--no-patch mode)
+2026-12-01 05:17:36,944 - INFO - Git diff before:
+
+2026-12-01 05:17:36,944 - INFO - Eval script for pylint-dev__pylint-7228 written to logs/run_evaluation/base-pylint-dev__pylint-7228-controls-60147695-20261201t051313/base-control-no-patch/pylint-dev__pylint-7228/eval.sh; copying to container...
+2026-12-01 05:17:43,161 - INFO - Test runtime: 6.18 seconds
+2026-12-01 05:17:43,162 - INFO - Test output for pylint-dev__pylint-7228 written to logs/run_evaluation/base-pylint-dev__pylint-7228-controls-60147695-20261201t051313/base-control-no-patch/pylint-dev__pylint-7228/test_output.txt
+2026-12-01 05:17:43,207 - INFO - Git diff after:
+
+2026-12-01 05:17:43,207 - INFO - Grading answer for pylint-dev__pylint-7228...
+2026-12-01 05:17:43,211 - INFO - report: {'pylint-dev__pylint-7228': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/config/test_config.py::test_regex_error', 'tests/config/test_config.py::test_csv_regex_error']}, 'PASS_TO_PASS': {'success': ['tests/config/test_config.py::test_can_read_toml_env_variable', 'tests/config/test_config.py::test_unknown_message_id', 'tests/config/test_config.py::test_unknown_option_name', 'tests/config/test_config.py::test_unknown_short_option_name', 'tests/config/test_config.py::test_unknown_confidence', 'tests/config/test_config.py::test_empty_confidence', 'tests/config/test_config.py::test_unknown_yes_no', 'tests/config/test_config.py::test_unknown_py_version', 'tests/config/test_config.py::test_short_verbose', 'tests/config/test_config.py::test_argument_separator'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for pylint-dev__pylint-7228: resolved: False
+2026-12-01 05:17:43,211 - INFO - Attempting to stop container sweb.eval.pylint-dev__pylint-7228.base-pylint-dev__pylint-7228-controls-60147695-20261201t051313...
+2026-12-01 05:17:58,491 - INFO - Container sweb.eval.pylint-dev__pylint-7228.base-pylint-dev__pylint-7228-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:17:58,491 - INFO - Attempting to remove container sweb.eval.pylint-dev__pylint-7228.base-pylint-dev__pylint-7228-controls-60147695-20261201t051313...
+2026-12-01 05:17:58,540 - INFO - Container sweb.eval.pylint-dev__pylint-7228.base-pylint-dev__pylint-7228-controls-60147695-20261201t051313 removed successfully.
