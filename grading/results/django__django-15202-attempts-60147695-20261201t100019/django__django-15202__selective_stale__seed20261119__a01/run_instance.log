@@ -1,0 +1,73 @@
+2026-12-01 10:10:54,994 - INFO - Creating container for django__django-15202...
+2026-12-01 10:10:55,014 - INFO - Container for django__django-15202 created: fbdfbbed9fea941837b8d6daa18cfe1d08f00231e2f984c2b8dd69b1caa2be95
+2026-12-01 10:10:55,093 - INFO - Container for django__django-15202 started: fbdfbbed9fea941837b8d6daa18cfe1d08f00231e2f984c2b8dd69b1caa2be95
+2026-12-01 10:10:55,093 - INFO - Intermediate patch for django__django-15202 written to logs/run_evaluation/django__django-15202__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-15202/patch.diff, now applying to container...
+2026-12-01 10:10:55,151 - INFO - >>>>> Applied Patch:
+Checking patch django/core/validators.py...
+warning: django/core/validators.py has type 100755, expected 100644
+Applied patch django/core/validators.py cleanly.
+
+2026-12-01 10:10:55,763 - INFO - Git diff before:
+diff --git a/django/core/validators.py b/django/core/validators.py
+index 72fbe15551..a983961c24 100755
+--- a/django/core/validators.py
++++ b/django/core/validators.py
+@@ -127,7 +127,10 @@ class URLValidator(RegexValidator):
+                 raise
+         else:
+             # Now verify IPv6 in the netloc part
+-            host_match = re.search(r'^\[(.+)\](?::\d{1,5})?$', urlsplit(value).netloc)
++            try:
++                host_match = re.search(r'^\[(.+)\](?::\d{1,5})?$', urlsplit(value).netloc)
++            except ValueError:
++                raise ValidationError(self.message, code=self.code, params={'value': value})
+             if host_match:
+                 potential_ip = host_match[1]
+                 try:
+@@ -139,7 +142,10 @@ class URLValidator(RegexValidator):
+         # section 3.1. It's defined to be 255 bytes or less, but this includes
+         # one byte for the length of the name and one byte for the trailing dot
+         # that's used to indicate absolute names in DNS.
+-        if len(urlsplit(value).hostname) > 253:
++        try:
++            if len(urlsplit(value).hostname) > 253:
++                raise ValidationError(self.message, code=self.code, params={'value': value})
++        except ValueError:
+             raise ValidationError(self.message, code=self.code, params={'value': value})
+2026-12-01 10:10:55,764 - INFO - Eval script for django__django-15202 written to logs/run_evaluation/django__django-15202__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-15202/eval.sh; copying to container...
+2026-12-01 10:10:59,991 - INFO - Test runtime: 4.20 seconds
+2026-12-01 10:10:59,992 - INFO - Test output for django__django-15202 written to logs/run_evaluation/django__django-15202__selective_stale__seed20261119__a01/qwen3-coder-30b__selective_stale/django__django-15202/test_output.txt
+2026-12-01 10:11:00,037 - INFO - Git diff after:
+diff --git a/django/core/validators.py b/django/core/validators.py
+index 72fbe15551..a983961c24 100755
+--- a/django/core/validators.py
++++ b/django/core/validators.py
+@@ -127,7 +127,10 @@ class URLValidator(RegexValidator):
+                 raise
+         else:
+             # Now verify IPv6 in the netloc part
+-            host_match = re.search(r'^\[(.+)\](?::\d{1,5})?$', urlsplit(value).netloc)
++            try:
++                host_match = re.search(r'^\[(.+)\](?::\d{1,5})?$', urlsplit(value).netloc)
++            except ValueError:
++                raise ValidationError(self.message, code=self.code, params={'value': value})
+             if host_match:
+                 potential_ip = host_match[1]
+                 try:
+@@ -139,7 +142,10 @@ class URLValidator(RegexValidator):
+         # section 3.1. It's defined to be 255 bytes or less, but this includes
+         # one byte for the length of the name and one byte for the trailing dot
+         # that's used to indicate absolute names in DNS.
+-        if len(urlsplit(value).hostname) > 253:
++        try:
++            if len(urlsplit(value).hostname) > 253:
++                raise ValidationError(self.message, code=self.code, params={'value': value})
++        except ValueError:
+             raise ValidationError(self.message, code=self.code, params={'value': value})
+2026-12-01 10:11:00,037 - INFO - Grading answer for django__django-15202...
+2026-12-01 10:11:00,041 - INFO - report: {'django__django-15202': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_urlfield_clean_invalid (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_clean_not_required (forms_tests.field_tests.test_urlfield.URLFieldTest)']}, 'PASS_TO_PASS': {'success': ['test_urlfield_clean (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_clean_required (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_strip_on_none_value (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_unable_to_set_strip_kwarg (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_widget (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_widget_max_min_length (forms_tests.field_tests.test_urlfield.URLFieldTest)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15202: resolved: False
+2026-12-01 10:11:00,041 - INFO - Attempting to stop container sweb.eval.django__django-15202.django__django-15202__selective_stale__seed20261119__a01...
+2026-12-01 10:11:15,187 - INFO - Container sweb.eval.django__django-15202.django__django-15202__selective_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:11:15,187 - INFO - Attempting to remove container sweb.eval.django__django-15202.django__django-15202__selective_stale__seed20261119__a01...
+2026-12-01 10:11:15,249 - INFO - Container sweb.eval.django__django-15202.django__django-15202__selective_stale__seed20261119__a01 removed successfully.

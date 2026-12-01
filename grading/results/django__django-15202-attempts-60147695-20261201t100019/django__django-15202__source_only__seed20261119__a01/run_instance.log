@@ -1,0 +1,59 @@
+2026-12-01 10:10:05,365 - INFO - Creating container for django__django-15202...
+2026-12-01 10:10:13,943 - INFO - Container for django__django-15202 created: 6bae1fa66599da96d805ad54e7cdc94cba213c52f17c63d2c9d19d655ed0b0c0
+2026-12-01 10:10:14,020 - INFO - Container for django__django-15202 started: 6bae1fa66599da96d805ad54e7cdc94cba213c52f17c63d2c9d19d655ed0b0c0
+2026-12-01 10:10:14,020 - INFO - Intermediate patch for django__django-15202 written to logs/run_evaluation/django__django-15202__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-15202/patch.diff, now applying to container...
+2026-12-01 10:10:14,079 - INFO - >>>>> Applied Patch:
+Checking patch django/forms/fields.py...
+warning: django/forms/fields.py has type 100755, expected 100644
+Applied patch django/forms/fields.py cleanly.
+
+2026-12-01 10:10:14,671 - INFO - Git diff before:
+diff --git a/django/forms/fields.py b/django/forms/fields.py
+index 65d6a9ec82..de4dba04b2 100755
+--- a/django/forms/fields.py
++++ b/django/forms/fields.py
+@@ -705,7 +705,14 @@ class URLField(CharField):
+                 url_fields[2] = ''
+                 # Rebuild the url_fields list, since the domain segment may now
+                 # contain the path too.
+-                url_fields = split_url(urlunsplit(url_fields))
++                try:
++                    url_fields = split_url(urlunsplit(url_fields))
++                except ValidationError:
++                    # Re-raising ValidationError to maintain consistency
++                    raise
++                except ValueError:
++                    # Handle ValueError from urlsplit in second split_url call
++                    raise ValidationError(self.error_messages['invalid'], code='invalid')
+             value = urlunsplit(url_fields)
+         return value
+2026-12-01 10:10:14,671 - INFO - Eval script for django__django-15202 written to logs/run_evaluation/django__django-15202__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-15202/eval.sh; copying to container...
+2026-12-01 10:10:18,927 - INFO - Test runtime: 4.22 seconds
+2026-12-01 10:10:18,928 - INFO - Test output for django__django-15202 written to logs/run_evaluation/django__django-15202__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-15202/test_output.txt
+2026-12-01 10:10:18,972 - INFO - Git diff after:
+diff --git a/django/forms/fields.py b/django/forms/fields.py
+index 65d6a9ec82..de4dba04b2 100755
+--- a/django/forms/fields.py
++++ b/django/forms/fields.py
+@@ -705,7 +705,14 @@ class URLField(CharField):
+                 url_fields[2] = ''
+                 # Rebuild the url_fields list, since the domain segment may now
+                 # contain the path too.
+-                url_fields = split_url(urlunsplit(url_fields))
++                try:
++                    url_fields = split_url(urlunsplit(url_fields))
++                except ValidationError:
++                    # Re-raising ValidationError to maintain consistency
++                    raise
++                except ValueError:
++                    # Handle ValueError from urlsplit in second split_url call
++                    raise ValidationError(self.error_messages['invalid'], code='invalid')
+             value = urlunsplit(url_fields)
+         return value
+2026-12-01 10:10:18,973 - INFO - Grading answer for django__django-15202...
+2026-12-01 10:10:18,977 - INFO - report: {'django__django-15202': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_urlfield_clean_invalid (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_clean_not_required (forms_tests.field_tests.test_urlfield.URLFieldTest)']}, 'PASS_TO_PASS': {'success': ['test_urlfield_clean (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_clean_required (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_strip_on_none_value (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_unable_to_set_strip_kwarg (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_widget (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_widget_max_min_length (forms_tests.field_tests.test_urlfield.URLFieldTest)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15202: resolved: False
+2026-12-01 10:10:18,977 - INFO - Attempting to stop container sweb.eval.django__django-15202.django__django-15202__source_only__seed20261119__a01...
+2026-12-01 10:10:34,117 - INFO - Container sweb.eval.django__django-15202.django__django-15202__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:34,117 - INFO - Attempting to remove container sweb.eval.django__django-15202.django__django-15202__source_only__seed20261119__a01...
+2026-12-01 10:10:34,185 - INFO - Container sweb.eval.django__django-15202.django__django-15202__source_only__seed20261119__a01 removed successfully.

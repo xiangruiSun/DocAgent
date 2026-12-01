@@ -1,0 +1,47 @@
+2026-12-01 10:10:34,542 - INFO - Creating container for django__django-15202...
+2026-12-01 10:10:34,562 - INFO - Container for django__django-15202 created: 54c00fddbf2eb3a6e2e960c07801cd0d88bbbaea16a76eb3ccd049321af9860f
+2026-12-01 10:10:34,638 - INFO - Container for django__django-15202 started: 54c00fddbf2eb3a6e2e960c07801cd0d88bbbaea16a76eb3ccd049321af9860f
+2026-12-01 10:10:34,638 - INFO - Intermediate patch for django__django-15202 written to logs/run_evaluation/django__django-15202__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15202/patch.diff, now applying to container...
+2026-12-01 10:10:34,696 - INFO - >>>>> Applied Patch:
+Checking patch django/forms/fields.py...
+warning: django/forms/fields.py has type 100755, expected 100644
+Applied patch django/forms/fields.py cleanly.
+
+2026-12-01 10:10:35,287 - INFO - Git diff before:
+diff --git a/django/forms/fields.py b/django/forms/fields.py
+index 65d6a9ec82..cba527aafd 100755
+--- a/django/forms/fields.py
++++ b/django/forms/fields.py
+@@ -138,6 +138,9 @@ class Field:
+                 if hasattr(e, 'code') and e.code in self.error_messages:
+                     e.message = self.error_messages[e.code]
+                 errors.extend(e.error_list)
++            except ValueError as e:
++                # Convert ValueError (e.g. from URLValidator) to ValidationError
++                errors.append(ValidationError(str(e), code='invalid'))
+         if errors:
+             raise ValidationError(errors)
+2026-12-01 10:10:35,287 - INFO - Eval script for django__django-15202 written to logs/run_evaluation/django__django-15202__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15202/eval.sh; copying to container...
+2026-12-01 10:10:39,397 - INFO - Test runtime: 4.08 seconds
+2026-12-01 10:10:39,398 - INFO - Test output for django__django-15202 written to logs/run_evaluation/django__django-15202__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/django__django-15202/test_output.txt
+2026-12-01 10:10:39,441 - INFO - Git diff after:
+diff --git a/django/forms/fields.py b/django/forms/fields.py
+index 65d6a9ec82..cba527aafd 100755
+--- a/django/forms/fields.py
++++ b/django/forms/fields.py
+@@ -138,6 +138,9 @@ class Field:
+                 if hasattr(e, 'code') and e.code in self.error_messages:
+                     e.message = self.error_messages[e.code]
+                 errors.extend(e.error_list)
++            except ValueError as e:
++                # Convert ValueError (e.g. from URLValidator) to ValidationError
++                errors.append(ValidationError(str(e), code='invalid'))
+         if errors:
+             raise ValidationError(errors)
+2026-12-01 10:10:39,441 - INFO - Grading answer for django__django-15202...
+2026-12-01 10:10:39,445 - INFO - report: {'django__django-15202': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_urlfield_clean_invalid (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_clean_not_required (forms_tests.field_tests.test_urlfield.URLFieldTest)']}, 'PASS_TO_PASS': {'success': ['test_urlfield_clean (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_clean_required (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_strip_on_none_value (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_unable_to_set_strip_kwarg (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_widget (forms_tests.field_tests.test_urlfield.URLFieldTest)', 'test_urlfield_widget_max_min_length (forms_tests.field_tests.test_urlfield.URLFieldTest)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-15202: resolved: False
+2026-12-01 10:10:39,445 - INFO - Attempting to stop container sweb.eval.django__django-15202.django__django-15202__static_stale__seed20261119__a01...
+2026-12-01 10:10:54,569 - INFO - Container sweb.eval.django__django-15202.django__django-15202__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:10:54,569 - INFO - Attempting to remove container sweb.eval.django__django-15202.django__django-15202__static_stale__seed20261119__a01...
+2026-12-01 10:10:54,633 - INFO - Container sweb.eval.django__django-15202.django__django-15202__static_stale__seed20261119__a01 removed successfully.
