@@ -193,14 +193,14 @@ Fill this in as we go and commit it with the results.
 
 | | Part 1 | Part 2 |
 |---|---|---|
-| Commit of `main` used | | |
-| Machine (GPU, OS) | | |
-| Where the model ran | | |
-| Trial passed on (date) | | |
-| Manifest hash | | |
-| Issues prepared / excluded | | |
-| Controls passed / not passed | | |
-| Sessions finished | | |
-| Sessions retried with `--retry-infra` | | |
-| Report built on (date) | | |
-| Anything that deviated from this guideline | | |
+| Commit of `main` used | `6c12f36` | |
+| Machine (GPU, OS) | RTX 4090 24 GB, Windows 11 | |
+| Where the model ran | Local Ollama, `qwen3-coder:30b`, context 32768, fully on the GPU | |
+| Trial passed on (date) | 2026-11-30 (three issues, old 12-action budget) | |
+| Manifest hash | `601476958e62ae278b1b2830208a9b9f61edc67c0ba914169aa5e34abc4d875c` | |
+| Issues prepared / excluded | 150 / 0 | |
+| Controls passed / not passed | 146 / 4 (`psf__requests-2148`, `-2317`, `-2674`: reference patch unresolved; `django__django-14672`: no test loads on the unfixed code) | |
+| Sessions finished | 438 (146 issues, three arms) | |
+| Sessions retried with `--retry-infra` | 9, once each; 8 completed, 1 still an error (`matplotlib__matplotlib-26011`, selective) | |
+| Report built on (date) | 2026-12-01 | |
+| Anything that deviated from this guideline | None. Note for Part 2: all 9 errors were malformed tool calls from the model (Ollama answers HTTP 500), not outages; retry them once, the same way. | |
