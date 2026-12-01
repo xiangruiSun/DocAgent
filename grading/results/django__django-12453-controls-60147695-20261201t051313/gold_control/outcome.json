@@ -1,0 +1,45 @@
+{
+  "name": "gold_control",
+  "run_id": "gold-django__django-12453-controls-60147695-20261201t051313",
+  "model_name_or_path": "gold",
+  "mode": "harness main(predictions_path='gold')",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_circular_reference (backends.base.test_creation.TestDeserializeDbFromString)"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_custom_test_name (backends.base.test_creation.TestDbSignatureTests)",
+          "test_custom_test_name_with_test_prefix (backends.base.test_creation.TestDbSignatureTests)",
+          "test_default_name (backends.base.test_creation.TestDbSignatureTests)",
+          "test_migrate_test_setting_false (backends.base.test_creation.TestDbCreationTests)",
+          "test_migrate_test_setting_true (backends.base.test_creation.TestDbCreationTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:16:38,221 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 05:16:43,877 - INFO - Test runtime: 4.96 seconds"
+  ],
+  "elapsed_s": 21.7
+}

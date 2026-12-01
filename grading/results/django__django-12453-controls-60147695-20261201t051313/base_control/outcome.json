@@ -1,0 +1,46 @@
+{
+  "name": "base_control",
+  "run_id": "base-django__django-12453-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_circular_reference (backends.base.test_creation.TestDeserializeDbFromString)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_custom_test_name (backends.base.test_creation.TestDbSignatureTests)",
+          "test_custom_test_name_with_test_prefix (backends.base.test_creation.TestDbSignatureTests)",
+          "test_default_name (backends.base.test_creation.TestDbSignatureTests)",
+          "test_migrate_test_setting_false (backends.base.test_creation.TestDbCreationTests)",
+          "test_migrate_test_setting_true (backends.base.test_creation.TestDbCreationTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:16:16,633 - INFO - Skipping model patch for django__django-12453 (--no-patch mode)",
+    "2026-12-01 05:16:22,281 - INFO - Test runtime: 4.96 seconds"
+  ],
+  "elapsed_s": 22.4
+}
