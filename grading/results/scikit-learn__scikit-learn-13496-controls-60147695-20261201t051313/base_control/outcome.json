@@ -1,0 +1,60 @@
+{
+  "name": "base_control",
+  "run_id": "base-scikit-learn__scikit-learn-13496-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_warm_start"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_sparse",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_error",
+          "sklearn/ensemble/tests/test_iforest.py::test_recalculate_max_depth",
+          "sklearn/ensemble/tests/test_iforest.py::test_max_samples_attribute",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_parallel_regression",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_performance",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_works[0.25]",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_works[auto]",
+          "sklearn/ensemble/tests/test_iforest.py::test_max_samples_consistency",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_subsampled_features",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_average_path_length",
+          "sklearn/ensemble/tests/test_iforest.py::test_score_samples",
+          "sklearn/ensemble/tests/test_iforest.py::test_deprecation",
+          "sklearn/ensemble/tests/test_iforest.py::test_behaviour_param",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_chunks_works1[0.25-3]",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_chunks_works1[auto-2]",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_chunks_works2[0.25-3]",
+          "sklearn/ensemble/tests/test_iforest.py::test_iforest_chunks_works2[auto-2]"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:20:00,903 - INFO - Skipping model patch for scikit-learn__scikit-learn-13496 (--no-patch mode)",
+    "2026-12-01 05:20:07,924 - INFO - Test runtime: 6.76 seconds"
+  ],
+  "elapsed_s": 29.5
+}
