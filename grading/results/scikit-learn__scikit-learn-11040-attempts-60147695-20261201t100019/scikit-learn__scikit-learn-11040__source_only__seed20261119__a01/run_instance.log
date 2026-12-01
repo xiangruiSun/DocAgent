@@ -1,0 +1,115 @@
+2026-12-01 10:06:29,571 - INFO - Creating container for scikit-learn__scikit-learn-11040...
+2026-12-01 10:06:37,302 - INFO - Container for scikit-learn__scikit-learn-11040 created: dd0268226ed342054a47b1ed4a1d9a175519937064efb0be422a6a888fc20623
+2026-12-01 10:06:37,391 - INFO - Container for scikit-learn__scikit-learn-11040 started: dd0268226ed342054a47b1ed4a1d9a175519937064efb0be422a6a888fc20623
+2026-12-01 10:06:37,391 - INFO - Intermediate patch for scikit-learn__scikit-learn-11040 written to logs/run_evaluation/scikit-learn__scikit-learn-11040__source_only__seed20261119__a01/qwen3-coder-30b__source_only/scikit-learn__scikit-learn-11040/patch.diff, now applying to container...
+2026-12-01 10:06:37,466 - INFO - >>>>> Applied Patch:
+Checking patch sklearn/neighbors/base.py...
+warning: sklearn/neighbors/base.py has type 100755, expected 100644
+Applied patch sklearn/neighbors/base.py cleanly.
+
+2026-12-01 10:06:37,635 - INFO - Git diff before:
+diff --git a/sklearn/neighbors/base.py b/sklearn/neighbors/base.py
+index 3e5e729c2..84a1ce7c8 100755
+--- a/sklearn/neighbors/base.py
++++ b/sklearn/neighbors/base.py
+@@ -108,6 +108,14 @@ class NeighborsBase(six.with_metaclass(ABCMeta, BaseEstimator)):
+                  p=2, metric_params=None, n_jobs=1):
+ 
+         self.n_neighbors = n_neighbors
++        if n_neighbors is not None:
++            if not isinstance(n_neighbors, int):
++                if isinstance(n_neighbors, float) and n_neighbors.is_integer():
++                    n_neighbors = int(n_neighbors)
++                else:
++                    raise TypeError("n_neighbors must be an integer, got %s" %
++                                    type(n_neighbors).__name__)
++        self.n_neighbors = n_neighbors
+         self.radius = radius
+         self.algorithm = algorithm
+         self.leaf_size = leaf_size
+@@ -327,6 +335,13 @@ class KNeighborsMixin(object):
+ 
+         if n_neighbors is None:
+             n_neighbors = self.n_neighbors
++        else:
++            if not isinstance(n_neighbors, int):
++                if isinstance(n_neighbors, float) and n_neighbors.is_integer():
++                    n_neighbors = int(n_neighbors)
++                else:
++                    raise TypeError("n_neighbors must be an integer, got %s" %
++                                    type(n_neighbors).__name__)
+ 
+         if X is not None:
+             query_is_train = False
+@@ -466,6 +481,13 @@ class KNeighborsMixin(object):
+         """
+         if n_neighbors is None:
+             n_neighbors = self.n_neighbors
++        else:
++            if not isinstance(n_neighbors, int):
++                if isinstance(n_neighbors, float) and n_neighbors.is_integer():
++                    n_neighbors = int(n_neighbors)
++                else:
++                    raise TypeError("n_neighbors must be an integer, got %s" %
++                                    type(n_neighbors).__name__)
+ 
+         # kneighbors does the None handling.
+         if X is not None:
+2026-12-01 10:06:37,636 - INFO - Eval script for scikit-learn__scikit-learn-11040 written to logs/run_evaluation/scikit-learn__scikit-learn-11040__source_only__seed20261119__a01/qwen3-coder-30b__source_only/scikit-learn__scikit-learn-11040/eval.sh; copying to container...
+2026-12-01 10:06:41,268 - INFO - Test runtime: 3.59 seconds
+2026-12-01 10:06:41,268 - INFO - Test output for scikit-learn__scikit-learn-11040 written to logs/run_evaluation/scikit-learn__scikit-learn-11040__source_only__seed20261119__a01/qwen3-coder-30b__source_only/scikit-learn__scikit-learn-11040/test_output.txt
+2026-12-01 10:06:41,307 - INFO - Git diff after:
+diff --git a/sklearn/neighbors/base.py b/sklearn/neighbors/base.py
+index 3e5e729c2..84a1ce7c8 100755
+--- a/sklearn/neighbors/base.py
++++ b/sklearn/neighbors/base.py
+@@ -108,6 +108,14 @@ class NeighborsBase(six.with_metaclass(ABCMeta, BaseEstimator)):
+                  p=2, metric_params=None, n_jobs=1):
+ 
+         self.n_neighbors = n_neighbors
++        if n_neighbors is not None:
++            if not isinstance(n_neighbors, int):
++                if isinstance(n_neighbors, float) and n_neighbors.is_integer():
++                    n_neighbors = int(n_neighbors)
++                else:
++                    raise TypeError("n_neighbors must be an integer, got %s" %
++                                    type(n_neighbors).__name__)
++        self.n_neighbors = n_neighbors
+         self.radius = radius
+         self.algorithm = algorithm
+         self.leaf_size = leaf_size
+@@ -327,6 +335,13 @@ class KNeighborsMixin(object):
+ 
+         if n_neighbors is None:
+             n_neighbors = self.n_neighbors
++        else:
++            if not isinstance(n_neighbors, int):
++                if isinstance(n_neighbors, float) and n_neighbors.is_integer():
++                    n_neighbors = int(n_neighbors)
++                else:
++                    raise TypeError("n_neighbors must be an integer, got %s" %
++                                    type(n_neighbors).__name__)
+ 
+         if X is not None:
+             query_is_train = False
+@@ -466,6 +481,13 @@ class KNeighborsMixin(object):
+         """
+         if n_neighbors is None:
+             n_neighbors = self.n_neighbors
++        else:
++            if not isinstance(n_neighbors, int):
++                if isinstance(n_neighbors, float) and n_neighbors.is_integer():
++                    n_neighbors = int(n_neighbors)
++                else:
++                    raise TypeError("n_neighbors must be an integer, got %s" %
++                                    type(n_neighbors).__name__)
+ 
+         # kneighbors does the None handling.
+         if X is not None:
+2026-12-01 10:06:41,307 - INFO - Grading answer for scikit-learn__scikit-learn-11040...
+2026-12-01 10:06:41,309 - INFO - report: {'scikit-learn__scikit-learn-11040': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['sklearn/neighbors/tests/test_neighbors.py::test_n_neighbors_datatype']}, 'PASS_TO_PASS': {'success': ['sklearn/neighbors/tests/test_neighbors.py::test_unsupervised_kneighbors', 'sklearn/neighbors/tests/test_neighbors.py::test_unsupervised_inputs', 'sklearn/neighbors/tests/test_neighbors.py::test_precomputed', 'sklearn/neighbors/tests/test_neighbors.py::test_precomputed_cross_validation', 'sklearn/neighbors/tests/test_neighbors.py::test_unsupervised_radius_neighbors', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_classifier', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_classifier_float_labels', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_classifier_predict_proba', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_classifier', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_classifier_when_no_neighbors', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_classifier_outlier_labeling', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_classifier_zero_distance', 'sklearn/neighbors/tests/test_neighbors.py::test_neighbors_regressors_zero_distance', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_boundary_handling', 'sklearn/neighbors/tests/test_neighbors.py::test_RadiusNeighborsClassifier_multioutput', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_classifier_sparse', 'sklearn/neighbors/tests/test_neighbors.py::test_KNeighborsClassifier_multioutput', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_regressor', 'sklearn/neighbors/tests/test_neighbors.py::test_KNeighborsRegressor_multioutput_uniform_weight', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_regressor_multioutput', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_regressor', 'sklearn/neighbors/tests/test_neighbors.py::test_RadiusNeighborsRegressor_multioutput_with_uniform_weight', 'sklearn/neighbors/tests/test_neighbors.py::test_RadiusNeighborsRegressor_multioutput', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_regressor_sparse', 'sklearn/neighbors/tests/test_neighbors.py::test_neighbors_iris', 'sklearn/neighbors/tests/test_neighbors.py::test_neighbors_digits', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_graph', 'sklearn/neighbors/tests/test_neighbors.py::test_kneighbors_graph_sparse', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_graph', 'sklearn/neighbors/tests/test_neighbors.py::test_radius_neighbors_graph_sparse', 'sklearn/neighbors/tests/test_neighbors.py::test_neighbors_badargs', 'sklearn/neighbors/tests/test_neighbors.py::test_neighbors_metrics', 'sklearn/neighbors/tests/test_neighbors.py::test_callable_metric', 'sklearn/neighbors/tests/test_neighbors.py::test_valid_brute_metric_for_auto_algorithm', 'sklearn/neighbors/tests/test_neighbors.py::test_metric_params_interface', 'sklearn/neighbors/tests/test_neighbors.py::test_predict_sparse_ball_kd_tree', 'sklearn/neighbors/tests/test_neighbors.py::test_non_euclidean_kneighbors', 'sklearn/neighbors/tests/test_neighbors.py::test_k_and_radius_neighbors_train_is_not_query', 'sklearn/neighbors/tests/test_neighbors.py::test_k_and_radius_neighbors_X_None', 'sklearn/neighbors/tests/test_neighbors.py::test_k_and_radius_neighbors_duplicates', 'sklearn/neighbors/tests/test_neighbors.py::test_include_self_neighbors_graph', 'sklearn/neighbors/tests/test_neighbors.py::test_dtype_convert', 'sklearn/neighbors/tests/test_neighbors.py::test_sparse_metric_callable', 'sklearn/neighbors/tests/test_neighbors.py::test_pairwise_boolean_distance'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for scikit-learn__scikit-learn-11040: resolved: False
+2026-12-01 10:06:41,310 - INFO - Attempting to stop container sweb.eval.scikit-learn__scikit-learn-11040.scikit-learn__scikit-learn-11040__source_only__seed20261119__a01...
+2026-12-01 10:06:56,462 - INFO - Container sweb.eval.scikit-learn__scikit-learn-11040.scikit-learn__scikit-learn-11040__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:06:56,463 - INFO - Attempting to remove container sweb.eval.scikit-learn__scikit-learn-11040.scikit-learn__scikit-learn-11040__source_only__seed20261119__a01...
+2026-12-01 10:06:56,500 - INFO - Container sweb.eval.scikit-learn__scikit-learn-11040.scikit-learn__scikit-learn-11040__source_only__seed20261119__a01 removed successfully.
