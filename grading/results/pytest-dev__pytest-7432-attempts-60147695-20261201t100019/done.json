@@ -1,0 +1,55 @@
+{
+  "request_id": "pytest-dev__pytest-7432-attempts-60147695-20261201t100019",
+  "instance_id": "pytest-dev__pytest-7432",
+  "host": "runnervm3lb7s",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15983,
+    "MemAvailable": 14922
+  },
+  "disk_free_gb_start": 72.4,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000275",
+  "github_run": "46622310641",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432:latest",
+  "image_pull_s": 12.1,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432@sha256:5ec7065f9477542610ea5137247539d8f1c9762112803b0690d5ccb2e64d2f07\"] sha256:5ec7065f9477542610ea5137247539d8f1c9762112803b0690d5ccb2e64d2f07",
+  "items": {
+    "pytest-dev__pytest-7432__source_only__seed20261119__a01": {
+      "run_id": "pytest-dev__pytest-7432__source_only__seed20261119__a01",
+      "elapsed_s": 25.3,
+      "error": null,
+      "resolved": true
+    },
+    "pytest-dev__pytest-7432__static_stale__seed20261119__a01": {
+      "run_id": "pytest-dev__pytest-7432__static_stale__seed20261119__a01",
+      "elapsed_s": 22.4,
+      "error": null,
+      "resolved": false
+    },
+    "pytest-dev__pytest-7432__selective_stale__seed20261119__a01": {
+      "run_id": "pytest-dev__pytest-7432__selective_stale__seed20261119__a01",
+      "skipped_empty": true,
+      "resolved": false
+    }
+  },
+  "elapsed_s": 61.4,
+  "memory_mb_end": {
+    "MemTotal": 15983,
+    "MemAvailable": 14742
+  },
+  "disk_free_gb_end": 70.8,
+  "finished_at": "2026-12-01T10:05:33Z"
+}
