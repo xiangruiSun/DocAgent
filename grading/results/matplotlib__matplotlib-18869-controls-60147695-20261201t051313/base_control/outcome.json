@@ -1,0 +1,47 @@
+{
+  "name": "base_control",
+  "run_id": "base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313",
+  "model_name_or_path": "base-control-no-patch",
+  "skip_patch": true,
+  "mode": "harness run_instances(skip_patch=True)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0-version_tuple0]",
+          "lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0rc2-version_tuple1]",
+          "lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.dev820+g6768ef8c4c-version_tuple2]",
+          "lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.post820+g6768ef8c4c-version_tuple3]"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "lib/matplotlib/tests/test_matplotlib.py::test_importable_with_no_home",
+          "lib/matplotlib/tests/test_matplotlib.py::test_use_doc_standard_backends",
+          "lib/matplotlib/tests/test_matplotlib.py::test_importable_with__OO"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 05:16:07,842 - INFO - Skipping model patch for matplotlib__matplotlib-18869 (--no-patch mode)",
+    "2026-12-01 05:16:18,083 - INFO - Test runtime: 9.31 seconds"
+  ],
+  "elapsed_s": 39.3
+}

@@ -1,0 +1,18 @@
+2026-12-01 05:15:54,118 - INFO - Creating container for matplotlib__matplotlib-18869...
+2026-12-01 05:16:07,744 - INFO - Container for matplotlib__matplotlib-18869 created: 49cff07f2062586de9c797a0f6e7844ed6f91174036b2faec3d2cf2d8eb1df19
+2026-12-01 05:16:07,842 - INFO - Container for matplotlib__matplotlib-18869 started: 49cff07f2062586de9c797a0f6e7844ed6f91174036b2faec3d2cf2d8eb1df19
+2026-12-01 05:16:07,842 - INFO - Skipping model patch for matplotlib__matplotlib-18869 (--no-patch mode)
+2026-12-01 05:16:08,738 - INFO - Git diff before:
+
+2026-12-01 05:16:08,738 - INFO - Eval script for matplotlib__matplotlib-18869 written to logs/run_evaluation/base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313/base-control-no-patch/matplotlib__matplotlib-18869/eval.sh; copying to container...
+2026-12-01 05:16:18,083 - INFO - Test runtime: 9.31 seconds
+2026-12-01 05:16:18,084 - INFO - Test output for matplotlib__matplotlib-18869 written to logs/run_evaluation/base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313/base-control-no-patch/matplotlib__matplotlib-18869/test_output.txt
+2026-12-01 05:16:18,127 - INFO - Git diff after:
+
+2026-12-01 05:16:18,127 - INFO - Grading answer for matplotlib__matplotlib-18869...
+2026-12-01 05:16:18,131 - INFO - report: {'matplotlib__matplotlib-18869': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0-version_tuple0]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0rc2-version_tuple1]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.dev820+g6768ef8c4c-version_tuple2]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.post820+g6768ef8c4c-version_tuple3]']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_matplotlib.py::test_importable_with_no_home', 'lib/matplotlib/tests/test_matplotlib.py::test_use_doc_standard_backends', 'lib/matplotlib/tests/test_matplotlib.py::test_importable_with__OO'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-18869: resolved: False
+2026-12-01 05:16:18,131 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-18869.base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313...
+2026-12-01 05:16:33,302 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313 stopped successfully.
+2026-12-01 05:16:33,302 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-18869.base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313...
+2026-12-01 05:16:33,391 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.base-matplotlib__matplotlib-18869-controls-60147695-20261201t051313 removed successfully.
