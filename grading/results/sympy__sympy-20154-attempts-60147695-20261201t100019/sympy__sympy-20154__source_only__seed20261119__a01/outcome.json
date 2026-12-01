@@ -1,0 +1,82 @@
+{
+  "name": "sympy__sympy-20154__source_only__seed20261119__a01",
+  "run_id": "sympy__sympy-20154__source_only__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__source_only",
+  "arm": "source_only",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_partitions",
+          "test_uniq"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_is_palindromic",
+          "test_postorder_traversal",
+          "test_flatten",
+          "test_iproduct",
+          "test_group",
+          "test_subsets",
+          "test_variations",
+          "test_cartes",
+          "test_filter_symbols",
+          "test_numbered_symbols",
+          "test_sift",
+          "test_take",
+          "test_dict_merge",
+          "test_prefixes",
+          "test_postfixes",
+          "test_topological_sort",
+          "test_strongly_connected_components",
+          "test_connected_components",
+          "test_rotate",
+          "test_multiset_partitions",
+          "test_multiset_combinations",
+          "test_multiset_permutations",
+          "test_binary_partitions",
+          "test_bell_perm",
+          "test_involutions",
+          "test_derangements",
+          "test_necklaces",
+          "test_bracelets",
+          "test_generate_oriented_forest",
+          "test_unflatten",
+          "test_common_prefix_suffix",
+          "test_minlex",
+          "test_ordered",
+          "test_runs",
+          "test_reshape",
+          "test_kbins",
+          "test_has_dups",
+          "test__partition",
+          "test_ordered_partitions",
+          "test_rotations"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:07:02,823 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:07:06,333 - INFO - Test runtime: 3.15 seconds"
+  ],
+  "elapsed_s": 20.1
+}
