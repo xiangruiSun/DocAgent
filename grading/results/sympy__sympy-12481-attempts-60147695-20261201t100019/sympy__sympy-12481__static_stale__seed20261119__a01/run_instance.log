@@ -1,0 +1,63 @@
+2026-12-01 10:13:12,588 - INFO - Creating container for sympy__sympy-12481...
+2026-12-01 10:13:12,627 - INFO - Container for sympy__sympy-12481 created: 76e851db499ec33482ce829c90df47429de9b3edfe93c0e4228ed4a9854e475f
+2026-12-01 10:13:12,744 - INFO - Container for sympy__sympy-12481 started: 76e851db499ec33482ce829c90df47429de9b3edfe93c0e4228ed4a9854e475f
+2026-12-01 10:13:12,744 - INFO - Intermediate patch for sympy__sympy-12481 written to logs/run_evaluation/sympy__sympy-12481__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-12481/patch.diff, now applying to container...
+2026-12-01 10:13:12,839 - INFO - >>>>> Applied Patch:
+Checking patch sympy/combinatorics/permutations.py...
+warning: sympy/combinatorics/permutations.py has type 100755, expected 100644
+Applied patch sympy/combinatorics/permutations.py cleanly.
+
+2026-12-01 10:13:13,114 - INFO - Git diff before:
+diff --git a/sympy/combinatorics/permutations.py b/sympy/combinatorics/permutations.py
+index 136ed5a47..6f7caef51 100755
+--- a/sympy/combinatorics/permutations.py
++++ b/sympy/combinatorics/permutations.py
+@@ -897,8 +897,14 @@ def __new__(cls, *args, **kwargs):
+         temp = flatten(args)
+         if has_dups(temp):
+             if is_cycle:
+-                raise ValueError('there were repeated elements; to resolve '
+-                'cycles use Cycle%s.' % ''.join([str(tuple(c)) for c in args]))
++                # For non-disjoint cycles, we should apply them left-to-right
++                # and compute the resulting permutation
++                c = Cycle()
++                for ci in args:
++                    c = c(*ci)
++                aform = c.list()
++                # Skip the duplicate check since we're computing the result
++                temp = set(flatten(args))
+             else:
+                 raise ValueError('there were repeated elements.')
+         temp = set(temp)
+2026-12-01 10:13:13,114 - INFO - Eval script for sympy__sympy-12481 written to logs/run_evaluation/sympy__sympy-12481__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-12481/eval.sh; copying to container...
+2026-12-01 10:13:16,417 - INFO - Test runtime: 3.26 seconds
+2026-12-01 10:13:16,417 - INFO - Test output for sympy__sympy-12481 written to logs/run_evaluation/sympy__sympy-12481__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-12481/test_output.txt
+2026-12-01 10:13:16,468 - INFO - Git diff after:
+diff --git a/sympy/combinatorics/permutations.py b/sympy/combinatorics/permutations.py
+index 136ed5a47..6f7caef51 100755
+--- a/sympy/combinatorics/permutations.py
++++ b/sympy/combinatorics/permutations.py
+@@ -897,8 +897,14 @@ def __new__(cls, *args, **kwargs):
+         temp = flatten(args)
+         if has_dups(temp):
+             if is_cycle:
+-                raise ValueError('there were repeated elements; to resolve '
+-                'cycles use Cycle%s.' % ''.join([str(tuple(c)) for c in args]))
++                # For non-disjoint cycles, we should apply them left-to-right
++                # and compute the resulting permutation
++                c = Cycle()
++                for ci in args:
++                    c = c(*ci)
++                aform = c.list()
++                # Skip the duplicate check since we're computing the result
++                temp = set(flatten(args))
+             else:
+                 raise ValueError('there were repeated elements.')
+         temp = set(temp)
+2026-12-01 10:13:16,469 - INFO - Grading answer for sympy__sympy-12481...
+2026-12-01 10:13:16,470 - INFO - report: {'sympy__sympy-12481': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_args'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_Permutation', 'test_josephus', 'test_ranking', 'test_mul', 'test_Cycle', 'test_from_sequence', 'test_printing_cyclic'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-12481: resolved: True
+2026-12-01 10:13:16,470 - INFO - Attempting to stop container sweb.eval.sympy__sympy-12481.sympy__sympy-12481__static_stale__seed20261119__a01...
+2026-12-01 10:13:31,592 - INFO - Container sweb.eval.sympy__sympy-12481.sympy__sympy-12481__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:13:31,592 - INFO - Attempting to remove container sweb.eval.sympy__sympy-12481.sympy__sympy-12481__static_stale__seed20261119__a01...
+2026-12-01 10:13:31,645 - INFO - Container sweb.eval.sympy__sympy-12481.sympy__sympy-12481__static_stale__seed20261119__a01 removed successfully.
