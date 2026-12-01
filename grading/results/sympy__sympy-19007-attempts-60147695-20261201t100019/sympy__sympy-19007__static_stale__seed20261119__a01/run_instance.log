@@ -1,0 +1,80 @@
+2026-12-01 10:07:12,466 - INFO - Creating container for sympy__sympy-19007...
+2026-12-01 10:07:12,538 - INFO - Container for sympy__sympy-19007 created: 3aedfa90c1633c6d1a50609cd4c10d622e0a1981595c4f508dc928326dcd3aad
+2026-12-01 10:07:12,610 - INFO - Container for sympy__sympy-19007 started: 3aedfa90c1633c6d1a50609cd4c10d622e0a1981595c4f508dc928326dcd3aad
+2026-12-01 10:07:12,610 - INFO - Intermediate patch for sympy__sympy-19007 written to logs/run_evaluation/sympy__sympy-19007__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-19007/patch.diff, now applying to container...
+2026-12-01 10:07:12,672 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:15: trailing whitespace.
+        
+Checking patch sympy/matrices/expressions/blockmatrix.py...
+warning: sympy/matrices/expressions/blockmatrix.py has type 100755, expected 100644
+Applied patch sympy/matrices/expressions/blockmatrix.py cleanly.
+warning: 1 line adds whitespace errors.
+
+2026-12-01 10:07:12,939 - INFO - Git diff before:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index b821c42845..03cfe57dca 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -233,14 +233,20 @@ def transpose(self):
+         return self._eval_transpose()
+ 
+     def _entry(self, i, j, **kwargs):
+-        # Find row entry
++        from sympy import MatrixElement
++        # Check if indices are symbolic (not integers)
++        if not (i.is_Integer and j.is_Integer):
++            # Return a symbolic MatrixElement when indices are not concrete
++            return MatrixElement(self, i, j)
++        
++        # Find row entry for concrete indices
+         for row_block, numrows in enumerate(self.rowblocksizes):
+-            if (i < numrows) != False:
++            if i < numrows:
+                 break
+             else:
+                 i -= numrows
+         for col_block, numcols in enumerate(self.colblocksizes):
+-            if (j < numcols) != False:
++            if j < numcols:
+                 break
+             else:
+                 j -= numcols
+2026-12-01 10:07:12,939 - INFO - Eval script for sympy__sympy-19007 written to logs/run_evaluation/sympy__sympy-19007__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-19007/eval.sh; copying to container...
+2026-12-01 10:07:15,806 - INFO - Test runtime: 2.83 seconds
+2026-12-01 10:07:15,806 - INFO - Test output for sympy__sympy-19007 written to logs/run_evaluation/sympy__sympy-19007__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/sympy__sympy-19007/test_output.txt
+2026-12-01 10:07:15,840 - INFO - Git diff after:
+diff --git a/sympy/matrices/expressions/blockmatrix.py b/sympy/matrices/expressions/blockmatrix.py
+index b821c42845..03cfe57dca 100755
+--- a/sympy/matrices/expressions/blockmatrix.py
++++ b/sympy/matrices/expressions/blockmatrix.py
+@@ -233,14 +233,20 @@ def transpose(self):
+         return self._eval_transpose()
+ 
+     def _entry(self, i, j, **kwargs):
+-        # Find row entry
++        from sympy import MatrixElement
++        # Check if indices are symbolic (not integers)
++        if not (i.is_Integer and j.is_Integer):
++            # Return a symbolic MatrixElement when indices are not concrete
++            return MatrixElement(self, i, j)
++        
++        # Find row entry for concrete indices
+         for row_block, numrows in enumerate(self.rowblocksizes):
+-            if (i < numrows) != False:
++            if i < numrows:
+                 break
+             else:
+                 i -= numrows
+         for col_block, numcols in enumerate(self.colblocksizes):
+-            if (j < numcols) != False:
++            if j < numcols:
+                 break
+             else:
+                 j -= numcols
+2026-12-01 10:07:15,840 - INFO - Grading answer for sympy__sympy-19007...
+2026-12-01 10:07:15,842 - INFO - report: {'sympy__sympy-19007': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['test_block_index_symbolic', 'test_block_index_symbolic_nonzero', 'test_block_index_large']}, 'PASS_TO_PASS': {'success': ['test_bc_matmul', 'test_bc_matadd', 'test_bc_transpose', 'test_bc_dist_diag', 'test_block_plus_ident', 'test_BlockMatrix', 'test_block_collapse_explicit_matrices', 'test_issue_17624', 'test_BlockMatrix_trace', 'test_BlockMatrix_Determinant', 'test_squareBlockMatrix', 'test_BlockDiagMatrix', 'test_deblock', 'test_symbolic_indexing', 'test_add_index', 'test_mul_index', 'test_pow_index', 'test_transpose_index', 'test_Identity_index', 'test_slicing', 'test_errors', 'test_matrix_expression_to_indices'], 'failure': ['test_issue_18618', 'test_blockcut', 'test_reblock_2x2', 'test_block_index']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for sympy__sympy-19007: resolved: False
+2026-12-01 10:07:15,842 - INFO - Attempting to stop container sweb.eval.sympy__sympy-19007.sympy__sympy-19007__static_stale__seed20261119__a01...
+2026-12-01 10:07:30,925 - INFO - Container sweb.eval.sympy__sympy-19007.sympy__sympy-19007__static_stale__seed20261119__a01 stopped successfully.
+2026-12-01 10:07:30,925 - INFO - Attempting to remove container sweb.eval.sympy__sympy-19007.sympy__sympy-19007__static_stale__seed20261119__a01...
+2026-12-01 10:07:30,943 - INFO - Container sweb.eval.sympy__sympy-19007.sympy__sympy-19007__static_stale__seed20261119__a01 removed successfully.
