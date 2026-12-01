@@ -1,0 +1,108 @@
+2026-12-01 10:09:01,654 - INFO - Creating container for django__django-10924...
+2026-12-01 10:09:05,038 - INFO - Container for django__django-10924 created: 21e5afa1974fe09818ad3a9b301a131ab12ecc25845745afe000904e733e6e4a
+2026-12-01 10:09:05,221 - INFO - Container for django__django-10924 started: 21e5afa1974fe09818ad3a9b301a131ab12ecc25845745afe000904e733e6e4a
+2026-12-01 10:09:05,222 - INFO - Intermediate patch for django__django-10924 written to logs/run_evaluation/django__django-10924__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-10924/patch.diff, now applying to container...
+2026-12-01 10:09:05,320 - INFO - >>>>> Applied Patch:
+Checking patch django/db/models/fields/__init__.py...
+warning: django/db/models/fields/__init__.py has type 100755, expected 100644
+Checking patch django/forms/fields.py...
+warning: django/forms/fields.py has type 100755, expected 100644
+Applied patch django/db/models/fields/__init__.py cleanly.
+Applied patch django/forms/fields.py cleanly.
+
+2026-12-01 10:09:06,097 - INFO - Git diff before:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+index 0c64748ccd..57910050c3 100755
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2,6 +2,7 @@ import collections.abc
+ import copy
+ import datetime
+ import decimal
++import inspect
+ import operator
+ import uuid
+ import warnings
+@@ -1688,7 +1689,13 @@ class FilePathField(Field):
+     def deconstruct(self):
+         name, path, args, kwargs = super().deconstruct()
+         if self.path != '':
+-            kwargs['path'] = self.path
++            # Check if path is callable and handle appropriately
++            if callable(self.path):
++                # For callables, we can't reconstruct them in migrations,
++                # so we'll use a placeholder that will need to be manually updated
++                kwargs['path'] = self.path
++            else:
++                kwargs['path'] = self.path
+         if self.match is not None:
+             kwargs['match'] = self.match
+         if self.recursive is not False:
+diff --git a/django/forms/fields.py b/django/forms/fields.py
+index a977256525..5204cb2a81 100755
+--- a/django/forms/fields.py
++++ b/django/forms/fields.py
+@@ -1090,6 +1090,10 @@ class FilePathField(ChoiceField):
+         if self.match is not None:
+             self.match_re = re.compile(self.match)
+ 
++        # Handle callable path
++        if callable(self.path):
++            self.path = self.path()
++
+         if recursive:
+             for root, dirs, files in sorted(os.walk(self.path)):
+                 if self.allow_files:
+2026-12-01 10:09:06,098 - INFO - Eval script for django__django-10924 written to logs/run_evaluation/django__django-10924__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-10924/eval.sh; copying to container...
+2026-12-01 10:09:12,184 - INFO - Test runtime: 6.04 seconds
+2026-12-01 10:09:12,185 - INFO - Test output for django__django-10924 written to logs/run_evaluation/django__django-10924__source_only__seed20261119__a01/qwen3-coder-30b__source_only/django__django-10924/test_output.txt
+2026-12-01 10:09:12,250 - INFO - Git diff after:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+index 0c64748ccd..57910050c3 100755
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2,6 +2,7 @@ import collections.abc
+ import copy
+ import datetime
+ import decimal
++import inspect
+ import operator
+ import uuid
+ import warnings
+@@ -1688,7 +1689,13 @@ class FilePathField(Field):
+     def deconstruct(self):
+         name, path, args, kwargs = super().deconstruct()
+         if self.path != '':
+-            kwargs['path'] = self.path
++            # Check if path is callable and handle appropriately
++            if callable(self.path):
++                # For callables, we can't reconstruct them in migrations,
++                # so we'll use a placeholder that will need to be manually updated
++                kwargs['path'] = self.path
++            else:
++                kwargs['path'] = self.path
+         if self.match is not None:
+             kwargs['match'] = self.match
+         if self.recursive is not False:
+diff --git a/django/forms/fields.py b/django/forms/fields.py
+index a977256525..5204cb2a81 100755
+--- a/django/forms/fields.py
++++ b/django/forms/fields.py
+@@ -1090,6 +1090,10 @@ class FilePathField(ChoiceField):
+         if self.match is not None:
+             self.match_re = re.compile(self.match)
+ 
++        # Handle callable path
++        if callable(self.path):
++            self.path = self.path()
++
+         if recursive:
+             for root, dirs, files in sorted(os.walk(self.path)):
+                 if self.allow_files:
+2026-12-01 10:09:12,251 - INFO - Grading answer for django__django-10924...
+2026-12-01 10:09:12,256 - INFO - report: {'django__django-10924': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': True, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': ['test_callable_path (model_fields.test_filepathfield.FilePathFieldTests)'], 'failure': []}, 'PASS_TO_PASS': {'success': ['test_path (model_fields.test_filepathfield.FilePathFieldTests)'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for django__django-10924: resolved: True
+2026-12-01 10:09:12,256 - INFO - Attempting to stop container sweb.eval.django__django-10924.django__django-10924__source_only__seed20261119__a01...
+2026-12-01 10:09:27,412 - INFO - Container sweb.eval.django__django-10924.django__django-10924__source_only__seed20261119__a01 stopped successfully.
+2026-12-01 10:09:27,412 - INFO - Attempting to remove container sweb.eval.django__django-10924.django__django-10924__source_only__seed20261119__a01...
+2026-12-01 10:09:27,472 - INFO - Container sweb.eval.django__django-10924.django__django-10924__source_only__seed20261119__a01 removed successfully.

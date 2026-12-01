@@ -1,0 +1,42 @@
+{
+  "name": "django__django-10924__selective_stale__seed20261119__a01",
+  "run_id": "django__django-10924__selective_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__selective_stale",
+  "arm": "selective_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test_callable_path (model_fields.test_filepathfield.FilePathFieldTests)"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test_path (model_fields.test_filepathfield.FilePathFieldTests)"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-01 10:09:51,599 - INFO - >>>>> Applied Patch:",
+    "2026-12-01 10:09:58,498 - INFO - Test runtime: 6.08 seconds"
+  ],
+  "elapsed_s": 23.2
+}
