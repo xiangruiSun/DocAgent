@@ -1,0 +1,551 @@
+{
+  "entries": [
+    {
+      "claims_at_s": 7534,
+      "claims_not_supported_at_t": 118,
+      "contradicted": 117,
+      "contradicted_exposed": [
+        "K07364",
+        "K07366",
+        "K07367",
+        "K07371",
+        "K07372"
+      ],
+      "contradicted_mentioned": [
+        "K07364",
+        "K07366",
+        "K07367",
+        "K07371",
+        "K07372"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K07364",
+        "K07366",
+        "K07367",
+        "K07371",
+        "K07372"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 867,
+      "instance_id": "django__django-12700",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 295,
+      "skipped_ambiguous": 325,
+      "skipped_files": [],
+      "stale_documents_routed": 3
+    },
+    {
+      "claims_at_s": 12102,
+      "claims_not_supported_at_t": 166,
+      "contradicted": 151,
+      "contradicted_exposed": [
+        "K11901"
+      ],
+      "contradicted_mentioned": [
+        "K00440",
+        "K11289",
+        "K11901"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K11901"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 1011,
+      "instance_id": "sympy__sympy-15011",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 268,
+      "skipped_ambiguous": 124,
+      "skipped_files": [],
+      "stale_documents_routed": 4
+    },
+    {
+      "claims_at_s": 2719,
+      "claims_not_supported_at_t": 694,
+      "contradicted": 182,
+      "contradicted_exposed": [
+        "K01574",
+        "K01575",
+        "K01576",
+        "K01580",
+        "K01618",
+        "K01621",
+        "K01622",
+        "K01623",
+        "K01624",
+        "K01625",
+        "K01638"
+      ],
+      "contradicted_mentioned": [
+        "K01574",
+        "K01575",
+        "K01576",
+        "K01580",
+        "K02705",
+        "K02711",
+        "K02713"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K01574",
+        "K01575",
+        "K01576",
+        "K01580"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 327,
+      "instance_id": "scikit-learn__scikit-learn-14087",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 243,
+      "skipped_ambiguous": 144,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 7389,
+      "claims_not_supported_at_t": 149,
+      "contradicted": 122,
+      "contradicted_exposed": [
+        "K06757",
+        "K06758",
+        "K06759",
+        "K06760",
+        "K06761",
+        "K06762",
+        "K06763",
+        "K06764",
+        "K06765",
+        "K06769",
+        "K06771",
+        "K06772"
+      ],
+      "contradicted_mentioned": [
+        "K06757",
+        "K06758",
+        "K06759",
+        "K06760",
+        "K06761",
+        "K06762",
+        "K06763",
+        "K06764",
+        "K06765",
+        "K06769",
+        "K06771",
+        "K06772"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K06757",
+        "K06758",
+        "K06759",
+        "K06760",
+        "K06761",
+        "K06762",
+        "K06763",
+        "K06764",
+        "K06765",
+        "K06769",
+        "K06771",
+        "K06772"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 854,
+      "instance_id": "django__django-11422",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 255,
+      "skipped_ambiguous": 322,
+      "skipped_files": [],
+      "stale_documents_routed": 2
+    },
+    {
+      "claims_at_s": 5658,
+      "claims_not_supported_at_t": 491,
+      "contradicted": 88,
+      "contradicted_exposed": [
+        "K03348",
+        "K03351"
+      ],
+      "contradicted_mentioned": [],
+      "contradicted_mentioned_exposed": [],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 613,
+      "instance_id": "astropy__astropy-14995",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 334,
+      "skipped_ambiguous": 458,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 5489,
+      "claims_not_supported_at_t": 220,
+      "contradicted": 220,
+      "contradicted_exposed": [
+        "K02985",
+        "K03006",
+        "K05380"
+      ],
+      "contradicted_mentioned": [
+        "K00204",
+        "K00213",
+        "K00244",
+        "K00275",
+        "K00622",
+        "K01506",
+        "K01834",
+        "K02255",
+        "K02338",
+        "K02542",
+        "K02978",
+        "K02985",
+        "K03006",
+        "K03067",
+        "K03272",
+        "K03720",
+        "K03721",
+        "K03732",
+        "K04152",
+        "K04766",
+        "K05316"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K02985",
+        "K03006"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 434,
+      "instance_id": "matplotlib__matplotlib-23913",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 171,
+      "skipped_ambiguous": 133,
+      "skipped_files": [],
+      "stale_documents_routed": 4
+    },
+    {
+      "claims_at_s": 481,
+      "claims_not_supported_at_t": 20,
+      "contradicted": 20,
+      "contradicted_exposed": [
+        "K00430",
+        "K00434",
+        "K00479"
+      ],
+      "contradicted_mentioned": [
+        "K00430",
+        "K00434"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K00430",
+        "K00434"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 73,
+      "instance_id": "psf__requests-2317",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 33,
+      "skipped_ambiguous": 9,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 189,
+      "claims_not_supported_at_t": 79,
+      "contradicted": 29,
+      "contradicted_exposed": [
+        "K00017",
+        "K00019",
+        "K00025",
+        "K00028",
+        "K00031",
+        "K00141",
+        "K00142",
+        "K00154",
+        "K00156"
+      ],
+      "contradicted_mentioned": [
+        "K00010",
+        "K00017",
+        "K00025",
+        "K00141",
+        "K00142",
+        "K00156"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K00017",
+        "K00025",
+        "K00141",
+        "K00142",
+        "K00156"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 24,
+      "instance_id": "psf__requests-863",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 115,
+      "skipped_ambiguous": 4,
+      "skipped_files": [
+        {
+          "path": "requests/packages/urllib3/contrib/ntlmpool.py",
+          "reason": "SyntaxError"
+        }
+      ],
+      "stale_documents_routed": 4
+    },
+    {
+      "claims_at_s": 1188,
+      "claims_not_supported_at_t": 113,
+      "contradicted": 109,
+      "contradicted_exposed": [
+        "K00100",
+        "K00101",
+        "K00103",
+        "K00107",
+        "K00108",
+        "K00109",
+        "K00112",
+        "K00113",
+        "K00115",
+        "K00122",
+        "K00151",
+        "K00156",
+        "K00157",
+        "K00158",
+        "K00159",
+        "K00160",
+        "K00161"
+      ],
+      "contradicted_mentioned": [],
+      "contradicted_mentioned_exposed": [],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 90,
+      "instance_id": "pytest-dev__pytest-5495",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 55,
+      "skipped_ambiguous": 47,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 3388,
+      "claims_not_supported_at_t": 1783,
+      "contradicted": 1783,
+      "contradicted_exposed": [
+        "K01264",
+        "K01459",
+        "K01464",
+        "K01467",
+        "K01470",
+        "K01471"
+      ],
+      "contradicted_mentioned": [
+        "K01264",
+        "K02363",
+        "K02948"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K01264"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 318,
+      "instance_id": "sphinx-doc__sphinx-7686",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 175,
+      "skipped_ambiguous": 69,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 2386,
+      "claims_not_supported_at_t": 256,
+      "contradicted": 116,
+      "contradicted_exposed": [
+        "K02017",
+        "K02018",
+        "K02019",
+        "K02020",
+        "K02021",
+        "K02022",
+        "K02023",
+        "K02041",
+        "K02042",
+        "K02043",
+        "K02044",
+        "K02368",
+        "K02369",
+        "K02377",
+        "K02379",
+        "K02380"
+      ],
+      "contradicted_mentioned": [
+        "K02368",
+        "K02369",
+        "K02377",
+        "K02379",
+        "K02380"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K02368",
+        "K02369",
+        "K02377",
+        "K02379",
+        "K02380"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 282,
+      "instance_id": "scikit-learn__scikit-learn-10949",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 144,
+      "skipped_ambiguous": 111,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 2364,
+      "claims_not_supported_at_t": 70,
+      "contradicted": 68,
+      "contradicted_exposed": [
+        "K01812",
+        "K01813",
+        "K02346",
+        "K02347"
+      ],
+      "contradicted_mentioned": [
+        "K00148",
+        "K00151",
+        "K00279",
+        "K00601",
+        "K01296",
+        "K01624",
+        "K01637",
+        "K01639",
+        "K01758",
+        "K01812",
+        "K01826",
+        "K01838",
+        "K01849",
+        "K01875",
+        "K01892",
+        "K01900",
+        "K02074",
+        "K02091",
+        "K02110",
+        "K02111",
+        "K02112",
+        "K02113",
+        "K02114",
+        "K02342",
+        "K02346",
+        "K02347"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K01812",
+        "K02346",
+        "K02347"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 279,
+      "instance_id": "scikit-learn__scikit-learn-11040",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 131,
+      "skipped_ambiguous": 109,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    },
+    {
+      "claims_at_s": 7533,
+      "claims_not_supported_at_t": 83,
+      "contradicted": 80,
+      "contradicted_exposed": [
+        "K05742",
+        "K05777"
+      ],
+      "contradicted_mentioned": [
+        "K05555",
+        "K05702",
+        "K05709",
+        "K05742",
+        "K05749",
+        "K05752",
+        "K05753",
+        "K05760",
+        "K05777",
+        "K06102"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K05742",
+        "K05777"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 868,
+      "instance_id": "django__django-12589",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 291,
+      "skipped_ambiguous": 325,
+      "skipped_files": [],
+      "stale_documents_routed": 3
+    },
+    {
+      "claims_at_s": 7727,
+      "claims_not_supported_at_t": 97,
+      "contradicted": 97,
+      "contradicted_exposed": [
+        "K05307",
+        "K05317"
+      ],
+      "contradicted_mentioned": [
+        "K05684",
+        "K05693",
+        "K05698",
+        "K05723",
+        "K05724",
+        "K05904",
+        "K05938"
+      ],
+      "contradicted_mentioned_exposed": [],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 882,
+      "instance_id": "django__django-13757",
+      "reviewed_relevance": "strong",
+      "router_miss": true,
+      "scope_files_changed_s_to_t": 245,
+      "skipped_ambiguous": 333,
+      "skipped_files": [],
+      "stale_documents_routed": 4
+    },
+    {
+      "claims_at_s": 3777,
+      "claims_not_supported_at_t": 73,
+      "contradicted": 73,
+      "contradicted_exposed": [
+        "K01932"
+      ],
+      "contradicted_mentioned": [
+        "K01932"
+      ],
+      "contradicted_mentioned_exposed": [
+        "K01932"
+      ],
+      "decision": "selected as held_out: reviewed shortlist (outdated claim relevant to the fix)",
+      "documents_at_s": 358,
+      "instance_id": "sphinx-doc__sphinx-8713",
+      "reviewed_relevance": "strong",
+      "router_miss": false,
+      "scope_files_changed_s_to_t": 170,
+      "skipped_ambiguous": 69,
+      "skipped_files": [],
+      "stale_documents_routed": 5
+    }
+  ],
+  "generated_at": "2026-12-01T19:16:57Z",
+  "selection_rule": "all 300 SWE-bench Lite issues screened at a 180-day gap; issues with an outdated claim in the packet were reviewed by hand against the reference patch on the evaluator side, and kept where the outdated claim concerns the code the fix changes; solver outcomes never consulted"
+}
