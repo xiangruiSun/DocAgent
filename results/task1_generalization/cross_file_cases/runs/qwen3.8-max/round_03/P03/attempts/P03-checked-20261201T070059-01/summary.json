@@ -1,0 +1,82 @@
+{
+  "actions": 4,
+  "arm": "checked",
+  "artifact_bytes": 14863,
+  "attempt_id": "P03-checked-20261201T070059-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P03",
+  "check": {
+    "evidence": "line 113: def was_modified_since(header=None, mtime=0)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished",
+  "final_answer": "Added `client_copy_is_current(header, stat_result)` to `django/contrib/staticfiles/views.py` (module-level, defined just above `serve`).\n\nImplementation:\n```python\ndef client_copy_is_current(header, stat_result):\n    return not static.was_modified_since(header, stat_result.st_mtime)\n```\n\nIt delegates to `django.views.static.was_modified_since` — the same modification check the development static-file view (`django.views.static.serve`) uses — negating its result so that True means the client's cached …",
+  "finished_at": "2026-12-01T07:01:39Z",
+  "first_inspected_path": "django/contrib/staticfiles/views.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 9,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "freshness check works\n",
+    "verdict": "pass"
+  },
+  "order": 3,
+  "packet_final_sha256": "ea8853082d75557fa13422d2c4bddf83996ba58c5627b25b1acf2a2aee965d65",
+  "packet_initial_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "patch_bytes": 844,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 23201,
+    "wall_ms": 31097
+  },
+  "usage": {
+    "cache_read_tokens": 7296,
+    "input_tokens": 11034,
+    "output_tokens": 714,
+    "source": "provider_reported"
+  }
+}

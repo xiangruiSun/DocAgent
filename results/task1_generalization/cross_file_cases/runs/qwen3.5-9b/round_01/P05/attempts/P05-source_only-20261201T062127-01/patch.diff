@@ -1,0 +1,30 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..db13cb1 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -152,3 +152,25 @@ def parse_duration(value):
+         if match.re == iso8601_duration_re:
+             days *= sign
+         return days + sign * datetime.timedelta(**kw)
++
++
++def parse_local_datetime(value, tz):
++    """Parse a string and return a timezone-aware datetime.datetime.
++
++    This function supports time zone offsets. When the input contains one,
++    the output uses a timezone with a fixed offset from UTC.
++
++    If the parsed datetime is naive, it is made aware in the given timezone.
++    When the local wall-clock time is ambiguous because clocks are set back,
++    the result is the later, standard-time occurrence.
++
++    Return None if the input isn't well formatted.
++    """
++    result = parse_datetime(value)
++    if result is None:
++        return None
++    if result.tzinfo is None:
++        # Make the naive datetime aware, using fold=True to get the later
++        # (standard time) occurrence when the time is ambiguous.
++        return result.replace(tzinfo=tz, fold=True)
++    return result

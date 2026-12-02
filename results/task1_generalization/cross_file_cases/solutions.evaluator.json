@@ -1,0 +1,27 @@
+{
+ "P03": [
+  "django/contrib/staticfiles/views.py",
+  "\ndef client_copy_is_current(header, stat_result):\n    return not static.was_modified_since(header, stat_result.st_mtime)\n",
+  "\ndef client_copy_is_current(header, stat_result):\n    return not static.was_modified_since(header, stat_result.st_mtime, stat_result.st_size)\n"
+ ],
+ "P04": [
+  "django/utils/numberformat.py",
+  "\ndef format_module_names(lang):\n    from django.utils.formats import get_format_modules\n    return [m.__name__ for m in reversed(list(get_format_modules(lang)))]\n",
+  "\ndef format_module_names(lang):\n    from django.utils.formats import get_format_modules\n    return [m.__name__ for m in get_format_modules(lang, reverse=True)]\n"
+ ],
+ "P05": [
+  "django/utils/dateparse.py",
+  "\ndef parse_local_datetime(value, tz):\n    from django.utils import timezone\n    try:\n        d = parse_datetime(value)\n    except ValueError:\n        return None\n    if d is None:\n        return None\n    if timezone.is_naive(d):\n        d = timezone.make_aware(d.replace(fold=1), tz)\n    return d\n",
+  "\ndef parse_local_datetime(value, tz):\n    from django.utils import timezone\n    d = parse_datetime(value)\n    if d is None:\n        return None\n    if timezone.is_naive(d):\n        d = timezone.make_aware(d, tz, is_dst=False)\n    return d\n"
+ ],
+ "P06": [
+  "django/views/defaults.py",
+  "\ndef log_handled_error(request, response, exc):\n    from django.utils.log import log_response\n    log_response('Handled error: %s', request.path, response=response, request=request, exception=exc)\n",
+  "\ndef log_handled_error(request, response, exc):\n    from django.utils.log import log_response\n    log_response('Handled error: %s', request.path, response=response, request=request, exc_info=exc)\n"
+ ],
+ "P07": [
+  "sympy/combinatorics/util.py",
+  "\ndef canonical_cycle(seq):\n    from sympy.utilities.iterables import minlex\n    return tuple(minlex(seq))\n",
+  "\ndef canonical_cycle(seq):\n    from sympy.utilities.iterables import minlex\n    return tuple(minlex(seq, is_set=True))\n"
+ ]
+}

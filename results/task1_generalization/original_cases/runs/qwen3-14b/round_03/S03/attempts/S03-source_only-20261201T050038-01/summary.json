@@ -1,0 +1,75 @@
+{
+  "actions": 3,
+  "arm": "source_only",
+  "artifact_bytes": 8946,
+  "attempt_id": "S03-source_only-20261201T050038-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3-14b",
+    "name": "task1-qwen3-14b-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "S03",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "The change was made in the `host_is_trusted` function within `src/werkzeug/sansio/utils.py`. The modification adds a check for the `*` wildcard, which now immediately returns `True` for any non-empty hostname when present in the trusted list, while preserving existing matching logic.\n\n**File:** `src/werkzeug/sansio/utils.py`  \n**Symbol:** `host_is_trusted`",
+  "finished_at": "2026-12-01T05:02:59Z",
+  "first_inspected_path": "src/werkzeug/sansio/utils.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "wildcard works in the effective implementation; existing rules kept\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 462,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 139783,
+    "wall_ms": 140246
+  },
+  "usage": {
+    "cache_read_tokens": 0,
+    "input_tokens": 5259,
+    "output_tokens": 5474,
+    "source": "provider_reported"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "arm": "blind",
+  "artifact_bytes": 7518,
+  "attempt_id": "P03-blind-20261201T072135-01",
+  "backend": {
+    "name": "task1-deepseek-v4-pro-seed-20261121"
+  },
+  "capabilities": {},
+  "case_id": "P03",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-01T07:25:13Z",
+  "first_inspected_path": "django/contrib/staticfiles/views.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 5,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 2,
+  "packet_final_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "packet_initial_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 217814
+  },
+  "usage": {}
+}

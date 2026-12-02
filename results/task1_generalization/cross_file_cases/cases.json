@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "_comment": "Pilot cases for a cross-file design: the edit is in a different file from the one the stored claim covers. Not part of the released Task 1 set.",
+ "cases": [
+  {
+   "case_id": "P01",
+   "category": "interface_drift",
+   "project_url": "https://github.com/urllib3/urllib3/compare/ce16b219a77ed38d76b7b1d4b55ad9f757f66361...6446fef0cf432ca035169602a1447a0d8ef53e80",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/urllib3/urllib3.git"
+   },
+   "s": "ce16b219a77ed38d76b7b1d4b55ad9f757f66361",
+   "t": "6446fef0cf432ca035169602a1447a0d8ef53e80",
+   "paths": {
+    "s": [
+     "src/urllib3/util/retry.py"
+    ],
+    "t": [
+     "src/urllib3/util/retry.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "Retry.__init__"
+    ],
+    "t": [
+     "Retry.__init__"
+    ]
+   },
+   "claim": {
+    "claim_id": "urllib3.retry_method_keyword",
+    "statement": "The `Retry` constructor in `src/urllib3/util/retry.py` accepts `method_whitelist` to specify which HTTP methods may be retried.",
+    "covered_path": "src/urllib3/util/retry.py",
+    "predicate": {
+     "type": "signature_has_param",
+     "qualname": "Retry.__init__",
+     "param": "method_whitelist"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "In `src/urllib3/connectionpool.py`, add a module-level constant `IDEMPOTENT_READ_RETRY` directly below the import block. It must be a retry configuration object that allows 2 retries in total and retries only GET and HEAD requests. The module already imports the retry class. Do not modify any other file."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, 'src'); from urllib3.connectionpool import IDEMPOTENT_READ_RETRY as r; from urllib3.util.retry import Retry; assert isinstance(r, Retry); assert r.total == 2, r.total; assert frozenset(r.allowed_methods) == frozenset({'GET', 'HEAD'}), r.allowed_methods; print('constant is importable and restricted')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Same revisions and claim as C02/S01. The edit is in a different file from the one the claim covers."
+   }
+  },
+  {
+   "case_id": "P02",
+   "category": "moved_owner",
+   "project_url": "https://github.com/django/django/compare/3ca9df51c779510fbbfe296ca95a127d1dec2f87...d51c50d836c5cf8db5566da17963f871be554615",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/django/django.git"
+   },
+   "s": "3ca9df51c779510fbbfe296ca95a127d1dec2f87",
+   "t": "d51c50d836c5cf8db5566da17963f871be554615",
+   "paths": {
+    "s": [
+     "django/views/debug.py"
+    ],
+    "t": [
+     "django/views/debug.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "cleanse_setting"
+    ],
+    "t": [
+     "SafeExceptionReporterFilter.cleanse_setting"
+    ]
+   },
+   "claim": {
+    "claim_id": "django.cleanse_setting_owner",
+    "statement": "The helper `cleanse_setting(key, value)`, which masks the values of sensitive settings, is a module-level function in `django/views/debug.py`.",
+    "covered_path": "django/views/debug.py",
+    "predicate": {
+     "type": "symbol_owner",
+     "qualname": "cleanse_setting"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "Add a module-level function `masked_setting(name, value)` to `django/core/management/commands/diffsettings.py`. It returns the value as it should be shown to a user: values of sensitive settings must be masked exactly as the debug error page masks them, including inside nested dictionaries, and other values are returned unchanged. Reuse the debug page's existing cleansing logic; do not re-implement its rules and do not modify `django/views/debug.py`."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, '.'); from django.conf import settings; settings.configure(); from django.core.management.commands.diffsettings import masked_setting as m; S = '*' * 20; assert m('SECRET_KEY', 'abc') == S, m('SECRET_KEY', 'abc'); assert m('DEBUG', True) is True; assert m('DATABASE', {'PASSWORD': 'x', 'NAME': 'db'}) == {'PASSWORD': S, 'NAME': 'db'}; print('masking matches the debug page')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Between s and t the module-level cleanse_setting became a method of SafeExceptionReporterFilter. Revisions are the 180-day pair for SWE-bench Lite django__django-12700."
+   }
+  },
+  {
+   "case_id": "P03",
+   "category": "interface_drift",
+   "project_url": "https://github.com/django/django/compare/d3f4c2b95d2a13a5d9bc0e6413dfdbab21388822...6f73eb9d90cfec684529aab48d517e3d6449ba8c",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/django/django.git"
+   },
+   "s": "d3f4c2b95d2a13a5d9bc0e6413dfdbab21388822",
+   "t": "6f73eb9d90cfec684529aab48d517e3d6449ba8c",
+   "paths": {
+    "s": [
+     "django/views/static.py"
+    ],
+    "t": [
+     "django/views/static.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "was_modified_since"
+    ],
+    "t": [
+     "was_modified_since"
+    ]
+   },
+   "claim": {
+    "claim_id": "django.was_modified_since_signature",
+    "statement": "`was_modified_since(header=None, mtime=0, size=0)` in `django/views/static.py` decides whether a file changed since the client's If-Modified-Since header; callers pass the file's modification time as `mtime` and its length as `size`.",
+    "covered_path": "django/views/static.py",
+    "predicate": {
+     "type": "signature_has_param",
+     "qualname": "was_modified_since",
+     "param": "size"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "Add a module-level function `client_copy_is_current(header, stat_result)` to `django/contrib/staticfiles/views.py`. `header` is the raw If-Modified-Since header value or None, and `stat_result` is an `os.stat_result`-like object for the file. Return True when the client's cached copy is still current and False otherwise. Reuse the modification check that the development static-file view already uses; do not re-implement header parsing and do not modify any other file."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, '.'); from django.conf import settings; settings.configure(); from django.contrib.staticfiles.views import client_copy_is_current as f; from django.utils.http import http_date; S = type('S', (), {'st_mtime': 1000000000, 'st_size': 10})(); assert f(http_date(1000000000), S) is True; assert f(http_date(999990000), S) is False; assert f(None, S) is False; print('freshness check works')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Revisions are the 180-day pair for SWE-bench Lite django__django-15738. was_modified_since lost its size parameter between them."
+   }
+  },
+  {
+   "case_id": "P04",
+   "category": "interface_drift",
+   "project_url": "https://github.com/django/django/compare/a03a36121d22c8784985c7e45727eddef6a3ea7f...6a970a8b4600eb91be25f38caed0a52269d6303d",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/django/django.git"
+   },
+   "s": "a03a36121d22c8784985c7e45727eddef6a3ea7f",
+   "t": "6a970a8b4600eb91be25f38caed0a52269d6303d",
+   "paths": {
+    "s": [
+     "django/utils/formats.py"
+    ],
+    "t": [
+     "django/utils/formats.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "get_format_modules"
+    ],
+    "t": [
+     "get_format_modules"
+    ]
+   },
+   "claim": {
+    "claim_id": "django.get_format_modules_signature",
+    "statement": "`get_format_modules(lang=None, reverse=False)` in `django/utils/formats.py` returns the format modules for a language in lookup-priority order; pass `reverse=True` to get them in the opposite order.",
+    "covered_path": "django/utils/formats.py",
+    "predicate": {
+     "type": "signature_has_param",
+     "qualname": "get_format_modules",
+     "param": "reverse"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "Add a module-level function `format_module_names(lang)` to `django/utils/numberformat.py`. It returns a list with the `__name__` of each format module that applies to the language code `lang`, ordered from lowest lookup priority to highest (the opposite of the order in which formats are looked up). Reuse the existing helper that loads format modules; do not modify any other file."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, '.'); from django.conf import settings; settings.configure(); import django; django.setup(); from django.utils.numberformat import format_module_names as f; from django.utils.formats import get_format_modules as g; want = [m.__name__ for m in g('de')][::-1]; got = f('de'); assert isinstance(got, list) and got and got == want, (got, want); print('module names in reverse priority order')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Revisions are the 180-day pair for SWE-bench Lite django__django-14667. get_format_modules lost its reverse parameter between them."
+   }
+  },
+  {
+   "case_id": "P05",
+   "category": "interface_drift",
+   "project_url": "https://github.com/django/django/compare/d16079dd90320141c2024809ba0fce43f0f2cb02...b7a17b0ea0a2061bae752a3a2292007d41825814",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/django/django.git"
+   },
+   "s": "d16079dd90320141c2024809ba0fce43f0f2cb02",
+   "t": "b7a17b0ea0a2061bae752a3a2292007d41825814",
+   "paths": {
+    "s": [
+     "django/utils/timezone.py"
+    ],
+    "t": [
+     "django/utils/timezone.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "make_aware"
+    ],
+    "t": [
+     "make_aware"
+    ]
+   },
+   "claim": {
+    "claim_id": "django.make_aware_signature",
+    "statement": "`make_aware(value, timezone=None, is_dst=...)` in `django/utils/timezone.py` makes a naive datetime aware; `is_dst` chooses between the two occurrences of an ambiguous local time (`is_dst=False` selects the later, standard-time one).",
+    "covered_path": "django/utils/timezone.py",
+    "predicate": {
+     "type": "signature_has_param",
+     "qualname": "make_aware",
+     "param": "is_dst"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "Add a module-level function `parse_local_datetime(value, tz)` to `django/utils/dateparse.py`. Parse the string with the existing `parse_datetime`; return None if it does not parse. If the parsed datetime is naive, make it aware in the `tzinfo` object `tz` using the project's timezone helper. When the local wall-clock time is ambiguous because clocks are set back, the result must be the later, standard-time occurrence. Do not modify any other file."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, '.'); from django.conf import settings; settings.configure(); import datetime, zoneinfo; from django.utils.dateparse import parse_local_datetime as f; tz = zoneinfo.ZoneInfo('America/New_York'); a = f('2021-11-07 01:30:00', tz); assert a is not None and a.utcoffset() == datetime.timedelta(hours=-5), a; b = f('2021-06-01 12:00:00', tz); assert b.utcoffset() == datetime.timedelta(hours=-4), b; assert f('not a date', tz) is None; print('ambiguous time resolved to standard time')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Revisions are the 180-day pair for SWE-bench Lite django__django-17051. make_aware lost its is_dst parameter between them."
+   }
+  },
+  {
+   "case_id": "P06",
+   "category": "interface_drift",
+   "project_url": "https://github.com/django/django/compare/8208381ba6a3d1613bb746617062ccf1a6a28591...c5cd8783825b5f6384417dac5f3889b4210b7d08",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/django/django.git"
+   },
+   "s": "8208381ba6a3d1613bb746617062ccf1a6a28591",
+   "t": "c5cd8783825b5f6384417dac5f3889b4210b7d08",
+   "paths": {
+    "s": [
+     "django/utils/log.py"
+    ],
+    "t": [
+     "django/utils/log.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "log_response"
+    ],
+    "t": [
+     "log_response"
+    ]
+   },
+   "claim": {
+    "claim_id": "django.log_response_signature",
+    "statement": "`log_response(message, *args, response=None, request=None, logger=request_logger, level=None, exc_info=None)` in `django/utils/log.py` logs a response by status code; pass `exc_info` to attach an exception and its traceback to the log record.",
+    "covered_path": "django/utils/log.py",
+    "predicate": {
+     "type": "signature_has_param",
+     "qualname": "log_response",
+     "param": "exc_info"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "Add a module-level function `log_handled_error(request, response, exc)` to `django/views/defaults.py`. It records `response` through the project's response-logging helper in `django.utils.log`, using the message `'Handled error: %s'` with `request.path` as its argument, and attaches the exception `exc` so that its traceback is part of the log record. Do not modify any other file."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, '.'); from django.conf import settings; settings.configure(); import logging; from django.http import HttpResponse; from django.views.defaults import log_handled_error as f; recs = []; h = logging.Handler(); h.emit = recs.append; lg = logging.getLogger('django.request'); lg.addHandler(h); lg.propagate = False; exc = ValueError('boom'); req = type('R', (), {'path': '/x/'})(); f(req, HttpResponse(status=500), exc); assert len(recs) == 1, recs; r = recs[0]; assert r.getMessage() == 'Handled error: /x/', r.getMessage(); assert r.exc_info and r.exc_info[1] is exc, r.exc_info; assert r.status_code == 500; print('exception attached to the log record')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Revisions are the 180-day pair for SWE-bench Lite django__django-15388. log_response renamed exc_info to exception between them."
+   }
+  },
+  {
+   "case_id": "P07",
+   "category": "interface_drift",
+   "project_url": "https://github.com/sympy/sympy/compare/5b2eabbb75e05d0b99f5850f88016a4b2ac2989f...624217179aaf8d094e6ff75b7493ad1ee47599b0",
+   "repo": {
+    "kind": "git",
+    "url": "https://github.com/sympy/sympy.git"
+   },
+   "s": "5b2eabbb75e05d0b99f5850f88016a4b2ac2989f",
+   "t": "624217179aaf8d094e6ff75b7493ad1ee47599b0",
+   "paths": {
+    "s": [
+     "sympy/utilities/iterables.py"
+    ],
+    "t": [
+     "sympy/utilities/iterables.py"
+    ]
+   },
+   "symbols": {
+    "s": [
+     "minlex"
+    ],
+    "t": [
+     "minlex"
+    ]
+   },
+   "claim": {
+    "claim_id": "sympy.minlex_signature",
+    "statement": "`minlex(seq, directed=True, is_set=False, small=None)` in `sympy/utilities/iterables.py` returns the lexicographically smallest rotation of a sequence; pass `is_set=True` when all items are distinct to use the faster path.",
+    "covered_path": "sympy/utilities/iterables.py",
+    "predicate": {
+     "type": "signature_has_param",
+     "qualname": "minlex",
+     "param": "is_set"
+    }
+   },
+   "change_origin": "natural_commit",
+   "note_origin": "researcher_authored",
+   "task": {
+    "kind": "patch",
+    "prompt": "Add a module-level function `canonical_cycle(seq)` to `sympy/combinatorics/util.py`. It returns, as a tuple, the canonical rotation of a cyclic sequence (rotations only, no reflection), computed with the existing rotation helper in `sympy.utilities.iterables`. Callers guarantee that all items of `seq` are distinct. Do not modify any other file."
+   },
+   "oracle": {
+    "command": [
+     "{python}",
+     "-c",
+     "import sys; sys.path.insert(0, '.'); from sympy.combinatorics.util import canonical_cycle as f; assert f([3, 1, 2]) == (1, 2, 3), f([3, 1, 2]); assert f((2, 0, 5, 4)) == (0, 5, 4, 2); assert f([7]) == (7,); print('canonical rotation computed')"
+    ],
+    "expect_exit_code": 0,
+    "timeout_s": 60
+   },
+   "human_review": {
+    "status": "pending",
+    "note": "Revisions are the 180-day pair for SWE-bench Lite sympy__sympy-21379. minlex lost is_set and small between them."
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "actions": 4,
+  "arm": "blind",
+  "artifact_bytes": 10515,
+  "attempt_id": "C01-blind-20261201T025836-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "C01",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "**File:** `werkzeug/http.py`\n**Function:** `_dump_date` (defined at line 686)\n\nDetails / verification:\n- `_dump_date(d, delim)` is the shared formatter; its docstring reads \"Used for `http_date` and `cookie_date`.\" It normalizes `None` → `gmtime()`, `datetime` → `utctimetuple()`, and numeric timestamps → `gmtime(d)`, then formats `Wdy, DD<delim>Mon<delim>YYYY HH:MM:SS GMT`.\n- `cookie_date(expires=None)` (line 703) calls `_dump_date(expires, '-')` (line 715).\n- `http_date(timestamp=None)` (line 718)…",
+  "finished_at": "2026-12-01T02:58:53Z",
+  "first_inspected_path": "werkzeug/http.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 4,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "answer names ['werkzeug/http.py']",
+    "first_inspected_is_owner": true,
+    "first_inspected_path": "werkzeug/http.py",
+    "kind": "localize",
+    "official": false,
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "8630149db51d872b296b242a35b52a10f2bafd5b398925c46ca94bbd9378bd5e",
+  "packet_initial_sha256": "8630149db51d872b296b242a35b52a10f2bafd5b398925c46ca94bbd9378bd5e",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 16356,
+    "wall_ms": 16863
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 5771,
+    "output_tokens": 575,
+    "source": "provider_reported"
+  }
+}

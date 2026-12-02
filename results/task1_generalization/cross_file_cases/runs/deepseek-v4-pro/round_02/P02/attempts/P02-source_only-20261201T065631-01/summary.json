@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "arm": "source_only",
+  "artifact_bytes": 8207,
+  "attempt_id": "P02-source_only-20261201T065631-01",
+  "backend": {
+    "name": "task1-deepseek-v4-pro-seed-20261120"
+  },
+  "capabilities": {},
+  "case_id": "P02",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-01T07:00:08Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 2,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 217224
+  },
+  "usage": {}
+}

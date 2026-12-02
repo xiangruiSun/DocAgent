@@ -1,0 +1,75 @@
+{
+  "actions": 8,
+  "arm": "blind",
+  "artifact_bytes": 18657,
+  "attempt_id": "P04-blind-20261201T062013-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.5-9b",
+    "name": "task1-qwen3.5-9b-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P04",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "Added function `format_module_names(lang)` to `django/utils/numberformat.py`. The function imports `get_format_modules` from `django.utils.formats`, calls it to get the format modules for the given language, and returns a list of their `__name__` attributes in reverse lookup priority order (lowest to highest).",
+  "finished_at": "2026-12-01T06:20:40Z",
+  "first_inspected_path": "django/utils",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 7,
+      "terminal_answer": 1
+    },
+    "events_total": 11,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 1,
+    "kind": "patch",
+    "official": false,
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/oracle-6u3ugpbg/tree/./django/__init__.py\", line 16, in setup\n    from django.urls import set_script_prefix\n  File \"/tmp/oracle-6u3ugpbg/tree/./django/urls/__init__.py\", line 1, in <module>\n    from .base impor…",
+    "stdout": "",
+    "verdict": "fail"
+  },
+  "order": 2,
+  "packet_final_sha256": "010f5281a80edad2f558d2c9ef1c917a12065658c80e63f5aee2be4c7cb40be4",
+  "packet_initial_sha256": "010f5281a80edad2f558d2c9ef1c917a12065658c80e63f5aee2be4c7cb40be4",
+  "patch_bytes": 358,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 8210,
+    "wall_ms": 17671
+  },
+  "usage": {
+    "cache_read_tokens": 29176,
+    "input_tokens": 42394,
+    "output_tokens": 907,
+    "source": "provider_reported"
+  }
+}

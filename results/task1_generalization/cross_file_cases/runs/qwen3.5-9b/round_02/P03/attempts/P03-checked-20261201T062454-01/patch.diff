@@ -1,0 +1,12 @@
+diff --git a/django/contrib/staticfiles/views.py b/django/contrib/staticfiles/views.py
+index 83d04d4..dbabb3f 100644
+--- a/django/contrib/staticfiles/views.py
++++ b/django/contrib/staticfiles/views.py
+@@ -10,6 +10,7 @@ from django.conf import settings
+ from django.contrib.staticfiles import finders
+ from django.http import Http404
+ from django.views import static
++from django.utils.http import parse_http_date
+ 
+ 
+ def serve(request, path, insecure=False, **kwargs):

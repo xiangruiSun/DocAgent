@@ -1,0 +1,21 @@
+diff --git a/django/core/management/commands/diffsettings.py b/django/core/management/commands/diffsettings.py
+index 54ec93c..b1d5601 100644
+--- a/django/core/management/commands/diffsettings.py
++++ b/django/core/management/commands/diffsettings.py
+@@ -1,6 +1,16 @@
+ from django.core.management.base import BaseCommand
+ 
+ 
++def masked_setting(name, value):
++    """
++    Return the value of a setting as it should be displayed to a user,
++    masking sensitive values (including inside nested dictionaries) with
++    the same cleansing logic used by the debug error page.
++    """
++    from django.views.debug import get_default_exception_reporter_filter
++    return get_default_exception_reporter_filter().cleanse_setting(name, value)
++
++
+ def module_to_dict(module, omittable=lambda k: k.startswith('_') or not k.isupper()):
+     """Convert a module namespace to a Python dictionary."""
+     return {k: repr(getattr(module, k)) for k in dir(module) if not omittable(k)}
