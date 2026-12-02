@@ -1,0 +1,72 @@
+{
+  "actions": 1,
+  "arm": "blind",
+  "artifact_bytes": 9923,
+  "attempt_id": "P03-blind-20261202T073515-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen4-max",
+    "name": "task1-qwen4-max-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P03",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "I could not apply the edit: my single allowed tool action was consumed by the initial file reads (the second read returned \"ACTION LIMIT REACHED\"), so no replace_in_file call was possible. Here is the verified finding and the exact minimal change to make.\n\nKey finding (source is authority; the stored note is outdated): in `django/views/static.py`, the modification check is now `was_modified_since(header=None, mtime=0)` — the `size` parameter mentioned in the repository note no longer exists. The develo…",
+  "finished_at": "2026-12-02T07:35:40Z",
+  "first_inspected_path": "django/views/static.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 4,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 1,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 2,
+  "packet_final_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "packet_initial_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 11827,
+    "wall_ms": 25322
+  },
+  "usage": {
+    "cache_read_tokens": 1280,
+    "input_tokens": 3067,
+    "output_tokens": 936,
+    "source": "provider_reported"
+  }
+}

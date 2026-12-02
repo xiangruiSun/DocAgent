@@ -1,0 +1,75 @@
+{
+  "actions": 4,
+  "arm": "source_only",
+  "artifact_bytes": 11791,
+  "attempt_id": "P03-source_only-20261202T065425-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "x-ai/grok-4.7",
+    "name": "task1-grok-4.7-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P03",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "Added module-level `client_copy_is_current` in `django/contrib/staticfiles/views.py`. It returns True when `django.views.static.was_modified_since(header, stat_result.st_mtime)` is false — the same check `django.views.static.serve` uses for If-Modified-Since — and False otherwise. No other files were changed.",
+  "finished_at": "2026-12-02T06:54:57Z",
+  "first_inspected_path": "django/contrib/staticfiles/views.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "freshness check works\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 809,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 6668,
+    "wall_ms": 18850
+  },
+  "usage": {
+    "cache_read_tokens": 8832,
+    "input_tokens": 13606,
+    "output_tokens": 549,
+    "source": "provider_reported"
+  }
+}

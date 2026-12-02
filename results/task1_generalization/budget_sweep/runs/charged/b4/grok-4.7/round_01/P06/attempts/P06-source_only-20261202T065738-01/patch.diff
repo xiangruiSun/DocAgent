@@ -1,0 +1,29 @@
+diff --git a/django/views/defaults.py b/django/views/defaults.py
+index e3d2c3d..faeef64 100644
+--- a/django/views/defaults.py
++++ b/django/views/defaults.py
+@@ -5,8 +5,24 @@ from django.http import (
+     HttpResponseServerError,
+ )
+ from django.template import Context, Engine, TemplateDoesNotExist, loader
++from django.utils.log import log_response
+ from django.views.decorators.csrf import requires_csrf_token
+ 
++
++def log_handled_error(request, response, exc):
++    """
++    Log a response that was produced while handling an exception.
++
++    The exception is attached so its traceback is included in the log record.
++    """
++    log_response(
++        'Handled error: %s',
++        request.path,
++        response=response,
++        request=request,
++        exception=exc,
++    )
++
+ ERROR_404_TEMPLATE_NAME = '404.html'
+ ERROR_403_TEMPLATE_NAME = '403.html'
+ ERROR_400_TEMPLATE_NAME = '400.html'

@@ -1,0 +1,82 @@
+{
+  "actions": 5,
+  "arm": "checked",
+  "artifact_bytes": 14044,
+  "attempt_id": "P07-checked-20261202T075654-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen4-max",
+    "name": "task1-qwen4-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P07",
+  "check": {
+    "evidence": "line 2403: def minlex(seq, directed=True, key=None)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished",
+  "final_answer": "Added `canonical_cycle(seq)` to `sympy/combinatorics/util.py`. It delegates to the existing rotation helper `minlex` from `sympy.utilities.iterables` (current signature `minlex(seq, directed=True, key=None)`, verified in source) with `directed=True` so only rotations, not reflections, are considered. The input is converted via `tuple(seq)` so the result is always a tuple, even for string inputs. No other files were modified.",
+  "finished_at": "2026-12-02T07:57:17Z",
+  "first_inspected_path": "sympy/combinatorics/util.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_edit": 2,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 10,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 6,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "/tmp/oracle-nri72jjq/tree/./sympy/external/importtools.py:4: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives\n  from distutils.version import LooseVersion\n",
+    "stdout": "canonical rotation computed\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "ebe50b57a0a8a3a7153fa3b9a592a3029c3fde43bbbc0b01b2c5206db2921e9c",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 1064,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 14527,
+    "wall_ms": 18341
+  },
+  "usage": {
+    "cache_read_tokens": 7936,
+    "input_tokens": 10565,
+    "output_tokens": 792,
+    "source": "provider_reported"
+  }
+}

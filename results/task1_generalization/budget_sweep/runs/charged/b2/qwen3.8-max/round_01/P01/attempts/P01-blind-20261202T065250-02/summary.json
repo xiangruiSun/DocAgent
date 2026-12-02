@@ -1,0 +1,72 @@
+{
+  "actions": 2,
+  "arm": "blind",
+  "artifact_bytes": 10563,
+  "attempt_id": "P01-blind-20261202T065250-02",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P01",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Could not apply the edit — the tool-action budget (2 actions) was exhausted by inspection before a write was possible. No files were modified.\n\nFindings from the source (which overrides the stored note):\n\n- `src/urllib3/connectionpool.py` already imports the retry class at line 45: `from .util.retry import Retry`. The import block ends around line 45–50, so the constant belongs immediately after it (before the `log = logging.getLogger(__name__)` / class definitions).\n- The stored repository note is *…",
+  "finished_at": "2026-12-02T06:53:53Z",
+  "first_inspected_path": "src/urllib3/connectionpool.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 5,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 2,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 1,
+  "packet_final_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af",
+  "packet_initial_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 62189,
+    "wall_ms": 62799
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 3870,
+    "output_tokens": 2153,
+    "source": "provider_reported"
+  }
+}

@@ -76,13 +76,19 @@ investigated.
 but 17 of its 63 sessions were killed at the 180 s deadline, so the difference is confounded with
 response latency.
 
+## 3. Action-budget sweep
+
+At 8 actions the arms do not differ. With the budget cut to 1 to 4 actions they do: summed over four
+models, source only passes 66 of 336 sessions, the blind stale note 37, the checked note 19 when the
+check costs one action, and 66 when the check is free. At 6 to 8 actions the arms are close again.
+Details, per-budget table and limits are in `budget_sweep/README.md`.
+
 ## Limits of this package
 
 - Notes and tasks are researcher-authored, one claim per case, as in Task 1.
 - Three rounds at temperature 0 are not independent samples.
 - Anthropic, OpenAI and Google models could not be called from the account used, so none is included.
-- Not tested: a solver prompt without the staleness warning, and a check that is not charged to the
-  action budget. Either could change the comparison.
+- Not tested: a solver prompt without the staleness warning.
 - No second-human review of the new cases.
 
 ## Files
@@ -94,6 +100,7 @@ response latency.
 | `cross_file_cases/cases.json` | Manifest of P01-P07 in the Task 1 schema. |
 | `cross_file_cases/solutions.evaluator.json`, `check_oracles.py` | Evaluator-side oracle check. Never shown to a solver. |
 | `cross_file_cases/sessions.csv` | One row per session for section 2. |
+| `budget_sweep/` | Section 3: README, `sessions.csv`, the one-line driver change, per-session records. |
 | `*/runs/<model>/round_0N/<case>/attempts/<id>/` | Per session: `summary.json`, `agent.events.jsonl`, `packet_final.md`, `patch.diff`. |
 
 ## Reproduce

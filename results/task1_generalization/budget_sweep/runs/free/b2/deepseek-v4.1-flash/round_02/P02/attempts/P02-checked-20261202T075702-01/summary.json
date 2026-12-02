@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "arm": "checked",
+  "artifact_bytes": 8501,
+  "attempt_id": "P02-checked-20261202T075702-01",
+  "backend": {
+    "name": "task1-deepseek-v4.1-flash-seed-20261120"
+  },
+  "capabilities": {},
+  "case_id": "P02",
+  "check": {
+    "evidence": "0 definitions of cleanse_setting in this file",
+    "policy_action": "omit",
+    "status": "unresolved",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T08:00:42Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 2,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 1,
+  "packet_final_sha256": "ab1ef56a6e5b0564417caa9c1469364ac3315848a02aa756221cb8818621ae52",
+  "packet_initial_sha256": "424867ff8c5f9ac247cd4734a45bf90a86d88ee9b36ef808342f0d00110da423",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 219379
+  },
+  "usage": {}
+}
