@@ -1,0 +1,418 @@
+{
+ "arms": {
+  "selective_stale": {
+   "ci95": [
+    22.9,
+    33.1
+   ],
+   "n": 292,
+   "rate": 27.7,
+   "resolved": 81
+  },
+  "source_only": {
+   "ci95": [
+    22.3,
+    32.4
+   ],
+   "n": 292,
+   "rate": 27.1,
+   "resolved": 79
+  },
+  "static_stale": {
+   "ci95": [
+    22.0,
+    32.1
+   ],
+   "n": 292,
+   "rate": 26.7,
+   "resolved": 78
+  }
+ },
+ "by_repo": {
+  "astropy/astropy": {
+   "issues": 6,
+   "selective_stale": 1,
+   "source_only": 0,
+   "static_stale": 1
+  },
+  "django/django": {
+   "issues": 113,
+   "selective_stale": 46,
+   "source_only": 47,
+   "static_stale": 43
+  },
+  "matplotlib/matplotlib": {
+   "issues": 23,
+   "selective_stale": 8,
+   "source_only": 4,
+   "static_stale": 6
+  },
+  "mwaskom/seaborn": {
+   "issues": 4,
+   "selective_stale": 1,
+   "source_only": 2,
+   "static_stale": 1
+  },
+  "pallets/flask": {
+   "issues": 3,
+   "selective_stale": 0,
+   "source_only": 0,
+   "static_stale": 0
+  },
+  "psf/requests": {
+   "issues": 1,
+   "selective_stale": 0,
+   "source_only": 0,
+   "static_stale": 0
+  },
+  "pydata/xarray": {
+   "issues": 5,
+   "selective_stale": 1,
+   "source_only": 2,
+   "static_stale": 1
+  },
+  "pylint-dev/pylint": {
+   "issues": 6,
+   "selective_stale": 0,
+   "source_only": 1,
+   "static_stale": 1
+  },
+  "pytest-dev/pytest": {
+   "issues": 16,
+   "selective_stale": 3,
+   "source_only": 4,
+   "static_stale": 3
+  },
+  "scikit-learn/scikit-learn": {
+   "issues": 23,
+   "selective_stale": 6,
+   "source_only": 7,
+   "static_stale": 5
+  },
+  "sphinx-doc/sphinx": {
+   "issues": 16,
+   "selective_stale": 3,
+   "source_only": 4,
+   "static_stale": 4
+  },
+  "sympy/sympy": {
+   "issues": 76,
+   "selective_stale": 12,
+   "source_only": 8,
+   "static_stale": 13
+  }
+ },
+ "checking": {
+  "all": {
+   "checks": 679,
+   "issues": 292,
+   "issues_with_repair": 10,
+   "of_those_selective_resolved": 2,
+   "of_those_static_resolved": 2,
+   "repairs": 14
+  },
+  "named_drift_exposed": {
+   "checks": 135,
+   "issues": 45,
+   "issues_with_repair": 8,
+   "of_those_selective_resolved": 2,
+   "of_those_static_resolved": 2,
+   "repairs": 12
+  },
+  "named_drift_not_exposed": {
+   "checks": 160,
+   "issues": 68,
+   "issues_with_repair": 0,
+   "of_those_selective_resolved": 0,
+   "of_those_static_resolved": 0,
+   "repairs": 0
+  },
+  "no_named_drift": {
+   "checks": 384,
+   "issues": 179,
+   "issues_with_repair": 2,
+   "of_those_selective_resolved": 0,
+   "of_those_static_resolved": 0,
+   "repairs": 2
+  }
+ },
+ "controls_failed": [
+  "django__django-14672",
+  "psf__requests-1963",
+  "psf__requests-2148",
+  "psf__requests-2317",
+  "psf__requests-2674",
+  "psf__requests-863",
+  "pytest-dev__pytest-7168"
+ ],
+ "controls_passed": 293,
+ "graded_in_all_arms": 292,
+ "issues_total": 300,
+ "not_graded": [
+  "sympy__sympy-18057"
+ ],
+ "pairs": {
+  "source_only__vs__selective_stale": {
+   "all": {
+    "both": 65,
+    "difference_points": 0.68,
+    "n": 292,
+    "neither": 197,
+    "only_first": 14,
+    "only_second": 16,
+    "p": 0.8555
+   },
+   "named_drift_exposed": {
+    "both": 8,
+    "difference_points": 4.44,
+    "n": 45,
+    "neither": 31,
+    "only_first": 2,
+    "only_second": 4,
+    "p": 0.6875
+   },
+   "named_drift_not_exposed": {
+    "both": 15,
+    "difference_points": -1.47,
+    "n": 68,
+    "neither": 50,
+    "only_first": 2,
+    "only_second": 1,
+    "p": 1.0
+   },
+   "no_named_drift": {
+    "both": 42,
+    "difference_points": 0.56,
+    "n": 179,
+    "neither": 116,
+    "only_first": 10,
+    "only_second": 11,
+    "p": 1.0
+   }
+  },
+  "source_only__vs__static_stale": {
+   "all": {
+    "both": 61,
+    "difference_points": -0.34,
+    "n": 292,
+    "neither": 196,
+    "only_first": 18,
+    "only_second": 17,
+    "p": 1.0
+   },
+   "named_drift_exposed": {
+    "both": 8,
+    "difference_points": 0.0,
+    "n": 45,
+    "neither": 33,
+    "only_first": 2,
+    "only_second": 2,
+    "p": 1.0
+   },
+   "named_drift_not_exposed": {
+    "both": 15,
+    "difference_points": 0.0,
+    "n": 68,
+    "neither": 49,
+    "only_first": 2,
+    "only_second": 2,
+    "p": 1.0
+   },
+   "no_named_drift": {
+    "both": 38,
+    "difference_points": -0.56,
+    "n": 179,
+    "neither": 114,
+    "only_first": 14,
+    "only_second": 13,
+    "p": 1.0
+   }
+  },
+  "static_stale__vs__selective_stale": {
+   "all": {
+    "both": 68,
+    "difference_points": 1.03,
+    "n": 292,
+    "neither": 201,
+    "only_first": 10,
+    "only_second": 13,
+    "p": 0.6776
+   },
+   "named_drift_exposed": {
+    "both": 10,
+    "difference_points": 4.44,
+    "n": 45,
+    "neither": 33,
+    "only_first": 0,
+    "only_second": 2,
+    "p": 0.5
+   },
+   "named_drift_not_exposed": {
+    "both": 15,
+    "difference_points": -1.47,
+    "n": 68,
+    "neither": 50,
+    "only_first": 2,
+    "only_second": 1,
+    "p": 1.0
+   },
+   "no_named_drift": {
+    "both": 43,
+    "difference_points": 1.12,
+    "n": 179,
+    "neither": 118,
+    "only_first": 8,
+    "only_second": 10,
+    "p": 0.8145
+   }
+  }
+ },
+ "patterns": {
+  "000": 191,
+  "001": 5,
+  "010": 6,
+  "011": 11,
+  "100": 10,
+  "101": 8,
+  "110": 4,
+  "111": 57
+ },
+ "sessions": {
+  "selective_stale": {
+   "empty_patch": 87,
+   "ended": {
+    "action_limit": 8,
+    "error": 1,
+    "no_patch": 79,
+    "patch": 203,
+    "time_limit": 1
+   },
+   "mean_actions": 17.39,
+   "mean_input_tokens": 144911,
+   "mean_output_tokens": 2323,
+   "mean_solve_s": 26.6,
+   "median_input_tokens": 126908,
+   "total_input_tokens": 42313880
+  },
+  "source_only": {
+   "empty_patch": 92,
+   "ended": {
+    "action_limit": 4,
+    "error": 1,
+    "no_patch": 86,
+    "patch": 200,
+    "time_limit": 1
+   },
+   "mean_actions": 16.22,
+   "mean_input_tokens": 108712,
+   "mean_output_tokens": 2338,
+   "mean_solve_s": 24.4,
+   "median_input_tokens": 82271,
+   "total_input_tokens": 31743833
+  },
+  "static_stale": {
+   "empty_patch": 83,
+   "ended": {
+    "action_limit": 5,
+    "no_patch": 78,
+    "patch": 209
+   },
+   "mean_actions": 15.12,
+   "mean_input_tokens": 142439,
+   "mean_output_tokens": 2394,
+   "mean_solve_s": 23.7,
+   "median_input_tokens": 119689,
+   "total_input_tokens": 41592305
+  }
+ },
+ "solved_by_any_arm": 101,
+ "strata": {
+  "named_drift_exposed": {
+   "selective_stale": {
+    "ci95": [
+     16.0,
+     41.0
+    ],
+    "n": 45,
+    "rate": 26.7,
+    "resolved": 12
+   },
+   "source_only": {
+    "ci95": [
+     12.5,
+     36.3
+    ],
+    "n": 45,
+    "rate": 22.2,
+    "resolved": 10
+   },
+   "static_stale": {
+    "ci95": [
+     12.5,
+     36.3
+    ],
+    "n": 45,
+    "rate": 22.2,
+    "resolved": 10
+   }
+  },
+  "named_drift_not_exposed": {
+   "selective_stale": {
+    "ci95": [
+     15.0,
+     34.9
+    ],
+    "n": 68,
+    "rate": 23.5,
+    "resolved": 16
+   },
+   "source_only": {
+    "ci95": [
+     16.2,
+     36.4
+    ],
+    "n": 68,
+    "rate": 25.0,
+    "resolved": 17
+   },
+   "static_stale": {
+    "ci95": [
+     16.2,
+     36.4
+    ],
+    "n": 68,
+    "rate": 25.0,
+    "resolved": 17
+   }
+  },
+  "no_named_drift": {
+   "selective_stale": {
+    "ci95": [
+     23.4,
+     36.7
+    ],
+    "n": 179,
+    "rate": 29.6,
+    "resolved": 53
+   },
+   "source_only": {
+    "ci95": [
+     22.9,
+     36.1
+    ],
+    "n": 179,
+    "rate": 29.1,
+    "resolved": 52
+   },
+   "static_stale": {
+    "ci95": [
+     22.4,
+     35.5
+    ],
+    "n": 179,
+    "rate": 28.5,
+    "resolved": 51
+   }
+  }
+ }
+}

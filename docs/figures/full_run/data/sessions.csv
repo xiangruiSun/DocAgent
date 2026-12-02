@@ -1,0 +1,4 @@
+arm,patch,no_patch,action_limit,time_limit,error,mean_actions,mean_input_tokens,median_input_tokens,mean_solve_s
+source_only,200,86,4,1,1,16.22,108712,82271,24.4
+static_stale,209,78,5,0,0,15.12,142439,119689,23.7
+selective_stale,203,79,8,1,1,17.39,144911,126908,26.6

@@ -1,0 +1,13 @@
+first,second,group,n,both,neither,only_first,only_second,p_exact
+static_stale,selective_stale,all,292,68,201,10,13,0.6776
+static_stale,selective_stale,named_drift_exposed,45,10,33,0,2,0.5
+static_stale,selective_stale,named_drift_not_exposed,68,15,50,2,1,1.0
+static_stale,selective_stale,no_named_drift,179,43,118,8,10,0.8145
+source_only,static_stale,all,292,61,196,18,17,1.0
+source_only,static_stale,named_drift_exposed,45,8,33,2,2,1.0
+source_only,static_stale,named_drift_not_exposed,68,15,49,2,2,1.0
+source_only,static_stale,no_named_drift,179,38,114,14,13,1.0
+source_only,selective_stale,all,292,65,197,14,16,0.8555
+source_only,selective_stale,named_drift_exposed,45,8,31,2,4,0.6875
+source_only,selective_stale,named_drift_not_exposed,68,15,50,2,1,1.0
+source_only,selective_stale,no_named_drift,179,42,116,10,11,1.0
