@@ -1,0 +1,13 @@
+repo,issues,source_only,static_stale,selective_stale
+django/django,113,47,43,46
+sympy/sympy,76,8,13,12
+matplotlib/matplotlib,23,4,6,8
+scikit-learn/scikit-learn,23,7,5,6
+pytest-dev/pytest,16,4,3,3
+sphinx-doc/sphinx,16,4,4,3
+astropy/astropy,6,0,1,1
+pylint-dev/pylint,6,1,1,0
+pydata/xarray,5,2,1,1
+mwaskom/seaborn,4,2,1,1
+pallets/flask,3,0,0,0
+psf/requests,1,0,0,0

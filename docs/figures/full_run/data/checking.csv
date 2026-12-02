@@ -1,0 +1,5 @@
+group,issues,checks,repairs,issues_with_repair,static_resolved_among_repaired,selective_resolved_among_repaired
+all,292,679,14,10,2,2
+named_drift_exposed,45,135,12,8,2,2
+named_drift_not_exposed,68,160,0,0,0,0
+no_named_drift,179,384,2,2,0,0

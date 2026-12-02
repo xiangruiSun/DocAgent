@@ -1,0 +1,13 @@
+group,arm,n,resolved,rate,ci_low,ci_high
+all,source_only,292,79,27.05,22.28,32.42
+all,static_stale,292,78,26.71,21.96,32.07
+all,selective_stale,292,81,27.74,22.92,33.14
+named_drift_exposed,source_only,45,10,22.22,12.54,36.27
+named_drift_exposed,static_stale,45,10,22.22,12.54,36.27
+named_drift_exposed,selective_stale,45,12,26.67,15.96,41.04
+named_drift_not_exposed,source_only,68,17,25.0,16.24,36.44
+named_drift_not_exposed,static_stale,68,17,25.0,16.24,36.44
+named_drift_not_exposed,selective_stale,68,16,23.53,15.03,34.86
+no_named_drift,source_only,179,52,29.05,22.9,36.09
+no_named_drift,static_stale,179,51,28.49,22.39,35.5
+no_named_drift,selective_stale,179,53,29.61,23.41,36.67
