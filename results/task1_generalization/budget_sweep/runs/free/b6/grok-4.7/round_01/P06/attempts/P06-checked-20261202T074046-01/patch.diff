@@ -1,0 +1,32 @@
+diff --git a/django/views/defaults.py b/django/views/defaults.py
+index e3d2c3d..37e3881 100644
+--- a/django/views/defaults.py
++++ b/django/views/defaults.py
+@@ -5,6 +5,7 @@ from django.http import (
+     HttpResponseServerError,
+ )
+ from django.template import Context, Engine, TemplateDoesNotExist, loader
++from django.utils.log import log_response
+ from django.views.decorators.csrf import requires_csrf_token
+ 
+ ERROR_404_TEMPLATE_NAME = '404.html'
+@@ -29,6 +30,19 @@ ERROR_PAGE_TEMPLATE = """
+ # {% csrf_token %}.
+ 
+ 
++def log_handled_error(request, response, exc):
++    """
++    Log a response produced while handling an exception, including its traceback.
++    """
++    log_response(
++        'Handled error: %s',
++        request.path,
++        response=response,
++        request=request,
++        exception=exc,
++    )
++
++
+ @requires_csrf_token
+ def page_not_found(request, exception, template_name=ERROR_404_TEMPLATE_NAME):
+     """

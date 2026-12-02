@@ -1,0 +1,72 @@
+{
+  "actions": 2,
+  "arm": "blind",
+  "artifact_bytes": 11329,
+  "attempt_id": "P03-blind-20261202T070215-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P03",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Target file: `django/contrib/staticfiles/views.py` (the module already imports `os`, `posixpath`, `settings`, `finders`, `Http404` and `from django.views import static`, so no new imports are needed).\n\nI exhausted the tool budget on inspection, so the edit could not be applied; here is the exact, minimal change to make. Append this module-level function to `django/contrib/staticfiles/views.py` (e.g. after the existing `serve()` view):\n\n```python\ndef client_copy_is_current(header, stat_result):\n    \"\"\"\n  …",
+  "finished_at": "2026-12-02T07:03:04Z",
+  "first_inspected_path": "django/contrib/staticfiles/views.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 5,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 2,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 2,
+  "packet_final_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "packet_initial_sha256": "00ec4c4ffebbdcf9d92a5238de5997f2b0991c0bdae1a0dd4b8efea55befe334",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 37588,
+    "wall_ms": 49544
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 3665,
+    "output_tokens": 1380,
+    "source": "provider_reported"
+  }
+}

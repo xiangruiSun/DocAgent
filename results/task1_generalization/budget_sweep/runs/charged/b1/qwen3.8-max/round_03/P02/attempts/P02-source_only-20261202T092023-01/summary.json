@@ -1,0 +1,52 @@
+{
+  "actions": null,
+  "arm": "source_only",
+  "artifact_bytes": 2998,
+  "attempt_id": "P02-source_only-20261202T092023-01",
+  "backend": {
+    "name": "task1-qwen3.8-max-seed-20261121"
+  },
+  "capabilities": {},
+  "case_id": "P02",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T09:24:02Z",
+  "first_inspected_path": null,
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 3,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 1,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 2,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 219057
+  },
+  "usage": {}
+}

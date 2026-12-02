@@ -30,7 +30,7 @@ MANIFESTS = {"C": "results/task1/source/docagent_task1_runpod/cases.json", "S": 
 
 def run_model(key, args):
     docagent, out = Path(args.docagent), Path(args.out) / key
-    driver = docagent / "experiments/case_studies/cases.py"
+    driver = docagent / "experiments/case_studies" / args.driver
     for number in range(1, args.rounds + 1):
         seed = SEEDS[number - 1]
         config = out / "configs" / f"backend_{seed}.json"
@@ -39,12 +39,12 @@ def run_model(key, args):
                                       "settings": {"api_style": "openai", "base_url": "https://openrouter.ai/api/v1", "api_key_env": "OPENROUTER_API_KEY", "temperature": 0, "seed": seed, "location": "hosted (OpenRouter)", "quantization": None, **MODELS[key]}}, indent=2))
         for case in args.cases:
             round_dir = out / f"round_{number:02d}"
-            if list((round_dir / case / "attempts").glob("*/summary.json")).__len__() >= 3:
+            if list((round_dir / case / "attempts").glob("*/summary.json")).__len__() >= (3 if args.arm == "all" else 1):
                 continue
             log = out / "logs" / f"r{number}_{case}.log"
             log.parent.mkdir(parents=True, exist_ok=True)
-            argv = [sys.executable, str(driver), "run", "--case", case, "--arm", "all", "--backend-config", str(config), "--manifest", str(docagent / MANIFESTS[case[0]]), "--cache", str(Path(args.cache) / key),  # one clone cache per model: parallel runs must not share a clone in progress
-                     "--out", str(round_dir), "--time-s", "180", "--max-actions", "8"]
+            argv = [sys.executable, str(driver), "run", "--case", case, "--arm", args.arm, "--backend-config", str(config), "--manifest", str(docagent / MANIFESTS[case[0]]), "--cache", str(Path(args.cache) / key),  # one clone cache per model: parallel runs must not share a clone in progress
+                     "--out", str(round_dir), "--time-s", "180", "--max-actions", str(args.max_actions)]
             started = time.monotonic()
             done = subprocess.run(argv, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
             log.write_text("$ " + " ".join(argv) + "\n" + done.stdout + f"\n[exit {done.returncode} in {time.monotonic() - started:.1f}s]\n")
@@ -70,6 +70,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--docagent"); p.add_argument("--out", required=True); p.add_argument("--cache", default="/workspace/gen/cache")
     p.add_argument("--models", nargs="*", default=list(MODELS)); p.add_argument("--rounds", type=int, default=3)
+    p.add_argument("--arm", default="all"); p.add_argument("--max-actions", type=int, default=8); p.add_argument("--driver", default="cases.py")
     p.add_argument("--cases", nargs="*", default=["C01", "C02", "C03", "C04", "S01", "S02", "S03"]); p.add_argument("--summarise-only", action="store_true")
     a = p.parse_args()
     if not a.summarise_only:

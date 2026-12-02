@@ -1,0 +1,75 @@
+{
+  "actions": 4,
+  "arm": "blind",
+  "artifact_bytes": 12655,
+  "attempt_id": "P07-blind-20261202T070245-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen4-max",
+    "name": "task1-qwen4-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P07",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "Added module-level function `canonical_cycle(seq)` to `sympy/combinatorics/util.py`. It computes the canonical (lexicographically smallest) rotation using the existing helper `minlex(seq, directed=True)` from `sympy.utilities.iterables` and returns `tuple(...)` so the result is always a tuple, even for string inputs. No reflection is performed (directed=True), and no other files were modified. Note: the stored repository note was outdated — the actual `minlex` signature is `minlex(seq, directed=True, k…",
+  "finished_at": "2026-12-02T07:03:10Z",
+  "first_inspected_path": "sympy/combinatorics/util.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "/tmp/oracle-yv77h_38/tree/./sympy/external/importtools.py:4: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives\n  from distutils.version import LooseVersion\n",
+    "stdout": "canonical rotation computed\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 920,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 13409,
+    "wall_ms": 18269
+  },
+  "usage": {
+    "cache_read_tokens": 3072,
+    "input_tokens": 8033,
+    "output_tokens": 756,
+    "source": "provider_reported"
+  }
+}

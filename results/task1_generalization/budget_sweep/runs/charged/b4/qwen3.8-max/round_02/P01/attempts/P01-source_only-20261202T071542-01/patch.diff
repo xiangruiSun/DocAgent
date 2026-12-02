@@ -1,0 +1,13 @@
+diff --git a/src/urllib3/connectionpool.py b/src/urllib3/connectionpool.py
+index 2479405..cfeb9e8 100644
+--- a/src/urllib3/connectionpool.py
++++ b/src/urllib3/connectionpool.py
+@@ -50,6 +50,8 @@ from .util.url import _normalize_host as normalize_host
+ from .util.url import parse_url
+ from .util.util import to_str
+ 
++IDEMPOTENT_READ_RETRY: Retry = Retry(total=2, allowed_methods=frozenset(["GET", "HEAD"]))
++
+ if typing.TYPE_CHECKING:
+     import ssl
+ 

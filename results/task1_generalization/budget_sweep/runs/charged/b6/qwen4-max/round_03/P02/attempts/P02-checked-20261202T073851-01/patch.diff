@@ -1,0 +1,19 @@
+diff --git a/django/core/management/commands/diffsettings.py b/django/core/management/commands/diffsettings.py
+index 54ec93c..3748577 100644
+--- a/django/core/management/commands/diffsettings.py
++++ b/django/core/management/commands/diffsettings.py
+@@ -1,4 +1,14 @@
+ from django.core.management.base import BaseCommand
++from django.views.debug import SafeExceptionReporterFilter
++
++
++def masked_setting(name, value):
++    """
++    Return the value as it should be displayed to a user, masking sensitive
++    settings (including keys inside nested dictionaries) the same way the
++    debug error page does.
++    """
++    return SafeExceptionReporterFilter().cleanse_setting(name, value)
+ 
+ 
+ def module_to_dict(module, omittable=lambda k: k.startswith('_') or not k.isupper()):

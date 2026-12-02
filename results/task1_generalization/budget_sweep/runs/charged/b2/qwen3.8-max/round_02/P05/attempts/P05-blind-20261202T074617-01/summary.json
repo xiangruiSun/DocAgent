@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "arm": "blind",
+  "artifact_bytes": 6692,
+  "attempt_id": "P05-blind-20261202T074617-01",
+  "backend": {
+    "name": "task1-qwen3.8-max-seed-20261120"
+  },
+  "capabilities": {},
+  "case_id": "P05",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T07:49:58Z",
+  "first_inspected_path": "django/utils/dateparse.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 5,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 2,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 3,
+  "packet_final_sha256": "97cf1c4250d3966c04362349af0008431603f06492210613ad252f4750d21c3f",
+  "packet_initial_sha256": "97cf1c4250d3966c04362349af0008431603f06492210613ad252f4750d21c3f",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 220766
+  },
+  "usage": {}
+}
