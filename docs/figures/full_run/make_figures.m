@@ -1,6 +1,6 @@
 % Figures for the full SWE-bench Lite study and the cross-model runs.
 %
-% Reads the CSV files written by export_data.py (folder data/) and writes one
+% Reads the CSV files written by export_data.py and export_budget_sweep.py (folder data/) and writes one
 % vector PDF and one PNG preview per figure next to this script.
 %
 %   matlab -batch "run('docs/figures/full_run/make_figures.m')"
@@ -295,6 +295,60 @@ lg = legend(ax, b, S.names, 'Location', 'northeast', 'Box', 'off', 'FontSize', S
 lg.ItemTokenSize = [8 6];
 panel_title(ax, 'b', 'Reviewed SWE-bench subset', S);
 save_fig(fig, here, 'fig_other_models');
+
+% ---- Figure 6: action-budget sweep on the cross-file cases ---------------------
+% Data from export_budget_sweep.py.
+B = readtable(fullfile(data, 'budget_sweep.csv'), 'TextType', 'string');
+sweep_arms  = ["source_only", "blind", "checked_charged", "checked_free"];
+sweep_names = {'Source only', 'Stale note as written', 'Checked, check costs an action', 'Checked, check is free'};
+sweep_color = [S.source; S.static; S.select; S.select];
+sweep_face  = [S.source; S.static; S.select; 1 1 1];
+sweep_mark  = {'o', 's', '^', '^'};
+sweep_line  = {'-', '-', '-', '--'};
+fig = newfig(S.width, 2.7);
+tl = tiledlayout(fig, 1, 5, 'TileSpacing', 'compact', 'Padding', 'compact');
+
+ax = nexttile(tl, [1 2]); hold(ax, 'on');
+h = gobjects(1, 4);
+for a = 1:4
+    row = sortrows(B(B.model == "all" & B.arm == sweep_arms(a), :), 'max_actions');
+    h(a) = plot(ax, row.max_actions, 100 * row.passes ./ row.sessions, [sweep_line{a} sweep_mark{a}], ...
+        'Color', sweep_color(a, :), 'LineWidth', 1.1, 'MarkerSize', 4.5, ...
+        'MarkerFaceColor', sweep_face(a, :), 'MarkerEdgeColor', sweep_color(a, :));
+end
+set(ax, 'XLim', [0.6 8.4], 'XTick', [1 2 3 4 6 8], 'YLim', [0 104], 'YTick', 0:25:100, 'YGrid', 'on', ...
+    'GridColor', S.grid, 'GridAlpha', 1, 'Layer', 'bottom');
+xlabel(ax, 'Action budget');
+ylabel(ax, 'Sessions passing (%)');
+panel_title(ax, 'a', 'Four models pooled', S);
+
+ax = nexttile(tl, [1 3]); hold(ax, 'on');
+sweep_models = ["qwen4-max", "deepseek-v4.1-flash", "qwen3.8-max", "grok-4.7"];
+vals = zeros(4, 4);
+for m = 1:4
+    for a = 1:4
+        row = B(B.model == sweep_models(m) & B.arm == sweep_arms(a) & B.max_actions <= 4, :);
+        vals(m, a) = sum(row.passes);
+    end
+end
+b = bar(ax, vals, 0.86);
+for a = 1:4
+    b(a).FaceColor = sweep_face(a, :); b(a).EdgeColor = sweep_color(a, :); b(a).LineWidth = 0.7;
+    x = b(a).XEndPoints;
+    for m = 1:4
+        text(ax, x(m), vals(m, a) + 0.5, sprintf('%d', vals(m, a)), 'HorizontalAlignment', 'center', ...
+            'VerticalAlignment', 'bottom', 'FontSize', S.small);
+    end
+end
+ticks = {'qwen4-max', 'deepseek-flash', 'qwen3.8-max', 'grok-4.7'};
+set(ax, 'XTick', 1:4, 'XTickLabel', ticks, 'XTickLabelRotation', 0, 'YLim', [0 38], 'YTick', 0:10:30, 'YGrid', 'on', ...
+    'GridColor', S.grid, 'GridAlpha', 1, 'Layer', 'bottom', 'XLim', [0.45 4.55]);
+ax.XAxis.TickLength = [0 0]; ax.XAxis.FontSize = S.small;
+ylabel(ax, 'Sessions passing (of 84)');
+lg = legend(ax, b, sweep_names, 'Location', 'northeast', 'Box', 'off', 'FontSize', S.small);
+lg.ItemTokenSize = [10 7];
+panel_title(ax, 'b', 'Budgets of 1 to 4 actions', S);
+save_fig(fig, here, 'fig_budget_sweep');
 
 close all
 disp('figures written')

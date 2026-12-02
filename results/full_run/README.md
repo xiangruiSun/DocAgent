@@ -7,7 +7,7 @@ to combine them is in `docs/full_run_guideline.md`.
 | Folder | What it is | Status |
 |---|---|---|
 | `part-1/` | Shard 1/2: 150 issues. `summary.md` is the report, `per_issue.csv` has one row per issue and arm, `report.json` has everything the report was built from. | Graded |
-| `part-2/` | Shard 2/2: the other 150 issues, with the same three files and an `evidence/` folder. | Graded. The folder is added by its own pull request. |
+| `part-2/` | Shard 2/2: the other 150 issues, with the same three files and an `evidence/` folder. | Graded |
 | `combined/` | The two halves together, built with `bench.py combine`: `summary.md`, `per_issue.csv`, `report.json`. | Built from both graded halves |
 
 ## Combined
