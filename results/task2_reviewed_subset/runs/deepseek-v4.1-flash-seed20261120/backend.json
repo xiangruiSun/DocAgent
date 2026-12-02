@@ -1,0 +1,17 @@
+{
+ "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+ "command": [
+  "{python}",
+  "{experiments}/backends/toolloop_agent.py"
+ ],
+ "settings": {
+  "api_style": "openai",
+  "base_url": "https://openrouter.ai/api/v1",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "temperature": 0,
+  "seed": 20261120,
+  "location": "hosted (OpenRouter)",
+  "quantization": null
+ }
+}

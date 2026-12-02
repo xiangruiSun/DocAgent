@@ -1,0 +1,684 @@
+{
+  "cached_work": "routing and the stale packet are built once per issue and charged equally to static and selective",
+  "checker": {
+    "max_checks": 3,
+    "time_s": 45
+  },
+  "dataset": {
+    "name": "SWE-bench/SWE-bench_Lite",
+    "revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+    "split": "test"
+  },
+  "driver": {
+    "builder": "memory-builder-1",
+    "checker": "experimental-claim-checker-1",
+    "docagent_checkout_sha": "e2291225aa6841f43153e653486acc2bd731c7af",
+    "docagent_reference_sha": "cfd5224729c8b2eb7502e51934aa2a2a38501357",
+    "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+    "worktree_dirty": false
+  },
+  "evaluator": {
+    "grader": "github_actions",
+    "remote": "origin",
+    "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+    "swebench_version": "5.0.1",
+    "timeout_s": 1800
+  },
+  "frozen_at": "2026-12-02T05:35:04Z",
+  "issues": [
+    {
+      "age_days": 180.0,
+      "arm_order": [
+        "static_stale",
+        "selective_stale",
+        "source_only"
+      ],
+      "environment_setup_commit": "0668164b4ac93a5be79f5b87fae83c657124d9ab",
+      "exposed_claims": 40,
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-12700:latest",
+      "instance_id": "django__django-12700",
+      "inventory_sha256": "e80728df7146ea476885b03e2af3c581e72a2b2fc839dc1faa8c554339b806c9",
+      "issue_sha256": "a218e66996c75fefd6bbe72fc838935e003103ab9d8d488991edd09e69db8ece",
+      "packet_bytes": 4953,
+      "packet_sha256": "55f9b05f91ee0160ebf5090f85786b6fc05ecd8bb7578910e2f3c9a29a125edb",
+      "prepared_at": "2026-12-02T05:34:35Z",
+      "repo": "django/django",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/django/views/debug.part01.md",
+        "docs/memory/django/views/debug.part02.md",
+        "docs/memory/django/views/decorators/debug.part01.md",
+        "docs/memory/django/core/checks/security/base.part01.md",
+        "docs/memory/django/core/checks/security/base.part02.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 508,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "6158206a7466bc3c4515c171953bce8ddc2b5651f3c99ff6c804d949a61bd1bb",
+      "s": "3ca9df51c779510fbbfe296ca95a127d1dec2f87",
+      "s_date": "2019-10-18T05:50:59Z",
+      "snapshot_s": "/workspace/cache/snapshots/django__django-12700/s-3ca9df51c779.tar",
+      "snapshot_s_sha256": "785b6bdff017865520480cce21fe41f12bbb4a73197b76a50f21d1d14534f3a9",
+      "snapshot_t": "/workspace/cache/snapshots/django__django-12700/t-d51c50d836c5.tar",
+      "snapshot_t_sha256": "cb676c96aadefdacc012c2dfe5ae55df3ebff6a6cc9521f8137121dcdf98e219",
+      "status": "held_out",
+      "t": "d51c50d836c5cf8db5566da17963f871be554615",
+      "t_date": "2020-04-15T06:33:40Z",
+      "timing_ms": {
+        "build_memory": 499,
+        "prepare_total": 3440,
+        "route_and_check_freshness": 1492
+      },
+      "tree_t_sha256": "8abc8bf53718579fd8adab8ec6af08223a5357f83a12aff84767ab5f78511806",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 182.2,
+      "arm_order": [
+        "selective_stale",
+        "static_stale",
+        "source_only"
+      ],
+      "environment_setup_commit": "e53e809176de9aa0fb62e85689f8cdb669d4cacb",
+      "exposed_claims": 85,
+      "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-15011:latest",
+      "instance_id": "sympy__sympy-15011",
+      "inventory_sha256": "a6dbcf5c2f4cde4d869af1a02b8d1321b11750ceb95643fa76b5de2503766337",
+      "issue_sha256": "c2f010dd8a4b44544821b7d942b0eb82ed284e3a9242543ea61afdf8c43b0bd4",
+      "packet_bytes": 7420,
+      "packet_sha256": "c6141d248a8dc0a0cba58b9ae827e92428e9d015671d2d442048d72e1ad56bf5",
+      "prepared_at": "2026-12-02T05:34:44Z",
+      "repo": "sympy/sympy",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/sympy/utilities/lambdify.part01.md",
+        "docs/memory/sympy/core/basic.part01.md",
+        "docs/memory/sympy/core/basic.part02.md",
+        "docs/memory/sympy/core/symbol.part01.md",
+        "docs/memory/sympy/core/basic.part03.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 494,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "3eee596cf3a679d6f11b0b8834f2cea27a6d0aa976cbce23356954ad0aa9ffb5",
+      "s": "888f16155784747383083a8cd48a7f0089780899",
+      "s_date": "2018-02-01T02:18:24Z",
+      "snapshot_s": "/workspace/cache/snapshots/sympy__sympy-15011/s-888f16155784.tar",
+      "snapshot_s_sha256": "d0cdabadc7cbe8acd945d291618e5f22a49d68b7cc6e71e82354601b4dfa18e8",
+      "snapshot_t": "/workspace/cache/snapshots/sympy__sympy-15011/t-b7c5ba2bf3ff.tar",
+      "snapshot_t_sha256": "d8d1682c1fbd3b24e2fb0d8d680f45296b0da27cfb1fd49648c91bf477eee652",
+      "status": "held_out",
+      "t": "b7c5ba2bf3ffd5cf453b25af7c8ddd9a639800cb",
+      "t_date": "2018-08-02T06:29:01Z",
+      "timing_ms": {
+        "build_memory": 3825,
+        "prepare_total": 8083,
+        "route_and_check_freshness": 1592
+      },
+      "tree_t_sha256": "5200a0a0d51b302dea9a9837a244b24cd95c37f1903495a9c98dde5e8eca6029",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 180.1,
+      "arm_order": [
+        "static_stale",
+        "source_only",
+        "selective_stale"
+      ],
+      "environment_setup_commit": "7e85a6d1f038bbb932b36f18d75df6be937ed00d",
+      "exposed_claims": 40,
+      "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-14087:latest",
+      "instance_id": "scikit-learn__scikit-learn-14087",
+      "inventory_sha256": "7cbe5d113609de4ccc66c1fb8affc8c80cecb7f1bb3fe73c3b92e062ba344836",
+      "issue_sha256": "0d731842a870c18ba49de0ee6ce5c623522f0a0af328adc9415addcc07f5aae1",
+      "packet_bytes": 6990,
+      "packet_sha256": "f33bf740f508a8e748dfa6922c5cf4fbcf7ac12dfb79aee6bbb8d5f241316973",
+      "prepared_at": "2026-12-02T05:34:45Z",
+      "repo": "scikit-learn/scikit-learn",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/sklearn/linear_model/logistic.part02.md",
+        "docs/memory/sklearn/linear_model/logistic.part01.md",
+        "docs/memory/sklearn/linear_model/logistic.part03.md",
+        "docs/memory/sklearn/linear_model/stochastic_gradient.part01.md",
+        "docs/memory/sklearn/linear_model/ridge.part02.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 250,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "ab7c7fccb67bf3c81171b4aadbf194ddeab04604817584b920f351acf7899fb8",
+      "s": "037ee933af486a547ee0c70ea27cdbcdf811fa11",
+      "s_date": "2018-12-15T15:46:06Z",
+      "snapshot_s": "/workspace/cache/snapshots/scikit-learn__scikit-learn-14087/s-037ee933af48.tar",
+      "snapshot_s_sha256": "ffda021cb0060bdccb53aaad0c0d4af6c6c7ed613b540067eec311b0e4d49b4e",
+      "snapshot_t": "/workspace/cache/snapshots/scikit-learn__scikit-learn-14087/t-a5743ed36fbd.tar",
+      "snapshot_t_sha256": "1f88637479c33035b33c986b2ce3f9a737ed6e9503cd10e117453737948bcdb1",
+      "status": "held_out",
+      "t": "a5743ed36fbd3fbc8e351bdab16561fbfca7dfa1",
+      "t_date": "2019-06-13T18:52:56Z",
+      "timing_ms": {
+        "build_memory": 281,
+        "prepare_total": 1294,
+        "route_and_check_freshness": 535
+      },
+      "tree_t_sha256": "dbd05b8aba5d54ddfb7647ad63950dd6107e54d4a3a045dd3ab7c295b9e347f0",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 180.0,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "419a78300f7cd27611196e1e464d50fd0385ff27",
+      "exposed_claims": 55,
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-11422:latest",
+      "instance_id": "django__django-11422",
+      "inventory_sha256": "759827c5dcff5423771ff50842435e3fb688999354968a9b345386e97c565dfe",
+      "issue_sha256": "73c76f648886ec7880ab372bb27ebce558f8a1318bde61c5ba726ad7de112aea",
+      "packet_bytes": 5840,
+      "packet_sha256": "5527b241ae9b410bcaad8981d39efcc83ef8794f8ba9dae2a7fbba28e82b0370",
+      "prepared_at": "2026-12-02T05:34:48Z",
+      "repo": "django/django",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/django/utils/autoreload.part01.md",
+        "docs/memory/django/utils/log.part01.md",
+        "docs/memory/django/contrib/staticfiles/management/commands/runserver.part01.md",
+        "docs/memory/django/core/management/commands/runserver.part01.md",
+        "docs/memory/django/views/generic/edit.part01.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 441,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "9a794e050d94ba39f4ab19d49bbd4070d4e7a8d25cdf5b3d39354f272c4247b5",
+      "s": "682cdf6cab8cb76ef1808df45631c39748052e13",
+      "s_date": "2018-11-28T19:48:03Z",
+      "snapshot_s": "/workspace/cache/snapshots/django__django-11422/s-682cdf6cab8c.tar",
+      "snapshot_s_sha256": "396a4050ee44bc16e837d9fda13afb8d03db30782e528c58220c0579604c827e",
+      "snapshot_t": "/workspace/cache/snapshots/django__django-11422/t-df46b329e090.tar",
+      "snapshot_t_sha256": "f986b17a20293fd6f4faccc475e8ded65ad36ef546f7185edaa38e1a0124b672",
+      "status": "held_out",
+      "t": "df46b329e0900e9e4dc1d60816c1dce6dfc1094e",
+      "t_date": "2019-05-27T20:00:14Z",
+      "timing_ms": {
+        "build_memory": 484,
+        "prepare_total": 2963,
+        "route_and_check_freshness": 1189
+      },
+      "tree_t_sha256": "ed42c0a710965c9df6683ec7dcf519a6c1181491f595bc518b9cf5f6bf0fa35e",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 181.7,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "362f6df12abf9bd769d4915fabf955c993ea22cf",
+      "exposed_claims": 57,
+      "image": "swebench/sweb.eval.x86_64.astropy_1776_astropy-14995:latest",
+      "instance_id": "astropy__astropy-14995",
+      "inventory_sha256": "9dcdb9c81879eaf7bd5ac0825d84212352b3a0fbcaf248ae47417152e18b14d1",
+      "issue_sha256": "2eb1c507dd3ad67acc74872966e4bb5e14d571e20e67f246fc454ed9461f5745",
+      "packet_bytes": 7223,
+      "packet_sha256": "89f1ee6ffafbdfa550299649856df1953c5d11662ccc87da13e7be4ea31045ae",
+      "prepared_at": "2026-12-02T05:34:50Z",
+      "repo": "astropy/astropy",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/astropy/nddata/mixins/ndarithmetic.part01.md",
+        "docs/memory/astropy/coordinates/errors.part01.md",
+        "docs/memory/astropy/constants/constant.part01.md",
+        "docs/memory/astropy/units/quantity_helper/erfa.part01.md",
+        "docs/memory/astropy/units/quantity_helper/erfa.part02.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 442,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "60f41b464929f1eb4f84a64912e992f38cb9c7bdd64a5563d1a4940c39e55b34",
+      "s": "67f80acae14fb1106cbb22907b15f4a6a1f83031",
+      "s_date": "2022-12-27T23:05:56Z",
+      "snapshot_s": "/workspace/cache/snapshots/astropy__astropy-14995/s-67f80acae14f.tar",
+      "snapshot_s_sha256": "0007020bd7ab32c0a21e68d6e6aad99796e17163be5a739243589b679d1123e1",
+      "snapshot_t": "/workspace/cache/snapshots/astropy__astropy-14995/t-b16c7d12ccbc.tar",
+      "snapshot_t_sha256": "087260dc49abd805b33703c3a6970f99c0313c8d76ec9abb06c15fd4aeacdd37",
+      "status": "held_out",
+      "t": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "t_date": "2023-06-27T16:14:24Z",
+      "timing_ms": {
+        "build_memory": 538,
+        "prepare_total": 2353,
+        "route_and_check_freshness": 954
+      },
+      "tree_t_sha256": "b5b4a9a2b175d622ad97a1c335f3f886ed246d9e077f39752c746d9d2fd036e8",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 182.1,
+      "arm_order": [
+        "selective_stale",
+        "static_stale",
+        "source_only"
+      ],
+      "environment_setup_commit": "73909bcb408886a22e2b84581d6b9e6d9907c813",
+      "exposed_claims": 46,
+      "image": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23913:latest",
+      "instance_id": "matplotlib__matplotlib-23913",
+      "inventory_sha256": "abc283a2d13178ec1b37f7e4d8ac9d69c25ae411d70e55d4bc4a8daea1cbf1af",
+      "issue_sha256": "5e53ab839e6af2d17a853b5b6608a2a30348e31f44c17aac9081e2dc5f34f099",
+      "packet_bytes": 5359,
+      "packet_sha256": "d85c6c5d77d334a2de24b359b521e40fa55bd3f75af5e8bc36516b6fa78b4eec",
+      "prepared_at": "2026-12-02T05:34:53Z",
+      "repo": "matplotlib/matplotlib",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/lib/matplotlib/legend.part01.md",
+        "docs/memory/lib/matplotlib/legend.part02.md",
+        "docs/memory/lib/matplotlib/legend.part03.md",
+        "docs/memory/tools/boilerplate.part01.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 383,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "87b85df425cbe964b205a52f7f185acd45fd154bd99767f15854e2f2c3788835",
+      "s": "a2ddfc0c0fe9dee891dcc8c12fdd4fc2ed77fd0c",
+      "s_date": "2022-03-17T17:08:04Z",
+      "snapshot_s": "/workspace/cache/snapshots/matplotlib__matplotlib-23913/s-a2ddfc0c0fe9.tar",
+      "snapshot_s_sha256": "84859ce5e9ea8e41cddcbef734438dc75a6b51f5d0786698942b4ab532aa1229",
+      "snapshot_t": "/workspace/cache/snapshots/matplotlib__matplotlib-23913/t-5c4595267ccd.tar",
+      "snapshot_t_sha256": "56857c79bbeae591de018b316a23f2d0a0d5c1366d4acc75e60761f3825b8cce",
+      "status": "held_out",
+      "t": "5c4595267ccd3daf78f5fd05693b7ecbcd575c1e",
+      "t_date": "2022-09-15T20:00:04Z",
+      "timing_ms": {
+        "build_memory": 489,
+        "prepare_total": 2334,
+        "route_and_check_freshness": 640
+      },
+      "tree_t_sha256": "a028a0a4a09b5573d997517b8af652933ceae617f5b9467f61813c65634d9983",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 180.7,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "d5843f89d3c008ddcb431adbc335b080a79e617e",
+      "exposed_claims": 58,
+      "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5495:latest",
+      "instance_id": "pytest-dev__pytest-5495",
+      "inventory_sha256": "69901508fd76f98e9385af53a8a1d679157cac6f1327ce54955c24ae2537431b",
+      "issue_sha256": "335421f7964c21193a8c352db84c8d1948fac7cb8f870bd2d6f857c91332f733",
+      "packet_bytes": 6345,
+      "packet_sha256": "e3d7cd2ed53c95fa3127b4d3edadd561ad027d01762332f1d39f1c77103ec6d6",
+      "prepared_at": "2026-12-02T05:34:53Z",
+      "repo": "pytest-dev/pytest",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/src/_pytest/assertion/util.part01.md",
+        "docs/memory/src/_pytest/assertion/__init__.part01.md",
+        "docs/memory/src/_pytest/assertion/truncate.part01.md",
+        "docs/memory/src/_pytest/assertion/rewrite.part01.md",
+        "docs/memory/src/_pytest/assertion/rewrite.part02.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 89,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "68d6f48023b11ef2d7609d968cfc0d3e80d8988a4e1a68ea2fad1b9443abcc3e",
+      "s": "83ec0228d1fde88f87b393e7ac8472ea7f541fb7",
+      "s_date": "2018-12-27T06:02:42Z",
+      "snapshot_s": "/workspace/cache/snapshots/pytest-dev__pytest-5495/s-83ec0228d1fd.tar",
+      "snapshot_s_sha256": "fb396fa8e6436a6c009fa9d3c59ec70f285ae85f5b1f36b9dd12245a9396fc14",
+      "snapshot_t": "/workspace/cache/snapshots/pytest-dev__pytest-5495/t-1aefb24b37c3.tar",
+      "snapshot_t_sha256": "ca5798e7b35e5b2c5d038336724a65d78b76c579649d75253df716c1a654f742",
+      "status": "held_out",
+      "t": "1aefb24b37c30fba8fd79a744829ca16e252f340",
+      "t_date": "2019-06-25T23:02:02Z",
+      "timing_ms": {
+        "build_memory": 72,
+        "prepare_total": 373,
+        "route_and_check_freshness": 152
+      },
+      "tree_t_sha256": "2e13283e169e7a437c503f391e25fafee99d3ef4b7fd80fbede215adab8ada0f",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 182.1,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "5afc77ee27fc01c57165ab260d3a76751f9ddb35",
+      "exposed_claims": 45,
+      "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7686:latest",
+      "instance_id": "sphinx-doc__sphinx-7686",
+      "inventory_sha256": "6606305cae5c5d6a0c870e95e82a379d4d96ca8cf369d03558d3a875d1ff3162",
+      "issue_sha256": "8f4e0c10cbc4e3b45a474a4f07ba0545f9574f82f0789d57e59be474512bf307",
+      "packet_bytes": 6551,
+      "packet_sha256": "8b85f5080effba397fb67760b961bd0a35862c6701602ce3e7edfd17fdae2cce",
+      "prepared_at": "2026-12-02T05:34:54Z",
+      "repo": "sphinx-doc/sphinx",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/sphinx/ext/autosummary/generate.part01.md",
+        "docs/memory/sphinx/environment/adapters/toctree.part01.md",
+        "docs/memory/sphinx/environment/collectors/toctree.part01.md",
+        "docs/memory/sphinx/ext/autosummary/__init__.part01.md",
+        "docs/memory/sphinx/ext/autosummary/generate.part02.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 308,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "965b1d5db62c9a72224b781a9bbc3563b77d678b778726a221d29f7c790fa558",
+      "s": "8c7faed6fcbc6b7d40f497698cb80fc10aee1ab3",
+      "s_date": "2019-11-20T14:36:33Z",
+      "snapshot_s": "/workspace/cache/snapshots/sphinx-doc__sphinx-7686/s-8c7faed6fcbc.tar",
+      "snapshot_s_sha256": "e6203f09cfe450dbd1f60fad5ceac3601b4e5862ba470db5db32fccd6a2137dd",
+      "snapshot_t": "/workspace/cache/snapshots/sphinx-doc__sphinx-7686/t-752d3285d250.tar",
+      "snapshot_t_sha256": "9e0364bda760b105b421633eb445998a0e802b20ca54219cf01d1939bc99070a",
+      "status": "held_out",
+      "t": "752d3285d250bbaf673cff25e83f03f247502021",
+      "t_date": "2020-05-20T15:56:32Z",
+      "timing_ms": {
+        "build_memory": 242,
+        "prepare_total": 1225,
+        "route_and_check_freshness": 424
+      },
+      "tree_t_sha256": "d087acf9c1f85fb514b41ac338bbda962d980f7925e0fe36038b150960306e93",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 180.2,
+      "arm_order": [
+        "selective_stale",
+        "source_only",
+        "static_stale"
+      ],
+      "environment_setup_commit": "55bf5d93e5674f13a1134d93a11fd0cd11aabcd1",
+      "exposed_claims": 52,
+      "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949:latest",
+      "instance_id": "scikit-learn__scikit-learn-10949",
+      "inventory_sha256": "6430334bab3ee54c17eb714df4568aabf4d233ce45ef3ff13a8acebdf9ab5089",
+      "issue_sha256": "40f5a61a0ce68793a6b95f704e7f2be7f23716e4d7794d5c123607612cc2473b",
+      "packet_bytes": 6557,
+      "packet_sha256": "e46249f0430e504b21cb485afa440e4e7d5e9fe3bba4ce5431dac5022bc79c13",
+      "prepared_at": "2026-12-02T05:34:55Z",
+      "repo": "scikit-learn/scikit-learn",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/sklearn/utils/validation.part01.md",
+        "docs/memory/sklearn/utils/validation.part02.md",
+        "docs/memory/sklearn/preprocessing/data.part04.md",
+        "docs/memory/sklearn/preprocessing/data.part06.md",
+        "docs/memory/sklearn/preprocessing/data.part01.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 208,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "6c4c57849def27918cd81f2ca0c0a8015bb8607606268d3d03daec15c3415079",
+      "s": "5e26bf902621933bc8c7f3ce21c2085ee32651d3",
+      "s_date": "2017-12-28T08:27:24Z",
+      "snapshot_s": "/workspace/cache/snapshots/scikit-learn__scikit-learn-10949/s-5e26bf902621.tar",
+      "snapshot_s_sha256": "8161c4d3637a12fee2028c2262587c88a0cb36e9477db70c253a1747114e370f",
+      "snapshot_t": "/workspace/cache/snapshots/scikit-learn__scikit-learn-10949/t-3b5abf76597c.tar",
+      "snapshot_t_sha256": "ae6b232a8fe3b622692fc9c19bef938cc36730d51048469506cfc55f2c392922",
+      "status": "held_out",
+      "t": "3b5abf76597ce6aff76192869f92647c1b5259e7",
+      "t_date": "2018-06-26T13:30:42Z",
+      "timing_ms": {
+        "build_memory": 257,
+        "prepare_total": 1120,
+        "route_and_check_freshness": 448
+      },
+      "tree_t_sha256": "b9d045f6aa73c3280bec4cbca4bfc2161bad27b81b3ef477e854702b757473de",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 181.0,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "55bf5d93e5674f13a1134d93a11fd0cd11aabcd1",
+      "exposed_claims": 38,
+      "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-11040:latest",
+      "instance_id": "scikit-learn__scikit-learn-11040",
+      "inventory_sha256": "ec2f59de27353e24e107697ed9c9615feba4498ca40f373ec53df123e30dd7ae",
+      "issue_sha256": "579ad8e224f9138de8b94e75bf84b8d5f07120c852819c677960ff853eccd050",
+      "packet_bytes": 5262,
+      "packet_sha256": "c664140ec50cc583e79e48d923e0b42d27585c23f7e7cde1b9b049dc345abd92",
+      "prepared_at": "2026-12-02T05:34:56Z",
+      "repo": "scikit-learn/scikit-learn",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/sklearn/utils/validation.part02.md",
+        "docs/memory/sklearn/utils/validation.part01.md",
+        "docs/memory/sklearn/neighbors/base.part01.md",
+        "docs/memory/sklearn/neighbors/approximate.part02.md",
+        "docs/memory/sklearn/neighbors/unsupervised.part01.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 209,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "c32019ae8b6cf654e43e443410c8d8412844d0af47a1682ebf144a78be070332",
+      "s": "5cf3fb70a1a476be79d262ce8bff4cee73b72401",
+      "s_date": "2017-10-27T22:07:03Z",
+      "snapshot_s": "/workspace/cache/snapshots/scikit-learn__scikit-learn-11040/s-5cf3fb70a1a4.tar",
+      "snapshot_s_sha256": "e76443bb5baa487323f97753752c6150623f65f4282b198c5650c018afa6df9a",
+      "snapshot_t": "/workspace/cache/snapshots/scikit-learn__scikit-learn-11040/t-96a02f393495.tar",
+      "snapshot_t_sha256": "f9fd891e3f9291acb082d2f445bc45ad7b6230bb6dc0a9812aab613e52c86dc8",
+      "status": "held_out",
+      "t": "96a02f3934952d486589dddd3f00b40d5a5ab5f2",
+      "t_date": "2018-04-26T22:02:39Z",
+      "timing_ms": {
+        "build_memory": 257,
+        "prepare_total": 1142,
+        "route_and_check_freshness": 460
+      },
+      "tree_t_sha256": "f24a0c0ded9d7c202dab74026302dfbeeae3673b65e90eb02314570a0827da3b",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 181.1,
+      "arm_order": [
+        "static_stale",
+        "source_only",
+        "selective_stale"
+      ],
+      "environment_setup_commit": "0668164b4ac93a5be79f5b87fae83c657124d9ab",
+      "exposed_claims": 65,
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-12589:latest",
+      "instance_id": "django__django-12589",
+      "inventory_sha256": "2846d129e0baaf7176ea158662aa410ac765ea6a65bed71192536bdd4b9fe77c",
+      "issue_sha256": "a2f4fdd4ea9e05f3580f98d871ef19a9aacf1156f3a73bcc83b2e659a23c61a5",
+      "packet_bytes": 7052,
+      "packet_sha256": "d098f300fa643c186391aa05fa764c0c97d6655ef6891c3ec20b13630ce946d8",
+      "prepared_at": "2026-12-02T05:35:00Z",
+      "repo": "django/django",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/django/db/backends/postgresql/utils.part01.md",
+        "docs/memory/django/db/models/sql/where.part01.md",
+        "docs/memory/django/db/models/sql/query.part03.md",
+        "docs/memory/django/db/models/query.part04.md",
+        "docs/memory/django/db/models/sql/query.part06.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 498,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "217a50ae7bd5ea46223a2f9ff78aaaf9196db11b6f78ea4abb647b688e12114a",
+      "s": "c574bec0929cd2527268c96a492d25223a9fd576",
+      "s_date": "2019-09-25T17:47:03Z",
+      "snapshot_s": "/workspace/cache/snapshots/django__django-12589/s-c574bec0929c.tar",
+      "snapshot_s_sha256": "ad09ba8aeaccf0de67b4228a1e6dc76c8485d7d6cc16a7ad28a178d2e4188d99",
+      "snapshot_t": "/workspace/cache/snapshots/django__django-12589/t-895f28f9cbed.tar",
+      "snapshot_t_sha256": "8764c1ebf7029c15a94afaa90db68a76ff0d18fb4e59dbd0a99e7b1b610e11a6",
+      "status": "held_out",
+      "t": "895f28f9cbed817c00ab68770433170d83132d90",
+      "t_date": "2020-03-24T19:52:05Z",
+      "timing_ms": {
+        "build_memory": 507,
+        "prepare_total": 3115,
+        "route_and_check_freshness": 1272
+      },
+      "tree_t_sha256": "075f620d6a63145e671ecdbb17443422427b81deda7734a084b3153b2fdfe2dd",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 181.3,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "65dfb06a1ab56c238cc80f5e1c31f61210c4577d",
+      "exposed_claims": 60,
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-13757:latest",
+      "instance_id": "django__django-13757",
+      "inventory_sha256": "297d7bf3fd6942060aeb5c8a1137badfcf73272c7026f860aae848051bac1bb0",
+      "issue_sha256": "1d857142c46abd6197a27eabaddf543aedff217c5c34746c2309b68394a56de9",
+      "packet_bytes": 7437,
+      "packet_sha256": "1716562546715dab1a85c490af6bb2a668f7b195f9eba2a3325b76bd5c4edfa7",
+      "prepared_at": "2026-12-02T05:35:03Z",
+      "repo": "django/django",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/django/db/models/fields/json.part03.md",
+        "docs/memory/django/contrib/admin/tests.part01.md",
+        "docs/memory/django/contrib/admin/tests.part02.md",
+        "docs/memory/django/db/models/fields/json.part02.md",
+        "docs/memory/django/views/generic/edit.part01.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 439,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "f2966db867a98df005cf8c95e88490e68e106b2a51de11423448052da78cce5e",
+      "s": "a8473b4d348776d823b7a83c1795279279cf3ab5",
+      "s_date": "2020-06-12T22:06:29Z",
+      "snapshot_s": "/workspace/cache/snapshots/django__django-13757/s-a8473b4d3487.tar",
+      "snapshot_s_sha256": "0275e1c4e1f1c5c6e8ffbba88c5dc213c81c05a4a3f1c2f60ebaf98677477844",
+      "snapshot_t": "/workspace/cache/snapshots/django__django-13757/t-3f140dde51c0.tar",
+      "snapshot_t_sha256": "99f578b1811838b86bc1793d25cd211b405cd2a8cc93ec0b76d1dadac0a3e7d5",
+      "status": "held_out",
+      "t": "3f140dde51c0fe6c350acb7727bbe489a99f0632",
+      "t_date": "2020-12-11T06:24:10Z",
+      "timing_ms": {
+        "build_memory": 508,
+        "prepare_total": 3058,
+        "route_and_check_freshness": 1203
+      },
+      "tree_t_sha256": "9d242acfa07fc0cc32e30031c0d63ce3164809c9c5e2d96042c29149ef9615e1",
+      "truncated_claims": 0
+    },
+    {
+      "age_days": 183.6,
+      "arm_order": [
+        "source_only",
+        "selective_stale",
+        "static_stale"
+      ],
+      "environment_setup_commit": "8939a75efaa911a12dbe6edccedf261e88bf7eef",
+      "exposed_claims": 58,
+      "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8713:latest",
+      "instance_id": "sphinx-doc__sphinx-8713",
+      "inventory_sha256": "4bb2cb02534132d4bf67cbe03dcb001eca74175ac8bc12c19c023b076bb3b66a",
+      "issue_sha256": "1959ef656e51ae4f0b52dbde34d326b658917a0eba58804961368d891ef88382",
+      "packet_bytes": 7991,
+      "packet_sha256": "0732acb4854254947728fe6b5f729fb80b8656488b73f8ac7bb4be8c59ff9569",
+      "prepared_at": "2026-12-02T05:35:04Z",
+      "repo": "sphinx-doc/sphinx",
+      "revision_rule": "nearest first-parent ancestor >= 180 days before t",
+      "routed_documents": [
+        "docs/memory/sphinx/ext/napoleon/docstring.part02.md",
+        "docs/memory/sphinx/ext/napoleon/docstring.part05.md",
+        "docs/memory/sphinx/ext/napoleon/docstring.part04.md",
+        "docs/memory/sphinx/ext/napoleon/docstring.part01.md",
+        "docs/memory/sphinx/ext/napoleon/docstring.part03.md"
+      ],
+      "router": {
+        "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5",
+        "helper_version": "0.14.2",
+        "stale_documents_total": 354,
+        "status": "bootstrap-incomplete"
+      },
+      "row_sha256": "2583e9cd98ff632efee42d3a1b98b9790ed9173259eb6ce15bd9bfa615143bed",
+      "s": "dc63eaf196d37c70410d37c3d28297fb513f7f6d",
+      "s_date": "2020-07-19T04:18:08Z",
+      "snapshot_s": "/workspace/cache/snapshots/sphinx-doc__sphinx-8713/s-dc63eaf196d3.tar",
+      "snapshot_s_sha256": "e403d20447260ded9c652ed1700d14d7503cdffbc15fd1d1658aadd2f3000a17",
+      "snapshot_t": "/workspace/cache/snapshots/sphinx-doc__sphinx-8713/t-3ed7590ed411.tar",
+      "snapshot_t_sha256": "b7abe98fbe39f05bd7d17ed2dc698b73f639738187c478381d69817ffa9f428a",
+      "status": "held_out",
+      "t": "3ed7590ed411bd93b26098faab4f23619cdb2267",
+      "t_date": "2021-01-18T17:31:25Z",
+      "timing_ms": {
+        "build_memory": 264,
+        "prepare_total": 1255,
+        "route_and_check_freshness": 458
+      },
+      "tree_t_sha256": "7e5727b2a1ba6bca0d89673c45a96fac5697860349189578823ef4ac34018398",
+      "truncated_claims": 3
+    }
+  ],
+  "limits": {
+    "max_actions": 30,
+    "time_s": 900
+  },
+  "min_age_days": 180,
+  "packet": {
+    "doc_body_cap": 1500,
+    "max_bytes": 8000,
+    "max_docs": 5
+  },
+  "planner": {
+    "handoff_bytes": 600,
+    "max_actions": 2,
+    "time_s": 120
+  },
+  "schema_version": 1,
+  "seed": 20261121,
+  "token_accounting": "provider-reported tokens when the backend exposes them; context bound is a UTF-8 byte ceiling"
+}

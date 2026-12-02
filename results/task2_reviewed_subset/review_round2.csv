@@ -1,0 +1,39 @@
+task,relevance,rank_of_relevant_claim_among_suspects,outdated_claim,relation_to_fix
+matplotlib__matplotlib-23913,strong,5,Legend.__init__ signature (old parameter list),the fix adds draggable to Legend.__init__
+psf__requests-2317,strong,8,Session.request signature (json added since),the fix is inside Session.request
+psf__requests-863,strong,9,Request.__init__ signature incl. hooks (rank 7 also has the old hooks.HOOKS tuple),the issue is about the hooks argument of Request.__init__; fix in Request.register_hook
+django__django-12589,strong,32,Query.set_group_by(self) (allow_aliases added since),the fix is inside set_group_by and uses allow_aliases
+sphinx-doc__sphinx-8713,strong,41,GoogleDocstring._consume_fields (multiple added since),the fix calls _consume_fields(multiple=True)
+scikit-learn__scikit-learn-11040,strong,22,NeighborsBase.__init__(self) (n_neighbors moved into __init__; _init_params removed),the issue is about validating n_neighbors
+django__django-13757,strong,41,"KeyTransform.preprocess_lhs(..., lhs_only=False) (lhs_only removed)",the fix calls preprocess_lhs
+pydata__xarray-3364,strong,3,_calc_concat_over signature (30-day gap only),called by the fixed function _dataset_concat; same pattern as astropy-14995
+pytest-dev__pytest-7432,medium,4,removed xfail helpers in skipping.py; the fixed function's own claim differs only by annotations,
+scikit-learn__scikit-learn-14983,medium,10,old __init__ defaults of sibling splitters; issue is about __repr__ of RepeatedKFold parameters,
+django__django-15061,medium,19,CheckboxSelectMultiple.id_for_label removed; issue is about MultiWidget.id_for_label,
+pallets__flask-4045,medium,3,Blueprint.__init__ and add_url_rule are the fixed functions but changed only by annotations,
+astropy__astropy-6938,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-11848,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-12908,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-13590,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-14667,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-14672,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-15202,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-15814,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-16910,weak,,,outdated claim is in the patched file but describes an unrelated function
+django__django-17051,weak,,,outdated claim is in the patched file but describes an unrelated function
+matplotlib__matplotlib-23563,weak,,,outdated claim is in the patched file but describes an unrelated function
+matplotlib__matplotlib-23964,weak,,,outdated claim is in the patched file but describes an unrelated function
+matplotlib__matplotlib-23987,weak,,,outdated claim is in the patched file but describes an unrelated function
+matplotlib__matplotlib-24149,weak,,,outdated claim is in the patched file but describes an unrelated function
+mwaskom__seaborn-3190,weak,,,outdated claim is in the patched file but describes an unrelated function
+psf__requests-1963,weak,,,outdated claim is in the patched file but describes an unrelated function
+pydata__xarray-5131,weak,,,outdated claim is in the patched file but describes an unrelated function
+scikit-learn__scikit-learn-14894,weak,,,outdated claim is in the patched file but describes an unrelated function
+scikit-learn__scikit-learn-25570,weak,,,outdated claim is in the patched file but describes an unrelated function
+sphinx-doc__sphinx-8282,weak,,,outdated claim is in the patched file but describes an unrelated function
+sympy__sympy-15308,weak,,,outdated claim is in the patched file but describes an unrelated function
+sympy__sympy-16106,weak,,,outdated claim is in the patched file but describes an unrelated function
+sympy__sympy-16281,weak,,,outdated claim is in the patched file but describes an unrelated function
+sympy__sympy-16503,weak,,,outdated claim is in the patched file but describes an unrelated function
+sympy__sympy-16792,weak,,,outdated claim is in the patched file but describes an unrelated function
+sympy__sympy-20154,weak,,,outdated claim is in the patched file but describes an unrelated function
