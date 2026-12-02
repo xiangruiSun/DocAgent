@@ -1,0 +1,14 @@
+diff --git a/src/werkzeug/sansio/utils.py b/src/werkzeug/sansio/utils.py
+index 05b7ebc..86b07db 100644
+--- a/src/werkzeug/sansio/utils.py
++++ b/src/werkzeug/sansio/utils.py
+@@ -42,6 +42,9 @@ def host_is_trusted(hostname: str, trusted_list: t.Iterable[str]) -> bool:
+         except UnicodeError:
+             return False
+ 
++        if ref == "*":
++            return True
++
+         if ref_bytes == hostname_bytes:
+             return True
+ 

@@ -1,0 +1,24 @@
+diff --git a/src/werkzeug/sansio/utils.py b/src/werkzeug/sansio/utils.py
+index 05b7ebc..ccd7d79 100644
+--- a/src/werkzeug/sansio/utils.py
++++ b/src/werkzeug/sansio/utils.py
+@@ -12,6 +12,9 @@ def host_is_trusted(hostname: str, trusted_list: t.Iterable[str]) -> bool:
+         starts with a dot it will match all subdomains.
+ 
+     .. versionadded:: 0.9
++
++    .. versionchanged:: 2.1
++        The trusted name ``"*"`` matches every non-empty hostname.
+     """
+     if not hostname:
+         return False
+@@ -31,6 +34,9 @@ def host_is_trusted(hostname: str, trusted_list: t.Iterable[str]) -> bool:
+         return False
+ 
+     for ref in trusted_list:
++        if ref == "*":
++            return True
++
+         if ref.startswith("."):
+             ref = ref[1:]
+             suffix_match = True

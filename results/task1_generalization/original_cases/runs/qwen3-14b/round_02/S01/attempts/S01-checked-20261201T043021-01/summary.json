@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "arm": "checked",
+  "artifact_bytes": 7992,
+  "attempt_id": "S01-checked-20261201T043021-01",
+  "backend": {
+    "name": "task1-qwen3-14b-seed-20261120"
+  },
+  "capabilities": {},
+  "case_id": "S01",
+  "check": {
+    "evidence": "line 198: def Retry.__init__(self, total: bool | int | None=10, connect: int | None=None, read: int | None=None, redirect: bool | int | None=None, status: int | None=None, other: int | None=None, allowed_methods: typing.Collection[str] | None=DEFAULT_ALLOWED_METHODS, status_forcelist: typing.Collection[int] | None=None, backoff_factor: float=0, backoff_max: float=DEFAULT_BACKOFF_MAX, raise_on_redirect: bool=True, raise_on_status: bool=True, history: tuple[RequestHistory, ...] | None=None, respect_retry_after_header: bool=True, remove_headers_on_redirect: typing.Collection[str]=DEFAULT_REMOVE_HEADERS_ON_REDIRECT, backoff_jitter: float=0.0)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-01T04:33:51Z",
+  "first_inspected_path": "src/urllib3/util/retry.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 2,
+  "packet_final_sha256": "39acb052da4ff37cff27b8f80f08b0bd1d81ef0f3fc88eca101a11d6319adcb0",
+  "packet_initial_sha256": "85e85b11a876ccc8812758ac572a064c6f807a845c47954f270261f7068541af",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 210244
+  },
+  "usage": {}
+}

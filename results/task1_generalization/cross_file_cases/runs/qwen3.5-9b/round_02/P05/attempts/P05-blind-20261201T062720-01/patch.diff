@@ -1,0 +1,12 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..a52cc95 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -6,6 +6,7 @@
+ # - The date/datetime/time constructors produce friendlier error messages.
+ 
+ import datetime
++import zoneinfo
+ 
+ from django.utils.regex_helper import _lazy_re_compile
+ from django.utils.timezone import get_fixed_timezone

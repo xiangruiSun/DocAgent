@@ -1,0 +1,34 @@
+diff --git a/django/core/management/commands/diffsettings.py b/django/core/management/commands/diffsettings.py
+index 54ec93c..edc9d6a 100644
+--- a/django/core/management/commands/diffsettings.py
++++ b/django/core/management/commands/diffsettings.py
+@@ -1,6 +1,29 @@
++import re
+ from django.core.management.base import BaseCommand
+ 
+ 
++def masked_setting(name, value):
++    """
++    Return the value as it should be shown to a user.
++    Values of sensitive settings are masked exactly as the debug error page masks them,
++    including inside nested dictionaries.
++    """
++    # Pattern for sensitive settings (API|TOKEN|KEY|SECRET|PASS|SIGNATURE)
++    hidden_settings = re.compile(r'API|TOKEN|KEY|SECRET|PASS|SIGNATURE', flags=re.I)
++    cleansed_substitute = '********************'
++
++    try:
++        if hidden_settings.search(name):
++            return cleansed_substitute
++        elif isinstance(value, dict):
++            return {k: masked_setting(k, v) for k, v in value.items()}
++        else:
++            return value
++    except TypeError:
++        # If the name isn't regex-able, just return as-is.
++        return value
++
++
+ def module_to_dict(module, omittable=lambda k: k.startswith('_') or not k.isupper()):
+     """Convert a module namespace to a Python dictionary."""
+     return {k: repr(getattr(module, k)) for k in dir(module) if not omittable(k)}
