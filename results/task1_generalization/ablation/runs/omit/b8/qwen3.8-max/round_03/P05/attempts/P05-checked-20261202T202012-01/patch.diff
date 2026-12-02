@@ -1,0 +1,42 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..a2c7445 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -8,7 +8,7 @@
+ import datetime
+ 
+ from django.utils.regex_helper import _lazy_re_compile
+-from django.utils.timezone import get_fixed_timezone
++from django.utils.timezone import get_fixed_timezone, is_naive, make_aware
+ 
+ date_re = _lazy_re_compile(r"(?P<year>\d{4})-(?P<month>\d{1,2})-(?P<day>\d{1,2})$")
+ 
+@@ -129,6 +129,28 @@ def parse_datetime(value):
+             return datetime.datetime(**kw, tzinfo=tzinfo)
+ 
+ 
++def parse_local_datetime(value, tz):
++    """Parse a string and return a datetime.datetime localized in ``tz``.
++
++    The string is parsed with parse_datetime(). Naive results are made aware
++    in the tzinfo object ``tz``; aware results are returned unchanged.
++
++    When the local wall-clock time is ambiguous because clocks are set back,
++    the later, standard-time occurrence is returned.
++
++    Raise ValueError if the input is well formatted but not a valid datetime.
++    Return None if the input isn't well formatted.
++    """
++    dt = parse_datetime(value)
++    if dt is None or not is_naive(dt):
++        return dt
++    # make_aware() preserves fold, and fold=0 would select the first (daylight
++    # saving time) occurrence of an ambiguous local time. Setting fold=1
++    # selects the later, standard-time occurrence instead. It has no effect on
++    # unambiguous times.
++    return make_aware(dt.replace(fold=1), tz)
++
++
+ def parse_duration(value):
+     """Parse a duration string and return a datetime.timedelta.
+ 

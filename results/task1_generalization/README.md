@@ -84,6 +84,13 @@ check costs one action, and 66 when the check is free. At 6 to 8 actions the arm
 Removing the staleness warning from the prompt changes little (blind arm: 101 passes with it, 94
 without, over 3, 4 and 8 actions). Details, per-budget tables and limits are in `budget_sweep/README.md`.
 
+## 4. Ablation of the checked note
+
+With the check outside the budget and 3 or 4 actions, the repaired note passes 56 of 168 sessions.
+A note that only carries the file-level change signal passes 42, one that only carries the verdict
+40, one that withholds the claim 45, the stale note 37 and no note 51. At 8 actions the levels do
+not differ. Details and limits are in `ablation/README.md`.
+
 ## Limits of this package
 
 - Notes and tasks are researcher-authored, one claim per case, as in Task 1.
@@ -100,6 +107,7 @@ without, over 3, 4 and 8 actions). Details, per-budget tables and limits are in 
 | `cross_file_cases/cases.json` | Manifest of P01-P07 in the Task 1 schema. |
 | `cross_file_cases/solutions.evaluator.json`, `check_oracles.py` | Evaluator-side oracle check. Never shown to a solver. |
 | `cross_file_cases/sessions.csv` | One row per session for section 2. |
+| `ablation/` | Section 4: README, `sessions.csv`, the driver change, per-session records. |
 | `budget_sweep/` | Section 3: README, `sessions.csv`, the one-line driver change, per-session records. |
 | `*/runs/<model>/round_0N/<case>/attempts/<id>/` | Per session: `summary.json`, `agent.events.jsonl`, `packet_final.md`, `patch.diff`. |
 

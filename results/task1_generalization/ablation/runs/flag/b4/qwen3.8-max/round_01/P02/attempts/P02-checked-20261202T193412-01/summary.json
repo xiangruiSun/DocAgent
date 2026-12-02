@@ -1,0 +1,82 @@
+{
+  "actions": 4,
+  "arm": "checked",
+  "artifact_bytes": 14946,
+  "attempt_id": "P02-checked-20261202T193412-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P02",
+  "check": {
+    "evidence": "0 definitions of cleanse_setting in this file",
+    "policy_action": "flag",
+    "status": "unresolved",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Added `masked_setting(name, value)` to `django/core/management/commands/diffsettings.py` (module-level, right after `module_to_dict`).\n\nImplementation: it lazily imports `SafeExceptionReporterFilter` from `django.views.debug` and delegates to its `cleanse_setting(name, value)` method, so the masking rules (the `API|TOKEN|KEY|SECRET|PASS|SIGNATURE` regex, recursive cleansing of nested dicts, `CallableSettingWrapper` for callables, and the `TypeError` fallback for non-regex-able keys) are reused rather tha…",
+  "finished_at": "2026-12-02T19:35:25Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 9,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "masking matches the debug page\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "41ef43c9ad4daf220d829693d880a3d4464709af33ae1b222a7451ba73ff4916",
+  "packet_initial_sha256": "424867ff8c5f9ac247cd4734a45bf90a86d88ee9b36ef808342f0d00110da423",
+  "patch_bytes": 1013,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 52761,
+    "wall_ms": 61730
+  },
+  "usage": {
+    "cache_read_tokens": 2176,
+    "input_tokens": 10292,
+    "output_tokens": 2356,
+    "source": "provider_reported"
+  }
+}

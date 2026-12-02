@@ -1,0 +1,33 @@
+diff --git a/sympy/combinatorics/util.py b/sympy/combinatorics/util.py
+index 79c3c70..7288f15 100644
+--- a/sympy/combinatorics/util.py
++++ b/sympy/combinatorics/util.py
+@@ -1,9 +1,28 @@
+ from sympy.combinatorics.permutations import Permutation, _af_invert, _af_rmul
+ from sympy.ntheory import isprime
++from sympy.utilities.iterables import minlex
+ 
+ rmul = Permutation.rmul
+ _af_new = Permutation._af_new
+ 
++
++def canonical_cycle(seq):
++    """
++    Return the canonical rotation of the cyclic sequence ``seq`` as a
++    tuple, considering rotations only (no reflection).
++
++    All items of ``seq`` are assumed to be distinct.
++
++    Examples
++    ========
++
++    >>> from sympy.combinatorics.util import canonical_cycle
++    >>> canonical_cycle((2, 0, 1))
++    (0, 1, 2)
++
++    """
++    return tuple(minlex(seq, directed=True))
++
+ ############################################
+ #
+ # Utilities for computational group theory
