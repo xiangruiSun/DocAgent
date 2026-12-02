@@ -1,0 +1,13 @@
+diff --git a/src/werkzeug/sansio/utils.py b/src/werkzeug/sansio/utils.py
+index 05b7ebc..fd857f3 100644
+--- a/src/werkzeug/sansio/utils.py
++++ b/src/werkzeug/sansio/utils.py
+@@ -31,6 +31,8 @@ def host_is_trusted(hostname: str, trusted_list: t.Iterable[str]) -> bool:
+         return False
+ 
+     for ref in trusted_list:
++        if ref == "*":
++            return True
+         if ref.startswith("."):
+             ref = ref[1:]
+             suffix_match = True

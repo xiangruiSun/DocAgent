@@ -1,0 +1,36 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..5e41cf8 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -101,6 +101,31 @@ def parse_time(value):
+             return datetime.time(**kw)
+ 
+ 
++def parse_local_datetime(value, tz):
++    """Parse a string and return a datetime in the given time zone.
++
++    The string is parsed with parse_datetime(); None is returned when it isn't
++    well formatted. Naive results are made aware in the tzinfo object ``tz``.
++    Local times that are ambiguous because clocks are set back resolve to the
++    later, standard-time occurrence.
++    """
++    from django.utils import timezone
++
++    parsed = parse_datetime(value)
++    if parsed is None:
++        return None
++    if timezone.is_naive(parsed):
++        # fold=1 selects the second (standard time) occurrence of an ambiguous
++        # local time; is_dst=False requests the same from pytz time zones.
++        parsed = parsed.replace(fold=1)
++        try:
++            parsed = timezone.make_aware(parsed, tz, is_dst=False)
++        except TypeError:
++            # make_aware() doesn't accept is_dst anymore.
++            parsed = timezone.make_aware(parsed, tz)
++    return parsed
++
++
+ def parse_datetime(value):
+     """Parse a string and return a datetime.datetime.
+ 

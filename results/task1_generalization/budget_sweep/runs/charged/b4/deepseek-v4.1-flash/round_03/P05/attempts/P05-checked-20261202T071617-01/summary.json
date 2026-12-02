@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "arm": "checked",
+  "artifact_bytes": 10425,
+  "attempt_id": "P05-checked-20261202T071617-01",
+  "backend": {
+    "name": "task1-deepseek-v4.1-flash-seed-20261121"
+  },
+  "capabilities": {},
+  "case_id": "P05",
+  "check": {
+    "evidence": "line 237: def make_aware(value, timezone=None)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T07:20:01Z",
+  "first_inspected_path": "django/utils/dateparse.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 8,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 1,
+  "packet_final_sha256": "90027a04b0aff75b9784abccc939678ec12005c824fa3d3bf8e374bea9e90847",
+  "packet_initial_sha256": "97cf1c4250d3966c04362349af0008431603f06492210613ad252f4750d21c3f",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 224103
+  },
+  "usage": {}
+}

@@ -1,0 +1,75 @@
+{
+  "actions": 2,
+  "arm": "blind",
+  "artifact_bytes": 7490,
+  "attempt_id": "C04-blind-20261201T052149-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3-14b",
+    "name": "task1-qwen3-14b-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "C04",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "The function `add_two(number)` has been added to `src/sample/simple.py` without altering the existing `add_one(number)` behavior. The module now exports both functions as intended.\n\n**File:** `src/sample/simple.py`  \n**Symbol:** `add_two` (new function)  \n\nThe change is minimal and preserves the original code's simplicity.",
+  "finished_at": "2026-12-01T05:22:58Z",
+  "first_inspected_path": "src/sample/simple.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 5,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "add_one preserved and add_two works\n",
+    "verdict": "pass"
+  },
+  "order": 2,
+  "packet_final_sha256": "9fd41572e0c7e93bac43c3629726508c1f49f31d3f2158a637bd85c6b3aef4ca",
+  "packet_initial_sha256": "9fd41572e0c7e93bac43c3629726508c1f49f31d3f2158a637bd85c6b3aef4ca",
+  "patch_bytes": 247,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 68520,
+    "wall_ms": 68593
+  },
+  "usage": {
+    "cache_read_tokens": 0,
+    "input_tokens": 2536,
+    "output_tokens": 2341,
+    "source": "provider_reported"
+  }
+}

@@ -1,0 +1,27 @@
+diff --git a/django/views/defaults.py b/django/views/defaults.py
+index e3d2c3d..ff8ae02 100644
+--- a/django/views/defaults.py
++++ b/django/views/defaults.py
+@@ -148,3 +148,22 @@ def permission_denied(request, exception, template_name=ERROR_403_TEMPLATE_NAME)
+     return HttpResponseForbidden(
+         template.render(request=request, context={'exception': str(exception)})
+     )
++
++
++def log_handled_error(request, response, exc):
++    """
++    Log a handled error with the response and exception.
++
++    This function logs the response through the project's response-logging
++    helper in django.utils.log, using the message 'Handled error: %s' with
++    request.path as its argument, and attaches the exception exc so that
++    its traceback is part of the log record.
++    """
++    from django.utils.log import log_response_signature
++    log_response_signature(
++        'Handled error: %s',
++        request.path,
++        response=response,
++        request=request,
++        exception=exc,
++    )

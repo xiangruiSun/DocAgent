@@ -1,0 +1,5143 @@
+{
+  "arm_totals": {
+    "selective_stale": {
+      "actions": 265,
+      "checks": 39,
+      "infra_error": 0,
+      "input_tokens": 1549033,
+      "issues": 13,
+      "no_patch": 5,
+      "not_graded": 0,
+      "output_tokens": 721307,
+      "resolve_rate": 0.462,
+      "resolved": 6,
+      "solve_s": 2309.7,
+      "unresolved_with_patch": 2
+    },
+    "source_only": {
+      "actions": 199,
+      "checks": 0,
+      "infra_error": 0,
+      "input_tokens": 1005657,
+      "issues": 13,
+      "no_patch": 5,
+      "not_graded": 0,
+      "output_tokens": 521872,
+      "resolve_rate": 0.462,
+      "resolved": 6,
+      "solve_s": 1799.1,
+      "unresolved_with_patch": 2
+    },
+    "static_stale": {
+      "actions": 230,
+      "checks": 0,
+      "infra_error": 0,
+      "input_tokens": 1562338,
+      "issues": 13,
+      "no_patch": 2,
+      "not_graded": 0,
+      "output_tokens": 480561,
+      "resolve_rate": 0.615,
+      "resolved": 8,
+      "solve_s": 1543.1,
+      "unresolved_with_patch": 3
+    }
+  },
+  "by_repo": {
+    "astropy/astropy": {
+      "issues": 1,
+      "selective_stale": 1,
+      "source_only": 1,
+      "static_stale": 1
+    },
+    "django/django": {
+      "issues": 4,
+      "selective_stale": 2,
+      "source_only": 2,
+      "static_stale": 4
+    },
+    "matplotlib/matplotlib": {
+      "issues": 1,
+      "selective_stale": 1,
+      "source_only": 1,
+      "static_stale": 1
+    },
+    "pytest-dev/pytest": {
+      "issues": 1,
+      "selective_stale": 0,
+      "source_only": 0,
+      "static_stale": 0
+    },
+    "scikit-learn/scikit-learn": {
+      "issues": 3,
+      "selective_stale": 1,
+      "source_only": 1,
+      "static_stale": 1
+    },
+    "sphinx-doc/sphinx": {
+      "issues": 2,
+      "selective_stale": 1,
+      "source_only": 1,
+      "static_stale": 1
+    },
+    "sympy/sympy": {
+      "issues": 1,
+      "selective_stale": 0,
+      "source_only": 0,
+      "static_stale": 0
+    }
+  },
+  "by_stratum": {
+    "not recorded": {
+      "both_resolved": 6,
+      "complete_pairs": 13,
+      "exact_sign_test_p": 0.5,
+      "issues": 13,
+      "missing": 0,
+      "neither_resolved": 5,
+      "paired_difference": -0.154,
+      "selective_only": 0,
+      "sensitivity_if_missing_all_favour_selective": -0.154,
+      "sensitivity_if_missing_all_favour_static": -0.154,
+      "static_only": 2
+    }
+  },
+  "controls_summary": {
+    "no_report": 0,
+    "not_ok": 0,
+    "ok": 13
+  },
+  "generated_at": "2026-12-02T06:41:36Z",
+  "interpretation": "Counts and paired differences from one session per cell at a fixed seed and temperature 0. The static/selective comparison rests on the discordant pairs; the sign test is descriptive. Only issues whose evaluator controls passed are counted. Pilot issues are development runs and are excluded.",
+  "issues": [
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 8,
+          "apply_status": "applied",
+          "attempt_id": "django__django-12700__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 5,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 35,
+            "supported_rejected": 0,
+            "suspect_claims": 24
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 3,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "django/views/debug.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 1,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 3,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 22.2,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 5488,
+            "final_sha256": "7c8810367967d7d5ea618ecd12897239bfd71621f55c72ac00c6f482ca9ec919",
+            "initial_bytes": 4953,
+            "initial_sha256": "55f9b05f91ee0160ebf5090f85786b6fc05ecd8bb7578910e2f3c9a29a125edb"
+          },
+          "patch_bytes": 916,
+          "patch_sha256": "4a7a3bd0b8c8752d13252289037465f6c24aedec192f2a583291d46efa449bcd",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29651,
+            "host_peak_used_mb": 1775,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 8295,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 5
+            },
+            "events_total": 15,
+            "events_truncated": 0,
+            "events_written": 15,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 16896,
+            "input_tokens": 26168,
+            "output_tokens": 1654,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 6,
+          "apply_status": "applied",
+          "attempt_id": "django__django-12700__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "django/views/debug.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 22.3,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 699,
+          "patch_sha256": "98d5a3abc50da9abbdf9741cff0a1cb27fab7849193952b10c805f9e033a10ce",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29592,
+            "host_peak_used_mb": 1833,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 12844,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 10,
+            "events_truncated": 0,
+            "events_written": 10,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 10368,
+            "input_tokens": 18001,
+            "output_tokens": 2464,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 5,
+          "apply_status": "applied",
+          "attempt_id": "django__django-12700__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 35,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 3,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "django/views/debug.py"
+            ],
+            "handoff_overlap_ratio": 0.5,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 4,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 22.1,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 4953,
+            "final_sha256": "55f9b05f91ee0160ebf5090f85786b6fc05ecd8bb7578910e2f3c9a29a125edb",
+            "initial_bytes": 4953,
+            "initial_sha256": "55f9b05f91ee0160ebf5090f85786b6fc05ecd8bb7578910e2f3c9a29a125edb"
+          },
+          "patch_bytes": 602,
+          "patch_sha256": "f27aee8de9e1e6fdf5529788c06a32168da40c844311b8a5f9f050d3ef23b405",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29656,
+            "host_peak_used_mb": 1770,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 9390,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 5
+            },
+            "events_total": 11,
+            "events_truncated": 0,
+            "events_written": 11,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 15360,
+            "input_tokens": 23647,
+            "output_tokens": 1815,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 118,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "test_cleanse_setting_recurses_in_list_tuples (view_tests.tests.test_debug.ExceptionReporterFilterTests)"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.4,
+          "disk_free_gb_start": 131.6,
+          "docker": "29.1.3",
+          "elapsed_s": 46.0,
+          "finished_at": "2026-12-02T05:35:18Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.django_1776_django-12700:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.django_1776_django-12700@sha256:be0fbf89e9add2c0ca43199a4485e943d17f61bb80691a70719ff6618c27dcc8\"] sha256:be0fbf89e9add2c0ca43199a4485e943d17f61bb80691a70719ff6618c27dcc8",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.django_1776_django-12700:latest",
+          "image_pull_s": 0.3,
+          "instance_id": "django__django-12700",
+          "items": {
+            "base_control": {
+              "elapsed_s": 22.3,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-django__django-12700-controls-84cc9b66-20261202t053432"
+            },
+            "gold_control": {
+              "elapsed_s": 22.3,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-django__django-12700-controls-84cc9b66-20261202t053432"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29488,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 30025,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "django__django-12700-controls-84cc9b66-20261202t053432",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "django__django-12700",
+      "packet_sha256": "55f9b05f91ee0160ebf5090f85786b6fc05ecd8bb7578910e2f3c9a29a125edb",
+      "repo": "django/django",
+      "s": "3ca9df51c779510fbbfe296ca95a127d1dec2f87",
+      "status": "held_out",
+      "stratum": null,
+      "t": "d51c50d836c5cf8db5566da17963f871be554615",
+      "timing_ms": {
+        "build_memory": 488,
+        "prepare_total": 3013,
+        "route_and_check_freshness": 1216
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 30,
+          "apply_status": "not_run",
+          "attempt_id": "sympy__sympy-15011__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 7,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K11901",
+                "new": "signature `sympy.utilities.lambdify.lambdify(args, expr, modules=None, printer=None, use_imps=True, dummify=False)`",
+                "old": "signature `sympy.utilities.lambdify.lambdify(args, expr, modules=None, printer=None, use_imps=True, dummify=True)`"
+              }
+            ],
+            "supported_exposed": 84,
+            "supported_rejected": 0,
+            "suspect_claims": 65
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 25,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 7,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 10,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 27,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8514,
+            "final_sha256": "33ee14dc8f2cd51149af5494cccc1e54ac58f1c768a50fde5faca0f6a70fbd15",
+            "initial_bytes": 7420,
+            "initial_sha256": "c6141d248a8dc0a0cba58b9ae827e92428e9d015671d2d442048d72e1ad56bf5"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29487,
+            "host_peak_used_mb": 1939,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 99914,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 27
+            },
+            "events_total": 38,
+            "events_truncated": 0,
+            "events_written": 38,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 200448,
+            "input_tokens": 252831,
+            "output_tokens": 23708,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 30,
+          "apply_status": "not_run",
+          "attempt_id": "sympy__sympy-15011__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 30,
+            "planner_actions": 0
+          },
+          "exploration": {
+            "distinct_paths": 7,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 14,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 32,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": false,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29437,
+            "host_peak_used_mb": 1988,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 209100,
+          "status": "budget_exhausted",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 3,
+              "role_terminal": 1,
+              "tool_call": 32
+            },
+            "events_total": 38,
+            "events_truncated": 0,
+            "events_written": 38,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 106496,
+            "input_tokens": 167949,
+            "output_tokens": 16404,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 30,
+          "apply_status": "applied",
+          "attempt_id": "sympy__sympy-15011__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 84,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 28,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 5,
+            "edited_paths": [
+              "sympy/utilities/lambdify.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 13,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 29,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 19.8,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7420,
+            "final_sha256": "c6141d248a8dc0a0cba58b9ae827e92428e9d015671d2d442048d72e1ad56bf5",
+            "initial_bytes": 7420,
+            "initial_sha256": "c6141d248a8dc0a0cba58b9ae827e92428e9d015671d2d442048d72e1ad56bf5"
+          },
+          "patch_bytes": 642,
+          "patch_sha256": "cc4c7564ed5a1c781d5e61df7dc5588e1570102c6bdcb4d8862d945bfc8c8adc",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29430,
+            "host_peak_used_mb": 1996,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 88139,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 30
+            },
+            "events_total": 37,
+            "events_truncated": 0,
+            "events_written": 37,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 234624,
+            "input_tokens": 277639,
+            "output_tokens": 21664,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 166,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "test_curly_matrix_symbol"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.5,
+          "disk_free_gb_start": 131.6,
+          "docker": "29.1.3",
+          "elapsed_s": 41.3,
+          "finished_at": "2026-12-02T05:35:13Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-15011:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.sympy_1776_sympy-15011@sha256:f8d13e691a2572c008fd0abadd1b95aab12c06aec9180b815d2781076ec87a8b\"] sha256:f8d13e691a2572c008fd0abadd1b95aab12c06aec9180b815d2781076ec87a8b",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.sympy_1776_sympy-15011:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "sympy__sympy-15011",
+          "items": {
+            "base_control": {
+              "elapsed_s": 20.0,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-sympy__sympy-15011-controls-84cc9b66-20261202t053432"
+            },
+            "gold_control": {
+              "elapsed_s": 20.0,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-sympy__sympy-15011-controls-84cc9b66-20261202t053432"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29324,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 30025,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "sympy__sympy-15011-controls-84cc9b66-20261202t053432",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "sympy__sympy-15011",
+      "packet_sha256": "c6141d248a8dc0a0cba58b9ae827e92428e9d015671d2d442048d72e1ad56bf5",
+      "repo": "sympy/sympy",
+      "s": "888f16155784747383083a8cd48a7f0089780899",
+      "status": "held_out",
+      "stratum": null,
+      "t": "b7c5ba2bf3ffd5cf453b25af7c8ddd9a639800cb",
+      "timing_ms": {
+        "build_memory": 3676,
+        "prepare_total": 7853,
+        "route_and_check_freshness": 1514
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 9,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-14087__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 14,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K01575",
+                "new": "signature `sklearn.linear_model.logistic._log_reg_scoring_path(X, y, train, test, pos_class=None, Cs=10, scoring=None, fit_intercept=False, max_iter=100, tol=0.0001, class_weight=None, verbose=0, solver='lbfgs', penalty='l2', dual=False, intercept_scaling=1.0, multi_class='auto', random_state=None, max_squared_sum=None, sample_weight=None, l1_ratio=None)`",
+                "old": "signature `sklearn.linear_model.logistic._log_reg_scoring_path(X, y, train, test, pos_class=None, Cs=10, scoring=None, fit_intercept=False, max_iter=100, tol=0.0001, class_weight=None, verbose=0, solver='lbfgs', penalty='l2', dual=False, intercept_scaling=1.0, multi_class='warn', random_state=None, max_squared_sum=None, sample_weight=None, l1_ratio=None)`"
+              },
+              {
+                "claim_id": "K01576",
+                "new": "signature `sklearn.linear_model.logistic.LogisticRegression.__init__(self, penalty='l2', dual=False, tol=0.0001, C=1.0, fit_intercept=True, intercept_scaling=1, class_weight=None, random_state=None, solver='lbfgs', max_iter=100, multi_class='auto', verbose=0, warm_start=False, n_jobs=None, l1_ratio=None)`",
+                "old": "signature `sklearn.linear_model.logistic.LogisticRegression.__init__(self, penalty='l2', dual=False, tol=0.0001, C=1.0, fit_intercept=True, intercept_scaling=1, class_weight=None, random_state=None, solver='warn', max_iter=100, multi_class='warn', verbose=0, warm_start=False, n_jobs=None, l1_ratio=None)`"
+              }
+            ],
+            "supported_exposed": 29,
+            "supported_rejected": 0,
+            "suspect_claims": 40
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sklearn/linear_model/logistic.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 26.3,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7773,
+            "final_sha256": "4b55ecc66004e35b08764774f06aaa6bbb12d231dc05f255420c5eff40e8ed8f",
+            "initial_bytes": 6990,
+            "initial_sha256": "f33bf740f508a8e748dfa6922c5cf4fbcf7ac12dfb79aee6bbb8d5f241316973"
+          },
+          "patch_bytes": 730,
+          "patch_sha256": "5990f855c1cb025e8003ccf0757e6f14b8bb631a16cd1e64a9ae877c7e261930",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29748,
+            "host_peak_used_mb": 1677,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 14411,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 16,
+            "events_truncated": 0,
+            "events_written": 16,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 24448,
+            "input_tokens": 43891,
+            "output_tokens": 3130,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 10,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-14087__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 8,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sklearn/linear_model/logistic.py"
+            ],
+            "handoff_overlap_ratio": 0.333,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 9,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 26.3,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 730,
+          "patch_sha256": "5990f855c1cb025e8003ccf0757e6f14b8bb631a16cd1e64a9ae877c7e261930",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29735,
+            "host_peak_used_mb": 1690,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 28262,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 10
+            },
+            "events_total": 14,
+            "events_truncated": 0,
+            "events_written": 14,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 32896,
+            "input_tokens": 44396,
+            "output_tokens": 7301,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 10,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-14087__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 29,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 8,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sklearn/linear_model/logistic.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 5,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 9,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 26.2,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 6990,
+            "final_sha256": "f33bf740f508a8e748dfa6922c5cf4fbcf7ac12dfb79aee6bbb8d5f241316973",
+            "initial_bytes": 6990,
+            "initial_sha256": "f33bf740f508a8e748dfa6922c5cf4fbcf7ac12dfb79aee6bbb8d5f241316973"
+          },
+          "patch_bytes": 730,
+          "patch_sha256": "5990f855c1cb025e8003ccf0757e6f14b8bb631a16cd1e64a9ae877c7e261930",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29793,
+            "host_peak_used_mb": 1633,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 15447,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 10
+            },
+            "events_total": 15,
+            "events_truncated": 0,
+            "events_written": 15,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 57088,
+            "input_tokens": 70530,
+            "output_tokens": 3233,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 694,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "sklearn/linear_model/tests/test_logistic.py::test_LogisticRegressionCV_no_refit[auto-l2]",
+            "sklearn/linear_model/tests/test_logistic.py::test_LogisticRegressionCV_no_refit[multinomial-l2]",
+            "sklearn/linear_model/tests/test_logistic.py::test_LogisticRegressionCV_no_refit[ovr-l2]"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.4,
+          "disk_free_gb_start": 131.4,
+          "docker": "29.1.3",
+          "elapsed_s": 53.8,
+          "finished_at": "2026-12-02T05:37:55Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-14087:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-14087@sha256:b0e9f68baa5df7a97e08f89cfc3c185597b640fff66b9b7dce4664ea884251ea\"] sha256:b0e9f68baa5df7a97e08f89cfc3c185597b640fff66b9b7dce4664ea884251ea",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-14087:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "scikit-learn__scikit-learn-14087",
+          "items": {
+            "base_control": {
+              "elapsed_s": 26.2,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-scikit-learn__scikit-learn-14087-controls-84cc9b66-20261202t053701"
+            },
+            "gold_control": {
+              "elapsed_s": 26.4,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-scikit-learn__scikit-learn-14087-controls-84cc9b66-20261202t053701"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29638,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29774,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "scikit-learn__scikit-learn-14087-controls-84cc9b66-20261202t053701",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "scikit-learn__scikit-learn-14087",
+      "packet_sha256": "f33bf740f508a8e748dfa6922c5cf4fbcf7ac12dfb79aee6bbb8d5f241316973",
+      "repo": "scikit-learn/scikit-learn",
+      "s": "037ee933af486a547ee0c70ea27cdbcdf811fa11",
+      "status": "held_out",
+      "stratum": null,
+      "t": "a5743ed36fbd3fbc8e351bdab16561fbfca7dfa1",
+      "timing_ms": {
+        "build_memory": 279,
+        "prepare_total": 1294,
+        "route_and_check_freshness": 537
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 9,
+          "apply_status": "applied",
+          "attempt_id": "django__django-11422__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 5,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 43,
+            "supported_rejected": 0,
+            "suspect_claims": 22
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "django/utils/autoreload.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 20.4,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 6398,
+            "final_sha256": "92675f2f618a54e0ac75e0312abe9d7591204b665a970168cb438b1a372a5c58",
+            "initial_bytes": 5840,
+            "initial_sha256": "5527b241ae9b410bcaad8981d39efcc83ef8794f8ba9dae2a7fbba28e82b0370"
+          },
+          "patch_bytes": 1127,
+          "patch_sha256": "af4db47a05bcba19515f3f3c02091db3bd1ad7f69f74183e73ecf32c8e57b483",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29589,
+            "host_peak_used_mb": 1836,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 11198,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 15,
+            "events_truncated": 0,
+            "events_written": 15,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 14592,
+            "input_tokens": 23501,
+            "output_tokens": 2448,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 4,
+          "apply_status": "applied",
+          "attempt_id": "django__django-11422__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 2,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "django/utils/autoreload.py"
+            ],
+            "handoff_overlap_ratio": 1.0,
+            "implementer_reads": 1,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 3,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 20.5,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 1021,
+          "patch_sha256": "3f65c896c0b8a498492a984a1bfed2d187928d07e8c17c66b1f06f4dac402681",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29156,
+            "host_peak_used_mb": 2269,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 17903,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 4
+            },
+            "events_total": 8,
+            "events_truncated": 0,
+            "events_written": 8,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 3840,
+            "input_tokens": 8795,
+            "output_tokens": 5286,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 10,
+          "apply_status": "applied",
+          "attempt_id": "django__django-11422__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 43,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 8,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "django/utils/autoreload.py"
+            ],
+            "handoff_overlap_ratio": 0.333,
+            "implementer_reads": 6,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": null,
+            "read_actions": 9,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 20.3,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 5840,
+            "final_sha256": "5527b241ae9b410bcaad8981d39efcc83ef8794f8ba9dae2a7fbba28e82b0370",
+            "initial_bytes": 5840,
+            "initial_sha256": "5527b241ae9b410bcaad8981d39efcc83ef8794f8ba9dae2a7fbba28e82b0370"
+          },
+          "patch_bytes": 1129,
+          "patch_sha256": "a5733ffa11fd5ce8e7c47e9ea1c2e55a00d1c6a7e0f8aabbc748cc968d9ed9db",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29130,
+            "host_peak_used_mb": 2295,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 21759,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 10
+            },
+            "events_total": 17,
+            "events_truncated": 0,
+            "events_written": 17,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 42880,
+            "input_tokens": 63008,
+            "output_tokens": 5367,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 149,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "test_main_module_is_resolved (utils_tests.test_autoreload.TestIterModulesAndFiles)"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.2,
+          "disk_free_gb_start": 131.3,
+          "docker": "29.1.3",
+          "elapsed_s": 41.7,
+          "finished_at": "2026-12-02T05:42:55Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.django_1776_django-11422:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.django_1776_django-11422@sha256:d8703d50c49fae62753520403c3d4cd8a1048b7e554159aa4f46bb5f778f0ed3\"] sha256:d8703d50c49fae62753520403c3d4cd8a1048b7e554159aa4f46bb5f778f0ed3",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.django_1776_django-11422:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "django__django-11422",
+          "items": {
+            "base_control": {
+              "elapsed_s": 19.8,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-django__django-11422-controls-84cc9b66-20261202t054214"
+            },
+            "gold_control": {
+              "elapsed_s": 20.6,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-django__django-11422-controls-84cc9b66-20261202t054214"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29340,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29798,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "django__django-11422-controls-84cc9b66-20261202t054214",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "django__django-11422",
+      "packet_sha256": "5527b241ae9b410bcaad8981d39efcc83ef8794f8ba9dae2a7fbba28e82b0370",
+      "repo": "django/django",
+      "s": "682cdf6cab8cb76ef1808df45631c39748052e13",
+      "status": "held_out",
+      "stratum": null,
+      "t": "df46b329e0900e9e4dc1d60816c1dce6dfc1094e",
+      "timing_ms": {
+        "build_memory": 483,
+        "prepare_total": 2933,
+        "route_and_check_freshness": 1164
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 9,
+          "apply_status": "applied",
+          "attempt_id": "astropy__astropy-14995__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 3,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K03348",
+                "new": "signature `astropy.nddata.mixins.ndarithmetic.NDArithmeticMixin._arithmetic(self, operation, operand, propagate_uncertainties=True, handle_mask=np.logical_or, handle_meta=None, uncertainty_correlation=0, compare_wcs='first_found', operation_ignores_mask=False, axis=None, **kwds)`",
+                "old": "signature `astropy.nddata.mixins.ndarithmetic.NDArithmeticMixin._arithmetic(self, operation, operand, propagate_uncertainties=True, handle_mask=np.logical_or, handle_meta=None, uncertainty_correlation=0, compare_wcs='first_found', **kwds)`"
+              }
+            ],
+            "supported_exposed": 55,
+            "supported_rejected": 0,
+            "suspect_claims": 57
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "astropy/nddata/mixins/ndarithmetic.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 46.6,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8253,
+            "final_sha256": "0a0b30ad7b7a6aca01d69da7f203535030034507b6720cf8e853028baabba360",
+            "initial_bytes": 7223,
+            "initial_sha256": "89f1ee6ffafbdfa550299649856df1953c5d11662ccc87da13e7be4ea31045ae"
+          },
+          "patch_bytes": 641,
+          "patch_sha256": "3e2b5af31cff9744921a4088c35968931ee83e56f223187b77d0bd96a24f3a59",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29566,
+            "host_peak_used_mb": 1860,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 8393,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 15,
+            "events_truncated": 0,
+            "events_written": 15,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 15586,
+            "input_tokens": 31076,
+            "output_tokens": 1501,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 6,
+          "apply_status": "applied",
+          "attempt_id": "astropy__astropy-14995__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "astropy/nddata/mixins/ndarithmetic.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 46.6,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 641,
+          "patch_sha256": "3e2b5af31cff9744921a4088c35968931ee83e56f223187b77d0bd96a24f3a59",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29512,
+            "host_peak_used_mb": 1913,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 9089,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 10,
+            "events_truncated": 0,
+            "events_written": 10,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 8546,
+            "input_tokens": 15491,
+            "output_tokens": 1907,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 6,
+          "apply_status": "applied",
+          "attempt_id": "astropy__astropy-14995__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 55,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "astropy/nddata/mixins/ndarithmetic.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 46.9,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7223,
+            "final_sha256": "89f1ee6ffafbdfa550299649856df1953c5d11662ccc87da13e7be4ea31045ae",
+            "initial_bytes": 7223,
+            "initial_sha256": "89f1ee6ffafbdfa550299649856df1953c5d11662ccc87da13e7be4ea31045ae"
+          },
+          "patch_bytes": 670,
+          "patch_sha256": "43a1ba2447ed81d505fa94d39739f8b6ab2f76332103118e483cfb030f606ba4",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29580,
+            "host_peak_used_mb": 1845,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 10241,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 11,
+            "events_truncated": 0,
+            "events_written": 11,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 13202,
+            "input_tokens": 29454,
+            "output_tokens": 1762,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 491,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "astropy/nddata/mixins/tests/test_ndarithmetic.py::test_nddata_bitmask_arithmetic"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.3,
+          "disk_free_gb_start": 131.3,
+          "docker": "29.1.3",
+          "elapsed_s": 94.4,
+          "finished_at": "2026-12-02T05:41:49Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.astropy_1776_astropy-14995:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.astropy_1776_astropy-14995@sha256:e1c746371f8f7132c29768bea9cc1380871c87f6e4404a2282d8d3c582786874\"] sha256:e1c746371f8f7132c29768bea9cc1380871c87f6e4404a2282d8d3c582786874",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14995:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "astropy__astropy-14995",
+          "items": {
+            "base_control": {
+              "elapsed_s": 46.5,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-astropy__astropy-14995-controls-84cc9b66-20261202t054015"
+            },
+            "gold_control": {
+              "elapsed_s": 46.7,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-astropy__astropy-14995-controls-84cc9b66-20261202t054015"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29618,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29970,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "astropy__astropy-14995-controls-84cc9b66-20261202t054015",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "astropy__astropy-14995",
+      "packet_sha256": "89f1ee6ffafbdfa550299649856df1953c5d11662ccc87da13e7be4ea31045ae",
+      "repo": "astropy/astropy",
+      "s": "67f80acae14fb1106cbb22907b15f4a6a1f83031",
+      "status": "held_out",
+      "stratum": null,
+      "t": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+      "timing_ms": {
+        "build_memory": 532,
+        "prepare_total": 2347,
+        "route_and_check_freshness": 960
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 29,
+          "apply_status": "applied",
+          "attempt_id": "matplotlib__matplotlib-23913__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 9,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 43,
+            "supported_rejected": 0,
+            "suspect_claims": 46
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 24,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 4,
+            "edited_paths": [
+              "lib/matplotlib/legend.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 13,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 23,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 31.1,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 6191,
+            "final_sha256": "4ca26e0e66e21435bd534535c8ca1fa6c86c12d60a22b90229ed9506821c799d",
+            "initial_bytes": 5359,
+            "initial_sha256": "d85c6c5d77d334a2de24b359b521e40fa55bd3f75af5e8bc36516b6fa78b4eec"
+          },
+          "patch_bytes": 1231,
+          "patch_sha256": "b2967d1c5d0d9da10c3cab52821ada3ffea0606417f5be364de7ce039c84749b",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29185,
+            "host_peak_used_mb": 2241,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 377739,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 26
+            },
+            "events_total": 35,
+            "events_truncated": 0,
+            "events_written": 35,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 171104,
+            "input_tokens": 197127,
+            "output_tokens": 139797,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 26,
+          "apply_status": "applied",
+          "attempt_id": "matplotlib__matplotlib-23913__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 24,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 4,
+            "edited_paths": [
+              "lib/matplotlib/legend.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 15,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 23,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 31.2,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 1140,
+          "patch_sha256": "3328a156bc2358be396956c6944c3555ed8bebc64ecfac368a3c90e2e48821b7",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29455,
+            "host_peak_used_mb": 1970,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 49592,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 26
+            },
+            "events_total": 32,
+            "events_truncated": 0,
+            "events_written": 32,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 149248,
+            "input_tokens": 178863,
+            "output_tokens": 4852,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 30,
+          "apply_status": "applied",
+          "attempt_id": "matplotlib__matplotlib-23913__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 43,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 28,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 4,
+            "edited_paths": [
+              "lib/matplotlib/legend.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 18,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 27,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 31.1,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 5359,
+            "final_sha256": "d85c6c5d77d334a2de24b359b521e40fa55bd3f75af5e8bc36516b6fa78b4eec",
+            "initial_bytes": 5359,
+            "initial_sha256": "d85c6c5d77d334a2de24b359b521e40fa55bd3f75af5e8bc36516b6fa78b4eec"
+          },
+          "patch_bytes": 1315,
+          "patch_sha256": "573fc498d7faa31a56cf3f5cb96aaaeb74981e24ac724e7e361bad9e003444c0",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29961,
+            "host_peak_used_mb": 1465,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 66606,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 30
+            },
+            "events_total": 36,
+            "events_truncated": 0,
+            "events_written": 36,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 216937,
+            "input_tokens": 262774,
+            "output_tokens": 18234,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 220,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "lib/matplotlib/tests/test_legend.py::test_legend_draggable[False]",
+            "lib/matplotlib/tests/test_legend.py::test_legend_draggable[True]"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.3,
+          "disk_free_gb_start": 131.2,
+          "docker": "29.1.3",
+          "elapsed_s": 64.0,
+          "finished_at": "2026-12-02T05:45:58Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23913:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23913@sha256:120ede7d6c997ba6c5ed2f0dba1f2d541d429bf0c6541962b08da51d0d412665\"] sha256:120ede7d6c997ba6c5ed2f0dba1f2d541d429bf0c6541962b08da51d0d412665",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23913:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "matplotlib__matplotlib-23913",
+          "items": {
+            "base_control": {
+              "elapsed_s": 31.4,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-matplotlib__matplotlib-23913-controls-84cc9b66-20261202t054454"
+            },
+            "gold_control": {
+              "elapsed_s": 31.3,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-matplotlib__matplotlib-23913-controls-84cc9b66-20261202t054454"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29400,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29576,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "matplotlib__matplotlib-23913-controls-84cc9b66-20261202t054454",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "matplotlib__matplotlib-23913",
+      "packet_sha256": "d85c6c5d77d334a2de24b359b521e40fa55bd3f75af5e8bc36516b6fa78b4eec",
+      "repo": "matplotlib/matplotlib",
+      "s": "a2ddfc0c0fe9dee891dcc8c12fdd4fc2ed77fd0c",
+      "status": "held_out",
+      "stratum": null,
+      "t": "5c4595267ccd3daf78f5fd05693b7ecbcd575c1e",
+      "timing_ms": {
+        "build_memory": 485,
+        "prepare_total": 2320,
+        "route_and_check_freshness": 637
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 18,
+          "apply_status": "not_run",
+          "attempt_id": "pytest-dev__pytest-5495__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 5,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 41,
+            "supported_rejected": 0,
+            "suspect_claims": 58
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 13,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 3,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 4,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 15,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7360,
+            "final_sha256": "28da387bff79d4f49e623358799e26b5fab95d7802fc0544b08f0c52235c1e0f",
+            "initial_bytes": 6345,
+            "initial_sha256": "e3d7cd2ed53c95fa3127b4d3edadd561ad027d01762332f1d39f1c77103ec6d6"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 28921,
+            "host_peak_used_mb": 2504,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 435569,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 15
+            },
+            "events_total": 25,
+            "events_truncated": 0,
+            "events_written": 25,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 49970,
+            "input_tokens": 65176,
+            "output_tokens": 147279,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 17,
+          "apply_status": "not_run",
+          "attempt_id": "pytest-dev__pytest-5495__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 15,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 7,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 7,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 17,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29970,
+            "host_peak_used_mb": 1456,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 503314,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 17
+            },
+            "events_total": 21,
+            "events_truncated": 0,
+            "events_written": 21,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 51160,
+            "input_tokens": 68753,
+            "output_tokens": 165399,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 13,
+          "apply_status": "not_run",
+          "attempt_id": "pytest-dev__pytest-5495__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 41,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 11,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 3,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.333,
+            "implementer_reads": 3,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 13,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 6345,
+            "final_sha256": "e3d7cd2ed53c95fa3127b4d3edadd561ad027d01762332f1d39f1c77103ec6d6",
+            "initial_bytes": 6345,
+            "initial_sha256": "e3d7cd2ed53c95fa3127b4d3edadd561ad027d01762332f1d39f1c77103ec6d6"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29356,
+            "host_peak_used_mb": 2069,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 458971,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 13
+            },
+            "events_total": 19,
+            "events_truncated": 0,
+            "events_written": 19,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 46598,
+            "input_tokens": 65667,
+            "output_tokens": 148713,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 113,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "testing/test_assertion.py::TestAssert_reprcompare::test_bytes_diff_normal",
+            "testing/test_assertion.py::TestAssert_reprcompare::test_bytes_diff_verbose"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.2,
+          "disk_free_gb_start": 131.3,
+          "docker": "29.1.3",
+          "elapsed_s": 44.4,
+          "finished_at": "2026-12-02T05:45:26Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5495:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5495@sha256:86b356cf05ac9a623ba8943849e25ce2d0bcebc506753b1361595e5ad488a9b3\"] sha256:86b356cf05ac9a623ba8943849e25ce2d0bcebc506753b1361595e5ad488a9b3",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5495:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "pytest-dev__pytest-5495",
+          "items": {
+            "base_control": {
+              "elapsed_s": 21.2,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-pytest-dev__pytest-5495-controls-84cc9b66-20261202t054441"
+            },
+            "gold_control": {
+              "elapsed_s": 21.9,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-pytest-dev__pytest-5495-controls-84cc9b66-20261202t054441"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29421,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29579,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "pytest-dev__pytest-5495-controls-84cc9b66-20261202t054441",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "pytest-dev__pytest-5495",
+      "packet_sha256": "e3d7cd2ed53c95fa3127b4d3edadd561ad027d01762332f1d39f1c77103ec6d6",
+      "repo": "pytest-dev/pytest",
+      "s": "83ec0228d1fde88f87b393e7ac8472ea7f541fb7",
+      "status": "held_out",
+      "stratum": null,
+      "t": "1aefb24b37c30fba8fd79a744829ca16e252f340",
+      "timing_ms": {
+        "build_memory": 71,
+        "prepare_total": 371,
+        "route_and_check_freshness": 153
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 24,
+          "apply_status": "not_run",
+          "attempt_id": "sphinx-doc__sphinx-7686__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 6,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K01459",
+                "new": "signature `sphinx.ext.autosummary.generate.DummyApplication.__init__(self, translator: NullTranslations)`",
+                "old": "signature `sphinx.ext.autosummary.generate.DummyApplication.__init__(self)`"
+              }
+            ],
+            "supported_exposed": 39,
+            "supported_rejected": 0,
+            "suspect_claims": 45
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 19,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 11,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 10,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 21,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7414,
+            "final_sha256": "e51b0956a90723c3f084881b3a2890c90154228ed334680aee0148cb88dcc2a7",
+            "initial_bytes": 6551,
+            "initial_sha256": "8b85f5080effba397fb67760b961bd0a35862c6701602ce3e7edfd17fdae2cce"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29542,
+            "host_peak_used_mb": 1884,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 473846,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 21
+            },
+            "events_total": 31,
+            "events_truncated": 0,
+            "events_written": 31,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 99456,
+            "input_tokens": 122472,
+            "output_tokens": 157729,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 18,
+          "apply_status": "not_run",
+          "attempt_id": "sphinx-doc__sphinx-7686__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 16,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 9,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 9,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 18,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29750,
+            "host_peak_used_mb": 1676,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 377769,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 18
+            },
+            "events_total": 22,
+            "events_truncated": 0,
+            "events_written": 22,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 22016,
+            "input_tokens": 55098,
+            "output_tokens": 144631,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 20,
+          "apply_status": "not_run",
+          "attempt_id": "sphinx-doc__sphinx-7686__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 39,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 18,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 10,
+            "edited_paths": [
+              "sphinx/ext/autosummary/generate.py"
+            ],
+            "handoff_overlap_ratio": 0.1,
+            "implementer_reads": 10,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 19,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 6551,
+            "final_sha256": "8b85f5080effba397fb67760b961bd0a35862c6701602ce3e7edfd17fdae2cce",
+            "initial_bytes": 6551,
+            "initial_sha256": "8b85f5080effba397fb67760b961bd0a35862c6701602ce3e7edfd17fdae2cce"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29970,
+            "host_peak_used_mb": 1456,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 508866,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 20
+            },
+            "events_total": 25,
+            "events_truncated": 0,
+            "events_written": 25,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 37632,
+            "input_tokens": 78531,
+            "output_tokens": 187833,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 1783,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "tests/test_ext_autosummary.py::test_autosummary_generate_content_for_module",
+            "tests/test_ext_autosummary.py::test_autosummary_generate_content_for_module_skipped"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.2,
+          "disk_free_gb_start": 131.2,
+          "docker": "29.1.3",
+          "elapsed_s": 39.4,
+          "finished_at": "2026-12-02T05:56:32Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7686:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7686@sha256:8e1b3f5800601fd6166d51cf58a9f49d60fb5cf63401458c0890c5fae8f3011d\"] sha256:8e1b3f5800601fd6166d51cf58a9f49d60fb5cf63401458c0890c5fae8f3011d",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7686:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "sphinx-doc__sphinx-7686",
+          "items": {
+            "base_control": {
+              "elapsed_s": 18.8,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-sphinx-doc__sphinx-7686-controls-84cc9b66-20261202t055553"
+            },
+            "gold_control": {
+              "elapsed_s": 19.3,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-sphinx-doc__sphinx-7686-controls-84cc9b66-20261202t055553"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29799,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29980,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "sphinx-doc__sphinx-7686-controls-84cc9b66-20261202t055553",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "sphinx-doc__sphinx-7686",
+      "packet_sha256": "8b85f5080effba397fb67760b961bd0a35862c6701602ce3e7edfd17fdae2cce",
+      "repo": "sphinx-doc/sphinx",
+      "s": "8c7faed6fcbc6b7d40f497698cb80fc10aee1ab3",
+      "status": "held_out",
+      "stratum": null,
+      "t": "752d3285d250bbaf673cff25e83f03f247502021",
+      "timing_ms": {
+        "build_memory": 224,
+        "prepare_total": 1180,
+        "route_and_check_freshness": 415
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 28,
+          "apply_status": "not_run",
+          "attempt_id": "scikit-learn__scikit-learn-10949__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 5,
+            "checks": 3,
+            "repairs": [
+              {
+                "claim_id": "K02368",
+                "new": "signature `sklearn.utils.validation._assert_all_finite(X, allow_nan=False)`",
+                "old": "signature `sklearn.utils.validation._assert_all_finite(X)`"
+              },
+              {
+                "claim_id": "K02369",
+                "new": "signature `sklearn.utils.validation.assert_all_finite(X, allow_nan=False)`",
+                "old": "signature `sklearn.utils.validation.assert_all_finite(X)`"
+              }
+            ],
+            "supported_exposed": 36,
+            "supported_rejected": 0,
+            "suspect_claims": 52
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 23,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 4,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 10,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 25,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7529,
+            "final_sha256": "4dbd3a0c6a3fd2d3c768ee7d0271fa3419d92e16b3b61d10fc09af451fabe43f",
+            "initial_bytes": 6557,
+            "initial_sha256": "e46249f0430e504b21cb485afa440e4e7d5e9fe3bba4ce5431dac5022bc79c13"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29567,
+            "host_peak_used_mb": 1859,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 380430,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 25
+            },
+            "events_total": 34,
+            "events_truncated": 0,
+            "events_written": 34,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 90624,
+            "input_tokens": 140152,
+            "output_tokens": 161646,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 7,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-10949__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 5,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "sklearn/utils/validation.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 6,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.5,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 760,
+          "patch_sha256": "5bfbc30c822116c63e3a5bed861ad3b4baf99dfca4f0ced97fc3dacbb750bb12",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29990,
+            "host_peak_used_mb": 1436,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 8288,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 7
+            },
+            "events_total": 11,
+            "events_truncated": 0,
+            "events_written": 11,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 12032,
+            "input_tokens": 17846,
+            "output_tokens": 1366,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 19,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-10949__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 36,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 17,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 3,
+            "edited_paths": [
+              "sklearn/utils/validation.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 9,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 17,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.6,
+          "grading_status": "unresolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 6557,
+            "final_sha256": "e46249f0430e504b21cb485afa440e4e7d5e9fe3bba4ce5431dac5022bc79c13",
+            "initial_bytes": 6557,
+            "initial_sha256": "e46249f0430e504b21cb485afa440e4e7d5e9fe3bba4ce5431dac5022bc79c13"
+          },
+          "patch_bytes": 1746,
+          "patch_sha256": "1ecfdd0f603654396e44e1c0f86d09fdf5cfbc411c4730a4eb6131763c069f77",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29730,
+            "host_peak_used_mb": 1695,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 113661,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 19
+            },
+            "events_total": 24,
+            "events_truncated": 0,
+            "events_written": 24,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 69376,
+            "input_tokens": 87259,
+            "output_tokens": 31926,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 256,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "sklearn/utils/tests/test_validation.py::test_check_dataframe_warns_on_dtype"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.2,
+          "disk_free_gb_start": 131.2,
+          "docker": "29.1.3",
+          "elapsed_s": 38.3,
+          "finished_at": "2026-12-02T06:09:24Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949@sha256:e0cc1b968460023cfd99ab5f830f5bfa45444fab00d9e05b7ece491be0e0bd0e\"] sha256:e0cc1b968460023cfd99ab5f830f5bfa45444fab00d9e05b7ece491be0e0bd0e",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "scikit-learn__scikit-learn-10949",
+          "items": {
+            "base_control": {
+              "elapsed_s": 18.5,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-scikit-learn__scikit-learn-10949-controls-84cc9b66-20261202t060846"
+            },
+            "gold_control": {
+              "elapsed_s": 18.5,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-scikit-learn__scikit-learn-10949-controls-84cc9b66-20261202t060846"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29806,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29978,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "scikit-learn__scikit-learn-10949-controls-84cc9b66-20261202t060846",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "scikit-learn__scikit-learn-10949",
+      "packet_sha256": "e46249f0430e504b21cb485afa440e4e7d5e9fe3bba4ce5431dac5022bc79c13",
+      "repo": "scikit-learn/scikit-learn",
+      "s": "5e26bf902621933bc8c7f3ce21c2085ee32651d3",
+      "status": "held_out",
+      "stratum": null,
+      "t": "3b5abf76597ce6aff76192869f92647c1b5259e7",
+      "timing_ms": {
+        "build_memory": 253,
+        "prepare_total": 1107,
+        "route_and_check_freshness": 448
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 30,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-11040__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 4,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 34,
+            "supported_rejected": 0,
+            "suspect_claims": 38
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 25,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 3,
+            "edited_paths": [
+              "sklearn/neighbors/base.py"
+            ],
+            "handoff_overlap_ratio": 0.125,
+            "implementer_reads": 8,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 17,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.8,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 5990,
+            "final_sha256": "966d7d46cc26089befef3a447c922bb3d05dcc6c54964c93b1af831d3367b04b",
+            "initial_bytes": 5262,
+            "initial_sha256": "c664140ec50cc583e79e48d923e0b42d27585c23f7e7cde1b9b049dc345abd92"
+          },
+          "patch_bytes": 1393,
+          "patch_sha256": "cc0f874f76f45c0da0cd02d6b09c8e68fc3b6237218390e9e77533a9343ac0bf",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29740,
+            "host_peak_used_mb": 1686,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 109965,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 27
+            },
+            "events_total": 37,
+            "events_truncated": 0,
+            "events_written": 37,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 143804,
+            "input_tokens": 181779,
+            "output_tokens": 27569,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 27,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-11040__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 25,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "sklearn/neighbors/base.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 12,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 23,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.8,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 2167,
+          "patch_sha256": "0dcc897b6053b98d79594cf24f4f82b2a74b2b2263795b82441459c613a9e632",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29958,
+            "host_peak_used_mb": 1468,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 66906,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 27
+            },
+            "events_total": 33,
+            "events_truncated": 0,
+            "events_written": 33,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 154624,
+            "input_tokens": 168888,
+            "output_tokens": 16085,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 24,
+          "apply_status": "applied",
+          "attempt_id": "scikit-learn__scikit-learn-11040__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 34,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 22,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "sklearn/neighbors/base.py"
+            ],
+            "handoff_overlap_ratio": 0.222,
+            "implementer_reads": 9,
+            "implementer_reads_overlapping_planner": 2,
+            "reached_relevant_source": null,
+            "read_actions": 18,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.7,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 5262,
+            "final_sha256": "c664140ec50cc583e79e48d923e0b42d27585c23f7e7cde1b9b049dc345abd92",
+            "initial_bytes": 5262,
+            "initial_sha256": "c664140ec50cc583e79e48d923e0b42d27585c23f7e7cde1b9b049dc345abd92"
+          },
+          "patch_bytes": 1397,
+          "patch_sha256": "29c4b53005f5ff6ee8ae464dc18e953e668b8922df627d6ea3777c4300d2cad7",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29933,
+            "host_peak_used_mb": 1493,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 104550,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 24
+            },
+            "events_total": 30,
+            "events_truncated": 0,
+            "events_written": 30,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 122674,
+            "input_tokens": 138457,
+            "output_tokens": 25202,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 70,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "sklearn/neighbors/tests/test_neighbors.py::test_n_neighbors_datatype"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.0,
+          "disk_free_gb_start": 131.0,
+          "docker": "29.1.3",
+          "elapsed_s": 38.6,
+          "finished_at": "2026-12-02T06:19:54Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-11040:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-11040@sha256:cab6b76525c41a66adee15e6ff56e3af6c6ef89a1bfa90f3ae57e18ba503f4b7\"] sha256:cab6b76525c41a66adee15e6ff56e3af6c6ef89a1bfa90f3ae57e18ba503f4b7",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-11040:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "scikit-learn__scikit-learn-11040",
+          "items": {
+            "base_control": {
+              "elapsed_s": 18.5,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-scikit-learn__scikit-learn-11040-controls-84cc9b66-20261202t061915"
+            },
+            "gold_control": {
+              "elapsed_s": 18.8,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-scikit-learn__scikit-learn-11040-controls-84cc9b66-20261202t061915"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29789,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29962,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "scikit-learn__scikit-learn-11040-controls-84cc9b66-20261202t061915",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "scikit-learn__scikit-learn-11040",
+      "packet_sha256": "c664140ec50cc583e79e48d923e0b42d27585c23f7e7cde1b9b049dc345abd92",
+      "repo": "scikit-learn/scikit-learn",
+      "s": "5cf3fb70a1a476be79d262ce8bff4cee73b72401",
+      "status": "held_out",
+      "stratum": null,
+      "t": "96a02f3934952d486589dddd3f00b40d5a5ab5f2",
+      "timing_ms": {
+        "build_memory": 250,
+        "prepare_total": 1079,
+        "route_and_check_freshness": 423
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 30,
+          "apply_status": "not_run",
+          "attempt_id": "django__django-12589__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 25,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 62,
+            "supported_rejected": 0,
+            "suspect_claims": 47
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 25,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 4,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 11,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 27,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7897,
+            "final_sha256": "fcd78786e5334a88e28f0884e67eff73842e6d016a9a09e0a73c5bca831ac432",
+            "initial_bytes": 7052,
+            "initial_sha256": "d098f300fa643c186391aa05fa764c0c97d6655ef6891c3ec20b13630ce946d8"
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29933,
+            "host_peak_used_mb": 1493,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 74591,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 27
+            },
+            "events_total": 38,
+            "events_truncated": 0,
+            "events_written": 38,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 170752,
+            "input_tokens": 210469,
+            "output_tokens": 23151,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 30,
+          "apply_status": "not_run",
+          "attempt_id": "django__django-12589__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 28,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 5,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 18,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 30,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29958,
+            "host_peak_used_mb": 1468,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 75867,
+          "status": "action_limit",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 2,
+              "role_terminal": 2,
+              "tool_call": 30
+            },
+            "events_total": 36,
+            "events_truncated": 0,
+            "events_written": 36,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 125056,
+            "input_tokens": 176775,
+            "output_tokens": 18816,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 30,
+          "apply_status": "applied",
+          "attempt_id": "django__django-12589__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 62,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 28,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 8,
+            "edited_paths": [
+              "django/db/models/sql/query.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 14,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 28,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 20.3,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7052,
+            "final_sha256": "d098f300fa643c186391aa05fa764c0c97d6655ef6891c3ec20b13630ce946d8",
+            "initial_bytes": 7052,
+            "initial_sha256": "d098f300fa643c186391aa05fa764c0c97d6655ef6891c3ec20b13630ce946d8"
+          },
+          "patch_bytes": 1579,
+          "patch_sha256": "82d2b317416856c72c55bb81db6d48c6b7055f7915ec8884b008c0b7f36fa8fd",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29706,
+            "host_peak_used_mb": 1720,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 80324,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 30
+            },
+            "events_total": 35,
+            "events_truncated": 0,
+            "events_written": 35,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 166784,
+            "input_tokens": 206587,
+            "output_tokens": 20064,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 83,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "test_aggregation_subquery_annotation_values_collision (aggregation.tests.AggregateTestCase)"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.0,
+          "disk_free_gb_start": 131.1,
+          "docker": "29.1.3",
+          "elapsed_s": 41.3,
+          "finished_at": "2026-12-02T06:19:08Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.django_1776_django-12589:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.django_1776_django-12589@sha256:91c4b9e6b044f038a8f9969c95208bf03431a1ed61e5527bf08a40ee6b18bbe8\"] sha256:91c4b9e6b044f038a8f9969c95208bf03431a1ed61e5527bf08a40ee6b18bbe8",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.django_1776_django-12589:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "django__django-12589",
+          "items": {
+            "base_control": {
+              "elapsed_s": 19.7,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-django__django-12589-controls-84cc9b66-20261202t061826"
+            },
+            "gold_control": {
+              "elapsed_s": 20.3,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-django__django-12589-controls-84cc9b66-20261202t061826"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29774,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29791,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "django__django-12589-controls-84cc9b66-20261202t061826",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "django__django-12589",
+      "packet_sha256": "d098f300fa643c186391aa05fa764c0c97d6655ef6891c3ec20b13630ce946d8",
+      "repo": "django/django",
+      "s": "c574bec0929cd2527268c96a492d25223a9fd576",
+      "status": "held_out",
+      "stratum": null,
+      "t": "895f28f9cbed817c00ab68770433170d83132d90",
+      "timing_ms": {
+        "build_memory": 494,
+        "prepare_total": 3061,
+        "route_and_check_freshness": 1231
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 20,
+          "apply_status": "applied",
+          "attempt_id": "django__django-13757__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 5,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 58,
+            "supported_rejected": 0,
+            "suspect_claims": 43
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 17,
+            "planner_actions": 0
+          },
+          "exploration": {
+            "distinct_paths": 3,
+            "edited_paths": [
+              "django/db/models/fields/json.py"
+            ],
+            "handoff_overlap_ratio": 0.111,
+            "implementer_reads": 9,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 18,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 20.4,
+          "grading_status": "resolved",
+          "is_live": false,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8230,
+            "final_sha256": "8d8d7b593cbd9183acf036b2454f8b47fe540c5caa390b5c05563028ef0738fa",
+            "initial_bytes": 7437,
+            "initial_sha256": "1716562546715dab1a85c490af6bb2a668f7b195f9eba2a3325b76bd5c4edfa7"
+          },
+          "patch_bytes": 1543,
+          "patch_sha256": "e90fea4555a95c791b11495c944e2f68e9808a56a3db5c80e026e4cc1e5c2f1c",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29758,
+            "host_peak_used_mb": 1668,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 295457,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 1,
+              "tool_call": 19
+            },
+            "events_total": 28,
+            "events_truncated": 0,
+            "events_written": 28,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 126336,
+            "input_tokens": 137508,
+            "output_tokens": 28432,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 12,
+          "apply_status": "not_run",
+          "attempt_id": "django__django-13757__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 10,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 6,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 12,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "empty",
+          "grading_s": null,
+          "grading_status": "not_graded_empty_patch",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "no patch",
+            "ok": null
+          },
+          "outcome": "unresolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reason": "empty prediction: observed solver failure, not gradeable",
+          "resources": {
+            "host_min_available_mb": 29760,
+            "host_peak_used_mb": 1665,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 434088,
+          "status": "completed_empty",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 12
+            },
+            "events_total": 16,
+            "events_truncated": 0,
+            "events_written": 16,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 55881,
+            "input_tokens": 68032,
+            "output_tokens": 136171,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 16,
+          "apply_status": "applied",
+          "attempt_id": "django__django-13757__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 58,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 14,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 2,
+            "edited_paths": [
+              "django/db/models/fields/json.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 9,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 15,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 20.3,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7437,
+            "final_sha256": "1716562546715dab1a85c490af6bb2a668f7b195f9eba2a3325b76bd5c4edfa7",
+            "initial_bytes": 7437,
+            "initial_sha256": "1716562546715dab1a85c490af6bb2a668f7b195f9eba2a3325b76bd5c4edfa7"
+          },
+          "patch_bytes": 1442,
+          "patch_sha256": "1a98e36d5beb6ea6eab594c0075750f07458f24f60ebd46d96fddb779414d04a",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29838,
+            "host_peak_used_mb": 1588,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 47135,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 16
+            },
+            "events_total": 21,
+            "events_truncated": 0,
+            "events_written": 21,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 105984,
+            "input_tokens": 138427,
+            "output_tokens": 11801,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 97,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "test_isnull_key (model_fields.test_jsonfield.TestQuerying)"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.0,
+          "disk_free_gb_start": 131.0,
+          "docker": "29.1.3",
+          "elapsed_s": 41.6,
+          "finished_at": "2026-12-02T06:26:16Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.django_1776_django-13757:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.django_1776_django-13757@sha256:dd528b63c859179d98439027610c5c741dba0085c7dc2a9e79bd899afbe7ebef\"] sha256:dd528b63c859179d98439027610c5c741dba0085c7dc2a9e79bd899afbe7ebef",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.django_1776_django-13757:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "django__django-13757",
+          "items": {
+            "base_control": {
+              "elapsed_s": 20.0,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-django__django-13757-controls-84cc9b66-20261202t062535"
+            },
+            "gold_control": {
+              "elapsed_s": 20.4,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-django__django-13757-controls-84cc9b66-20261202t062535"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29826,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29787,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "django__django-13757-controls-84cc9b66-20261202t062535",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "django__django-13757",
+      "packet_sha256": "1716562546715dab1a85c490af6bb2a668f7b195f9eba2a3325b76bd5c4edfa7",
+      "repo": "django/django",
+      "s": "a8473b4d348776d823b7a83c1795279279cf3ab5",
+      "status": "held_out",
+      "stratum": null,
+      "t": "3f140dde51c0fe6c350acb7727bbe489a99f0632",
+      "timing_ms": {
+        "build_memory": 504,
+        "prepare_total": 3041,
+        "route_and_check_freshness": 1178
+      }
+    },
+    {
+      "arms": {
+        "selective_stale": {
+          "actions_used": 21,
+          "apply_status": "applied",
+          "attempt_id": "sphinx-doc__sphinx-8713__selective_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": 16,
+            "checks": 3,
+            "repairs": [],
+            "supported_exposed": 57,
+            "supported_rejected": 0,
+            "suspect_claims": 58
+          },
+          "counters": {
+            "checks": 3,
+            "implementer_actions": 16,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sphinx/ext/napoleon/docstring.py"
+            ],
+            "handoff_overlap_ratio": 0.0,
+            "implementer_reads": 5,
+            "implementer_reads_overlapping_planner": 0,
+            "reached_relevant_source": null,
+            "read_actions": 17,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.5,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 8979,
+            "final_sha256": "8d2a51999dd615d9dd49129716573d641cd3da86a693924a647c7339e706ae8b",
+            "initial_bytes": 7991,
+            "initial_sha256": "0732acb4854254947728fe6b5f729fb80b8656488b73f8ac7bb4be8c59ff9569"
+          },
+          "patch_bytes": 948,
+          "patch_sha256": "1a5c89100b4f7b663190377793aa33afc2d3a4725e5b2aa015335c7008909f2c",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29741,
+            "host_peak_used_mb": 1685,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 19920,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "check": 3,
+              "checks_skipped": 1,
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 18
+            },
+            "events_total": 27,
+            "events_truncated": 0,
+            "events_written": 27,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 96896,
+            "input_tokens": 116883,
+            "output_tokens": 3263,
+            "source": "provider_reported"
+          }
+        },
+        "source_only": {
+          "actions_used": 6,
+          "apply_status": "applied",
+          "attempt_id": "sphinx-doc__sphinx-8713__source_only__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": null,
+            "supported_rejected": null,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 4,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sphinx/ext/napoleon/docstring.py"
+            ],
+            "handoff_overlap_ratio": 0.5,
+            "implementer_reads": 2,
+            "implementer_reads_overlapping_planner": 1,
+            "reached_relevant_source": null,
+            "read_actions": 5,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.4,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 0,
+            "final_sha256": null,
+            "initial_bytes": 0,
+            "initial_sha256": null
+          },
+          "patch_bytes": 948,
+          "patch_sha256": "1a5c89100b4f7b663190377793aa33afc2d3a4725e5b2aa015335c7008909f2c",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29962,
+            "host_peak_used_mb": 1463,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 6085,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "handoff": 1,
+              "patch": 1,
+              "refused": 1,
+              "role_terminal": 2,
+              "tool_call": 6
+            },
+            "events_total": 11,
+            "events_truncated": 0,
+            "events_written": 11,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 10240,
+            "input_tokens": 16770,
+            "output_tokens": 1190,
+            "source": "provider_reported"
+          }
+        },
+        "static_stale": {
+          "actions_used": 17,
+          "apply_status": "applied",
+          "attempt_id": "sphinx-doc__sphinx-8713__static_stale__seed20261120__a01",
+          "backend": {
+            "agent": "toolloop-1",
+            "api_style": "openai",
+            "location": "hosted (OpenRouter)",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "name": "deepseek-v4.1-flash-openrouter-seed20261120",
+            "quantization": null,
+            "version": null
+          },
+          "checking": {
+            "check_ms": null,
+            "checks": 0,
+            "repairs": [],
+            "supported_exposed": 57,
+            "supported_rejected": 0,
+            "suspect_claims": null
+          },
+          "counters": {
+            "checks": 0,
+            "implementer_actions": 15,
+            "planner_actions": 2
+          },
+          "exploration": {
+            "distinct_paths": 1,
+            "edited_paths": [
+              "sphinx/ext/napoleon/docstring.py"
+            ],
+            "handoff_overlap_ratio": 0.5,
+            "implementer_reads": 6,
+            "implementer_reads_overlapping_planner": 3,
+            "reached_relevant_source": null,
+            "read_actions": 16,
+            "reads_until_first_relevant_source": null,
+            "relevance_annotation": "missing"
+          },
+          "generation_status": "patch",
+          "grading_s": 18.4,
+          "grading_status": "resolved",
+          "is_live": true,
+          "local_apply_check": {
+            "detail": "applies cleanly to a fresh pre-fix snapshot",
+            "ok": true
+          },
+          "outcome": "resolved",
+          "outdated_claims": {
+            "acted_upon": "needs human review of the trace",
+            "corrected": 0,
+            "eligible_contradicted": 0,
+            "exposed": 0,
+            "omitted_or_unresolved": 0,
+            "relevance_annotation": "missing",
+            "routed": 0
+          },
+          "packet": {
+            "final_bytes": 7991,
+            "final_sha256": "0732acb4854254947728fe6b5f729fb80b8656488b73f8ac7bb4be8c59ff9569",
+            "initial_bytes": 7991,
+            "initial_sha256": "0732acb4854254947728fe6b5f729fb80b8656488b73f8ac7bb4be8c59ff9569"
+          },
+          "patch_bytes": 948,
+          "patch_sha256": "1a5c89100b4f7b663190377793aa33afc2d3a4725e5b2aa015335c7008909f2c",
+          "reason": "official harness report",
+          "resources": {
+            "host_min_available_mb": 29960,
+            "host_peak_used_mb": 1466,
+            "process_peak_mb": null,
+            "process_peak_note": "unavailable: no per-process sampler in the standard library",
+            "remote_memory": null,
+            "vram_peak_used_mb": null
+          },
+          "solve_ms": 17999,
+          "status": "completed_patch",
+          "trace": {
+            "cap_bytes": 65536,
+            "counts": {
+              "claim_exposure": 1,
+              "handoff": 1,
+              "patch": 1,
+              "role_terminal": 2,
+              "tool_call": 17
+            },
+            "events_total": 22,
+            "events_truncated": 0,
+            "events_written": 22,
+            "ledger": "ledger.jsonl",
+            "truncated": false
+          },
+          "usage": {
+            "cache_read_tokens": 99968,
+            "input_tokens": 120358,
+            "output_tokens": 2947,
+            "source": "provider_reported"
+          }
+        }
+      },
+      "claims_not_supported_at_t": 73,
+      "controls": {
+        "base_control": {
+          "expected": "at least one FAIL_TO_PASS test runs and fails on the unmodified base",
+          "fail_to_pass_failed": [
+            "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_parameters_with_class_reference"
+          ],
+          "fail_to_pass_passed": [],
+          "grading_status": "unresolved",
+          "ok": true
+        },
+        "environment": {
+          "cpu_logical": 8,
+          "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+          "dataset_name": "SWE-bench/SWE-bench_Lite",
+          "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+          "disk_free_gb_end": 131.0,
+          "disk_free_gb_start": 131.0,
+          "docker": "29.1.3",
+          "elapsed_s": 37.7,
+          "finished_at": "2026-12-02T06:24:02Z",
+          "github_run": null,
+          "host": "iZ0xiidf1f00r7935t1zkgZ",
+          "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8713:latest",
+          "image_digest": "[\"swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8713@sha256:7ba9df7ec272f679584db9aede948951ff220b69c55076f0ca54e2777cd80f8e\"] sha256:7ba9df7ec272f679584db9aede948951ff220b69c55076f0ca54e2777cd80f8e",
+          "image_pull": "docker.io/swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8713:latest",
+          "image_pull_s": 0.2,
+          "instance_id": "sphinx-doc__sphinx-8713",
+          "items": {
+            "base_control": {
+              "elapsed_s": 18.0,
+              "error": null,
+              "resolved": false,
+              "run_id": "base-sphinx-doc__sphinx-8713-controls-84cc9b66-20261202t062325"
+            },
+            "gold_control": {
+              "elapsed_s": 18.5,
+              "error": null,
+              "resolved": true,
+              "run_id": "gold-sphinx-doc__sphinx-8713-controls-84cc9b66-20261202t062325"
+            }
+          },
+          "memory_mb_end": {
+            "MemAvailable": 29790,
+            "MemTotal": 31426
+          },
+          "memory_mb_start": {
+            "MemAvailable": 29974,
+            "MemTotal": 31426
+          },
+          "os": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+          "python": "3.10.12",
+          "request_id": "sphinx-doc__sphinx-8713-controls-84cc9b66-20261202t062325",
+          "runner": null,
+          "split": "test",
+          "swebench_install": [
+            "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+          ],
+          "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+          "swebench_version": "5.0.1"
+        },
+        "gold_control": {
+          "expected": "official grader marks the reference patch resolved",
+          "grading_status": "resolved",
+          "ok": true
+        },
+        "ok": true
+      },
+      "instance_id": "sphinx-doc__sphinx-8713",
+      "packet_sha256": "0732acb4854254947728fe6b5f729fb80b8656488b73f8ac7bb4be8c59ff9569",
+      "repo": "sphinx-doc/sphinx",
+      "s": "dc63eaf196d37c70410d37c3d28297fb513f7f6d",
+      "status": "held_out",
+      "stratum": null,
+      "t": "3ed7590ed411bd93b26098faab4f23619cdb2267",
+      "timing_ms": {
+        "build_memory": 261,
+        "prepare_total": 1251,
+        "route_and_check_freshness": 461
+      }
+    }
+  ],
+  "manifest_hash": "84cc9b6677c4a0c630b52986d9632de83f99563ec0bc196d9ac02746b31606e6",
+  "model_calls_made_by_this_report": 0,
+  "primary_paired_success": {
+    "both_resolved": 6,
+    "complete_pairs": 13,
+    "controls_not_established": 0,
+    "exact_sign_test_p": 0.5,
+    "held_out_issues": 13,
+    "issues": 13,
+    "missing": 0,
+    "neither_resolved": 5,
+    "paired_difference": -0.154,
+    "selective_only": 0,
+    "sensitivity_if_missing_all_favour_selective": -0.154,
+    "sensitivity_if_missing_all_favour_static": -0.154,
+    "static_only": 2
+  },
+  "study": {
+    "checker": {
+      "max_checks": 3,
+      "time_s": 45
+    },
+    "dataset": {
+      "name": "SWE-bench/SWE-bench_Lite",
+      "revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+      "split": "test"
+    },
+    "driver": {
+      "builder": "memory-builder-1",
+      "checker": "experimental-claim-checker-1",
+      "helper_sha256": "8524ac4a280b0b82ca2afe722321522c0ed3793dce6e462135a3dde0263432f5"
+    },
+    "evaluator": {
+      "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+      "swebench_version": "5.0.1"
+    },
+    "limits": {
+      "max_actions": 30,
+      "time_s": 900
+    },
+    "min_age_days": 180,
+    "packet": {
+      "doc_body_cap": 1500,
+      "max_bytes": 8000,
+      "max_docs": 5
+    },
+    "planner": {
+      "handoff_bytes": 600,
+      "max_actions": 2,
+      "time_s": 120
+    },
+    "seed": 20261120,
+    "shard": null
+  },
+  "unmeasured": [
+    "full current-source rebuild",
+    "released DocAgent review-and-sync workflow",
+    "fresh-memory arms",
+    "rebuild amortisation for H=1,5,20"
+  ]
+}

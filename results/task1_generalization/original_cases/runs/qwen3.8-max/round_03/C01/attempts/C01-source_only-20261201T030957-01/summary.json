@@ -1,0 +1,73 @@
+{
+  "actions": 3,
+  "arm": "source_only",
+  "artifact_bytes": 9075,
+  "attempt_id": "C01-source_only-20261201T030957-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "C01",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "The shared formatter is `_dump_date(d, delim)` in `werkzeug/http.py` (lines 686–700). Its docstring states it is \"Used for `http_date` and `cookie_date`\", and both public helpers delegate to it: `cookie_date(expires=None)` returns `_dump_date(expires, '-')` and `http_date(timestamp=None)` returns `_dump_date(timestamp, ' ')`. No code was modified.",
+  "finished_at": "2026-12-01T03:10:09Z",
+  "first_inspected_path": ".",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "answer names ['werkzeug/http.py']",
+    "first_inspected_is_owner": false,
+    "first_inspected_path": ".",
+    "kind": "localize",
+    "official": false,
+    "verdict": "pass"
+  },
+  "order": 3,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 11935,
+    "wall_ms": 12452
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 5340,
+    "output_tokens": 304,
+    "source": "provider_reported"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "arm": "blind",
+  "artifact_bytes": 12080,
+  "attempt_id": "P07-blind-20261201T071154-01",
+  "backend": {
+    "name": "task1-deepseek-v4-pro-seed-20261120"
+  },
+  "capabilities": {},
+  "case_id": "P07",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-01T07:15:28Z",
+  "first_inspected_path": "sympy/combinatorics/util.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 5,
+      "terminal_answer": 1
+    },
+    "events_total": 8,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 1,
+  "packet_final_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 213771
+  },
+  "usage": {}
+}

@@ -1,0 +1,75 @@
+{
+  "actions": 4,
+  "arm": "blind",
+  "artifact_bytes": 14000,
+  "attempt_id": "P02-blind-20261202T065439-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P02",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Added `masked_setting(name, value)` to `django/core/management/commands/diffsettings.py`.\n\nChange details:\n- Added a module-level import of `get_default_exception_reporter_filter` from `django.views.debug`.\n- Added the module-level function:\n\n```python\ndef masked_setting(name, value):\n    \"\"\"\n    Provide a masked value for a setting, blocking out sensitive values such\n    as API keys or passwords.\n    \"\"\"\n    reporter_filter = get_default_exception_reporter_filter()\n    return reporter_filter.cleanse_set…",
+  "finished_at": "2026-12-02T06:56:01Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "masking matches the debug page\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "424867ff8c5f9ac247cd4734a45bf90a86d88ee9b36ef808342f0d00110da423",
+  "packet_initial_sha256": "424867ff8c5f9ac247cd4734a45bf90a86d88ee9b36ef808342f0d00110da423",
+  "patch_bytes": 1085,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 51689,
+    "wall_ms": 65394
+  },
+  "usage": {
+    "cache_read_tokens": 5376,
+    "input_tokens": 13554,
+    "output_tokens": 1906,
+    "source": "provider_reported"
+  }
+}

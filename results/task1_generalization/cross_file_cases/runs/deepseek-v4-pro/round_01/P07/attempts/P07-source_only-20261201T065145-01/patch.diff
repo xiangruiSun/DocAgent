@@ -1,0 +1,36 @@
+diff --git a/sympy/combinatorics/util.py b/sympy/combinatorics/util.py
+index 79c3c70..b8bca2f 100644
+--- a/sympy/combinatorics/util.py
++++ b/sympy/combinatorics/util.py
+@@ -1,5 +1,6 @@
+ from sympy.combinatorics.permutations import Permutation, _af_invert, _af_rmul
+ from sympy.ntheory import isprime
++from sympy.utilities.iterables import rotations
+ 
+ rmul = Permutation.rmul
+ _af_new = Permutation._af_new
+@@ -11,6 +12,24 @@
+ ############################################
+ 
+ 
++def canonical_cycle(seq):
++    """Return the canonical rotation of a cyclic sequence.
++
++    The canonical rotation is the lexicographically smallest rotation of
++    ``seq`` (rotations only, no reflection). All items of ``seq`` are
++    assumed to be distinct.
++
++    Examples
++    ========
++
++    >>> from sympy.combinatorics.util import canonical_cycle
++    >>> canonical_cycle([3, 1, 2])
++    (1, 2, 3)
++
++    """
++    return tuple(min(rotations(seq)))
++
++
+ def _base_ordering(base, degree):
+     r"""
+     Order `\{0, 1, ..., n-1\}` so that base points come first and in order.

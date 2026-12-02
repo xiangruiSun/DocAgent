@@ -1,0 +1,72 @@
+{
+  "actions": 3,
+  "arm": "source_only",
+  "artifact_bytes": 10969,
+  "attempt_id": "P04-source_only-20261202T071142-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "name": "task1-deepseek-v4.1-flash-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P04",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "Add to `django/utils/numberformat.py`:\n\n```python\nfrom django.utils.formats import get_format_modules\n\n\ndef format_module_names(lang):\n    \"\"\"\n    Return the names of the format modules that apply to the given language\n    code, ordered from lowest lookup priority to highest.\n    \"\"\"\n    return [module.__name__ for module in reversed(get_format_modules(lang))]\n```\n\nThe behaviour is owned by the new module-level function `format_module_names` in `django/utils/numberformat.py`. It reuses the existing helpe…",
+  "finished_at": "2026-12-02T07:11:58Z",
+  "first_inspected_path": "django/utils/numberformat.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 3,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 3,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 4029,
+    "wall_ms": 16222
+  },
+  "usage": {
+    "cache_read_tokens": 1726,
+    "input_tokens": 6062,
+    "output_tokens": 673,
+    "source": "provider_reported"
+  }
+}

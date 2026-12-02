@@ -1,0 +1,21 @@
+diff --git a/django/core/management/commands/diffsettings.py b/django/core/management/commands/diffsettings.py
+index 54ec93c..b278352 100644
+--- a/django/core/management/commands/diffsettings.py
++++ b/django/core/management/commands/diffsettings.py
+@@ -6,6 +6,16 @@ def module_to_dict(module, omittable=lambda k: k.startswith('_') or not k.isuppe
+     return {k: repr(getattr(module, k)) for k in dir(module) if not omittable(k)}
+ 
+ 
++def masked_setting(name, value):
++    """
++    Return the value of a setting as it should be displayed to a user,
++    masking sensitive values (including inside nested dictionaries) using
++    the same cleansing logic as the debug error page.
++    """
++    from django.views.debug import SafeExceptionReporterFilter
++    return SafeExceptionReporterFilter().cleanse_setting(name, value)
++
++
+ class Command(BaseCommand):
+     help = """Displays differences between the current settings.py and Django's
+     default settings."""

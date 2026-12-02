@@ -1,0 +1,13 @@
+diff --git a/src/urllib3/util/retry.py b/src/urllib3/util/retry.py
+index 691f62c..766574b 100644
+--- a/src/urllib3/util/retry.py
++++ b/src/urllib3/util/retry.py
+@@ -180,7 +180,7 @@ class Retry:
+ 
+     #: Default methods to be used for ``allowed_methods``
+     DEFAULT_ALLOWED_METHODS = frozenset(
+-        ["HEAD", "GET", "PUT", "DELETE", "OPTIONS", "TRACE"]
++        ["HEAD", "GET"]
+     )
+ 
+     #: Default status codes to be used for ``status_forcelist``

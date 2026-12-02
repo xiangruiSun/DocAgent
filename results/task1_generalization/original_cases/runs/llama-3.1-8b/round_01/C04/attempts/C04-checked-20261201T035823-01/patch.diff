@@ -1,0 +1,11 @@
+diff --git a/src/sample/simple.py b/src/sample/simple.py
+index c929f88..dfbb1f2 100644
+--- a/src/sample/simple.py
++++ b/src/sample/simple.py
+@@ -1,2 +1,5 @@
+ def add_one(number):
+-    return number + 1
++    pass
++
++def add_two(number):
++    return number + 2

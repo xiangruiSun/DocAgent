@@ -1,0 +1,59 @@
+{
+  "actions": null,
+  "arm": "checked",
+  "artifact_bytes": 5199,
+  "attempt_id": "P07-checked-20261202T073745-01",
+  "backend": {
+    "name": "task1-deepseek-v4.1-flash-seed-20261120"
+  },
+  "capabilities": {},
+  "case_id": "P07",
+  "check": {
+    "evidence": "line 2403: def minlex(seq, directed=True, key=None)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T07:41:20Z",
+  "first_inspected_path": null,
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 5,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 1,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 2,
+  "packet_final_sha256": "ebe50b57a0a8a3a7153fa3b9a592a3029c3fde43bbbc0b01b2c5206db2921e9c",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 214841
+  },
+  "usage": {}
+}

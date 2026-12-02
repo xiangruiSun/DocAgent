@@ -1,0 +1,20 @@
+diff --git a/django/contrib/staticfiles/views.py b/django/contrib/staticfiles/views.py
+index 83d04d4..3dc37cc 100644
+--- a/django/contrib/staticfiles/views.py
++++ b/django/contrib/staticfiles/views.py
+@@ -10,6 +10,15 @@ from django.conf import settings
+ from django.contrib.staticfiles import finders
+ from django.http import Http404
+ from django.views import static
++from django.views.static import was_modified_since
++
++
++def client_copy_is_current(header, stat_result):
++    """
++    Return True if the client's cached copy matches the file described by
++    stat_result, based on the raw If-Modified-Since header.
++    """
++    return not was_modified_since(header, stat_result.st_mtime)
+ 
+ 
+ def serve(request, path, insecure=False, **kwargs):

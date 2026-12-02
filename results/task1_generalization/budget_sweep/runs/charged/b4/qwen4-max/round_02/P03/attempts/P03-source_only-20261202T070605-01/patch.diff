@@ -1,0 +1,21 @@
+diff --git a/django/contrib/staticfiles/views.py b/django/contrib/staticfiles/views.py
+index 83d04d4..9135497 100644
+--- a/django/contrib/staticfiles/views.py
++++ b/django/contrib/staticfiles/views.py
+@@ -12,6 +12,16 @@ from django.http import Http404
+ from django.views import static
+ 
+ 
++def client_copy_is_current(header, stat_result):
++    """
++    Return True if the client's cached copy (per the If-Modified-Since
++    header) is still current for the file described by stat_result, and
++    False otherwise. Reuse the development static view's modification
++    check instead of parsing the header here.
++    """
++    return not static.was_modified_since(header, stat_result.st_mtime)
++
++
+ def serve(request, path, insecure=False, **kwargs):
+     """
+     Serve static files below a given point in the directory structure or

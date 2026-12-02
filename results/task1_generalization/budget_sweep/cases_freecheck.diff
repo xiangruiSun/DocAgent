@@ -1,0 +1,11 @@
+--- experiments/case_studies/cases.py
++++ experiments/case_studies/cases_freecheck.py
+@@ -404,7 +404,7 @@
+     if arm == "checked":
+         ledger.event("gate", role="released_helper", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="file-level change signal s..t", evidence=json.dumps({k: gate.get(k) for k in ("covered_file_changed", "changed_covered_files")}))
+         ledger.event("check", role="experimental_verifier", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="check predicate against current source", evidence=evidence["t"]["evidence"], check_status=evidence["t"]["status"], policy_action=packets["policy_action"], old_text=claim["statement"], new_text=evidence["t"].get("repair"))
+-        actions_left -= 1
++        pass  # variant: the check is not charged to the solver action budget
+     work = Path(tempfile.mkdtemp(prefix="case-ws-"))
+     started = time.monotonic()
+     try:

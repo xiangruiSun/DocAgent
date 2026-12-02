@@ -1,0 +1,25 @@
+diff --git a/django/contrib/staticfiles/views.py b/django/contrib/staticfiles/views.py
+index 83d04d4..cd7a705 100644
+--- a/django/contrib/staticfiles/views.py
++++ b/django/contrib/staticfiles/views.py
+@@ -9,9 +9,20 @@ import posixpath
+ from django.conf import settings
+ from django.contrib.staticfiles import finders
+ from django.http import Http404
++from django.utils.http import was_modified_since
+ from django.views import static
+ 
+ 
++def client_copy_is_current(header, stat_result):
++    """
++    Return True if the client's cached copy of the file is still current,
++    based on the raw If-Modified-Since header value (or None) and the file's
++    os.stat_result-like object. Reuse the same modification check as the
++    development static-file view (django.views.static.serve).
++    """
++    return not was_modified_since(stat_result.st_mtime, header)
++
++
+ def serve(request, path, insecure=False, **kwargs):
+     """
+     Serve static files below a given point in the directory structure or

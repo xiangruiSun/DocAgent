@@ -1,0 +1,38 @@
+diff --git a/sympy/combinatorics/util.py b/sympy/combinatorics/util.py
+index 79c3c70..d916434 100644
+--- a/sympy/combinatorics/util.py
++++ b/sympy/combinatorics/util.py
+@@ -4,6 +4,33 @@
+ rmul = Permutation.rmul
+ _af_new = Permutation._af_new
+ 
++
++def canonical_cycle(seq):
++    """
++    Return the canonical rotation of a cyclic sequence as a tuple.
++
++    The canonical form is the lexicographically least rotation of
++    ``seq``; only rotations are considered, not reflections. The
++    caller guarantees that all items of ``seq`` are distinct.
++
++    Examples
++    ========
++
++    >>> from sympy.combinatorics.util import canonical_cycle
++    >>> canonical_cycle([3, 1, 2])
++    (1, 2, 3)
++    >>> canonical_cycle((2, 3, 1))
++    (1, 2, 3)
++    >>> canonical_cycle([])
++    ()
++
++    """
++    from sympy.utilities.iterables import least_rotation, rotate_left
++    seq = list(seq)
++    if not seq:
++        return ()
++    return tuple(rotate_left(seq, least_rotation(seq)))
++
+ ############################################
+ #
+ # Utilities for computational group theory

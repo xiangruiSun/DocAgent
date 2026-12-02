@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "arm": "checked",
+  "artifact_bytes": 15492,
+  "attempt_id": "P06-checked-20261202T100913-01",
+  "backend": {
+    "name": "task1-qwen3.8-max-seed-20261119"
+  },
+  "capabilities": {},
+  "case_id": "P06",
+  "check": {
+    "evidence": "line 202: def log_response(message, *args, response=None, request=None, logger=request_logger, level=None, exception=None)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T10:12:51Z",
+  "first_inspected_path": "django/views/defaults.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 6,
+      "terminal_answer": 1
+    },
+    "events_total": 11,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 6,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 1,
+  "packet_final_sha256": "a41bddd772a8642fe3ee92d859dc1722cb661b4f0884ccaaeb946d12858bdb44",
+  "packet_initial_sha256": "2fcbabface11e61312ca1eca9cf5af99b14b608d74e30f8429dfed79e561b209",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 217951
+  },
+  "usage": {}
+}

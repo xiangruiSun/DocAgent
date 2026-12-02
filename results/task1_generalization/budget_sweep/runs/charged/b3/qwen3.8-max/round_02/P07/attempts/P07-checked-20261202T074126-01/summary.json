@@ -1,0 +1,79 @@
+{
+  "actions": 2,
+  "arm": "checked",
+  "artifact_bytes": 11825,
+  "attempt_id": "P07-checked-20261202T074126-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P07",
+  "check": {
+    "evidence": "line 2403: def minlex(seq, directed=True, key=None)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Could not write the edit — the tool-action budget was exhausted after inspecting the sources (I confirmed `sympy/utilities/iterables.py:2403` defines `minlex(seq, directed=True, key=None)`, matching the stored note, and that `sympy/combinatorics/util.py` imports only `Permutation, _af_invert, _af_rmul` and `isprime` at the top).\n\nChange to apply (smallest edit, single file `sympy/combinatorics/util.py`):\n\nAdd a module-level function, e.g. right after the imports/`rmul`/`_af_new` block near the top of t…",
+  "finished_at": "2026-12-02T07:42:31Z",
+  "first_inspected_path": "sympy/combinatorics/util.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 2,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 3,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 2,
+  "packet_final_sha256": "ebe50b57a0a8a3a7153fa3b9a592a3029c3fde43bbbc0b01b2c5206db2921e9c",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 58596,
+    "wall_ms": 64053
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 3386,
+    "output_tokens": 2314,
+    "source": "provider_reported"
+  }
+}
