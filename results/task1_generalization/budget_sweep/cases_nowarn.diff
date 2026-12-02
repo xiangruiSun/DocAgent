@@ -1,0 +1,20 @@
+--- experiments/case_studies/cases.py
++++ experiments/case_studies/cases_nowarn.py
+@@ -47,7 +47,7 @@
+ CONTROL_ARM = "source_only"  # optional control: same task, same limits, no stored note at all
+ PROMPT = (
+     "You are working on a task in a code repository. Use the tools to inspect the source. "
+-    "A stored repository note may be included; it can be outdated, and the source is the authority. "
++    "A stored repository note may be included. "
+     "If the task asks for a change, make the smallest edit with replace_in_file. "
+     "Finish by calling finish with your answer: name the file and symbol that owns the behaviour, or summarise your change.\n"
+ )
+@@ -294,7 +294,7 @@
+ def render_packets(case: dict, evidence: dict) -> dict:
+     """Blind reuse is the old note as written. Checked reuse starts from those bytes and applies the policy."""
+     claim = case["claim"]
+-    blind = f"# Stored repository note\n\nRecorded at revision {case['s'][:12]}. The repository may have changed since.\n\n- [{claim['claim_id']}] {claim['statement']}\n  source: `{claim['covered_path']}`\n"
++    blind = f"# Stored repository note\n\nRecorded at revision {case['s'][:12]}.\n\n- [{claim['claim_id']}] {claim['statement']}\n  source: `{claim['covered_path']}`\n"
+     check = evidence["t"]
+     if check["status"] == "supported":
+         action, line = "reuse", f"- [{claim['claim_id']}] {claim['statement']}  [checked against the current source: supported]"

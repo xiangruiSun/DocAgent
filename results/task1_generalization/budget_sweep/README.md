@@ -70,6 +70,33 @@ Summed over budgets 1 to 4 (84 sessions per model and arm):
 So on these cases a checked note pays off only when the solver's budget is tight and the check is
 not taken from that budget.
 
+## Staleness warning on and off
+
+The solver prompt says the note "can be outdated, and the source is the authority", and the note
+header says "The repository may have changed since." A driver copy without these two sentences
+(`cases_nowarn.diff`) was run on the blind arm only, at 3, 4 and 8 actions.
+
+| Model | Max actions | Source only | Blind, with warning | Blind, no warning |
+|---|---|---|---|---|
+| `qwen4-max` | 3 | 8/21 | 3/21 | 3/21 |
+| `qwen4-max` | 4 | 18/21 | 15/21 | 15/21 |
+| `qwen4-max` | 8 | 20/20 | 21/21 | 21/21 |
+| `deepseek-v4.1-flash` | 3 | 6/21 | 4/21 | 4/21 |
+| `deepseek-v4.1-flash` | 4 | 7/21 | 10/21 | 9/21 |
+| `deepseek-v4.1-flash` | 8 | 17/21 | 17/21 | 14/21 |
+| `qwen3.8-max` | 3 | 0/21 | 0/21 | 0/21 |
+| `qwen3.8-max` | 4 | 5/21 | 3/21 | 2/21 |
+| `qwen3.8-max` | 8 | 13/20 | 16/20 | 18/21 |
+| `grok-4.7` | 3 | 0/21 | 0/21 | 0/21 |
+| `grok-4.7` | 4 | 7/21 | 2/21 | 3/21 |
+| `grok-4.7` | 8 | 10/21 | 10/21 | 5/21 |
+| Total | | 111/250 | 101/251 | 94/252 |
+
+Removing the warning changes little: 101 passes with it, 94 without. `qwen4-max` is identical in
+all three budgets. The only large cell difference is `grok-4.7` at 8 actions (10/21 to 5/21), and
+`qwen3.8-max` moves the other way. The warning sentences are therefore not what protects the
+capable models from the stale note at 8 actions.
+
 ## Limits
 
 - Seven researcher-authored cases; three rounds at temperature 0 are not independent samples. No
@@ -86,6 +113,7 @@ not taken from that budget.
 |---|---|
 | `sessions.csv` | One row per session, with `check_charged` and `max_actions`. |
 | `cases_freecheck.diff` | The one-line change that makes the check free. |
+| `sessions_nowarn.csv`, `cases_nowarn.diff`, `runs/nowarn/` | The no-warning blind sessions and the two-sentence change. |
 | `runs/{charged,free}/b<N>/<model>/round_0N/<case>/attempts/<id>/` | `summary.json`, `packet_final.md`, `patch.diff`. |
 
 ## Reproduce

@@ -1,0 +1,72 @@
+{
+  "actions": 3,
+  "arm": "blind",
+  "artifact_bytes": 13249,
+  "attempt_id": "P06-blind-20261202T150139-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P06",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Owner of the behaviour: `django/views/defaults.py` — the new module-level helper `log_handled_error(request, response, exc)` (it delegates to `django.utils.log.log_response`).\n\nI was unable to write the file (tool/action budget exhausted before an edit tool was available), so here is the exact minimal change required — nothing else in the repo needs to change:\n\n1. Add the import at the top of `django/views/defaults.py` (after the existing `django.template` import, keeping alphabetical-ish grouping):\n…",
+  "finished_at": "2026-12-02T15:02:53Z",
+  "first_inspected_path": "django/views/defaults.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 3,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 1,
+  "packet_final_sha256": "037f1dafa7e8f2a15c2844ce632900c4b835a0e032e9593d5b68194bebf723af",
+  "packet_initial_sha256": "037f1dafa7e8f2a15c2844ce632900c4b835a0e032e9593d5b68194bebf723af",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 65164,
+    "wall_ms": 72989
+  },
+  "usage": {
+    "cache_read_tokens": 8704,
+    "input_tokens": 15027,
+    "output_tokens": 1412,
+    "source": "provider_reported"
+  }
+}
