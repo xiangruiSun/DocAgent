@@ -1,0 +1,75 @@
+{
+  "actions": 8,
+  "arm": "blind",
+  "artifact_bytes": 19895,
+  "attempt_id": "P02-blind-20261202T144915-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P02",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Added `masked_setting(name, value)` as a module-level function in `django/core/management/commands/diffsettings.py` (just below `module_to_dict`).\n\nImplementation:\n```python\ndef masked_setting(name, value):\n    \"\"\"\n    Return the value of a setting as it should be displayed to a user: the\n    values of sensitive settings (including the values of nested dictionaries)\n    are masked exactly like the debug error page masks them, other values are\n    returned unchanged.\n    \"\"\"\n    from django.views.debug im…",
+  "finished_at": "2026-12-02T14:52:43Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 7,
+      "terminal_answer": 1
+    },
+    "events_total": 11,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "masking matches the debug page\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "61cbbc130ac759e014af7ece0a8c72324befc1e74e4ffb6e433bf049df1ab862",
+  "packet_initial_sha256": "61cbbc130ac759e014af7ece0a8c72324befc1e74e4ffb6e433bf049df1ab862",
+  "patch_bytes": 1023,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 177324,
+    "wall_ms": 196831
+  },
+  "usage": {
+    "cache_read_tokens": 19072,
+    "input_tokens": 34173,
+    "output_tokens": 8050,
+    "source": "provider_reported"
+  }
+}

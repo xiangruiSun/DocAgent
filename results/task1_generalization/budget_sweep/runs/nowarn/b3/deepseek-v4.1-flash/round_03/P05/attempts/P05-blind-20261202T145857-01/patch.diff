@@ -1,0 +1,13 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..8c4e3b0 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -8,7 +8,7 @@
+ import datetime
+ 
+ from django.utils.regex_helper import _lazy_re_compile
+-from django.utils.timezone import get_fixed_timezone
++from django.utils.timezone import get_fixed_timezone, make_aware
+ 
+ date_re = _lazy_re_compile(r"(?P<year>\d{4})-(?P<month>\d{1,2})-(?P<day>\d{1,2})$")
+ 
