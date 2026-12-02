@@ -1,0 +1,28 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..49ddc77 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -101,6 +101,23 @@ def parse_time(value):
+             return datetime.time(**kw)
+ 
+ 
++def parse_local_datetime(value, tz):
++    """
++    Parse a string and return an aware ``datetime.datetime``.
++
++    The string is parsed with ``parse_datetime()``; ``None`` is returned if it
++    isn't well formatted. A naive result is made aware in the ``tzinfo``
++    instance ``tz``. When the local wall-clock time is ambiguous because clocks
++    are set back, the later, standard-time occurrence is returned.
++    """
++    from django.utils.timezone import make_aware
++
++    result = parse_datetime(value)
++    if result is None or result.tzinfo is not None:
++        return result
++    return make_aware(result, tz, is_dst=False)
++
++
+ def parse_datetime(value):
+     """Parse a string and return a datetime.datetime.
+ 

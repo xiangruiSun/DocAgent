@@ -1,0 +1,37 @@
+diff --git a/django/utils/dateparse.py b/django/utils/dateparse.py
+index 08651f5..db4e576 100644
+--- a/django/utils/dateparse.py
++++ b/django/utils/dateparse.py
+@@ -8,7 +8,7 @@
+ import datetime
+ 
+ from django.utils.regex_helper import _lazy_re_compile
+-from django.utils.timezone import get_fixed_timezone
++from django.utils.timezone import get_fixed_timezone, is_naive, make_aware
+ 
+ date_re = _lazy_re_compile(r"(?P<year>\d{4})-(?P<month>\d{1,2})-(?P<day>\d{1,2})$")
+ 
+@@ -129,6 +129,23 @@ def parse_datetime(value):
+             return datetime.datetime(**kw, tzinfo=tzinfo)
+ 
+ 
++def parse_local_datetime(value, tz):
++    """Parse a string and return a datetime.datetime in the given time zone.
++
++    If the parsed datetime is naive, it is made aware in ``tz``. When the
++    local time is ambiguous (because clocks are set back), the later,
++    standard-time occurrence is returned (``fold=1``).
++
++    Return None if the input isn't well formatted.
++    """
++    parsed = parse_datetime(value)
++    if parsed is None:
++        return None
++    if is_naive(parsed):
++        parsed = make_aware(parsed.replace(fold=1), timezone=tz)
++    return parsed
++
++
+ def parse_duration(value):
+     """Parse a duration string and return a datetime.timedelta.
+ 

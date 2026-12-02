@@ -1,0 +1,25 @@
+diff --git a/src/urllib3/util/retry.py b/src/urllib3/util/retry.py
+index 691f62c..d77a65e 100644
+--- a/src/urllib3/util/retry.py
++++ b/src/urllib3/util/retry.py
+@@ -203,7 +203,7 @@ class Retry:
+         redirect: bool | int | None = None,
+         status: int | None = None,
+         other: int | None = None,
+-        allowed_methods: typing.Collection[str] | None = DEFAULT_ALLOWED_METHODS,
++        allowed_methods: typing.Collection[str] | None = None,
+         status_forcelist: typing.Collection[int] | None = None,
+         backoff_factor: float = 0,
+         backoff_max: float = DEFAULT_BACKOFF_MAX,
+@@ -376,7 +376,10 @@ class Retry:
+         """Checks if a given HTTP method should be retried upon, depending if
+         it is included in the allowed_methods
+         """
+-        if self.allowed_methods and method.upper() not in self.allowed_methods:
++        if self.allowed_methods is None:
++            # Default to only allowing GET and HEAD when no custom method set
++            return method.upper() in ("GET", "HEAD")
++        if method.upper() not in self.allowed_methods:
+             return False
+         return True
+ 

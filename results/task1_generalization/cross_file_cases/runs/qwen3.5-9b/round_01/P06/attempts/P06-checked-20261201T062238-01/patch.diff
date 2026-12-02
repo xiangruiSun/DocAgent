@@ -1,0 +1,33 @@
+diff --git a/django/views/defaults.py b/django/views/defaults.py
+index e3d2c3d..1c320c9 100644
+--- a/django/views/defaults.py
++++ b/django/views/defaults.py
+@@ -5,6 +5,7 @@ from django.http import (
+     HttpResponseServerError,
+ )
+ from django.template import Context, Engine, TemplateDoesNotExist, loader
++from django.utils.log import log_response
+ from django.views.decorators.csrf import requires_csrf_token
+ 
+ ERROR_404_TEMPLATE_NAME = '404.html'
+@@ -148,3 +149,20 @@ def permission_denied(request, exception, template_name=ERROR_403_TEMPLATE_NAME)
+     return HttpResponseForbidden(
+         template.render(request=request, context={'exception': str(exception)})
+     )
++
++
++def log_handled_error(request, response, exc):
++    """
++    Log a handled error with the response and exception.
++
++    This function records the response through the project's response-logging
++    helper in django.utils.log, using the message 'Handled error: %s' with
++    request.path as its argument, and attaches the exception exc so that its
++    traceback is part of the log record.
++    """
++    log_response(
++        'Handled error: %s', request.path,
++        response=response,
++        request=request,
++        exception=exc,
++    )

@@ -1,0 +1,50 @@
+diff --git a/sympy/combinatorics/util.py b/sympy/combinatorics/util.py
+index 79c3c70..4c5101b 100644
+--- a/sympy/combinatorics/util.py
++++ b/sympy/combinatorics/util.py
+@@ -535,3 +535,45 @@ def _strong_gens_from_distr(strong_gens_distr):
+             if gen not in result:
+                 result.append(gen)
+         return result
++
++
++def canonical_cycle(seq):
++    """
++    Return the canonical rotation of a cyclic sequence, as a tuple.
++
++    Only rotations of ``seq`` are considered (no reflection), so the
++    orientation of the cycle is preserved; the canonical form is the
++    lexicographically smallest rotation. It is the caller's responsibility
++    to guarantee that all the items of ``seq`` are distinct, which makes the
++    canonical rotation unique.
++
++    Parameters
++    ==========
++
++    ``seq`` : a cyclic sequence (e.g. a tuple or list of distinct items)
++
++    Returns
++    =======
++
++    A tuple with the items of ``seq`` rotated so that the lexicographically
++    smallest rotation comes first.
++
++    Examples
++    ========
++
++    >>> from sympy.combinatorics.util import canonical_cycle
++    >>> canonical_cycle((1, 2, 0))
++    (0, 1, 2)
++    >>> canonical_cycle([2, 0, 1])
++    (0, 1, 2)
++    >>> canonical_cycle((0, 2, 1))
++    (0, 2, 1)
++
++    See Also
++    ========
++
++    sympy.utilities.iterables.minlex
++
++    """
++    from sympy.utilities.iterables import minlex
++    return tuple(minlex(seq, directed=True))

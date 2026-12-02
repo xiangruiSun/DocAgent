@@ -1,0 +1,25 @@
+diff --git a/django/utils/numberformat.py b/django/utils/numberformat.py
+index 3bfdb2e..2991e9f 100644
+--- a/django/utils/numberformat.py
++++ b/django/utils/numberformat.py
+@@ -4,6 +4,20 @@ from django.conf import settings
+ from django.utils.safestring import mark_safe
+ 
+ 
++def format_module_names(lang):
++    """
++    Return a list of the ``__name__`` of each format module that applies to
++    the language code ``lang``, ordered from the lowest lookup priority to
++    the highest (i.e. the reverse of the order in which formats are looked
++    up).
++    """
++    # Imported here to avoid a circular import: django.utils.formats imports
++    # this module.
++    from django.utils.formats import get_format_modules
++
++    return [module.__name__ for module in reversed(get_format_modules(lang))]
++
++
+ def format(number, decimal_sep, decimal_pos=None, grouping=0, thousand_sep='',
+            force_grouping=False, use_l10n=None):
+     """

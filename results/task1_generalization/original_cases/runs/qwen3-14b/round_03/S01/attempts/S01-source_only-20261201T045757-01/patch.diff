@@ -1,0 +1,10 @@
+diff --git a/src/urllib3/util/retry.py b/src/urllib3/util/retry.py
+index 691f62c..68e53b1 100644
+--- a/src/urllib3/util/retry.py
++++ b/src/urllib3/util/retry.py
+@@ -526,4 +526,4 @@ class Retry:
+ 
+ 
+ # For backwards compatibility (equivalent to pre-v1.9):
+-Retry.DEFAULT = Retry(3)
++Retry.DEFAULT = Retry(3, allowed_methods=('GET', 'HEAD'))

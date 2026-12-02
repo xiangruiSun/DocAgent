@@ -1,0 +1,29 @@
+diff --git a/src/urllib3/util/retry.py b/src/urllib3/util/retry.py
+index 691f62c..27a630f 100644
+--- a/src/urllib3/util/retry.py
++++ b/src/urllib3/util/retry.py
+@@ -125,9 +125,10 @@ class Retry:
+     :param Collection allowed_methods:
+         Set of uppercased HTTP method verbs that we should retry on.
+ 
+-        By default, we only retry on methods which are considered to be
+-        idempotent (multiple requests with the same parameters end with the
+-        same state). See :attr:`Retry.DEFAULT_ALLOWED_METHODS`.
++        By default, we only retry on ``GET`` and ``HEAD``, which are
++        considered to be safe and idempotent (multiple requests with the same
++        parameters end with the same state).
++        See :attr:`Retry.DEFAULT_ALLOWED_METHODS`.
+ 
+         Set to a ``None`` value to retry on any verb.
+ 
+@@ -179,9 +180,7 @@ class Retry:
+     """
+ 
+     #: Default methods to be used for ``allowed_methods``
+-    DEFAULT_ALLOWED_METHODS = frozenset(
+-        ["HEAD", "GET", "PUT", "DELETE", "OPTIONS", "TRACE"]
+-    )
++    DEFAULT_ALLOWED_METHODS = frozenset(["GET", "HEAD"])
+ 
+     #: Default status codes to be used for ``status_forcelist``
+     RETRY_AFTER_STATUS_CODES = frozenset([413, 429, 503])

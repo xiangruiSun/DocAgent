@@ -1,0 +1,56 @@
+{
+  "actions": null,
+  "arm": "source_only",
+  "artifact_bytes": 9870,
+  "attempt_id": "P02-source_only-20261202T065339-01",
+  "backend": {
+    "name": "task1-deepseek-v4.1-flash-seed-20261119"
+  },
+  "capabilities": {},
+  "case_id": "P02",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T06:57:37Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 7,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "masking matches the debug page\n",
+    "verdict": "pass"
+  },
+  "order": 2,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 802,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 223145
+  },
+  "usage": {}
+}

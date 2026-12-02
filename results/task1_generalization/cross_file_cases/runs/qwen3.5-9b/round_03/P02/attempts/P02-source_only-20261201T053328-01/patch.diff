@@ -1,0 +1,52 @@
+diff --git a/django/core/management/commands/diffsettings.py b/django/core/management/commands/diffsettings.py
+index 54ec93c..761b6c0 100644
+--- a/django/core/management/commands/diffsettings.py
++++ b/django/core/management/commands/diffsettings.py
+@@ -1,6 +1,47 @@
++import re
+ from django.core.management.base import BaseCommand
+ 
+ 
++class CallableSettingWrapper:
++    """
++    Object to wrap callable appearing in settings.
++    * Not to call in the debug page (#21345).
++    * Not to break the debug page if the callable forbidding to set attributes
++      (#23070).
++    """
++    def __init__(self, callable_setting):
++        self._wrapped = callable_setting
++
++    def __repr__(self):
++        return repr(self._wrapped)
++
++
++def masked_setting(name, value):
++    """
++    Return the value as it should be shown to a user, with sensitive settings masked.
++    Values of sensitive settings are masked exactly as the debug error page masks them,
++    including inside nested dictionaries.
++    """
++    hidden_settings = re.compile(r'API|TOKEN|KEY|SECRET|PASS|SIGNATURE', flags=re.I)
++    cleansed_substitute = '********************'
++
++    try:
++        if hidden_settings.search(name):
++            cleansed = cleansed_substitute
++        elif isinstance(value, dict):
++            cleansed = {k: masked_setting(k, v) for k, v in value.items()}
++        else:
++            cleansed = value
++    except TypeError:
++        # If the name isn't regex-able, just return as-is.
++        cleansed = value
++
++    if callable(cleansed):
++        cleansed = CallableSettingWrapper(cleansed)
++
++    return cleansed
++
++
+ def module_to_dict(module, omittable=lambda k: k.startswith('_') or not k.isupper()):
+     """Convert a module namespace to a Python dictionary."""
+     return {k: repr(getattr(module, k)) for k in dir(module) if not omittable(k)}

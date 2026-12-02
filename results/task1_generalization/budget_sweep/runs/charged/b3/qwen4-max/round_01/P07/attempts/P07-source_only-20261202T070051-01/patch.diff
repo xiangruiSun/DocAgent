@@ -1,0 +1,39 @@
+diff --git a/sympy/combinatorics/util.py b/sympy/combinatorics/util.py
+index 79c3c70..01ee6a2 100644
+--- a/sympy/combinatorics/util.py
++++ b/sympy/combinatorics/util.py
+@@ -115,6 +115,34 @@ def _check_cycles_alt_sym(perm):
+     return False
+ 
+ 
++def canonical_cycle(seq):
++    """
++    Return the canonical rotation of a cyclic sequence as a tuple.
++
++    Explanation
++    ===========
++
++    All items of ``seq`` are assumed to be distinct, so the canonical
++    rotation is the one starting with the smallest item. Only rotations
++    are considered; the sequence is not reflected.
++
++    Examples
++    ========
++
++    >>> from sympy.combinatorics.util import canonical_cycle
++    >>> canonical_cycle([2, 3, 1])
++    (1, 2, 3)
++    >>> canonical_cycle((3, 1, 2))
++    (1, 2, 3)
++
++    """
++    from sympy.utilities.iterables import rotate_left
++    seq = tuple(seq)
++    if not seq:
++        return ()
++    return tuple(rotate_left(seq, seq.index(min(seq))))
++
++
+ def _distribute_gens_by_base(base, gens):
+     r"""
+     Distribute the group elements ``gens`` by membership in basic stabilizers.

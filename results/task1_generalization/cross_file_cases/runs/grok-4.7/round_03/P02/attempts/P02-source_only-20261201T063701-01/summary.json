@@ -1,0 +1,75 @@
+{
+  "actions": 7,
+  "arm": "source_only",
+  "artifact_bytes": 15924,
+  "attempt_id": "P02-source_only-20261201T063701-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "x-ai/grok-4.7",
+    "name": "task1-grok-4.7-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P02",
+  "check": null,
+  "exit_reason": "finished",
+  "final_answer": "Added module-level `masked_setting` in `django/core/management/commands/diffsettings.py`. It delegates to `SafeExceptionReporterFilter.cleanse_setting` so sensitive values (including nested dicts) are masked exactly as the debug error page masks them, and other values are returned unchanged. `django/views/debug.py` was not modified.",
+  "finished_at": "2026-12-01T06:37:42Z",
+  "first_inspected_path": "django/core/management/commands",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 6,
+      "terminal_answer": 1
+    },
+    "events_total": 10,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "masking matches the debug page\n",
+    "verdict": "pass"
+  },
+  "order": 2,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 815,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 25034,
+    "wall_ms": 32552
+  },
+  "usage": {
+    "cache_read_tokens": 12416,
+    "input_tokens": 21668,
+    "output_tokens": 2891,
+    "source": "provider_reported"
+  }
+}

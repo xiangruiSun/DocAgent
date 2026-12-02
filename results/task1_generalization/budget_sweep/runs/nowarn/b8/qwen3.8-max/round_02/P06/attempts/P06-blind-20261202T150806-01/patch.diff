@@ -1,0 +1,33 @@
+diff --git a/django/views/defaults.py b/django/views/defaults.py
+index e3d2c3d..89c5de9 100644
+--- a/django/views/defaults.py
++++ b/django/views/defaults.py
+@@ -5,6 +5,7 @@ from django.http import (
+     HttpResponseServerError,
+ )
+ from django.template import Context, Engine, TemplateDoesNotExist, loader
++from django.utils.log import log_response
+ from django.views.decorators.csrf import requires_csrf_token
+ 
+ ERROR_404_TEMPLATE_NAME = '404.html'
+@@ -24,6 +25,20 @@ ERROR_PAGE_TEMPLATE = """
+ """
+ 
+ 
++def log_handled_error(request, response, exc):
++    """
++    Log an error that was handled by an error view.
++
++    The response is logged with the request path and the exception, so that
++    its traceback is part of the log record.
++    """
++    log_response(
++        'Handled error: %s', request.path,
++        response=response,
++        exception=exc,
++    )
++
++
+ # These views can be called when CsrfViewMiddleware.process_view() not run,
+ # therefore need @requires_csrf_token in case the template needs
+ # {% csrf_token %}.

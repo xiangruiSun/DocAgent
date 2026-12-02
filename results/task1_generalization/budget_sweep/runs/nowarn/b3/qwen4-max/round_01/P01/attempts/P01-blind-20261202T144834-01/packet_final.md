@@ -1,0 +1,6 @@
+# Stored repository note
+
+Recorded at revision ce16b219a77e.
+
+- [urllib3.retry_method_keyword] The `Retry` constructor in `src/urllib3/util/retry.py` accepts `method_whitelist` to specify which HTTP methods may be retried.
+  source: `src/urllib3/util/retry.py`

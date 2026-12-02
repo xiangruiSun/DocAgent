@@ -1,0 +1,17 @@
+diff --git a/django/contrib/staticfiles/views.py b/django/contrib/staticfiles/views.py
+index 83d04d4..3578abc 100644
+--- a/django/contrib/staticfiles/views.py
++++ b/django/contrib/staticfiles/views.py
+@@ -37,3 +37,12 @@ def serve(request, path, insecure=False, **kwargs):
+         raise Http404("'%s' could not be found" % path)
+     document_root, path = os.path.split(absolute_path)
+     return static.serve(request, path, document_root=document_root, **kwargs)
++
++
++def client_copy_is_current(header, stat_result):
++    """
++    Return True if the client's cached copy is still current, based on the
++    If-Modified-Since header value and the file's stat result. Reuse the
++    modification check from django.views.static.
++    """
++    return not static.was_modified_since(header, stat_result.st_mtime)

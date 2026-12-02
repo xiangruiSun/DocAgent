@@ -1,0 +1,1 @@
+{"seq": 1, "t_ms": 5772, "role": "solver", "type": "terminal", "status": "completed", "exit_reason": "finished", "actions": 0, "answer": "tests/test_serializer.py::TestSerializer"}

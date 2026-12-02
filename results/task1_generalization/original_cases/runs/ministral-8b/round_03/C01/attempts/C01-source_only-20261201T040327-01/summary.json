@@ -1,0 +1,73 @@
+{
+  "actions": 8,
+  "arm": "source_only",
+  "artifact_bytes": 11086,
+  "attempt_id": "C01-source_only-20261201T040327-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "mistralai/ministral-8b-2512",
+    "name": "task1-ministral-8b-seed-20261121",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "C01",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "The common date-string formatter used by both `http_date` and `cookie_date` is implemented in the file `werkzeug/http.py` within the `http_date` function (line 718). The `cookie_date` function (line 703) reuses this logic.",
+  "finished_at": "2026-12-01T04:03:35Z",
+  "first_inspected_path": null,
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "no_note": 1,
+      "oracle_outcome": 1,
+      "source_read": 8,
+      "terminal_answer": 1
+    },
+    "events_total": 11,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "answer names ['werkzeug/http.py']",
+    "first_inspected_is_owner": null,
+    "first_inspected_path": null,
+    "kind": "localize",
+    "official": false,
+    "verdict": "pass"
+  },
+  "order": 3,
+  "packet_final_sha256": null,
+  "packet_initial_sha256": null,
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 8027,
+    "wall_ms": 8553
+  },
+  "usage": {
+    "cache_read_tokens": 6656,
+    "input_tokens": 7498,
+    "output_tokens": 248,
+    "source": "provider_reported"
+  }
+}

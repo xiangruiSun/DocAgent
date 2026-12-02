@@ -1,0 +1,14 @@
+diff --git a/src/werkzeug/sansio/utils.py b/src/werkzeug/sansio/utils.py
+index 05b7ebc..df362f9 100644
+--- a/src/werkzeug/sansio/utils.py
++++ b/src/werkzeug/sansio/utils.py
+@@ -19,6 +19,9 @@ def host_is_trusted(hostname: str, trusted_list: t.Iterable[str]) -> bool:
+     if isinstance(trusted_list, str):
+         trusted_list = [trusted_list]
+ 
++    if "*" in trusted_list:
++        return True
++
+     def _normalize(hostname: str) -> bytes:
+         if ":" in hostname:
+             hostname = hostname.rsplit(":", 1)[0]

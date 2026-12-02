@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "arm": "blind",
+  "artifact_bytes": 7993,
+  "attempt_id": "P04-blind-20261202T145516-01",
+  "backend": {
+    "name": "task1-deepseek-v4.1-flash-seed-20261121"
+  },
+  "capabilities": {},
+  "case_id": "P04",
+  "check": null,
+  "exit_reason": "killed_at_deadline",
+  "final_answer": "",
+  "finished_at": "2026-12-02T14:58:57Z",
+  "first_inspected_path": "django/utils/numberformat.py",
+  "is_live": false,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 3,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "budget_exhausted"
+  },
+  "order": 1,
+  "packet_final_sha256": "9d8e98a955a3266c2293fb5dcbd9fcca49498898c70cbac21e04c46899a9b17a",
+  "packet_initial_sha256": "9d8e98a955a3266c2293fb5dcbd9fcca49498898c70cbac21e04c46899a9b17a",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "budget_exhausted",
+  "timing": {
+    "agent_ms": null,
+    "wall_ms": 220962
+  },
+  "usage": {}
+}

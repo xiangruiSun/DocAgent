@@ -1,0 +1,16 @@
+task,repo,relevance
+django__django-12700,django/django,strong
+sympy__sympy-15011,sympy/sympy,strong
+scikit-learn__scikit-learn-14087,scikit-learn/scikit-learn,strong
+django__django-11422,django/django,strong
+astropy__astropy-14995,astropy/astropy,strong
+matplotlib__matplotlib-23913,matplotlib/matplotlib,strong
+psf__requests-2317,psf/requests,strong
+psf__requests-863,psf/requests,strong
+pytest-dev__pytest-5495,pytest-dev/pytest,strong
+sphinx-doc__sphinx-7686,sphinx-doc/sphinx,strong
+scikit-learn__scikit-learn-10949,scikit-learn/scikit-learn,strong
+scikit-learn__scikit-learn-11040,scikit-learn/scikit-learn,strong
+django__django-12589,django/django,strong
+django__django-13757,django/django,strong
+sphinx-doc__sphinx-8713,sphinx-doc/sphinx,strong

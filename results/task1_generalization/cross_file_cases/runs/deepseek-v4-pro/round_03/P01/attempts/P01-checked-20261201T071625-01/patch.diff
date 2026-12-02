@@ -1,0 +1,13 @@
+diff --git a/src/urllib3/connectionpool.py b/src/urllib3/connectionpool.py
+index 2479405..ba56b49 100644
+--- a/src/urllib3/connectionpool.py
++++ b/src/urllib3/connectionpool.py
+@@ -57,6 +57,8 @@ if typing.TYPE_CHECKING:
+ 
+     from ._base_connection import BaseHTTPConnection, BaseHTTPSConnection
+ 
++IDEMPOTENT_READ_RETRY = Retry(total=2, allowed_methods=["GET", "HEAD"])
++
+ log = logging.getLogger(__name__)
+ 
+ _TYPE_TIMEOUT = typing.Union[Timeout, float, _TYPE_DEFAULT, None]

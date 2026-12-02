@@ -1,0 +1,79 @@
+{
+  "actions": 1,
+  "arm": "checked",
+  "artifact_bytes": 10301,
+  "attempt_id": "P07-checked-20261202T071020-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "name": "task1-deepseek-v4.1-flash-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P07",
+  "check": {
+    "evidence": "line 2403: def minlex(seq, directed=True, key=None)",
+    "policy_action": "repair",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Add `canonical_cycle(seq)` to `sympy/combinatorics/util.py`. It returns the lexicographically smallest rotation as a tuple, using the existing `rotations` helper from `sympy.utilities.iterables`:\n\n```python\ndef canonical_cycle(seq):\n    from sympy.utilities.iterables import rotations\n    return min(tuple(r) for r in rotations(seq))\n```\n\nOwner: module-level function `canonical_cycle` in `sympy/combinatorics/util.py`. The rotation helper is `rotations(s, dir=1)` at `sympy/utilities/iterables.py:2648`. No o…",
+  "finished_at": "2026-12-02T07:10:33Z",
+  "first_inspected_path": null,
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 6,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 2,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 2,
+  "packet_final_sha256": "ebe50b57a0a8a3a7153fa3b9a592a3029c3fde43bbbc0b01b2c5206db2921e9c",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 7357,
+    "wall_ms": 13602
+  },
+  "usage": {
+    "cache_read_tokens": 1152,
+    "input_tokens": 1989,
+    "output_tokens": 1429,
+    "source": "provider_reported"
+  }
+}

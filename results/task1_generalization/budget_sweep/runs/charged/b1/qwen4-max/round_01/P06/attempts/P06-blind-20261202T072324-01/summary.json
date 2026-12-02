@@ -1,0 +1,72 @@
+{
+  "actions": 1,
+  "arm": "blind",
+  "artifact_bytes": 9197,
+  "attempt_id": "P06-blind-20261202T072324-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen4-max",
+    "name": "task1-qwen4-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P06",
+  "check": null,
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Change target: django/views/defaults.py — add module-level function log_handled_error(request, response, exc) that calls django.utils.log.log_response('Handled error: %s', request.path, response=response, request=request, exc_info=exc), plus the import `from django.utils.log import log_response`. The exc_info=exc argument attaches the exception/traceback to the log record per log_response's signature (message, *args, response=None, request=None, logger=request_logger, level=None, exc_info=None). No oth…",
+  "finished_at": "2026-12-02T07:23:50Z",
+  "first_inspected_path": "django/views/defaults.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "claim_exposure": 1,
+      "oracle_outcome": 1,
+      "source_read": 1,
+      "terminal_answer": 1
+    },
+    "events_total": 4,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 1,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 3,
+  "packet_final_sha256": "2fcbabface11e61312ca1eca9cf5af99b14b608d74e30f8429dfed79e561b209",
+  "packet_initial_sha256": "2fcbabface11e61312ca1eca9cf5af99b14b608d74e30f8429dfed79e561b209",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 10858,
+    "wall_ms": 25334
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 3199,
+    "output_tokens": 825,
+    "source": "provider_reported"
+  }
+}

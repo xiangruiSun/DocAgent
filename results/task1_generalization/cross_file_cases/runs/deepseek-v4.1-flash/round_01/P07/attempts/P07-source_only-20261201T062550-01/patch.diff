@@ -1,0 +1,37 @@
+diff --git a/sympy/combinatorics/util.py b/sympy/combinatorics/util.py
+index 79c3c70..bd1a6d7 100644
+--- a/sympy/combinatorics/util.py
++++ b/sympy/combinatorics/util.py
+@@ -1,5 +1,6 @@
+ from sympy.combinatorics.permutations import Permutation, _af_invert, _af_rmul
+ from sympy.ntheory import isprime
++from sympy.utilities.iterables import rotations
+ 
+ rmul = Permutation.rmul
+ _af_new = Permutation._af_new
+@@ -535,3 +536,25 @@ def _strong_gens_from_distr(strong_gens_distr):
+             if gen not in result:
+                 result.append(gen)
+         return result
++
++
++def canonical_cycle(seq):
++    """Return the canonical rotation of a cyclic sequence.
++
++    The canonical rotation is the lexicographically smallest rotation
++    of ``seq``. Only rotations are considered (no reflection). The
++    items of ``seq`` are assumed to be distinct.
++
++    Examples
++    ========
++
++    >>> from sympy.combinatorics.util import canonical_cycle
++    >>> canonical_cycle([3, 1, 2])
++    (1, 2, 3)
++    >>> canonical_cycle((2, 3, 1))
++    (1, 2, 3)
++    """
++    seq = list(seq)
++    if not seq:
++        return tuple(seq)
++    return min(tuple(r) for r in rotations(seq))
