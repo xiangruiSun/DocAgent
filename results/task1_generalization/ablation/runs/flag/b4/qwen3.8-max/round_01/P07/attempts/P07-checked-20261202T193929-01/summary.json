@@ -1,0 +1,79 @@
+{
+  "actions": 4,
+  "arm": "checked",
+  "artifact_bytes": 15867,
+  "attempt_id": "P07-checked-20261202T193929-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P07",
+  "check": {
+    "evidence": "line 2403: def minlex(seq, directed=True, key=None)",
+    "policy_action": "flag",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Status: I could not apply the edit — the tool budget was exhausted (the 4th action returned \"ACTION LIMIT REACHED\"), and no file-editing tool was available to me in this session. Nothing in the repository was modified.\n\nWhat I verified from the source (authoritative, and it contradicts the stored note):\n\n- The rotation helper is `minlex` in `sympy/utilities/iterables.py` (line 2403). Its current signature is `minlex(seq, directed=True, key=None)` — the recorded `is_set=`/`small=` parameters no longer…",
+  "finished_at": "2026-12-02T19:40:14Z",
+  "first_inspected_path": "sympy/combinatorics/util.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 4,
+      "terminal_answer": 1
+    },
+    "events_total": 9,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 1,
+  "packet_final_sha256": "6e1a8dd600814878090fc6a066dd8b970929e7ad1528731e1a6d9ff0f862bd9a",
+  "packet_initial_sha256": "da3b29c9304e4953d2e8ae682433eb85c244bbaa5c2f7bbc9535eecdf75c53b6",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 40185,
+    "wall_ms": 44245
+  },
+  "usage": {
+    "cache_read_tokens": 2048,
+    "input_tokens": 8570,
+    "output_tokens": 1596,
+    "source": "provider_reported"
+  }
+}

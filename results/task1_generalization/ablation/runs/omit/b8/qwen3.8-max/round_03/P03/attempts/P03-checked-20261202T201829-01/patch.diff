@@ -1,0 +1,22 @@
+diff --git a/django/contrib/staticfiles/views.py b/django/contrib/staticfiles/views.py
+index 83d04d4..9797046 100644
+--- a/django/contrib/staticfiles/views.py
++++ b/django/contrib/staticfiles/views.py
+@@ -37,3 +37,17 @@ def serve(request, path, insecure=False, **kwargs):
+         raise Http404("'%s' could not be found" % path)
+     document_root, path = os.path.split(absolute_path)
+     return static.serve(request, path, document_root=document_root, **kwargs)
++
++
++def client_copy_is_current(header, stat_result):
++    """
++    Is the client's cached copy of the file still current?
++
++    header
++      This is the raw value of the If-Modified-Since header, or None if the
++      client didn't send one.
++
++    stat_result
++      This is the ``os.stat_result`` of the file being served.
++    """
++    return not static.was_modified_since(header, stat_result.st_mtime)

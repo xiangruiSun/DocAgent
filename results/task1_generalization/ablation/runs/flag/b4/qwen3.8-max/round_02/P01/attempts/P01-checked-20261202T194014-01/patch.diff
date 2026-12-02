@@ -1,0 +1,15 @@
+diff --git a/src/urllib3/connectionpool.py b/src/urllib3/connectionpool.py
+index 2479405..c16b5e0 100644
+--- a/src/urllib3/connectionpool.py
++++ b/src/urllib3/connectionpool.py
+@@ -50,6 +50,10 @@ from .util.url import _normalize_host as normalize_host
+ from .util.url import parse_url
+ from .util.util import to_str
+ 
++#: Retry configuration used for idempotent read requests: allows 2 retries
++#: in total and only retries ``GET`` and ``HEAD`` requests.
++IDEMPOTENT_READ_RETRY = Retry(total=2, allowed_methods=frozenset(["GET", "HEAD"]))
++
+ if typing.TYPE_CHECKING:
+     import ssl
+ 

@@ -1,0 +1,79 @@
+{
+  "actions": 4,
+  "arm": "checked",
+  "artifact_bytes": 15570,
+  "attempt_id": "P04-checked-20261202T194503-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P04",
+  "check": {
+    "evidence": "line 89: def get_format_modules(lang=None)",
+    "policy_action": "verdict",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "I ran out of tool actions before I could write the edit, so here is the exact change to apply (only `django/utils/numberformat.py` is touched).\n\n**File:** `django/utils/numberformat.py`\n**Symbol to add:** module-level function `format_module_names(lang)`\n\nAppend after the existing `format()` helper:\n\n```python\ndef format_module_names(lang):\n    \"\"\"\n    Return the __name__ of each format module that applies to ``lang``,\n    ordered from lowest lookup priority to highest (i.e. the reverse of\n    the order …",
+  "finished_at": "2026-12-02T19:45:54Z",
+  "first_inspected_path": "django/utils/numberformat.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 4,
+      "terminal_answer": 1
+    },
+    "events_total": 9,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 1,
+  "packet_final_sha256": "65afa8a3c9431b182a1db64e25680f45d344d569109cd6ec243d7ab75aec364c",
+  "packet_initial_sha256": "010f5281a80edad2f558d2c9ef1c917a12065658c80e63f5aee2be4c7cb40be4",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 41159,
+    "wall_ms": 50746
+  },
+  "usage": {
+    "cache_read_tokens": 1024,
+    "input_tokens": 8300,
+    "output_tokens": 1573,
+    "source": "provider_reported"
+  }
+}

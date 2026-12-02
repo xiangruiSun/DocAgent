@@ -1,0 +1,82 @@
+{
+  "actions": 6,
+  "arm": "checked",
+  "artifact_bytes": 18101,
+  "attempt_id": "P05-checked-20261202T192304-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen4-max",
+    "name": "task1-qwen4-max-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P05",
+  "check": {
+    "evidence": "line 237: def make_aware(value, timezone=None)",
+    "policy_action": "omit",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished",
+  "final_answer": "Added `parse_local_datetime(value, tz)` to `django/utils/dateparse.py` (placed between `parse_datetime` and `parse_duration`). It parses via the existing `parse_datetime`, returning None if the string doesn't parse (including ValueError for well-formatted but invalid datetimes). If the result is naive, it sets `fold=1` and calls `django.utils.timezone.make_aware(dt, tz)` — with zoneinfo tzinfo objects, fold=1 selects the later, standard-time occurrence of an ambiguous wall-clock time during a fall-back…",
+  "finished_at": "2026-12-02T19:23:52Z",
+  "first_inspected_path": "django/utils/dateparse.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_edit": 2,
+      "source_read": 4,
+      "terminal_answer": 1
+    },
+    "events_total": 11,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "ambiguous time resolved to standard time\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "c411a13c1042972162dea5ac28f663084fefac6ed1079cdfe9734fbf143d1974",
+  "packet_initial_sha256": "97cf1c4250d3966c04362349af0008431603f06492210613ad252f4750d21c3f",
+  "patch_bytes": 1410,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 20352,
+    "wall_ms": 34423
+  },
+  "usage": {
+    "cache_read_tokens": 23552,
+    "input_tokens": 29813,
+    "output_tokens": 1404,
+    "source": "provider_reported"
+  }
+}

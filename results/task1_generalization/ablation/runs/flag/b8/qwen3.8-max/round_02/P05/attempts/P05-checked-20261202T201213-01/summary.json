@@ -1,0 +1,82 @@
+{
+  "actions": 8,
+  "arm": "checked",
+  "artifact_bytes": 20970,
+  "attempt_id": "P05-checked-20261202T201213-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P05",
+  "check": {
+    "evidence": "line 237: def make_aware(value, timezone=None)",
+    "policy_action": "flag",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "Added `parse_local_datetime(value, tz)` to `django/utils/dateparse.py` (the only file changed).\n\nImplementation:\n- Delegates parsing to the existing `parse_datetime(value)`; returns `None` when that yields `None`.\n- If the parsed datetime is naive (`django.utils.timezone.is_naive`), it is made aware in `tz` via `django.utils.timezone.make_aware`.\n- Ambiguity handling: the stored repository note is outdated — `make_aware` no longer accepts `is_dst` (Django now uses `zoneinfo`, and `make_aware` is just `…",
+  "finished_at": "2026-12-02T20:15:36Z",
+  "first_inspected_path": "django/utils/dateparse.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_edit": 3,
+      "source_read": 5,
+      "terminal_answer": 1
+    },
+    "events_total": 13,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "ambiguous time resolved to standard time\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "317dc0c83075a75b284a7caebfeb1f320b052cc0614e6488cd028515a2cf6f62",
+  "packet_initial_sha256": "97cf1c4250d3966c04362349af0008431603f06492210613ad252f4750d21c3f",
+  "patch_bytes": 1554,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 185347,
+    "wall_ms": 194145
+  },
+  "usage": {
+    "cache_read_tokens": 34432,
+    "input_tokens": 50790,
+    "output_tokens": 8966,
+    "source": "provider_reported"
+  }
+}

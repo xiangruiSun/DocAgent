@@ -1,0 +1,82 @@
+{
+  "actions": 7,
+  "arm": "checked",
+  "artifact_bytes": 19874,
+  "attempt_id": "P02-checked-20261202T195651-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen3.8-max-0902",
+    "name": "task1-qwen3.8-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P02",
+  "check": {
+    "evidence": "0 definitions of cleanse_setting in this file",
+    "policy_action": "omit",
+    "status": "unresolved",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished",
+  "final_answer": "Added `masked_setting(name, value)` as a module-level function in `django/core/management/commands/diffsettings.py` (placed right after `module_to_dict`).\n\nImplementation:\n```python\ndef masked_setting(name, value):\n    \"\"\"\n    Return the value of a setting as it should be displayed to a user: values\n    of sensitive settings (including sensitive keys of nested dictionaries) are\n    masked exactly as the debug error page masks them. Other values are\n    returned unchanged.\n    \"\"\"\n    from django.views.de…",
+  "finished_at": "2026-12-02T19:58:21Z",
+  "first_inspected_path": "django/core/management/commands/diffsettings.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_edit": 1,
+      "source_read": 6,
+      "terminal_answer": 1
+    },
+    "events_total": 12,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 8,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "oracle command exit code",
+    "exit_code": 0,
+    "kind": "patch",
+    "official": false,
+    "stderr": "",
+    "stdout": "masking matches the debug page\n",
+    "verdict": "pass"
+  },
+  "order": 1,
+  "packet_final_sha256": "ab1ef56a6e5b0564417caa9c1469364ac3315848a02aa756221cb8818621ae52",
+  "packet_initial_sha256": "424867ff8c5f9ac247cd4734a45bf90a86d88ee9b36ef808342f0d00110da423",
+  "patch_bytes": 1019,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 73525,
+    "wall_ms": 82308
+  },
+  "usage": {
+    "cache_read_tokens": 12672,
+    "input_tokens": 19733,
+    "output_tokens": 2913,
+    "source": "provider_reported"
+  }
+}
