@@ -1,0 +1,34 @@
+{
+  "controls": [],
+  "created_at": "2026-12-06T23:36:13Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "astropy__astropy-6938",
+  "manifest_hash": "c1b92cb8f1ac904f3811a8280f402a95c76046772902bc756f1548523eb12c47",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "static_stale",
+      "attempt_id": "astropy__astropy-6938__static_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/01-static_stale.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__static_stale",
+      "patch_sha256": "264061587008fbd533b1b6787a023f32ff2806ca610ba906abed27f64e3b98bb",
+      "run_id": "astropy__astropy-6938__static_stale__seed20261119__a01"
+    },
+    {
+      "arm": "adaptive_stale",
+      "attempt_id": "astropy__astropy-6938__adaptive_stale__seed20261119__a01",
+      "empty": false,
+      "file": "predictions/02-adaptive_stale.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__adaptive_stale",
+      "patch_sha256": "264061587008fbd533b1b6787a023f32ff2806ca610ba906abed27f64e3b98bb",
+      "run_id": "astropy__astropy-6938__adaptive_stale__seed20261119__a01"
+    }
+  ],
+  "request_id": "astropy__astropy-6938-ab12-c1b92cb8-20261206t233613",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
