@@ -1,0 +1,98 @@
+2026-12-06 23:38:41,695 - INFO - Creating container for matplotlib__matplotlib-18869...
+2026-12-06 23:38:50,377 - INFO - Container for matplotlib__matplotlib-18869 created: ecd5b1a7efd03d6807e6ed84b86305419c593685e0b27637c67455f1f2c5f167
+2026-12-06 23:38:50,454 - INFO - Container for matplotlib__matplotlib-18869 started: ecd5b1a7efd03d6807e6ed84b86305419c593685e0b27637c67455f1f2c5f167
+2026-12-06 23:38:50,454 - INFO - Intermediate patch for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/matplotlib__matplotlib-18869/patch.diff, now applying to container...
+2026-12-06 23:38:50,510 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:9: trailing whitespace.
+        
+/tmp/patch.diff:18: trailing whitespace.
+            
+Checking patch lib/matplotlib/__init__.py...
+warning: lib/matplotlib/__init__.py has type 100755, expected 100644
+Applied patch lib/matplotlib/__init__.py cleanly.
+warning: 2 lines add whitespace errors.
+
+2026-12-06 23:38:51,222 - INFO - Git diff before:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..214a5648f 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -147,6 +147,16 @@ def __getattr__(name):
+             )
+         else:  # Get the version from the _version.py setuptools_scm file.
+             __version__ = _version.version
++        
++        # Create version_info tuple for easy comparison
++        try:
++            # Convert version string to tuple for easy comparison
++            global version_info
++            version_info = tuple(int(x) for x in __version__.split('.') if x.isdigit())
++        except (ValueError, AttributeError):
++            # Fallback in case of unusual version format
++            version_info = tuple()
++            
+         return __version__
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+ 
+@@ -1407,6 +1417,14 @@ def _preprocess_data(func=None, *, replace_names=None, label_namer=None):
+     return inner
+ 
+ 
++# Add version_info for easy comparison
++try:
++    # Convert version string to tuple for easy comparison
++    version_info = tuple(int(x) for x in __version__.split('.') if x.isdigit())
++except (ValueError, AttributeError):
++    # Fallback in case of unusual version format
++    version_info = tuple()
++
+ _log.debug('interactive is %s', is_interactive())
+ _log.debug('platform is %s', sys.platform)
+ _log.debug('loaded modules: %s', list(sys.modules))
+2026-12-06 23:38:51,222 - INFO - Eval script for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/matplotlib__matplotlib-18869/eval.sh; copying to container...
+2026-12-06 23:38:54,657 - INFO - Test runtime: 3.41 seconds
+2026-12-06 23:38:54,658 - INFO - Test output for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/matplotlib__matplotlib-18869/test_output.txt
+2026-12-06 23:38:54,696 - INFO - Git diff after:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..214a5648f 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -147,6 +147,16 @@ def __getattr__(name):
+             )
+         else:  # Get the version from the _version.py setuptools_scm file.
+             __version__ = _version.version
++        
++        # Create version_info tuple for easy comparison
++        try:
++            # Convert version string to tuple for easy comparison
++            global version_info
++            version_info = tuple(int(x) for x in __version__.split('.') if x.isdigit())
++        except (ValueError, AttributeError):
++            # Fallback in case of unusual version format
++            version_info = tuple()
++            
+         return __version__
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+ 
+@@ -1407,6 +1417,14 @@ def _preprocess_data(func=None, *, replace_names=None, label_namer=None):
+     return inner
+ 
+ 
++# Add version_info for easy comparison
++try:
++    # Convert version string to tuple for easy comparison
++    version_info = tuple(int(x) for x in __version__.split('.') if x.isdigit())
++except (ValueError, AttributeError):
++    # Fallback in case of unusual version format
++    version_info = tuple()
++
+ _log.debug('interactive is %s', is_interactive())
+ _log.debug('platform is %s', sys.platform)
+ _log.debug('loaded modules: %s', list(sys.modules))
+2026-12-06 23:38:54,696 - INFO - Grading answer for matplotlib__matplotlib-18869...
+2026-12-06 23:38:54,791 - INFO - report: {'matplotlib__matplotlib-18869': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': False, 'resolved': False, 'infra_failure': False}}
+Result for matplotlib__matplotlib-18869: resolved: False
+2026-12-06 23:38:54,791 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01...
+2026-12-06 23:39:09,898 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01 stopped successfully.
+2026-12-06 23:39:09,898 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01...
+2026-12-06 23:39:09,921 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__static_stale__seed20261119__a01 removed successfully.

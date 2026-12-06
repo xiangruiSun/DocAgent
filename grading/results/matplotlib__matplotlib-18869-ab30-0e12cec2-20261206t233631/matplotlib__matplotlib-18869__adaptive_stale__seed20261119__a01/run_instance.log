@@ -1,0 +1,60 @@
+2026-12-06 23:39:10,382 - INFO - Creating container for matplotlib__matplotlib-18869...
+2026-12-06 23:39:10,402 - INFO - Container for matplotlib__matplotlib-18869 created: 0491899dd428fdebccc916add283ab32cf40f8bfb367912bf0bb77bff62d0c6c
+2026-12-06 23:39:10,477 - INFO - Container for matplotlib__matplotlib-18869 started: 0491899dd428fdebccc916add283ab32cf40f8bfb367912bf0bb77bff62d0c6c
+2026-12-06 23:39:10,477 - INFO - Intermediate patch for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01/qwen3-coder-30b__adaptive_stale/matplotlib__matplotlib-18869/patch.diff, now applying to container...
+2026-12-06 23:39:10,532 - INFO - >>>>> Applied Patch:
+/tmp/patch.diff:9: trailing whitespace.
+        
+/tmp/patch.diff:15: trailing whitespace.
+        
+Checking patch lib/matplotlib/__init__.py...
+warning: lib/matplotlib/__init__.py has type 100755, expected 100644
+Applied patch lib/matplotlib/__init__.py cleanly.
+warning: 2 lines add whitespace errors.
+
+2026-12-06 23:39:11,232 - INFO - Git diff before:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..5c647609d 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -147,6 +147,13 @@ def __getattr__(name):
+             )
+         else:  # Get the version from the _version.py setuptools_scm file.
+             __version__ = _version.version
++        
++        # Create version_info tuple for easy comparison
++        global version_info
++        import re
++        version_parts = re.split(r'[.-]', __version__)
++        version_info = tuple(int(x) for x in version_parts if x.isdigit())
++        
+         return __version__
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+2026-12-06 23:39:11,232 - INFO - Eval script for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01/qwen3-coder-30b__adaptive_stale/matplotlib__matplotlib-18869/eval.sh; copying to container...
+2026-12-06 23:39:18,403 - INFO - Test runtime: 7.14 seconds
+2026-12-06 23:39:18,404 - INFO - Test output for matplotlib__matplotlib-18869 written to logs/run_evaluation/matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01/qwen3-coder-30b__adaptive_stale/matplotlib__matplotlib-18869/test_output.txt
+2026-12-06 23:39:18,439 - INFO - Git diff after:
+diff --git a/lib/matplotlib/__init__.py b/lib/matplotlib/__init__.py
+index b657a35cf..5c647609d 100755
+--- a/lib/matplotlib/__init__.py
++++ b/lib/matplotlib/__init__.py
+@@ -147,6 +147,13 @@ def __getattr__(name):
+             )
+         else:  # Get the version from the _version.py setuptools_scm file.
+             __version__ = _version.version
++        
++        # Create version_info tuple for easy comparison
++        global version_info
++        import re
++        version_parts = re.split(r'[.-]', __version__)
++        version_info = tuple(int(x) for x in version_parts if x.isdigit())
++        
+         return __version__
+     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+2026-12-06 23:39:18,440 - INFO - Grading answer for matplotlib__matplotlib-18869...
+2026-12-06 23:39:18,442 - INFO - report: {'matplotlib__matplotlib-18869': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0-version_tuple0]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0rc2-version_tuple1]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.dev820+g6768ef8c4c-version_tuple2]', 'lib/matplotlib/tests/test_matplotlib.py::test_parse_to_version_info[3.5.0.post820+g6768ef8c4c-version_tuple3]']}, 'PASS_TO_PASS': {'success': ['lib/matplotlib/tests/test_matplotlib.py::test_importable_with_no_home', 'lib/matplotlib/tests/test_matplotlib.py::test_use_doc_standard_backends', 'lib/matplotlib/tests/test_matplotlib.py::test_importable_with__OO'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for matplotlib__matplotlib-18869: resolved: False
+2026-12-06 23:39:18,442 - INFO - Attempting to stop container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01...
+2026-12-06 23:39:33,591 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01 stopped successfully.
+2026-12-06 23:39:33,591 - INFO - Attempting to remove container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01...
+2026-12-06 23:39:33,662 - INFO - Container sweb.eval.matplotlib__matplotlib-18869.matplotlib__matplotlib-18869__adaptive_stale__seed20261119__a01 removed successfully.
