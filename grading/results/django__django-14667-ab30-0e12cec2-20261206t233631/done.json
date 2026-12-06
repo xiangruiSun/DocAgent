@@ -1,0 +1,50 @@
+{
+  "request_id": "django__django-14667-ab30-0e12cec2-20261206t233631",
+  "instance_id": "django__django-14667",
+  "host": "ip-10-0-128-75",
+  "os": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15701,
+    "MemAvailable": 14744
+  },
+  "disk_free_gb_start": 85.1,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000385",
+  "github_run": "47717251793",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-14667:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.django_1776_django-14667:latest",
+  "image_pull_s": 14.8,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.django_1776_django-14667@sha256:0f5936871cfbdb05a2ffc9bdacd9623d3e68f203c9be28afeab8c094277eb1a7\"] sha256:0f5936871cfbdb05a2ffc9bdacd9623d3e68f203c9be28afeab8c094277eb1a7",
+  "items": {
+    "django__django-14667__static_stale__seed20261119__a01": {
+      "run_id": "django__django-14667__static_stale__seed20261119__a01",
+      "elapsed_s": 28.0,
+      "error": null,
+      "resolved": false
+    },
+    "django__django-14667__adaptive_stale__seed20261119__a01": {
+      "run_id": "django__django-14667__adaptive_stale__seed20261119__a01",
+      "elapsed_s": 20.9,
+      "error": null,
+      "resolved": false
+    }
+  },
+  "elapsed_s": 64.8,
+  "memory_mb_end": {
+    "MemTotal": 15701,
+    "MemAvailable": 14540
+  },
+  "disk_free_gb_end": 81.1,
+  "finished_at": "2026-12-06T23:41:17Z"
+}
