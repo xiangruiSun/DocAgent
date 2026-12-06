@@ -1,0 +1,53 @@
+{
+  "name": "astropy__astropy-6938__adaptive_stale__seed20261119__a01",
+  "run_id": "astropy__astropy-6938__adaptive_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__adaptive_stale",
+  "arm": "adaptive_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data",
+          "astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_sample_file",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_image_create",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data_auto_rescale",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_uint16_data",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_groups_hdu_data",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_open_with_no_keywords",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_writeto_convenience",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_hdu_writeto",
+          "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_datasum_only",
+          "astropy/io/fits/tests/test_table.py::test_regression_scalar_indexing"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-06 23:37:49,192 - INFO - >>>>> Applied Patch:",
+    "2026-12-06 23:37:56,347 - INFO - Test runtime: 6.72 seconds"
+  ],
+  "elapsed_s": 23.2
+}
