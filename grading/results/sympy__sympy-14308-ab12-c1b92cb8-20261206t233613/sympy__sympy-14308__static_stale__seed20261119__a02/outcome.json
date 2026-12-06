@@ -1,0 +1,7 @@
+{
+  "name": "sympy__sympy-14308__static_stale__seed20261119__a02",
+  "run_id": "sympy__sympy-14308__static_stale__seed20261119__a02",
+  "skipped_empty": true,
+  "report": null,
+  "note": "the official harness does not run tests for an empty prediction; recorded as an observed solver failure"
+}
