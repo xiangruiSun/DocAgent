@@ -1,0 +1,48 @@
+{
+  "request_id": "scikit-learn__scikit-learn-10949-ab12-c1b92cb8-20261206t233613",
+  "instance_id": "scikit-learn__scikit-learn-10949",
+  "host": "runnervm5g69j",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "cpu_logical": 4,
+  "memory_mb_start": {
+    "MemTotal": 15983,
+    "MemAvailable": 14667
+  },
+  "disk_free_gb_start": 77.7,
+  "docker": "29.4.2",
+  "runner": "GitHub Actions 1000000381",
+  "github_run": "47717222715",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "swebench_revision_requested": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "swebench_version": "5.0.1",
+  "swebench_install": [
+    "swebench @ git+https://github.com/SWE-bench/SWE-bench@87ab1f6ced28f75ba73ca899dc759b019310944a"
+  ],
+  "dataset_file": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Lite/resolve/b0dde1093fe417d83b7184254edf8199c1f0dff5/data/test-00000-of-00001.parquet",
+  "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949:latest",
+  "image_pull": "docker.io/swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949:latest",
+  "image_pull_s": 21.1,
+  "image_digest": "[\"swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10949@sha256:e0cc1b968460023cfd99ab5f830f5bfa45444fab00d9e05b7ece491be0e0bd0e\"] sha256:e0cc1b968460023cfd99ab5f830f5bfa45444fab00d9e05b7ece491be0e0bd0e",
+  "items": {
+    "scikit-learn__scikit-learn-10949__static_stale__seed20261119__a01": {
+      "run_id": "scikit-learn__scikit-learn-10949__static_stale__seed20261119__a01",
+      "skipped_empty": true,
+      "resolved": false
+    },
+    "scikit-learn__scikit-learn-10949__adaptive_stale__seed20261119__a01": {
+      "run_id": "scikit-learn__scikit-learn-10949__adaptive_stale__seed20261119__a01",
+      "skipped_empty": true,
+      "resolved": false
+    }
+  },
+  "elapsed_s": 22.8,
+  "memory_mb_end": {
+    "MemTotal": 15983,
+    "MemAvailable": 14637
+  },
+  "disk_free_gb_end": 74.8,
+  "finished_at": "2026-12-06T23:40:23Z"
+}
