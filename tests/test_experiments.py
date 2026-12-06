@@ -163,6 +163,58 @@ class CheckerTest(unittest.TestCase):
         self.assertEqual(checker.check_claim(self.claims["m.f"], self.tree)["status"], "unresolved")
 
 
+class AdaptivePolicyTest(unittest.TestCase):
+    """The adaptive policy: verify everything, rank what changed by a fitted utility, keep the byte cap."""
+
+    def setUp(self) -> None:
+        from prlib import adaptive
+
+        self.adaptive = adaptive
+        self.temp = tempfile.TemporaryDirectory()
+        self.tree = Path(self.temp.name)
+        (self.tree / "m.py").write_text("LIMIT = 5\n\n\ndef f(a, b=1):\n    return a\n\n\ndef g(x):\n    return x\n", encoding="utf-8")
+        self.inventory = memory.build_claims(self.tree, "s" * 40)
+        self.claims = self.inventory["claims"]
+        lines = "\n".join(f"- [{c['claim_id']}] {c['text']}" for c in self.claims)
+        text = f"# Repository memory packet\n\nRecorded at revision ssssssssssss. The repository may have changed since.\n\n## 1. docs/memory/m.part01.md\n\nsource: `m.py`\n\n{lines}\n"
+        self.packet = {"text": text, "byte_cap": 8000, "documents": [{"covers": "m.py", "stale": True, "claim_ids": [c["claim_id"] for c in self.claims]}]}
+        (self.tree / "m.py").write_text("LIMIT = 7\n\n\ndef f(a, c=1):\n    return a\n", encoding="utf-8")
+
+    def tearDown(self) -> None:
+        self.temp.cleanup()
+
+    def rows(self, verification: dict) -> list[dict]:
+        return [{"bias": 1.0, "names_symbol": float(r["symbol"] == "m.f"), "names_module": 0.0, "names_path": 0.0, "router_selected": 1.0, "embedding_cosine": 0.5, "repairable": float(bool(r.get("repair_text")))} for r in verification["drifted"]]
+
+    def test_whole_memory_is_verified_and_nothing_false_is_shown(self) -> None:
+        verification = self.adaptive.verify_memory(self.claims, self.tree)
+        self.assertEqual(verification["counts"], {"supported": 0, "contradicted": 3, "unresolved": 0})
+        weights = {name: 0.0 for name in self.adaptive.FEATURES} | {"names_symbol": 4.0}
+        context = self.adaptive.build_context(self.packet, verification, self.rows(verification), weights, 8000)
+        self.assertLessEqual(context["bytes"], 8000)
+        self.assertEqual(context["digest"][0]["symbol"], "m.f")  # the claim the task names is ranked first
+        self.assertIn("m.f(a, c=1)", context["text"])
+        self.assertNotIn("m.f(a, b=1)`\n", context["text"].split("## 1.")[1])  # the stale line is gone from the packet body
+        self.assertIn("[omitted; read `m.py`]", context["text"])
+        self.assertEqual(len(context["decisions"]), 3)
+
+    def test_byte_cap_holds_when_the_digest_takes_room(self) -> None:
+        verification = self.adaptive.verify_memory(self.claims, self.tree)
+        weights = {name: 0.0 for name in self.adaptive.FEATURES}
+        context = self.adaptive.build_context(self.packet, verification, self.rows(verification), weights, 700)
+        self.assertLessEqual(context["bytes"], 700)
+
+    def test_fitted_utility_prefers_the_informative_feature(self) -> None:
+        rows, labels = [], []
+        for index in range(200):
+            named = float(index % 10 == 0)
+            rows.append({"bias": 1.0, "names_symbol": named, "names_module": 0.0, "names_path": 0.0, "router_selected": float(index % 2), "embedding_cosine": 0.4, "repairable": 1.0})
+            labels.append(int(named and index % 20 == 0))
+        weights = self.adaptive.fit_logistic(rows, labels)
+        self.assertGreater(weights["names_symbol"], 1.0)
+        self.assertGreater(self.adaptive.utility(weights, rows[0]), self.adaptive.utility(weights, rows[1]))
+
+
 class RoutingRepoTest(unittest.TestCase):
     def test_routing_works_through_an_aliased_temp_path(self) -> None:
         """macOS temp directories are symlinks; the released helper needs a resolved project root."""

@@ -197,6 +197,17 @@ def run_attempt(manifest: dict, manifest_hash: str, issue: dict, arm: str, backe
                 actions_left -= check_report["checks"]
                 final = check_report["text"].encode("utf-8")
                 write_json(attempt_dir / "checks.json", {k: v for k, v in check_report.items() if k != "text"})
+            elif arm == "adaptive_stale":
+                # Adaptive policy (prlib/adaptive.py): the whole memory was verified before the session and the
+                # context was assembled then, so nothing is charged to the action budget here.
+                adaptive_info = read_json(issue_dir / "adaptive.json")
+                final = (issue_dir / "adaptive_packet.md").read_bytes()
+                if sha256_bytes(final) != adaptive_info["sha256"]:
+                    raise BenchError("adaptive context does not match its recorded hash")
+                check_report = {"policy": adaptive_info["version"], "decisions": adaptive_info["decisions"], "digest": [item["claim_id"] for item in adaptive_info["digest"]], "skipped": [], "checks": 0,
+                                "verified_before_session": adaptive_info["verified_claims"], "drifted_claims": adaptive_info["drifted_claims"], "check_ms": adaptive_info["verify_ms"], "weights_sha256": adaptive_info["weights_sha256"], "checker": checker.CHECKER_VERSION}
+                ledger.event("adaptive_context", stage="verify", role="checker", observation=f"{adaptive_info['verified_claims']} claims verified before the session; {adaptive_info['drifted_claims']} no longer hold; {len(adaptive_info['digest'])} in the digest; {len(adaptive_info['decisions'])} corrected in the packet", packet_sha256=adaptive_info["sha256"])
+                write_json(attempt_dir / "checks.json", check_report)
             write_atomic(attempt_dir / "packet_final.md", final)
             packet_info.update(final_sha256=sha256_bytes(final), final_bytes=len(final))
             context_paths = [str(attempt_dir / "packet_final.md")]
