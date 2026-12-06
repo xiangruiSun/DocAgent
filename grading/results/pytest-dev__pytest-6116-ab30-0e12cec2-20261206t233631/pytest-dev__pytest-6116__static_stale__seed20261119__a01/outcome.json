@@ -1,0 +1,20 @@
+{
+  "name": "pytest-dev__pytest-6116__static_stale__seed20261119__a01",
+  "run_id": "pytest-dev__pytest-6116__static_stale__seed20261119__a01",
+  "model_name_or_path": "qwen3-coder-30b__static_stale",
+  "arm": "static_stale",
+  "mode": "harness main(predictions_path=<attempt>.jsonl)",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": false,
+    "resolved": false,
+    "infra_failure": false
+  },
+  "has_test_output": true,
+  "apply_lines": [
+    "2026-12-06 23:48:09,064 - INFO - >>>>> Applied Patch:",
+    "2026-12-06 23:48:12,426 - INFO - Test runtime: 3.27 seconds"
+  ],
+  "elapsed_s": 23.7
+}

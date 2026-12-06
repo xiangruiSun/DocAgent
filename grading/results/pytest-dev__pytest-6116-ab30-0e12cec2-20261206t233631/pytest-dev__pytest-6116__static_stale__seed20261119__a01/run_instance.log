@@ -1,0 +1,45 @@
+2026-12-06 23:48:04,275 - INFO - Creating container for pytest-dev__pytest-6116...
+2026-12-06 23:48:08,927 - INFO - Container for pytest-dev__pytest-6116 created: e9eec84dae1adf2ad1e2eb29330f7529dfec6a4252cf2f0d6702fad64ec64f9c
+2026-12-06 23:48:08,999 - INFO - Container for pytest-dev__pytest-6116 started: e9eec84dae1adf2ad1e2eb29330f7529dfec6a4252cf2f0d6702fad64ec64f9c
+2026-12-06 23:48:08,999 - INFO - Intermediate patch for pytest-dev__pytest-6116 written to logs/run_evaluation/pytest-dev__pytest-6116__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-6116/patch.diff, now applying to container...
+2026-12-06 23:48:09,064 - INFO - >>>>> Applied Patch:
+Checking patch src/_pytest/main.py...
+warning: src/_pytest/main.py has type 100755, expected 100644
+Applied patch src/_pytest/main.py cleanly.
+
+2026-12-06 23:48:09,127 - INFO - Git diff before:
+diff --git a/src/_pytest/main.py b/src/_pytest/main.py
+index 843c5b5f7..d7fba5a72 100755
+--- a/src/_pytest/main.py
++++ b/src/_pytest/main.py
+@@ -107,6 +107,7 @@ def pytest_addoption(parser):
+ 
+     group = parser.getgroup("collect", "collection")
+     group.addoption(
++        "-l",
+         "--collectonly",
+         "--collect-only",
+         action="store_true",
+2026-12-06 23:48:09,127 - INFO - Eval script for pytest-dev__pytest-6116 written to logs/run_evaluation/pytest-dev__pytest-6116__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-6116/eval.sh; copying to container...
+2026-12-06 23:48:12,426 - INFO - Test runtime: 3.27 seconds
+2026-12-06 23:48:12,426 - INFO - Test output for pytest-dev__pytest-6116 written to logs/run_evaluation/pytest-dev__pytest-6116__static_stale__seed20261119__a01/qwen3-coder-30b__static_stale/pytest-dev__pytest-6116/test_output.txt
+2026-12-06 23:48:12,458 - INFO - Git diff after:
+diff --git a/src/_pytest/main.py b/src/_pytest/main.py
+index 843c5b5f7..d7fba5a72 100755
+--- a/src/_pytest/main.py
++++ b/src/_pytest/main.py
+@@ -107,6 +107,7 @@ def pytest_addoption(parser):
+ 
+     group = parser.getgroup("collect", "collection")
+     group.addoption(
++        "-l",
+         "--collectonly",
+         "--collect-only",
+         action="store_true",
+2026-12-06 23:48:12,459 - INFO - Grading answer for pytest-dev__pytest-6116...
+2026-12-06 23:48:12,471 - INFO - report: {'pytest-dev__pytest-6116': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': False, 'resolved': False, 'infra_failure': False}}
+Result for pytest-dev__pytest-6116: resolved: False
+2026-12-06 23:48:12,471 - INFO - Attempting to stop container sweb.eval.pytest-dev__pytest-6116.pytest-dev__pytest-6116__static_stale__seed20261119__a01...
+2026-12-06 23:48:27,543 - INFO - Container sweb.eval.pytest-dev__pytest-6116.pytest-dev__pytest-6116__static_stale__seed20261119__a01 stopped successfully.
+2026-12-06 23:48:27,544 - INFO - Attempting to remove container sweb.eval.pytest-dev__pytest-6116.pytest-dev__pytest-6116__static_stale__seed20261119__a01...
+2026-12-06 23:48:27,559 - INFO - Container sweb.eval.pytest-dev__pytest-6116.pytest-dev__pytest-6116__static_stale__seed20261119__a01 removed successfully.
