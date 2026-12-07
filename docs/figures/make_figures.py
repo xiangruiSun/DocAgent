@@ -268,8 +268,8 @@ S01 = {
     "columns": [{"header": "Agent sees", "x": 168, "w": 140}, {"header": "Agent writes", "x": 329, "w": 140}, {"header": "Code runs?", "x": 490, "w": 80}],
     "check_header": "Tests",
     "rows": [
-        {"label": "Source only", "tone": "gray", "cells": [NO_NOTE, red("method_whitelist="), red("TypeError")], "result": ("fail", "0/3")},
-        {"label": "Blind reuse", "tone": "gray", "cells": [red("method_whitelist"), red("method_whitelist="), red("TypeError")], "result": ("fail", "0/3")},
+        {"label": "No memory", "tone": "gray", "cells": [NO_NOTE, red("method_whitelist="), red("TypeError")], "result": ("fail", "0/3")},
+        {"label": "Unverified", "sub": "memory", "tone": "gray", "cells": [red("method_whitelist"), red("method_whitelist="), red("TypeError")], "result": ("fail", "0/3")},
         {"label": "DocAgent", "sub": "check + repair", "tone": "teal", "cells": [{"kind": "repair", "old": "method_whitelist", "new": "allowed_methods"}, teal("allowed_methods="), teal("runs", cls="th", mono=False)], "result": ("pass", "3/3")},
     ],
     "takeaway": "Both baselines wrote code that crashes; only the repaired note ran",
@@ -284,8 +284,8 @@ C03 = {
     "columns": [{"header": "Agent sees", "x": 168, "w": 140}, {"header": "Agent answers", "x": 329, "w": 150}, {"header": "Searches", "x": 495, "w": 64}],
     "check_header": "Check",
     "rows": [
-        {"label": "Source only", "tone": "gray", "cells": [NO_NOTE, {"kind": "empty", "text": "not run yet"}, {"kind": "blank"}], "result": ("na", "n/a")},
-        {"label": "Blind reuse", "tone": "gray", "cells": [red("test_serializer.py"), red("test_serializer.py"), {"kind": "dots", "n": 0, "of": 2}], "result": ("fail", "0/3")},
+        {"label": "No memory", "tone": "gray", "cells": [NO_NOTE, {"kind": "empty", "text": "not run yet"}, {"kind": "blank"}], "result": ("na", "n/a")},
+        {"label": "Unverified", "sub": "memory", "tone": "gray", "cells": [red("test_serializer.py"), red("test_serializer.py"), {"kind": "dots", "n": 0, "of": 2}], "result": ("fail", "0/3")},
         {"label": "DocAgent", "sub": "check + omit", "tone": "teal", "cells": [{"kind": "repair", "old": "test_serializer.py", "new": "withheld", "mono": False}, teal("test_itsdangerous/…"), {"kind": "dots", "n": 2, "of": 2}], "result": ("pass", "3/3")},
     ],
     "takeaway": "With the stale path withheld, the agent searched and found the new one",
@@ -300,8 +300,8 @@ S02 = {
     "columns": [{"header": "Agent sees", "x": 168, "w": 120}, {"header": "Answers", "x": 309, "w": 100}, {"header": "Cost (input tokens)", "x": 425, "w": 140, "anchor": "start"}],
     "check_header": "Check",
     "rows": [
-        {"label": "Source only", "tone": "gray", "cells": [NO_NOTE, teal("600000", cls="th"), {"kind": "bar", "value": 1760, "max": 1760, "label": "1,760", "sub": "2 source reads"}], "result": ("pass", "3/3")},
-        {"label": "Blind reuse", "tone": "gray", "cells": [red("260000"), {"kind": "pill", "tone": "red", "text": "260000", "cls": "th"}, {"kind": "bar", "value": 623, "max": 1760, "label": "623", "sub": "0 source reads"}], "result": ("fail", "0/3")},
+        {"label": "No memory", "tone": "gray", "cells": [NO_NOTE, teal("600000", cls="th"), {"kind": "bar", "value": 1760, "max": 1760, "label": "1,760", "sub": "2 source reads"}], "result": ("pass", "3/3")},
+        {"label": "Unverified", "sub": "memory", "tone": "gray", "cells": [red("260000"), {"kind": "pill", "tone": "red", "text": "260000", "cls": "th"}, {"kind": "bar", "value": 623, "max": 1760, "label": "623", "sub": "0 source reads"}], "result": ("fail", "0/3")},
         {"label": "DocAgent", "sub": "check + repair", "tone": "teal", "cells": [{"kind": "repair", "old": "260000", "new": "600000"}, teal("600000", cls="th"), {"kind": "bar", "value": 609, "max": 1760, "label": "609", "sub": "0 source reads"}], "result": ("pass", "3/3")},
     ],
     "takeaway": "Same right answer as reading the source, at about a third of the tokens",

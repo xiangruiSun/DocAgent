@@ -18,8 +18,9 @@ S.small  = 7;
 S.tiny   = 6.5;
 S.width  = 5.5;                      % text width of the paper, inches
 S.source = [0.42 0.45 0.50];         % no stored note
-S.stale  = [0.84 0.37 0.00];         % stale note as written
-S.check  = [0.00 0.45 0.70];         % checked note
+S.stale  = [0.84 0.37 0.00];         % unverified memory
+S.check  = [0.00 0.45 0.70];         % DocAgent, fixed policy
+S.full   = [0.42 0.31 0.64];         % DocAgent, full method
 S.arms   = [S.source; S.stale; S.check];
 S.ink    = [0.15 0.15 0.15];
 S.mute   = [0.45 0.45 0.45];
@@ -41,16 +42,19 @@ cases = ["C01", "C02", "C03", "C04", "S01", "S02", "S03"];
 kinds = {'moved implementation', 'changed signature', 'moved test file', 'harmless edit', ...
          'changed signature', 'changed default value', 'moved implementation'};
 acts  = {'withheld', 'repaired', 'withheld', 'kept', 'repaired', 'repaired', 'repaired'};
-carms = ["source_only", "blind", "checked"];
-heads = {'No note', 'Stale note', 'Checked note'};
+carms = ["source_only", "blind", "checked", "adaptive"];
+heads = {'No memory', 'Unverified memory', 'DocAgent (fixed)', 'DocAgent (full)'};
+ccol  = [S.source; S.stale; S.check; S.full];
+na    = numel(carms);
 
-fig = newfig(S.width, 2.45);
-ax = axes(fig, 'Units', 'normalized', 'Position', [0.235 0.03 0.30 0.76]); hold(ax, 'on');
-tot = zeros(1, 3); totn = zeros(1, 3);
+fig = newfig(S.width, 2.08);
+ax = axes(fig, 'Units', 'normalized', 'Position', [0.247 0.035 0.345 0.745]); hold(ax, 'on');
+tot = zeros(1, na); totn = zeros(1, na);
 for r = 1:7
-    for a = 1:3
+    for a = 1:na
         row = C(C.case_id == cases(r) & C.arm == carms(a), :);
-        n = row.sessions; p = row.passes;
+        n = 0; p = 0;
+        if ~isempty(row), n = row.sessions; p = row.passes; end
         if n == 0
             face = S.noneF; ink = S.mute; label = 'not run';
         else
@@ -68,51 +72,53 @@ for r = 1:7
             text(ax, a - 0.5, r - 0.5, label, 'HorizontalAlignment', 'center', 'Color', ink, 'FontWeight', 'bold');
         end
     end
-    text(ax, -0.08, r - 0.5, sprintf('%s  %s', cases(r), kinds{r}), 'HorizontalAlignment', 'right', 'FontSize', S.small);
-    text(ax, 3.10, r - 0.5, acts{r}, 'HorizontalAlignment', 'left', 'FontSize', S.small, 'Color', S.mute);
+    text(ax, -0.10, r - 0.5, sprintf('%s  %s', cases(r), kinds{r}), 'HorizontalAlignment', 'right', 'FontSize', S.small);
+    text(ax, na + 0.12, r - 0.5, acts{r}, 'HorizontalAlignment', 'left', 'FontSize', S.small, 'Color', S.mute);
 end
-for a = 1:3
-    rectangle(ax, 'Position', [a - 0.96, 7.26, 0.92, 0.88], 'FaceColor', 'w', 'EdgeColor', S.arms(a, :), 'LineWidth', 0.9, 'Curvature', 0.18);
-    text(ax, a - 0.5, 7.70, sprintf('%d/%d', tot(a), totn(a)), 'HorizontalAlignment', 'center', 'FontWeight', 'bold', 'Color', S.arms(a, :));
+for a = 1:na
+    rectangle(ax, 'Position', [a - 0.96, 7.26, 0.92, 0.88], 'FaceColor', 'w', 'EdgeColor', ccol(a, :), 'LineWidth', 0.9, 'Curvature', 0.18);
+    if totn(a) > 0
+        text(ax, a - 0.5, 7.70, sprintf('%d/%d', tot(a), totn(a)), 'HorizontalAlignment', 'center', 'FontWeight', 'bold', 'Color', ccol(a, :));
+    end
     text(ax, a - 0.5, -0.12, strrep(heads{a}, ' ', '\newline'), 'HorizontalAlignment', 'center', 'VerticalAlignment', 'bottom', ...
-        'FontWeight', 'bold', 'FontSize', S.small, 'Color', S.arms(a, :));
+        'FontWeight', 'bold', 'FontSize', S.tiny, 'Color', ccol(a, :));
 end
-text(ax, -0.08, 7.70, 'Sessions passing', 'HorizontalAlignment', 'right', 'FontSize', S.small, 'FontWeight', 'bold');
-text(ax, 3.10, -0.12, 'Claim\newlinewas', 'HorizontalAlignment', 'left', 'VerticalAlignment', 'bottom', 'FontSize', S.small, 'Color', S.mute, 'FontWeight', 'bold');
-set(ax, 'XLim', [0 3], 'YLim', [-0.6 8.2], 'YDir', 'reverse', 'Visible', 'off', 'Clipping', 'off');
-text(ax, -2.30, -2.15, 'a   Oracle passes in three rounds per case', 'FontWeight', 'bold', 'FontSize', S.size);
+text(ax, -0.10, 7.70, 'Sessions passing', 'HorizontalAlignment', 'right', 'FontSize', S.small, 'FontWeight', 'bold');
+text(ax, na + 0.12, -0.12, 'Claim\newlinewas', 'HorizontalAlignment', 'left', 'VerticalAlignment', 'bottom', 'FontSize', S.small, 'Color', S.mute, 'FontWeight', 'bold');
+set(ax, 'XLim', [0 na], 'YLim', [-0.6 8.2], 'YDir', 'reverse', 'Visible', 'off', 'Clipping', 'off');
+annotation(fig, 'textbox', [0.012 0.90 0.60 0.09], 'String', 'a   Oracle passes in three rounds per case', 'FontWeight', 'bold', ...
+    'FontSize', S.size, 'FontName', S.font, 'EdgeColor', 'none', 'Margin', 0, 'VerticalAlignment', 'top', 'Color', S.ink);
 
-ax = axes(fig, 'Units', 'normalized', 'Position', [0.795 0.54 0.175 0.27]); hold(ax, 'on');
-for a = 1:3
-    row = C(C.case_id == "S02" & C.arm == carms(a), :);
-    barh(ax, a, row.mean_input_tokens, 0.60, 'FaceColor', S.arms(a, :), 'EdgeColor', 'none');
-    text(ax, row.mean_input_tokens + 60, a, group_digits(row.mean_input_tokens), 'FontSize', S.small, 'VerticalAlignment', 'middle');
-    if row.passes == row.sessions, verdict = 'right answer'; ink = S.passT; else, verdict = 'wrong answer'; ink = S.failT; end
-    text(ax, -90, a - 0.17, heads{a}, 'HorizontalAlignment', 'right', 'FontSize', S.small, 'VerticalAlignment', 'middle');
-    text(ax, -90, a + 0.22, verdict, 'HorizontalAlignment', 'right', 'FontSize', S.tiny, 'Color', ink, 'VerticalAlignment', 'middle');
+% Panel b: the action-budget sweep, four hosted models pooled.
+Bs = readtable(fullfile(data, 'budget_sweep.csv'), 'TextType', 'string');
+barms = ["source_only", "blind", "checked_free", "checked_charged"];
+bname = {'No memory', 'Unverified memory', 'DocAgent, \kappa = 0', 'DocAgent, \kappa = 1'};
+bcol  = [S.source; S.stale; S.check; S.check];
+bface = [S.source; S.stale; S.check; 1 1 1];
+bmark = {'o', 's', '^', '^'};
+bline = {'-', '-', '-', '--'};
+ax = axes(fig, 'Units', 'normalized', 'Position', [0.752 0.165 0.235 0.665]); hold(ax, 'on');
+patch(ax, [0.6 4.5 4.5 0.6], [0 0 128 128], [0.955 0.955 0.955], 'EdgeColor', 'none');
+hb = gobjects(1, 4);
+for a = [4 1 2 3]
+    row = sortrows(Bs(Bs.model == "all" & Bs.arm == barms(a), :), 'max_actions');
+    hb(a) = plot(ax, row.max_actions, 100 * row.passes ./ row.sessions, [bline{a} bmark{a}], 'Color', bcol(a, :), 'LineWidth', 1.0, ...
+        'MarkerSize', 3.6, 'MarkerFaceColor', bface(a, :), 'MarkerEdgeColor', bcol(a, :));
 end
-set(ax, 'YDir', 'reverse', 'YTick', [], 'XLim', [0 2400], 'XTick', [0 1000 2000], 'YLim', [0.4 3.6], 'Clipping', 'off');
-ax.XAxis.FontSize = S.small;
-xlabel(ax, 'Input tokens per session', 'FontSize', S.small);
-text(ax, -1500, -0.30, 'b   Tokens to answer (S02)', 'FontWeight', 'bold', 'FontSize', S.size);
-
-ax = axes(fig, 'Units', 'normalized', 'Position', [0.795 0.10 0.175 0.23]); hold(ax, 'on');
-for a = 1:3
-    row = C(C.case_id == "C02" & C.arm == carms(a), :);
-    barh(ax, a, row.mean_actions, 0.60, 'FaceColor', S.arms(a, :), 'EdgeColor', 'none');
-    text(ax, row.mean_actions + 0.15, a, sprintf('%g', row.mean_actions), 'FontSize', S.small, 'VerticalAlignment', 'middle');
-    text(ax, -0.19, a, heads{a}, 'HorizontalAlignment', 'right', 'FontSize', S.small, 'VerticalAlignment', 'middle');
-end
-set(ax, 'YDir', 'reverse', 'YTick', [], 'XLim', [0 5], 'XTick', 0:2:4, 'YLim', [0.4 3.6], 'Clipping', 'off');
-ax.XAxis.FontSize = S.small;
-xlabel(ax, 'Actions used', 'FontSize', S.small);
-text(ax, -3.12, -0.30, 'c   Actions to pass (C02)', 'FontWeight', 'bold', 'FontSize', S.size);
+set(ax, 'XLim', [0.6 8.4], 'XTick', [1 2 3 4 6 8], 'YLim', [0 128], 'YTick', 0:25:100, 'YGrid', 'on', 'GridColor', S.grid, 'GridAlpha', 1, 'Layer', 'top');
+ax.XAxis.FontSize = S.small; ax.YAxis.FontSize = S.small;
+xlabel(ax, 'Action budget', 'FontSize', S.small);
+ylabel(ax, 'Sessions passing (%)', 'FontSize', S.small);
+lg = legend(ax, hb, bname, 'Location', 'northwest', 'Box', 'off', 'FontSize', S.tiny);
+lg.ItemTokenSize = [11 6];
+annotation(fig, 'textbox', [0.668 0.90 0.33 0.09], 'String', 'b   Action budget, four models', 'FontWeight', 'bold', ...
+    'FontSize', S.size, 'FontName', S.font, 'EdgeColor', 'none', 'Margin', 0, 'VerticalAlignment', 'top', 'Color', S.ink);
 save_fig(fig, here, 'rep_cases');
 
 % ---- Figure: action budget ------------------------------------------------------
 B = readtable(fullfile(data, 'budget_sweep.csv'), 'TextType', 'string');
 sarms  = ["source_only", "blind", "checked_free", "checked_charged"];
-snames = {'No note', 'Stale note', 'Checked note, check outside the budget', 'Checked note, check costs one action'};
+snames = {'No memory', 'Unverified memory', 'DocAgent, check outside the budget', 'DocAgent, check costs one action'};
 scol   = [S.source; S.stale; S.check; S.check];
 sface  = [S.source; S.stale; S.check; 1 1 1];
 smark  = {'o', 's', '^', '^'};
@@ -182,10 +188,13 @@ for a = 1:3
     errorbar(ax, a, row.rate, row.rate - row.ci_low, row.ci_high - row.rate, 'Color', S.ink, 'LineWidth', 0.7, 'CapSize', 4);
     text(ax, a, row.ci_high + 1.2, sprintf('%d', row.resolved), 'HorizontalAlignment', 'center', 'VerticalAlignment', 'bottom', 'FontSize', S.small);
 end
-set(ax, 'XTick', 1:3, 'XTickLabel', {'none', 'stale', 'checked'}, 'XTickLabelRotation', 0, 'XLim', [0.45 3.55], ...
+set(ax, 'XTick', 1:3, 'XTickLabel', {}, 'XTickLabelRotation', 0, 'XLim', [0.40 3.60], ...
     'YLim', [0 42], 'YTick', 0:10:40, 'YGrid', 'on', 'GridColor', S.grid, 'GridAlpha', 1, 'Layer', 'bottom');
 ax.XAxis.TickLength = [0 0]; ax.XAxis.FontSize = S.small;
-xlabel(ax, 'Memory given');
+blabel = {{'no', 'memory'}, {'unverified', 'memory'}, {'DocAgent', '(fixed)'}};
+for a = 1:3
+    text(ax, a, -1.0, blabel{a}, 'HorizontalAlignment', 'center', 'VerticalAlignment', 'top', 'FontSize', S.tiny - 0.5, 'Color', S.arms(a, :));
+end
 ylabel(ax, 'Issues resolved (%)');
 panel_title(ax, 'a', 'Resolve rate', S);
 
@@ -216,8 +225,8 @@ for g = 1:2
     text(ax, 19.5, g - 0.44, sprintf('p = %.2f', row.p_exact), 'HorizontalAlignment', 'right', 'FontSize', S.tiny, 'Color', S.mute);
 end
 plot(ax, [0 0], [0.3 2.62], '-', 'Color', S.ink, 'LineWidth', 0.6);
-text(ax, -1, 2.95, 'stale only', 'HorizontalAlignment', 'right', 'FontSize', S.tiny, 'Color', S.stale);
-text(ax, 1, 2.95, 'checked only', 'HorizontalAlignment', 'left', 'FontSize', S.tiny, 'Color', S.check);
+text(ax, -1, 2.95, 'unverified only', 'HorizontalAlignment', 'right', 'FontSize', S.tiny, 'Color', S.stale);
+text(ax, 1, 2.95, 'DocAgent only', 'HorizontalAlignment', 'left', 'FontSize', S.tiny, 'Color', S.check);
 set(ax, 'YDir', 'reverse', 'YTick', 1:2, 'YTickLabel', glabel, 'YLim', [0.3 3.2], 'XLim', [-20 20], 'XTick', -20:10:20, ...
     'XTickLabel', {'20', '10', '0', '10', '20'});
 ax.YAxis.TickLength = [0 0]; ax.YAxis.FontSize = S.small;
