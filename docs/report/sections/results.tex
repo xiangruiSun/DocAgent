@@ -2,39 +2,44 @@
 \subsection{Controlled cases}
 \label{sec:cases}
 
-Figure~\ref{fig:cases}a reports the outcome of every case and condition. Across the 21 matched runs, the stale note passes 6 and the checked note 17; 11 runs improve and none degrades. The agent with no note passes 12, so the stale note performs worse than no note and the checked note better. With the stale note, the agent answers from the note without reading any source file in three cases, and in two of them the agent with no note answers correctly, so the note is the cause of the failure. Reading the source is more reliable but costly (Figure~\ref{fig:cases}b,c). The file-level flag is raised for six of the seven cases, including one whose claim is still true, and misses one whose claim is false. The gain of the checked note arises from repair (the only patch in any condition that runs), from withholding a claim that would misdirect the agent, and from savings when the repaired note answers the question directly. The rounds of a case almost always agree, so we use the cases to identify mechanisms, not to estimate rates.
+Figure~\ref{fig:cases}a reports every case and condition, all run in one batch. Across the 21 matched runs, the agent passes 12 with no memory, 6 with unverified memory, 16 with the fixed policy and 18 with the full method: unverified memory is worse than none, both DocAgent conditions are better, and no run degrades under either. With unverified memory, the agent answers from the note without reading any source file in three cases, and in two of them the agent with no memory answers correctly, so the note is the cause of the failure. Reading the source is more reliable but costly: in S02 the answer takes 1{,}760 input tokens with no memory, against 609 and 758 with the two DocAgent conditions. The gain of DocAgent arises from repair (the only patch in any condition that runs), from withholding a claim that would misdirect the agent, and from savings when the repaired note answers the question.
+
+The two DocAgent conditions differ in one case, C01, whose claim cannot be confirmed and is withheld. The fixed policy removes it without saying what it concerned, and the agent searches with generic patterns and names the owner in one round of three; the full method states what was recorded and that it is unconfirmed, which tells the agent which symbol to look for, and it names the owner in three actions in every round. Each case stores one claim, so this tests verification before the session and the digest, not the ranking. Rounds almost always agree, so the cases identify mechanisms rather than rates; earlier runs of the first three conditions gave 12, 6 and 17 (Appendix~\ref{app:cases}).
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.63\linewidth]{images/rep_cases.pdf}
-\caption{Controlled cases with \texttt{qwen3:8b}. (a) Passes out of three rounds for each case and condition, with the action taken by the check. (b) Input tokens in case S02. (c) Actions used in case C02, where all three conditions pass.}
+\includegraphics[width=\linewidth]{images/rep_cases.pdf}
+\caption{(a) Controlled cases with \texttt{qwen3:8b}, four conditions in one batch: passes out of three rounds, with the action taken on the claim. (b) Action-budget sweep on seven cross-file cases, four hosted models pooled; the fixed check is performed before the session ($\kappa = 0$) or charged as an action ($\kappa = 1$).}
 \label{fig:cases}
 \end{figure}
 
 \subsection{Effect of the action budget}
 \label{sec:budget}
 
-On stronger models with eight actions the gap does not reappear, because a capable model that can afford to do so reads the source before it relies on a note, so $v(B)$ is close to one. Reducing the budget changes this (Appendix~\ref{app:budget}). With one to four actions, pooled over four models, the agent with no note passes 66 of 336 sessions and the agent with the stale note 37 of 337. A check performed outside the budget ($\kappa = 0$) restores 66 of 336, whereas the same check charged as an action ($\kappa = 1$) is the worst condition, 19 of 337. An ablation attributes the recovery to the repair (Table~\ref{tab:ablation}), which motivates verifying before the session.
+On stronger models with eight actions the gap does not reappear: a capable model that can afford to do so reads the source before it relies on a note, so $v(B)$ is close to one. Reducing the budget changes this (Figure~\ref{fig:cases}b). With one to four actions, pooled over four models, the agent with no memory passes 66 of 336 sessions and with unverified memory 37 of 337, fewer on three models and the same number on the fourth. DocAgent with the check performed outside the budget ($\kappa = 0$) restores 66 of 336 and exceeds unverified memory on every model, whereas the same check charged as an action ($\kappa = 1$) is the worst condition, 19 of 337. With six and eight actions the conditions converge.
+
+An ablation at three and four actions attributes the recovery to the repair (Table~\ref{tab:ablation}). The repaired note passes 56 of 168 sessions, against 37 for unverified memory and 40 to 45 when the note only reports that its file has changed, reports the verdict without the current fact, or omits the claim. Telling the agent that a note may be outdated has little effect (101 of 251 passes with the warning, 94 of 252 without).
 
 \subsection{Issue resolution on SWE-bench Lite}
 
 \begin{table}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{@{}lrcrrrr@{}}
 \toprule
-Memory & Resolved & Rate (95\% CI) & Failed patch & No patch & Actions & Tokens \\
+Condition & Resolved & Rate (95\% CI) & Failed patch & No patch & Actions & Tokens \\
 \midrule
-None & 79 & 27.1\% (22.3--32.4) & 121 & 92 & 16.2 & 109k \\
-Stale packet & 78 & 26.7\% (22.0--32.1) & 131 & 83 & 15.1 & 142k \\
-Checked packet & 81 & 27.7\% (22.9--33.1) & 124 & 87 & 17.4 & 145k \\
+No memory & 79 & 27.1\% (22.3--32.4) & 121 & 92 & 16.2 & 109k \\
+Unverified memory & 78 & 26.7\% (22.0--32.1) & 131 & 83 & 15.1 & 142k \\
+DocAgent, fixed policy & 81 & 27.7\% (22.9--33.1) & 124 & 87 & 17.4 & 145k \\
 \bottomrule
 \end{tabular}
-\caption{SWE-bench Lite, 292 graded issues. Actions and input tokens are means per session; the checked packet uses the fixed policy, and its actions include 2.3 claim checks.}
+\caption{SWE-bench Lite, 292 graded issues. Actions and input tokens are means per session; the actions of DocAgent include 2.3 claim checks.}
 \label{tab:swe}
 \end{table}
 
-With the fixed policy the check is safe but does not improve the resolve rate (Table~\ref{tab:swe}). The stale and checked packets disagree on 23 issues, of which 13 favour the checked packet, a difference of $+1.0$ percentage point (95\% interval $-2.2$ to $+4.2$; $p = 0.68$). The check modified 18 claims in 14 issues, and in each of them the two conditions end identically. The session records indicate why there is no gain. Of the 679 claims checked, 661 were still true; with $k = 3$ the check covered 7\% of the 9{,}300 flagged claims, selected by routing rank rather than by relevance to the fix; and an agent with 30 actions reads the source before relying on a note. That is, $p$ is small and $v(B)$ is large. Memory of either kind required a third more input tokens than no memory, consistent with \citet{gloaguen2026} (Appendix~\ref{app:bench}).
+With the fixed policy the check is safe but does not improve the resolve rate (Table~\ref{tab:swe}). Unverified memory and DocAgent disagree on 23 issues, of which 13 favour DocAgent, a difference of $+1.0$ percentage point (95\% interval $-2.2$ to $+4.2$; $p = 0.68$). The check modified 18 claims in 14 issues, and in each of them the two conditions end identically. The session records indicate why there is no gain. Of the 679 claims checked, 661 were still true; with $k = 3$ the check covered 7\% of the 9{,}300 flagged claims, selected by routing rank rather than by relevance to the fix; and an agent with 30 actions reads the source before relying on a note. That is, $p$ is small and $v(B)$ is large. In the 45 issues whose packet contains a contradicted claim about a symbol the issue names, DocAgent resolves two that unverified memory does not and loses none ($p = 0.50$). Memory as such shows no effect either: against the agent with no memory, the discordant issues split 18 to 17 for unverified memory and 14 to 16 for DocAgent, while either kind of memory requires a third more input tokens, consistent with \citet{gloaguen2026} (Appendix~\ref{app:bench}).
 
 \subsection{The full method: offline comparison and A/B test}
 \label{sec:ab}
@@ -44,7 +49,8 @@ With the fixed policy the check is safe but does not improve the resolve rate (T
 \small
 \begin{tabular}{@{}lrrr@{}}
 \toprule
- & Stale packet & Fixed policy & Full method \\
+ & Unverified & DocAgent, & DocAgent, \\
+ & memory & fixed policy & full method \\
 \midrule
 \multicolumn{4}{@{}l}{\emph{What reaches the agent (146 issues, no model call)}} \\
 \quad False claims shown & 139 & 131 & 0 \\
@@ -52,16 +58,16 @@ With the fixed policy the check is safe but does not improve the resolve rate (T
 \quad Issues with a fix-file change surfaced (of 19) & 0 & 4 & 16 \\
 \midrule
 \multicolumn{4}{@{}l}{\emph{A/B test on the 19 selected issues, official grading}} \\
-\quad Resolved, $B = 30$ (19 pairs) & 3 & -- & 3 \\
-\quad Resolved, $B = 12$ (18 pairs) & 4 & -- & 2 \\
-\quad Patch edits a fix file, $B = 30$ / $B = 12$ & 14 / 8 & -- & 15 / 6 \\
-\quad Stopped at the action limit, $B = 12$ & 7 & -- & 10 \\
+\quad Resolved, $B = 30$ (19 pairs) & 3 & not run & 3 \\
+\quad Resolved, $B = 12$ (18 pairs) & 4 & not run & 2 \\
+\quad Patch edits a fix file, $B = 30$ / $B = 12$ & 14 / 8 & not run & 15 / 6 \\
+\quad Stopped at the action limit, $B = 12$ & 7 & not run & 10 \\
 \bottomrule
 \end{tabular}
-\caption{The full method against the stale packet and the fixed policy: contents of the context (top) and the A/B test (bottom). One pair at $B = 12$ is excluded after a repeated server error.}
+\caption{The full method against unverified memory and the fixed policy: contents of the context (top) and A/B test (bottom; one pair at $B = 12$ is excluded after a server error).}
 \label{tab:ab}
 \end{table}
 
-The full method does what it is designed to do (Table~\ref{tab:ab}, top). The stale packet shows the agent 139 claims that the current source contradicts, and the fixed policy removes 8 of them; the full method removes all of them and corrects or withholds 1{,}156 changed claims in total. Among the 19 issues in which a stale claim lies in a file that the fix edits, it surfaces such a change in 16, against 4. Verifying a memory of 8{,}700 claims takes 2.9 seconds per issue. The fitted utility relies on two features, whether the router selected the claim's file and whether the task names its module; embedding similarity, the lookup signal of \citet{noonan2026kbevo}, receives a negative weight (Appendix~\ref{app:ab}).
+The full method does what it is designed to do (Table~\ref{tab:ab}, top). Unverified memory shows the agent 139 claims that the current source contradicts, and the fixed policy removes 8 of them; the full method removes all of them and corrects or withholds 1{,}156 changed claims in total. Among the 19 issues in which a stale claim lies in a file that the fix edits, it surfaces such a change in 16, against 4. Verifying 8{,}700 claims takes 2.9 seconds per issue.
 
-These gains do not translate into resolved issues (Table~\ref{tab:ab}, bottom). At the benchmark budget the two conditions resolve 3 of 19 issues each, with one discordant issue in each direction. At the tight budget the stale packet resolves 4 of 18 and the full method 2, both discordant issues favouring the stale packet ($p = 0.50$); the full method also stops at the action limit more often and less often produces a patch in a fix file. Nineteen issues cannot establish a difference, but they offer no support for the expected benefit, and at $B = 12$ the direction is against it. The session records suggest why. The digest is correct but imprecise: of its 1{,}089 lines on the 146 issues, 39 concern a file the fix edits, and to keep the context size fixed it displaces 1{,}538 routed claims. An agent with few actions spends some of them following digest lines that do not bear on the fix.
+These gains do not translate into resolved issues (Table~\ref{tab:ab}, bottom). At the benchmark budget the two conditions resolve 3 of 19 issues each, with one discordant issue in each direction. At the tight budget the agent resolves 4 of 18 with unverified memory and 2 with the full method, both discordant issues favouring unverified memory ($p = 0.50$). Nineteen issues cannot establish a difference, but they offer no support for the expected benefit. The reason is that the digest is correct but imprecise: of its 1{,}089 lines on the 146 issues, 39 concern a file the fix edits, and to keep the context size fixed it displaces 1{,}538 routed claims. With few actions, the agent spends some on lines unrelated to the fix.

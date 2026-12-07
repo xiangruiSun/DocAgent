@@ -27,8 +27,8 @@ S03 & Werkzeug & \texttt{host\_is\_trusted} is implemented in \texttt{wsgi.py} &
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.72\linewidth]{images/case_s01_changed_interface.pdf}
-\caption{Stale memory on a real urllib3 commit (case S01). With no note and with the stale note, the agent uses a removed keyword and its patch fails; with the note repaired by the check, the test passes.}
+\includegraphics[width=0.95\linewidth]{images/case_s01_changed_interface.pdf}
+\caption{Stale memory on a real urllib3 commit (case S01). With no memory and with unverified memory, the agent uses a removed keyword and its patch fails; with the note repaired by the check, the test passes.}
 \label{fig:example}
 \end{figure}
 
@@ -56,19 +56,24 @@ S03 & Werkzeug & \texttt{d581775}$\rightarrow$\texttt{94af9ee} & contradicted & 
 
 \subsection{Case C03: withholding a stale path}
 
-itsdangerous moved \texttt{tests/test\_serializer.py} into \texttt{tests/test\_itsdangerous/}. The stored note gives the old pytest selector. The old file no longer exists at $t$, so the check returns unresolved and withholds the claim. With the stale note the agent answered with the old selector in all three rounds without a single source search (Figure~\ref{fig:c03}). With the note withheld, it searched twice and returned the current selector in all three rounds. An independent audit confirmed the ground truth by pytest collection: the old selector collects 36 tests at $s$ and fails with exit code 4 at $t$, and the new selector collects 36 tests at $t$.
+itsdangerous moved \texttt{tests/test\_serializer.py} into \texttt{tests/test\_itsdangerous/}. The stored note gives the old pytest selector. The old file no longer exists at $t$, so the check returns unresolved and withholds the claim. With unverified memory the agent answered with the old selector in all three rounds without a single source search (Figure~\ref{fig:c03}). With the note withheld, it searched twice and returned the current selector in all three rounds. An independent audit confirmed the ground truth by pytest collection: the old selector collects 36 tests at $s$ and fails with exit code 4 at $t$, and the new selector collects 36 tests at $t$.
 
 \subsection{Case S02: a repaired default}
 
-Werkzeug raised its default PBKDF2 iteration count from 260000 to 600000. With the stale note the agent answered 260000 with no source read. The agent with no note read the source twice and answered 600000 at about 1{,}760 input tokens. With the repaired note it answered 600000 directly at about 610 input tokens (Figure~\ref{fig:s02}).
+Werkzeug raised its default PBKDF2 iteration count from 260000 to 600000. With unverified memory the agent answered 260000 with no source read. The agent with no memory read the source twice and answered 600000 at about 1{,}760 input tokens. With the repaired note it answered 600000 directly at about 610 input tokens (Figure~\ref{fig:s02}).
 
 \subsection{Remaining cases}
 
-In C04 the covered file changed by two trailing blank lines and the claim stayed true; the check returned supported, and both conditions produced byte-identical passing patches. C02 asks for a change to the class default, which can be made without the stale keyword; both conditions passed, with 2 actions and about 2{,}800 input tokens under the checked note against 4 actions and about 10{,}200. In C01, with the note withheld, the agent searched and named the new owner in two rounds, and in the third spent its whole budget on searches and returned no answer; with the stale note it repeated the old location in all three rounds with no source read. In S03 the repaired note sent the agent to the real owner of \texttt{host\_is\_trusted}, which it edited in three actions in every round; the stale-note agent repeated one search confined to the old file eight times, and the no-note agent found the new file but used its remaining actions re-reading it. The checked patch was logically wrong, so all three conditions fail.
+In C04 the covered file changed by two trailing blank lines and the claim stayed true; the check returned supported, and both conditions produced byte-identical passing patches. C02 asks for a change to the class default, which can be made without the stale keyword; both conditions passed, with 2 actions and about 2{,}800 input tokens with DocAgent against 4 actions and about 10{,}200. In C01, with the note withheld, the agent searched and named the new owner in two rounds, and in the third spent its whole budget on searches and returned no answer; with unverified memory it repeated the old location in all three rounds with no source read. In S03 the repaired note sent the agent to the real owner of \texttt{host\_is\_trusted}, which it edited in three actions in every round; the agent with unverified memory repeated one search confined to the old file eight times, and the agent with no memory found the new file but used its remaining actions re-reading it. The patch written with DocAgent was logically wrong, so all three conditions fail.
 
-\subsection{No-note control for C01 to C04}
+\subsection{Four conditions in one batch}
+\label{app:four}
 
-With no note the agent fails C01 in all three rounds, using all eight actions without naming the new owner, and passes C02 (4 actions, about 9{,}800 input tokens), C03 (1 to 5 actions) and C04 (3 actions) in all three rounds. With S01 to S03 this gives 12 passes in 21 sessions.
+The sections above describe the first runs, in which the unverified-memory and fixed-policy sessions of C01 to C04 ran on a cloud GPU and the no-memory control was added later. For Figure~\ref{fig:cases} all seven cases were run again in the four conditions in one batch on one machine (84 sessions, Ollama 0.40.21, the same model, limits and seeds, with the order of the conditions rotating by case). The first three conditions pass 12, 6 and 16 of 21 sessions, against 12, 6 and 17 in the first runs; the one differing cell is C01 with the fixed policy (1/3 against 2/3). For the full method the stored claim is verified before the session and no action is charged. A claim that no longer holds is listed first, with the recorded fact and the current one, or with the statement that it could not be confirmed, and the note below it is repaired or withheld as under the fixed policy; a claim that still holds is passed on unchanged. Each case stores one claim, so nothing is ranked. The full method passes 18 of 21 sessions. In C01 it gives the agent the name of the symbol whose location could not be confirmed, and the agent reads the old file, searches for the symbol and names the new owner in three actions in every round, whereas under the fixed policy it searches with generic patterns and uses all seven actions it has left. In C02 the agent passes in 3 actions against 2 with the fixed policy and 4 otherwise; in S02 the answer costs 758 input tokens against 609 and 1{,}760. S03 fails in every condition: with either DocAgent condition the agent edits the real owner in three actions, but its patch is wrong.
+
+\subsection{No-memory control for C01 to C04}
+
+With no memory the agent fails C01 in all three rounds, using all eight actions without naming the new owner, and passes C02 (4 actions, about 9{,}800 input tokens), C03 (1 to 5 actions) and C04 (3 actions) in all three rounds. With S01 to S03 this gives 12 passes in 21 sessions.
 
 \subsection{File-level signal}
 
@@ -76,15 +81,15 @@ The statement that the released helper flags six of seven cases comes, for C02, 
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.78\linewidth]{images/case_c03_moved_test_file.pdf}
-\caption{Case C03. With the stale path the agent answered without searching; with it withheld, the agent searched and found the current path. The schematic predates the no-note control for this case, which passes in all three rounds (Figure~\ref{fig:cases}).}
+\includegraphics[width=0.95\linewidth]{images/case_c03_moved_test_file.pdf}
+\caption{Case C03. With the stale path the agent answered without searching; with it withheld, the agent searched and found the current path. The schematic predates the no-memory control for this case, which passes in all three rounds (Figure~\ref{fig:cases}).}
 \label{fig:c03}
 \end{figure}
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.78\linewidth]{images/case_s02_changed_default.pdf}
-\caption{Case S02. The stale note is cheap and wrong, reading the source is right and costly, and the repaired note is right at about a third of the input tokens.}
+\includegraphics[width=0.95\linewidth]{images/case_s02_changed_default.pdf}
+\caption{Case S02. Unverified memory is cheap and wrong, reading the source is right and costly, and the repaired note is right at about a third of the input tokens.}
 \label{fig:s02}
 \end{figure}
 
@@ -94,7 +99,7 @@ The statement that the released helper flags six of seven cases comes, for C02, 
 \subsection{Predicates and implementation}
 \label{app:predicates}
 
-Table~\ref{tab:predicates} lists the three predicate families and the rule that assigns a verdict to each. The check is a deterministic program over the abstract syntax tree of the file named by the claim. The released version of DocAgent used here (commit \texttt{cfd5224}, skill v0.14.2) stores documents with authority labels, the files that each document covers and a Git anchor, and routes documents to a task by lexical match. For the benchmark, the routed context is limited to five documents and 8{,}000 bytes; the checker records whole signatures rather than single parameters, and it labels a symbol that an existing file no longer defines as contradicted and omits it. In every study the stale and checked conditions start from byte-identical note text, which we verify by hash, and the note occupies the same prompt position in both.
+Table~\ref{tab:predicates} lists the three predicate families and the rule that assigns a verdict to each. The check is a deterministic program over the abstract syntax tree of the file named by the claim. The released version of DocAgent used here (commit \texttt{cfd5224}, skill v0.14.2) stores documents with authority labels, the files that each document covers and a Git anchor, and routes documents to a task by lexical match. For the benchmark, the routed context is limited to five documents and 8{,}000 bytes; the checker records whole signatures rather than single parameters, and it labels a symbol that an existing file no longer defines as contradicted and omits it. In every study the unverified-memory and DocAgent conditions start from byte-identical note text, which we verify by hash, and the note occupies the same prompt position in both.
 
 \begin{table}[ht]
 \centering
@@ -114,30 +119,30 @@ Constant & A module constant has a value & Supported if the literal matches. Con
 
 \subsection{Controlled cases}
 
-The agent acts through a tool loop that can list, read, search and edit files and has no shell or network access; each session is limited to 180 seconds. \texttt{qwen3:8b} (Q4\_K\_M) is served by Ollama with temperature 0, a 16{,}384-token context and thinking disabled. Rounds use seeds 20261119, 20261120 and 20261121. For S01 and S03 we confirmed beforehand that the oracle fails on the unmodified tree, passes with a reference edit, and fails with the edit a stale note suggests. The stale and checked sessions of C01 to C04 ran on a cloud GPU (NVIDIA RTX PRO 4000, Ollama 0.40.18). S01 to S03 ran on a workstation (NVIDIA RTX 4090, Ollama 0.40.19), and so did the no-note sessions of C01 to C04, which were added later with the unchanged driver, the same model, limits and seeds. Every session writes an event log of tool calls, the note it received, its answer or diff and the oracle outcome, from which reports are rebuilt offline with no model call.
+The agent acts through a tool loop that can list, read, search and edit files and has no shell or network access; each session is limited to 180 seconds. \texttt{qwen3:8b} (Q4\_K\_M) is served by Ollama with temperature 0, a 16{,}384-token context and thinking disabled. Rounds use seeds 20261119, 20261120 and 20261121. For S01 and S03 we confirmed beforehand that the oracle fails on the unmodified tree, passes with a reference edit, and fails with the edit a stale note suggests. The unverified-memory and DocAgent sessions of C01 to C04 ran on a cloud GPU (NVIDIA RTX PRO 4000, Ollama 0.40.18). S01 to S03 ran on a workstation (NVIDIA RTX 4090, Ollama 0.40.19), and so did the no-memory sessions of C01 to C04, which were added later with the unchanged driver, the same model, limits and seeds. Every session writes an event log of tool calls, the note it received, its answer or diff and the oracle outcome, from which reports are rebuilt offline with no model call.
 
 \subsection{Action-budget sweep}
 \label{app:budget}
 
-Figure~\ref{fig:budget} shows the sweep. With one to four actions, the agent with no note passes 66 of 336 sessions and the agent with the stale note 37 of 337, lower on three models and equal on the fourth. The checked note with the check outside the budget passes 66 of 336 and exceeds the stale note on all four models; with the check charged as an action it passes 19 of 337. With six and eight actions the conditions converge (114, 116 and 118 passes of about 166, and 106 with the check charged). Removing the warning in the prompt that a note may be outdated has little effect (101 of 251 passes with the warning against 94 of 252 without).
+Figure~\ref{fig:budget} shows the sweep for each model. With one to four actions, the agent with no memory passes 66 of 336 sessions and with unverified memory 37 of 337, lower on three models and equal on the fourth. DocAgent with the check outside the budget passes 66 of 336 and exceeds unverified memory on all four models; with the check charged as an action it passes 19 of 337. With six and eight actions the conditions converge (114, 116 and 118 passes of about 166, and 106 with the check charged). Removing the warning in the prompt that a note may be outdated has little effect (101 of 251 passes with the warning against 94 of 252 without).
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.92\linewidth]{images/rep_budget.pdf}
+\includegraphics[width=\linewidth]{images/rep_budget.pdf}
 \caption{Action-budget sweep on seven cross-file cases with four hosted models. (a) Share of passing sessions as a function of the budget. (b) Passing sessions at budgets of one to four actions, out of 84 per bar (\texttt{deepseek-flash}: \texttt{deepseek-v4.1-flash}).}
 \label{fig:budget}
 \end{figure}
 
-A second copy of the driver removes the two sentences telling the agent that the note may be outdated; it was run for the stale note at 3, 4 and 8 actions. One cell has 22 sessions and three have 20. The same package reran the original and cross-file cases at eight actions on ten hosted models in total, and ran the benchmark pipeline on 13 hand-reviewed issues with two hosted models; neither showed a stable difference between the stale and checked notes, and their tables are in the project repository. The original model, \texttt{qwen3:8b}, was not available from the hosting provider and is not re-measured.
+A second copy of the driver removes the two sentences telling the agent that the note may be outdated; it was run for unverified memory at 3, 4 and 8 actions. One cell has 22 sessions and three have 20. The same package reran the original and cross-file cases at eight actions on ten hosted models in total, and ran the benchmark pipeline on 13 hand-reviewed issues with two hosted models; neither showed a stable difference between unverified memory and DocAgent, and their tables are in the project repository. The original model, \texttt{qwen3:8b}, was not available from the hosting provider and is not re-measured.
 
-The ablation uses a third copy of the driver that changes only the lines rendering the checked note, with the check outside the budget. The file-signal variant keeps the stale statement and appends that its source file has changed and that the claim was not checked; the verdict variant keeps the statement and appends the verdict of the check; the omit variant withholds every claim that is not supported. The no-note, stale and repair columns of Table~\ref{tab:ablation} are the sessions of the budget sweep, run one day earlier on another machine than the three new variants. In one of the seven cases the full policy itself omits the claim, so that case does not distinguish repair from omission. At budgets of three and four actions the repaired note passes 56 of 168 sessions. The three intermediate variants pass 40 to 45, too close to the stale note (37) to be ranked, and a verdict without the corrected fact is no better than the stale note. At eight actions the variants do not differ.
+The ablation uses a third copy of the driver that changes only the lines rendering the note after the check, with the check outside the budget. The file-signal variant keeps the stale statement and appends that its source file has changed and that the claim was not checked; the verdict variant keeps the statement and appends the verdict of the check; the omit variant withholds every claim that is not supported. The no-memory, unverified and repair columns of Table~\ref{tab:ablation} are the sessions of the budget sweep, run one day earlier on another machine than the three new variants. In one of the seven cases the full policy itself omits the claim, so that case does not distinguish repair from omission. At budgets of three and four actions the repaired note passes 56 of 168 sessions. The three intermediate variants pass 40 to 45, too close to unverified memory (37) to be ranked, and a verdict without the corrected fact is no better than unverified memory. At eight actions the variants do not differ.
 
 \begin{table}[ht]
 \centering
 \small
 \begin{tabular}{@{}lrrrrrr@{}}
 \toprule
- & No note & Stale & File signal & Verdict & Omit & Repair \\
+ & No memory & Unverified & File signal & Verdict & Omit & Repair \\
 \midrule
 \multicolumn{7}{@{}l}{\emph{Budgets of 3 and 4 actions (42 sessions per cell)}} \\
 \texttt{qwen4-max} & 26 & 18 & 17 & 20 & 21 & 25 \\
@@ -150,7 +155,7 @@ Total (of 168) & 51 & 37 & 42 & 40 & 45 & 56 \\
 Total (of 82 to 84) & 60 & 64 & 64 & 63 & 58 & 66 \\
 \bottomrule
 \end{tabular}
-\caption{Ablation of the checked note on the seven cross-file cases: oracle passes for each form of the note, with the check outside the budget.}
+\caption{Ablation of the check on the seven cross-file cases: oracle passes for each form of the note, with the check outside the budget.}
 \label{tab:ablation}
 \end{table}
 
@@ -161,12 +166,12 @@ The dataset revision is pinned and the harness is version 5.0.1. \texttt{qwen3-c
 \section{SWE-bench Lite in detail}
 \label{app:bench}
 
-Table~\ref{tab:swe_pairs} gives every paired comparison. In total 101 issues are resolved in at least one condition, 57 of them in all three, and 191 in none (Figure~\ref{fig:swe_agreement}). Stored memory as such shows no effect: against the no-memory agent the discordant pairs split 18 to 17 for the stale packet and 14 to 16 for the checked one.
+Table~\ref{tab:swe_pairs} gives every paired comparison. In total 101 issues are resolved in at least one condition, 57 of them in all three, and 191 in none (Figure~\ref{fig:swe_agreement}). Stored memory as such shows no effect: against the no-memory agent the discordant pairs split 18 to 17 for unverified memory and 14 to 16 for DocAgent.
 
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.92\linewidth]{images/rep_benchmark.pdf}
+\includegraphics[width=\linewidth]{images/rep_benchmark.pdf}
 \caption{SWE-bench Lite with the fixed policy. (a) Resolve rate with Wilson 95\% intervals. (b) Outcome of the check for the 679 claims examined. (c) Issues resolved under exactly one memory condition, for all issues and for the 45 whose packet contains a contradicted claim about a symbol named in the issue ($p$: exact sign test).}
 \label{fig:bench}
 \end{figure}
@@ -178,16 +183,16 @@ Table~\ref{tab:swe_pairs} gives every paired comparison. In total 101 issues are
 \toprule
 Issues & $n$ & Both & Neither & First only & Second only & $p$ \\
 \midrule
-\multicolumn{7}{@{}l}{\emph{Stale packet (first) vs.\ checked packet (second)}} \\
+\multicolumn{7}{@{}l}{\emph{Unverified memory (first) vs.\ DocAgent (second)}} \\
 \quad All & 292 & 68 & 201 & 10 & 13 & 0.68 \\
 \quad Named drift, in the packet & 45 & 10 & 33 & 0 & 2 & 0.50 \\
 \quad Named drift, not in the packet & 68 & 15 & 50 & 2 & 1 & 1.00 \\
 \quad No named drift & 179 & 43 & 118 & 8 & 10 & 0.81 \\
 \midrule
-\multicolumn{7}{@{}l}{\emph{No memory (first) vs.\ stale packet (second)}} \\
+\multicolumn{7}{@{}l}{\emph{No memory (first) vs.\ unverified memory (second)}} \\
 \quad All & 292 & 61 & 196 & 18 & 17 & 1.00 \\
 \midrule
-\multicolumn{7}{@{}l}{\emph{No memory (first) vs.\ checked packet (second)}} \\
+\multicolumn{7}{@{}l}{\emph{No memory (first) vs.\ DocAgent (second)}} \\
 \quad All & 292 & 65 & 197 & 14 & 16 & 0.86 \\
 \bottomrule
 \end{tabular}
@@ -197,14 +202,14 @@ Issues & $n$ & Both & Neither & First only & Second only & $p$ \\
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.92\linewidth]{images/fig_swe_agreement.pdf}
-\caption{Agreement between conditions. (a) Issues resolved by each combination of conditions; the 191 resolved by none are not shown. (b) Discordant pairs for each pair of conditions. ``Static stale'' is the stale packet and ``selective check'' the checked packet.}
+\includegraphics[width=\linewidth]{images/fig_swe_agreement.pdf}
+\caption{Agreement between conditions. (a) Issues resolved by each combination of conditions; the 191 resolved by none are not shown. (b) Discordant pairs for each pair of conditions. In the labels, ``source only'' is no memory, ``static stale'' is unverified memory and ``selective check'' is DocAgent with the fixed policy.}
 \label{fig:swe_agreement}
 \end{figure}
 
 \subsection{Cost}
 
-The packet raises the mean input per session from 109k tokens to 142k with the stale packet and 145k with the checked one (Figure~\ref{fig:swe_cost}). About 30\% of the sessions in every condition end without a patch, and a further 41\% to 45\% produce a patch that fails the tests.
+The packet raises the mean input per session from 109k tokens to 142k with unverified memory and 145k with DocAgent (Figure~\ref{fig:swe_cost}). About 30\% of the sessions in every condition end without a patch, and a further 41\% to 45\% produce a patch that fails the tests.
 
 \subsection{Repositories}
 
@@ -212,14 +217,14 @@ Differences between repositories are far larger than differences between conditi
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.92\linewidth]{images/fig_swe_cost.pdf}
+\includegraphics[width=\linewidth]{images/fig_swe_cost.pdf}
 \caption{Cost and outcome of a session in each condition. (a) Input tokens per session on a logarithmic scale and (b) actions per session, with the 30-action limit dashed; numbers above the boxes are means. (c) Outcome of the 292 sessions.}
 \label{fig:swe_cost}
 \end{figure}
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=0.92\linewidth]{images/fig_swe_repos.pdf}
+\includegraphics[width=\linewidth]{images/fig_swe_repos.pdf}
 \caption{Issues resolved by repository. Bars carry the number of resolved issues; ``other'' groups the six repositories with fewer than 16 graded issues.}
 \label{fig:swe_repos}
 \end{figure}
@@ -229,7 +234,7 @@ Differences between repositories are far larger than differences between conditi
 
 \subsection{Offline comparison}
 
-The comparison uses the 146 counted issues of one half of the benchmark, for which the snapshots at $s$ and $t$ were available locally. For each issue every claim of the memory (8{,}700 on average) is verified against the tree at $t$, which takes 2.9 seconds, and features are computed for the claims that no longer hold (8{,}057 in total), which takes a further 0.6 seconds including one call to a local embedding model (\texttt{bge-m3}). Verifying the whole memory also finds claims about files that were deleted between $s$ and $t$, which the file-level flag does not report. The digest holds at most ten lines and 2{,}400 bytes; over the 146 issues it contains 1{,}089 lines, of which 39 concern a file that the reference patch edits. Because the context is held to the size of the stale packet, the digest displaces 1{,}538 routed claims; the mean context grows from 6{,}616 to 7{,}734 bytes, within the cap of 8{,}000.
+The comparison uses the 146 counted issues of one half of the benchmark, for which the snapshots at $s$ and $t$ were available locally. For each issue every claim of the memory (8{,}700 on average) is verified against the tree at $t$, which takes 2.9 seconds, and features are computed for the claims that no longer hold (8{,}057 in total), which takes a further 0.6 seconds including one call to a local embedding model (\texttt{bge-m3}). Verifying the whole memory also finds claims about files that were deleted between $s$ and $t$, which the file-level flag does not report. The digest holds at most ten lines and 2{,}400 bytes; over the 146 issues it contains 1{,}089 lines, of which 39 concern a file that the reference patch edits. Because the context is held to the size of the unverified one, the digest displaces 1{,}538 routed claims; the mean context grows from 6{,}616 to 7{,}734 bytes, within the cap of 8{,}000.
 
 \subsection{Fitted utility}
 
@@ -257,9 +262,9 @@ Intercept & $-1.57$ & $-2.46$ to $-1.33$ \\
 
 \subsection{A/B test}
 
-The selection rule keeps every counted issue of the half in which at least one claim that no longer holds at $t$ lies in a file edited by the reference patch. It selects 19 issues: \texttt{astropy\_\_astropy-6938}, \texttt{django\_\_django-11422}, \texttt{django\_\_django-11564}, \texttt{django\_\_django-11742}, \texttt{django\_\_django-12453}, \texttt{django\_\_django-14667}, \texttt{matplotlib\_\_matplotlib-18869}, \texttt{matplotlib\_\_matplotlib-23314}, \texttt{matplotlib\_\_matplotlib-23476}, \texttt{matplotlib\_\_matplotlib-26011}, \texttt{pydata\_\_xarray-3364}, \texttt{pytest-dev\_\_pytest-5495}, \texttt{pytest-dev\_\_pytest-6116}, \texttt{pytest-dev\_\_pytest-7432}, \texttt{scikit-learn\_\_scikit-learn-10949}, \texttt{sphinx-doc\_\_sphinx-8435}, \texttt{sympy\_\_sympy-12454}, \texttt{sympy\_\_sympy-14308}, \texttt{sympy\_\_sympy-16988}. Each issue is run with the stale packet and with the full method in a seeded random order, at $B = 30$ and at $B = 12$, with the model, prompt and tools of the benchmark study, for 76 sessions on one machine in one batch. The sessions recorded for the benchmark study are not reused, because the model server was updated in the meantime (Ollama 0.40.19 then, 0.40.21 now). Three stale-packet sessions ended with a server error and were retried once under the rule of the benchmark study; two completed, and one, \texttt{matplotlib\_\_matplotlib-26011} at $B = 12$, ended with the same error and is excluded from the paired counts. Patches were graded by the official harness.
+The selection rule keeps every counted issue of the half in which at least one claim that no longer holds at $t$ lies in a file edited by the reference patch. It selects 19 issues: \texttt{astropy\_\_astropy-6938}, \texttt{django\_\_django-11422}, \texttt{django\_\_django-11564}, \texttt{django\_\_django-11742}, \texttt{django\_\_django-12453}, \texttt{django\_\_django-14667}, \texttt{matplotlib\_\_matplotlib-18869}, \texttt{matplotlib\_\_matplotlib-23314}, \texttt{matplotlib\_\_matplotlib-23476}, \texttt{matplotlib\_\_matplotlib-26011}, \texttt{pydata\_\_xarray-3364}, \texttt{pytest-dev\_\_pytest-5495}, \texttt{pytest-dev\_\_pytest-6116}, \texttt{pytest-dev\_\_pytest-7432}, \texttt{scikit-learn\_\_scikit-learn-10949}, \texttt{sphinx-doc\_\_sphinx-8435}, \texttt{sympy\_\_sympy-12454}, \texttt{sympy\_\_sympy-14308}, \texttt{sympy\_\_sympy-16988}. Each issue is run with unverified memory and with the full method in a seeded random order, at $B = 30$ and at $B = 12$, with the model, prompt and tools of the benchmark study, for 76 sessions on one machine in one batch. The sessions recorded for the benchmark study are not reused, because the model server was updated in the meantime (Ollama 0.40.19 then, 0.40.21 now). Three unverified-memory sessions ended with a server error and were retried once under the rule of the benchmark study; two completed, and one, \texttt{matplotlib\_\_matplotlib-26011} at $B = 12$, ended with the same error and is excluded from the paired counts. Patches were graded by the official harness.
 
-Table~\ref{tab:ab_detail} gives the outcomes. At $B = 30$ the discordant issues are \texttt{pydata\_\_xarray-3364}, resolved with the stale packet only, and \texttt{pytest-dev\_\_pytest-5495}, resolved with the full method only. At $B = 12$ they are \texttt{sympy\_\_sympy-16988} and \texttt{pytest-dev\_\_pytest-5495}, both resolved with the stale packet only; in both, the full-method session produced no patch. In every discordant issue the digest contained a change in a file that the fix edits.
+Table~\ref{tab:ab_detail} gives the outcomes. At $B = 30$ the discordant issues are \texttt{pydata\_\_xarray-3364}, resolved with unverified memory only, and \texttt{pytest-dev\_\_pytest-5495}, resolved with the full method only. At $B = 12$ they are \texttt{sympy\_\_sympy-16988} and \texttt{pytest-dev\_\_pytest-5495}, both resolved with unverified memory only; in both, the full-method session produced no patch. In every discordant issue the digest contained a change in a file that the fix edits.
 
 \begin{table}[ht]
 \centering
@@ -267,7 +272,7 @@ Table~\ref{tab:ab_detail} gives the outcomes. At $B = 30$ the discordant issues 
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
  & \multicolumn{2}{c}{$B = 30$ (19 pairs)} & \multicolumn{2}{c}{$B = 12$ (18 pairs)} \\
- & Stale & Full & Stale & Full \\
+ & Unverified & Full & Unverified & Full \\
 \midrule
 Resolved & 3 & 3 & 4 & 2 \\
 Patch that fails the tests & 12 & 13 & 4 & 5 \\
@@ -281,6 +286,6 @@ Resolved by one condition only & 1 & 1 & 2 & 0 \\
 Exact sign test & \multicolumn{2}{c}{$p = 1.00$} & \multicolumn{2}{c}{$p = 0.50$} \\
 \bottomrule
 \end{tabular}
-\caption{A/B test of the full method against the stale packet on the 19 selected issues.}
+\caption{A/B test of the full method against unverified memory on the 19 selected issues.}
 \label{tab:ab_detail}
 \end{table}

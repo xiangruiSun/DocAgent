@@ -2,8 +2,8 @@
 
     python docs/figures/full_run/export_cases.py [RUNS_DIR ...]
 
-Writes data/case_outcomes.csv from the session tables of the two case-study packages
-(results/task1 and results/task1_stale_info). When one or more run folders of the full
+Writes data/case_outcomes.csv from the session table of the four-condition batch
+(results/task1_four_arm), in which all seven cases were run in one batch. When one or more run folders of the full
 SWE-bench Lite study are given, it also writes data/check_dispositions.csv from their
 checks.json files, counting the first attempt of every selective session of an issue
 that is listed in data/per_issue.csv.
@@ -19,13 +19,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 DATA = HERE / "data"
-SOURCES = [
-    ROOT / "results" / "task1" / "results" / "stability" / "sessions.csv",
-    ROOT / "results" / "task1_stale_info" / "results" / "stability" / "sessions.csv",
-    # No-note control for C01 to C04, run later with the same driver, model and limits.
-    ROOT / "results" / "task1_source_only" / "sessions.csv",
-]
-ARMS = ["source_only", "blind", "checked"]
+# The earlier packages (results/task1, task1_stale_info, task1_source_only) hold the first runs of
+# the first three arms; the figure uses the batch that ran all four arms together.
+SOURCES = [ROOT / "results" / "task1_four_arm" / "sessions.csv"]
+ARMS = ["source_only", "blind", "checked", "adaptive"]
 CASES = ["C01", "C02", "C03", "C04", "S01", "S02", "S03"]
 
 
