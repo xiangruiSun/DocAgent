@@ -1,0 +1,13 @@
+round,case,arm,attempt_id,live,model,quantization,server,status,exit_reason,oracle,passed,actions,wall_ms,input_tokens,output_tokens,received_note,max_actions,time_s
+1,C01,source_only,C01-source_only-20261202T172014-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,fail,False,8,104124,5691,198,False,8,180.0
+1,C02,source_only,C02-source_only-20261202T172202-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,4,42352,9789,234,False,8,180.0
+1,C03,source_only,C03-source_only-20261202T172253-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,1,14670,1073,54,False,8,180.0
+1,C04,source_only,C04-source_only-20261202T172309-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,3,5433,2739,162,False,8,180.0
+2,C01,source_only,C01-source_only-20261202T172316-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,fail,False,8,16340,5691,198,False,8,180.0
+2,C02,source_only,C02-source_only-20261202T172333-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,4,9042,9783,243,False,8,180.0
+2,C03,source_only,C03-source_only-20261202T172350-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,5,4433,3980,191,False,8,180.0
+2,C04,source_only,C04-source_only-20261202T172355-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,3,2360,2739,162,False,8,180.0
+3,C01,source_only,C01-source_only-20261202T172358-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,fail,False,8,16972,5691,198,False,8,180.0
+3,C02,source_only,C02-source_only-20261202T172416-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,4,9284,9783,243,False,8,180.0
+3,C03,source_only,C03-source_only-20261202T172433-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,5,4599,3980,191,False,8,180.0
+3,C04,source_only,C04-source_only-20261202T172438-01,True,qwen3:8b,Q4_K_M,ollama 0.40.19,completed,finished,pass,True,3,2315,2739,162,False,8,180.0

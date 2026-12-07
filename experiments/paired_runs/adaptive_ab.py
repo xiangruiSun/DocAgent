@@ -411,8 +411,11 @@ def cmd_ab_report(args: argparse.Namespace) -> int:
                 if session is not None:
                     patch = (Path(session["_dir"]) / "patch.diff").read_text(encoding="utf-8", errors="replace")
                     touches = int(bool(patch_files(patch) & set(gold[iid]["files"])))
-                    outcome = {"grading_status": "not_graded_empty_patch", "resolved": False} if not patch.strip() and session["status"] != "infra_error" else {"grading_status": "not_sent", "resolved": None}
-                    if state is not None:
+                    outcome = {"grading_status": "not_graded_empty_patch", "resolved": False} if not patch.strip() else {"grading_status": "not_sent", "resolved": None}
+                    if session["status"] == "infra_error":  # no solver result: the session says nothing about the arm
+                        outcome = {"grading_status": "no_solver_result", "resolved": None}
+                        touches = None
+                    elif state is not None:
                         result = grading.result_dir(paths["results"], state["request_id"])
                         if (result / "done.json").is_file():
                             outcome = grading.read_outcome(result, state["attempts"][arm])
@@ -436,9 +439,10 @@ def cmd_ab_report(args: argparse.Namespace) -> int:
         only_adaptive = sum(1 for r in graded if r[f"{ARM}_resolved"] and not r["static_stale_resolved"])
         entry["paired"] = {"both": sum(1 for r in graded if r["static_stale_resolved"] and r[f"{ARM}_resolved"]), "neither": sum(1 for r in graded if not r["static_stale_resolved"] and not r[f"{ARM}_resolved"]),
                            "stale_only": only_stale, "adaptive_only": only_adaptive, "p_exact": sign_test(only_stale, only_adaptive)}
-        loc_stale = sum(1 for r in block if r["static_stale_patch_edits_fix_file"] and not r[f"{ARM}_patch_edits_fix_file"])
-        loc_adaptive = sum(1 for r in block if r[f"{ARM}_patch_edits_fix_file"] and not r["static_stale_patch_edits_fix_file"])
-        entry["localisation_paired"] = {"stale_only": loc_stale, "adaptive_only": loc_adaptive, "p_exact": sign_test(loc_stale, loc_adaptive)}
+        both_ran = [r for r in block if r["static_stale_patch_edits_fix_file"] is not None and r[f"{ARM}_patch_edits_fix_file"] is not None]
+        loc_stale = sum(1 for r in both_ran if r["static_stale_patch_edits_fix_file"] and not r[f"{ARM}_patch_edits_fix_file"])
+        loc_adaptive = sum(1 for r in both_ran if r[f"{ARM}_patch_edits_fix_file"] and not r["static_stale_patch_edits_fix_file"])
+        entry["localisation_paired"] = {"pairs": len(both_ran), "both": sum(1 for r in both_ran if r["static_stale_patch_edits_fix_file"] and r[f"{ARM}_patch_edits_fix_file"]), "stale_only": loc_stale, "adaptive_only": loc_adaptive, "p_exact": sign_test(loc_stale, loc_adaptive)}
         summary["budgets"][str(budget)] = entry
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,90 @@
+{
+  "budgets": {
+    "12": {
+      "adaptive_stale": {
+        "at_action_limit": 11,
+        "ci_high": 32.8,
+        "ci_low": 3.1,
+        "mean_actions": 10.74,
+        "mean_input_tokens": 89875,
+        "no_patch": 12,
+        "of": 18,
+        "patch_edits_fix_file": 6,
+        "resolved": 2,
+        "sessions": 19
+      },
+      "graded_in_both": 18,
+      "issues": 19,
+      "localisation_paired": {
+        "adaptive_only": 0,
+        "both": 6,
+        "p_exact": 0.5,
+        "pairs": 18,
+        "stale_only": 2
+      },
+      "manifest_hash": "c1b92cb8f1ac",
+      "paired": {
+        "adaptive_only": 0,
+        "both": 2,
+        "neither": 14,
+        "p_exact": 0.5,
+        "stale_only": 2
+      },
+      "static_stale": {
+        "at_action_limit": 7,
+        "ci_high": 45.2,
+        "ci_low": 9.0,
+        "mean_actions": 11.26,
+        "mean_input_tokens": 93046,
+        "no_patch": 10,
+        "of": 18,
+        "patch_edits_fix_file": 8,
+        "resolved": 4,
+        "sessions": 19
+      }
+    },
+    "30": {
+      "adaptive_stale": {
+        "at_action_limit": 0,
+        "ci_high": 37.6,
+        "ci_low": 5.5,
+        "mean_actions": 17.53,
+        "mean_input_tokens": 178424,
+        "no_patch": 3,
+        "of": 19,
+        "patch_edits_fix_file": 15,
+        "resolved": 3,
+        "sessions": 19
+      },
+      "graded_in_both": 19,
+      "issues": 19,
+      "localisation_paired": {
+        "adaptive_only": 2,
+        "both": 13,
+        "p_exact": 1.0,
+        "pairs": 19,
+        "stale_only": 1
+      },
+      "manifest_hash": "0e12cec2708c",
+      "paired": {
+        "adaptive_only": 1,
+        "both": 2,
+        "neither": 15,
+        "p_exact": 1.0,
+        "stale_only": 1
+      },
+      "static_stale": {
+        "at_action_limit": 1,
+        "ci_high": 37.6,
+        "ci_low": 5.5,
+        "mean_actions": 17.26,
+        "mean_input_tokens": 166798,
+        "no_patch": 4,
+        "of": 19,
+        "patch_edits_fix_file": 14,
+        "resolved": 3,
+        "sessions": 19
+      }
+    }
+  }
+}
