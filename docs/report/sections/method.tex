@@ -1,40 +1,47 @@
-\subsection{Framework}
+\subsection{Problem setting}
 
-A task instance is $x = (q, R_t, M_s, B)$: a task description $q$, the repository at its current revision $t$, memory $M_s$ written at an earlier revision $s$, and a budget $B$. Memory is a set of atomic claims. Each claim $m_j = (u_j, E_j, s_j, v_j)$ holds a statement $u_j$, the source file and symbol it rests on $E_j$, the revision at which it was last checked $s_j$, and an optional machine-checkable predicate $v_j$. Given a claim and the current source, a policy chooses to \emph{reuse}, \emph{repair} or \emph{omit} it. The resulting context is passed to a fixed coding agent, and success is judged by a test or answer check that the agent never sees.
+A coding agent $A$ solves a task $q$ on a repository at its current revision $t$, with access to memory $\mathcal{M}_s$, a set of claims recorded at an earlier revision $s$. Given $(q, R_t, \mathcal{M}_s)$, the goal is to construct a context $c$ such that the output $y = A(q, c)$ is correct under a held-out oracle, at the lowest cost in actions and input tokens.
 
-DocAgent builds on a released foundation. At commit \texttt{cfd5224} (skill v0.14.2), it stores canonical documents with authority labels, the source files each document covers, and a Git anchor recording when it was last verified \citep{docagent2026}. It routes documents to a task by lexical match and authority, and it reports a freshness finding when a covered file has changed since the anchor. These checks identify a review obligation; recording a revision does not execute a semantic check of what a claim says. We add a claim-level check that takes one claim and the current source and returns \emph{supported}, \emph{contradicted} or \emph{unresolved}, restricted to the claim's recorded predicate. The policy follows from the verdict (Figure~\ref{fig:pipeline}): a supported claim is reused unchanged; a contradicted claim is repaired when exactly one current definition supplies the corrected fact; anything else is omitted and replaced by a pointer to the source file. A passing check certifies only the recorded predicate, not a broader behavioural statement, and the check is reported separately from the released file-level signal throughout.
+\subsection{Overview}
 
-DocAgent involves no model training. The coding agent is an off-the-shelf language model with frozen weights, the router is lexical, and the claim check is a deterministic program over the abstract syntax tree of the current source. What is prepared ahead of time is the memory itself: notes are written against a revision and anchored to it. Because nothing is learned, a difference between conditions can be attributed to the context the agent receives and not to a change in the agent.
+DocAgent is a repository-local memory layer that decides which stored notes an agent sees (Figure~\ref{fig:pipeline}). The released system \citep{docagent2026} \emph{routes} the notes relevant to a task and \emph{flags} those whose underlying files have changed; the flag says that a note should be reviewed, not whether it is still true. This work adds two steps. Step 3 \emph{verifies} every stored claim against the current source and reuses, repairs or omits it. Step 4 \emph{ranks} the claims that no longer hold by a learned estimate of their utility for the task and places a digest of the highest-ranked changes at the front of the context. Passing every note unchanged (the \emph{stale note}) and passing none (\emph{no note}) are the two baselines.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\linewidth]{images/docagent_pipeline.pdf}
-\caption{DocAgent pipeline. Memory is written as claims at revision $s$. For a task, the released skill routes relevant notes and reports whether their covered files changed (steps 1 and 2). The check added in this work evaluates each suspect claim against the source at the current revision $t$ (step 3). A supported claim is reused, a contradicted claim is rewritten from current source, and an unresolved claim is omitted with a pointer to its source. A fixed coding agent receives the resulting context.}
+\includegraphics[width=0.93\linewidth]{images/docagent_pipeline.pdf}
+\caption{The DocAgent pipeline. Steps 1 and 2 belong to the released system. This work adds step 3, which verifies every stored claim against the current source before the session, and step 4, which ranks the claims that changed by a learned utility.}
 \label{fig:pipeline}
 \end{figure}
 
-\subsection{Claim check}
+\subsection{Formulation}
+\label{sec:formulation}
 
-The check supports three predicate types, each evaluated on the file the claim names at the current revision (Table~\ref{tab:predicates}). The rules are conservative: when the evidence is ambiguous the verdict is unresolved, never a guess. In particular, an absent file or symbol yields unresolved and not contradicted, because absence does not show where the behaviour went; a human can establish the new location by reading the source, and the check does not claim to.
+A claim is a triple $m = (u, e, \phi)$: a statement $u$, the evidence $e$ on which it rests (a file and a symbol), and a predicate $\phi$ over repository revisions with $\phi(R_s) = 1$. We use three families of predicates: a function accepts a given parameter, a symbol is implemented in a given file, and a constant has a given value (Appendix~\ref{app:predicates}). At $t$ the predicate is true, false, or undefined ($\bot$) when the evidence no longer exists or is ambiguous, which gives a verdict $V(m, R_t)$ that is \emph{supported} if $\phi(R_t) = 1$, \emph{contradicted} if $\phi(R_t) = 0$ and \emph{unresolved} if $\phi(R_t) = \bot$. The verdict determines what is done with the claim:
+\begin{equation}
+\pi(m) =
+\begin{cases}
+m & \text{if } V(m, R_t) = \text{supported}, \\
+\rho(m, R_t) & \text{if } V(m, R_t) = \text{contradicted and } \rho \text{ is defined}, \\
+\varnothing_e & \text{otherwise}.
+\end{cases}
+\label{eq:policy}
+\end{equation}
+Here $\rho$ rewrites the statement from the unique current definition of the symbol, and $\varnothing_e$ is a pointer to the evidence that carries no statement.
 
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{@{}p{0.25\linewidth}p{0.23\linewidth}p{0.44\linewidth}@{}}
-\toprule
-Predicate & Claim it encodes & Verdict at the current revision \\
-\midrule
-\texttt{signature\_has\_param} & A function takes a named parameter & Supported if the parameter is present. Contradicted, with the current signature as repair, if it is absent. Unresolved if the function has \texttt{**kwargs}, is defined more than once, or is missing. \\
-\texttt{symbol\_owner} & A symbol is implemented in a file & Supported if the file defines it with a real body. Contradicted, with the new origin as repair, if the file only imports or delegates it. Unresolved if the symbol or file is absent. \\
-\texttt{literal\_equals} & A module constant has a value & Supported if the literal matches. Contradicted, with the current literal as repair, if it differs. Unresolved if the value is computed or assigned more than once. \\
-\bottomrule
-\end{tabular}
-\caption{Predicate types of the claim-level check and their verdict rules.}
-\label{tab:predicates}
-\end{table}
+Verification identifies which claims changed, but not which changes matter for the task. Let $\mathcal{D} = \{m \in \mathcal{M}_s : V(m, R_t) \neq \text{supported}\}$. We score each of its elements by a utility
+\begin{equation}
+U(m \mid q) = \sigma\big(w^\top f(m, q)\big),
+\label{eq:utility}
+\end{equation}
+where $\sigma$ is the logistic function and $f(m, q)$ collects task-conditioned features: whether the task names the claim's symbol, module or file, whether the router selected its file, its embedding similarity to the task, and whether a repair is available. The weights $w$ are fitted by regularised logistic regression on other tasks, with a claim labelled positive when its file is edited by the reference solution; no task contributes a label to its own context. The embedding lookup and the outcome-based scoring follow \citet{noonan2026kbevo}; reporting what was overwritten follows \citet{mediratta2026parallact}. With $\mathcal{M}_q \subseteq \mathcal{M}_s$ the claims routed to $q$, the context is $c = \mathcal{D}_q \cup \{\pi(m) : m \in \mathcal{M}_q\}$, where the digest is
+\begin{equation}
+\mathcal{D}_q = \operatorname*{arg\,max}_{\mathcal{D}' \subseteq \mathcal{D}} \sum_{m \in \mathcal{D}'} U(m \mid q) \quad \text{subject to} \quad |\mathcal{D}'| \le n, \; \mathrm{size}(\mathcal{D}') \le \beta,
+\label{eq:context}
+\end{equation}
+and each element of $\mathcal{D}_q$ states the recorded fact together with the current one. The context is held to the size of the stale note, so the digest displaces routed claims instead of enlarging the input.
 
-For a task and a stored note, DocAgent proceeds in four steps. (1) It queries the released helper for the files changed between the note's anchor $s$ and the current revision $t$; a changed covered file marks the claim as suspect, and this step is recorded but never used as a verdict. (2) It evaluates the claim's predicate on the source at $t$ and obtains supported, contradicted or unresolved, with the source line as evidence. (3) It applies the policy: reuse a supported claim, rewrite a contradicted claim from the current definition when one exists, and otherwise omit the claim and leave a pointer to its source file. (4) It gives the agent the resulting note in the same prompt position the original note would have occupied, with the check counted as one action against the agent's budget.
+By construction the context is \emph{sound} with respect to the predicates, since every claim in $c$ either satisfies $\phi(R_t) = 1$ or is marked as changed, and \emph{preserving}, since a claim that is still true is passed on unchanged even when its file has been edited. Evaluating $\phi$ is a static analysis, so verification can run before the session. If instead $k$ checks are charged to an agent with $B$ actions, it solves the task with $B - \kappa k$ actions, with $\kappa = 1$ when a check counts as an action. We call the instance that checks only the first $k = 3$ flagged claims in router order with $\kappa = 1$ and no digest the \emph{fixed policy}; the full method verifies all of $\mathcal{M}_s$ with $\kappa = 0$. The formulation also indicates when checking should matter: a check changes the outcome only if a claim is false and decisive for the task and the agent would not have verified it itself. With $p$ the probability of the former and $v(B)$ the probability that an agent with budget $B$ verifies the claim, the expected benefit scales with $p\,(1 - v(B))$.
 
-\subsection{Routed packets for issue resolution}
+\subsection{A worked example}
 
-The case studies use one hand-written claim per task. For issue resolution we apply the same policy to memory that is produced and routed without a human in the loop. A memory builder reads only the repository tree at the older revision $s$ and records two kinds of claim for every Python module, function signatures and literal module-level defaults, each with its file, symbol and predicate. For a given issue, the released helper routes documents to the issue text and reports which covered files changed between $s$ and $t$; the result is a \emph{packet} of at most five documents and 8{,}000 bytes, which is what an agent holding this memory would be shown. The packet is fixed once per issue. Under static reuse it is passed on byte for byte. Under selective checking the claims whose files changed are suspect, and up to three of them, taken in retrieval order, are checked against the source at $t$. The checker used here differs from Table~\ref{tab:predicates} in two respects. Its signature predicate records the whole signature and not one parameter, so any change to the signature contradicts the claim. And when the recorded file still exists but no longer defines the symbol, the claim is recorded as contradicted, because the stored statement is false for that file, and not as unresolved; a missing file, a file that does not parse, or a symbol defined more than once remains unresolved. The policy is the same: a supported claim is kept, a contradicted claim is rewritten only when one unambiguous current definition supplies the correction, and anything else, including a contradicted claim whose symbol is gone, is replaced by a pointer. Suspect claims beyond the check allowance are marked as unchecked. Each check is charged as one action, so the selective condition has to earn back what it spends.
+Suppose memory holds a claim $m$ stating that the constructor of \texttt{Retry} in urllib3 accepts the keyword \texttt{method\_whitelist}; its predicate $\phi$ states that the constructor has a parameter of that name. Between $s$ and $t$ the library renamed the keyword, so $\phi(R_t) = 0$ and $m$ is contradicted. The constructor has a single current definition, so $\rho$ yields a claim that names the current keyword, \texttt{allowed\_methods}. Given $m$, the agent writes a call with the removed keyword and its patch fails at run time; given $\pi(m)$, it uses the current keyword and the hidden test passes.

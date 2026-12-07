@@ -146,59 +146,108 @@ def overview(cards: list[dict]) -> str:
 
 
 def pipeline() -> str:
-    """The DocAgent pipeline: memory written at s, released routing and freshness, the added claim check, the agent."""
+    """The DocAgent pipeline as one left-to-right flow that fills the text width.
+
+    Memory written at s, released routing and flagging, verification of every claim before the
+    session, ranking of what changed by a learned utility, the context that results, and the fixed
+    agent with its hidden tests.
+    """
     parts = []
+    rows = (80, 120, 160)          # top of the three rows
+    row_h = 34
+    mid = rows[1] + row_h / 2      # centre line of the flow
 
-    def panel(x: float, w: float, title: str) -> None:
-        parts.append(f'<rect class="box" x="{x:g}" y="76" width="{w:g}" height="222" rx="10" stroke-width="0.5"/>' + text(x + w / 2, 96, title, "th"))
+    def panel(x: float, w: float, title: str, sub: str | None = None) -> None:
+        parts.append(f'<rect class="box" x="{x:g}" y="40" width="{w:g}" height="164" rx="10" stroke-width="0.5"/>')
+        parts.append(text(x + w / 2, 54 if sub else 60, title, "th"))
+        if sub:
+            parts.append(text(x + w / 2, 69, sub))
 
-    def two_line(x: float, y: float, w: float, tone: str, top: str, bottom: str) -> None:
-        parts.append(box(x, y, w, 36, tone, [(y + 12, top, "th", False), (y + 26, bottom, "ts", False)], rx=6))
+    def stacked(x: float, y: float, w: float, tone: str, top: str, bottom: str, dashed: bool = False) -> None:
+        if dashed:
+            parts.append(f'<rect class="box" x="{x:g}" y="{y:g}" width="{w:g}" height="{row_h}" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/>'
+                         + text(x + w / 2, y + 11, top, "th") + text(x + w / 2, y + 25, bottom))
+        else:
+            parts.append(box(x, y, w, row_h, tone, [(y + 11, top, "th", False), (y + 25, bottom, "ts", False)], rx=6))
+
+    def step(x: float, w: float, tone: str, number: str, name: str, first: str, second: str, tall: bool = False) -> None:
+        y, h = (80, 114) if tall else (100, 74)
+        centre = y + h / 2
+        parts.append(box(x, y, w, h, tone, [(centre - 7, name, "th", False), (centre + 10, first, "ts", False), (centre + 24, second, "ts", False)], rx=6))
+        edge = {"blue": "#185FA5", "purple": "#534AB7"}[tone]
+        parts.append(f'<g class="c-{tone}"><circle cx="{x + w / 2:g}" cy="{centre - 25:g}" r="8" fill="#FFFFFF" stroke="{edge}" stroke-width="0.8"/>' + text(x + w / 2, centre - 25, number, "ts") + "</g>")
 
     def path(d: str) -> None:
         parts.append(f'<path d="{d}" class="arr" marker-end="url(#arrow)"/>')
 
-    panel(40, 150, "Repository memory")
-    panel(215, 250, "DocAgent")
-    panel(490, 150, "Context for agent")
-    parts.append(box(227, 24, 104, 30, "gray", [(39, "Task", "th", False)], rx=6))
-    parts.append(arrow(279, 56, 279, 108))
+    # Column positions: memory, route, flag, verify, verdicts, rank, context, agent.
+    mem_x, mem_w = 6, 72
+    route_x, flag_x, step_w = 90, 164, 66
+    verify_x, verify_w = 238, 70
+    verdict_x, verdict_w = 324, 92
+    rank_x, rank_w = 430, 66
+    ctx_x, ctx_w = 510, 96
+    agent_x, agent_w = 618, 56
 
-    parts.append(text(115, 114, "written at revision s"))
-    for index, name in enumerate(("claim A", "claim B", "claim C")):
-        parts.append(box(52, 130 + 40 * index, 126, 30, "gray", [(145 + 40 * index, name, "th", False)], rx=6))
-    parts.append(text(115, 262, "each claim: statement,") + text(115, 278, "evidence, predicate"))
-    parts.append(arrow(192, 130, 223, 130))
+    panel(mem_x - 4, mem_w + 8, "Memory", "written at s")
+    panel(route_x - 6, rank_x + rank_w - route_x + 12, "")
+    parts.append(text(flag_x + step_w / 2, 60, "DocAgent", "th"))
+    panel(ctx_x - 4, ctx_w + 8, "Context", "given to agent")
 
-    two_line(227, 112, 104, "blue", "1  Route", "relevant notes")
-    two_line(227, 160, 104, "blue", "2  Freshness", "file changed?")
-    two_line(227, 208, 104, "purple", "3  Check claim", "vs. source at t")
-    parts.append(arrow(279, 150, 279, 157) + arrow(279, 198, 279, 205))
-    two_line(352, 112, 101, "teal", "supported", "reuse")
-    two_line(352, 160, 101, "red", "contradicted", "repair")
-    parts.append('<rect class="box" x="352" y="208" width="101" height="36" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/>' + text(402.5, 220, "unresolved", "th") + text(402.5, 234, "omit"))
-    path("M331 226 L348 226")
-    path("M341 226 L341 178 L348 178")
-    path("M341 178 L341 130 L348 130")
-    parts.append(text(403, 270, "verdict, then action"))
+    # Inputs above the pipeline.
+    task_cx = route_x + step_w / 2
+    parts.append(box(task_cx - 28, 4, 56, 26, "gray", [(17, "Task", "th", False)], rx=6))
+    parts.append(arrow(task_cx, 31, task_cx, 97))
+    rank_cx = rank_x + rank_w / 2
+    parts.append(box(rank_cx - 28, 4, 56, 26, "gray", [(17, "Task", "th", False)], rx=6))
+    parts.append(arrow(rank_cx, 31, rank_cx, 77))
+    source_cx = verify_x + verify_w / 2
+    parts.append(box(source_cx - 72, 4, 144, 26, "gray", [(17, "Source at revision t", "th", False)], rx=6))
 
-    parts.append(box(502, 112, 126, 30, "teal", [(127, "claim A, kept", "ts", False)], rx=6))
-    parts.append(box(502, 150, 126, 30, "teal", [(165, "claim B, rewritten", "ts", False)], rx=6))
-    parts.append('<rect class="box" x="502" y="188" width="126" height="30" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/>' + text(565, 203, "claim C: see source"))
-    parts.append(arrow(455, 130, 498, 127) + arrow(455, 178, 498, 165) + arrow(455, 226, 498, 203))
-    parts.append(arrow(565, 220, 565, 228))
-    parts.append(box(502, 232, 126, 26, "gray", [(245, "Coding agent (fixed)", "ts", False)], rx=6))
-    parts.append(arrow(565, 260, 565, 266))
-    parts.append(box(502, 270, 126, 22, "gray", [(281, "patch, then tests", "ts", False)], rx=6))
+    # Stored claims.
+    for y, name in zip(rows, ("claim A", "claim B", "claim C")):
+        parts.append(box(mem_x, y, mem_w, row_h, "gray", [(y + row_h / 2, name, "th", False)], rx=6))
+    parts.append(arrow(mem_x + mem_w + 1, mid, route_x - 3, mid))
 
-    parts.append(box(227, 318, 104, 30, "gray", [(333, "Source at t", "th", False)], rx=6))
-    parts.append(arrow(279, 316, 279, 248))
-    path("M115 300 L115 333 L223 333")
-    parts.append(text(169, 350, "code changes, s to t"))
+    # Released steps, then the two steps added in this work.
+    step(route_x, step_w, "blue", "1", "Route", "pick notes", "for task")
+    step(flag_x, step_w, "blue", "2", "Flag", "changed", "files")
+    step(verify_x, verify_w, "purple", "3", "Verify", "every claim,", "pre-session")
+    parts.append(arrow(route_x + step_w + 1, mid, flag_x - 3, mid) + arrow(flag_x + step_w + 1, mid, verify_x - 3, mid))
+    parts.append(arrow(source_cx, 31, source_cx, 97))
 
-    parts.append('<rect class="c-blue" x="196" y="368" width="12" height="12" rx="2" stroke-width="0.5"/>' + text(214, 374, "released DocAgent", anchor="start")
-                 + '<rect class="c-purple" x="352" y="368" width="12" height="12" rx="2" stroke-width="0.5"/>' + text(370, 374, "added in this work", anchor="start"))
-    return wrap(396, "DocAgent pipeline", "".join(parts))
+    # Verdict, then action.
+    stacked(verdict_x, rows[0], verdict_w, "teal", "supported", "reuse")
+    stacked(verdict_x, rows[1], verdict_w, "red", "contradicted", "repair")
+    stacked(verdict_x, rows[2], verdict_w, "gray", "unresolved", "omit", dashed=True)
+    fan = verify_x + verify_w + 7
+    path(f"M{verify_x + verify_w + 1} {mid:g} L{verdict_x - 3} {mid:g}")
+    path(f"M{fan} {mid:g} L{fan} {rows[0] + row_h / 2:g} L{verdict_x - 3} {rows[0] + row_h / 2:g}")
+    path(f"M{fan} {mid:g} L{fan} {rows[2] + row_h / 2:g} L{verdict_x - 3} {rows[2] + row_h / 2:g}")
+
+    # Learned ranking of what changed.
+    step(rank_x, rank_w, "purple", "4", "Rank", "by learned", "utility", tall=True)
+    for y in rows:
+        parts.append(arrow(verdict_x + verdict_w + 1, y + row_h / 2, rank_x - 3, y + row_h / 2))
+
+    # Resulting context.
+    stacked(ctx_x, rows[0], ctx_w, "purple", "change digest", "top-ranked")
+    stacked(ctx_x, rows[1], ctx_w, "teal", "claims A, B", "kept, rewritten")
+    stacked(ctx_x, rows[2], ctx_w, "gray", "claim C", "see source", dashed=True)
+    for y in rows:
+        parts.append(arrow(rank_x + rank_w + 1, y + row_h / 2, ctx_x - 3, y + row_h / 2))
+
+    # Fixed agent and hidden oracle.
+    parts.append(box(agent_x, 76, agent_w, 56, "gray", [(94, "Coding", "th", False), (109, "agent", "th", False), (123, "(fixed)", "ts", False)], rx=6))
+    parts.append(arrow(ctx_x + ctx_w + 5, 104, agent_x - 3, 104))
+    parts.append(arrow(agent_x + agent_w / 2, 133, agent_x + agent_w / 2, 149))
+    parts.append(box(agent_x, 152, agent_w, 46, "gray", [(168, "Tests", "th", False), (184, "pass / fail", "ts", False)], rx=6))
+
+    # Legend.
+    parts.append('<rect class="c-blue" x="196" y="214" width="12" height="12" rx="2" stroke-width="0.5"/>' + text(214, 220, "released DocAgent", anchor="start")
+                 + '<rect class="c-purple" x="352" y="214" width="12" height="12" rx="2" stroke-width="0.5"/>' + text(370, 220, "added in this work", anchor="start"))
+    return wrap(232, "DocAgent pipeline", "".join(parts))
+
 
 
 def red(value: str) -> dict:
