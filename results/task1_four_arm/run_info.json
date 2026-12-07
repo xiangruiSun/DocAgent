@@ -1,0 +1,121 @@
+{
+  "started_at": "2026-12-07T00:43:04Z",
+  "finished_at": "2026-12-07T01:07:30Z",
+  "ollama": {
+    "version": "0.40.21"
+  },
+  "model": "qwen3:8b",
+  "seeds": [
+    20261119,
+    20261120,
+    20261121
+  ],
+  "driver_commit": "76bdf62ba662bddb47bea9ff362a8d7f3d3abe6b",
+  "cases": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "steps": [
+    {
+      "stage": "r1_C01",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_C02",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_C03",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_C04",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_S01",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_S02",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_S03",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C01",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C02",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C03",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C04",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_S01",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_S02",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_S03",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C01",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C02",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C03",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C04",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_S01",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_S02",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_S03",
+      "returncode": 0
+    }
+  ],
+  "arms": [
+    "source_only",
+    "blind",
+    "checked",
+    "adaptive"
+  ],
+  "driver_note": "cases.py at the driver_commit plus the adaptive arm, which was not committed when the run started",
+  "driver_sha256_lf": "4ca6aafdc193743398ce871f572f9e18e49013eccd68686f29203957ec24d47c",
+  "limits": {
+    "time_s": 180,
+    "max_actions": 8
+  }
+}

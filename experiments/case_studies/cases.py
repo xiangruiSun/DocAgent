@@ -45,6 +45,7 @@ NOTE_ORIGINS = {"historical_document", "snapshot_generated", "researcher_authore
 TASK_KINDS = {"localize", "patch"}
 ARMS = ("blind", "checked")  # the matched pair every case needs
 CONTROL_ARM = "source_only"  # optional control: same task, same limits, no stored note at all
+FULL_ARM = "adaptive"  # optional: the claim is verified before the session, at no cost in actions, and a change digest leads the note
 PROMPT = (
     "You are working on a task in a code repository. Use the tools to inspect the source. "
     "A stored repository note may be included; it can be outdated, and the source is the authority. "
@@ -306,6 +307,29 @@ def render_packets(case: dict, evidence: dict) -> dict:
     return {"blind": blind, "checked": checked, "policy_action": action, "initial_sha256": sha(blind), "final_sha256": {"blind": sha(blind), "checked": sha(checked)}}
 
 
+def render_adaptive(case: dict, evidence: dict, blind: str) -> dict:
+    """The adaptive policy on a one-claim memory: verify before the session, lead with what changed, then the verified note.
+
+    The wording is that of the benchmark implementation (paired_runs/prlib/adaptive.py). A case stores one claim, so there
+    is nothing to rank: a claim that no longer holds is the digest.
+    """
+    sys.path.insert(0, str(EXPERIMENTS / "paired_runs"))
+    try:
+        from prlib import adaptive
+    finally:
+        sys.path.pop(0)
+    claim, check = case["claim"], evidence["t"]
+    lines = blind.split("\n")
+    head, body = "\n".join(lines[:3]) + "\n", "\n".join(lines[3:])
+    if check["status"] == "supported":
+        return {"text": head + adaptive.PACKET_NOTE + body, "policy_action": "reuse", "digest": None, "version": adaptive.ADAPTIVE_VERSION}
+    repair = check.get("repair") if check["status"] == "contradicted" else None
+    digest = adaptive.digest_line({"path": claim["covered_path"], "line": check.get("line"), "old_text": claim["statement"], "repair_text": repair, "status": check["status"]})
+    line = f"- [{claim['claim_id']}] {repair}  [repaired]" if repair else f"- [{claim['claim_id']}] [omitted; read `{claim['covered_path']}`]"
+    body = body.replace(f"- [{claim['claim_id']}] {claim['statement']}", line)
+    return {"text": head + adaptive.HEADER + digest + "\n" + adaptive.PACKET_NOTE + body, "policy_action": "repair" if repair else "omit", "digest": digest, "version": adaptive.ADAPTIVE_VERSION}
+
+
 # ---------------------------------------------------------------- ledger
 
 class Ledger:
@@ -405,6 +429,9 @@ def run_arm(case: dict, expected: dict, arm: str, order: int, backend: dict, rep
         ledger.event("gate", role="released_helper", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="file-level change signal s..t", evidence=json.dumps({k: gate.get(k) for k in ("covered_file_changed", "changed_covered_files")}))
         ledger.event("check", role="experimental_verifier", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="check predicate against current source", evidence=evidence["t"]["evidence"], check_status=evidence["t"]["status"], policy_action=packets["policy_action"], old_text=claim["statement"], new_text=evidence["t"].get("repair"))
         actions_left -= 1
+    elif arm == FULL_ARM:  # verified before the session: recorded like the check above, but no action is charged
+        ledger.event("gate", role="released_helper", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="file-level change signal s..t", evidence=json.dumps({k: gate.get(k) for k in ("covered_file_changed", "changed_covered_files")}))
+        ledger.event("check", role="experimental_verifier", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="verify the claim before the session; not charged", evidence=evidence["t"]["evidence"], check_status=evidence["t"]["status"], policy_action=packets["adaptive_detail"]["policy_action"], old_text=claim["statement"], new_text=evidence["t"].get("repair"))
     work = Path(tempfile.mkdtemp(prefix="case-ws-"))
     started = time.monotonic()
     try:
@@ -450,7 +477,7 @@ def run_arm(case: dict, expected: dict, arm: str, order: int, backend: dict, rep
         "attempt_id": attempt_id, "case_id": case["case_id"], "arm": arm, "order": order, "finished_at": now(), "status": result.get("status"), "exit_reason": result.get("exit_reason"),
         "is_live": result.get("is_live") is True, "backend": {"name": backend.get("name"), **(result.get("backend") or {})}, "capabilities": result.get("capabilities") or {},
         "packet_initial_sha256": packets["initial_sha256"] if has_note else None, "packet_final_sha256": packets["final_sha256"][arm] if has_note else None,
-        "check": {"status": evidence["t"]["status"], "policy_action": packets["policy_action"], "evidence": evidence["t"]["evidence"], "verifier": VERIFIER} if arm == "checked" else None,
+        "check": {"status": evidence["t"]["status"], "policy_action": packets["policy_action"], "evidence": evidence["t"]["evidence"], "verifier": VERIFIER} if arm == "checked" else ({"status": evidence["t"]["status"], "policy_action": packets["adaptive_detail"]["policy_action"], "evidence": evidence["t"]["evidence"], "verifier": VERIFIER, "charged_actions": 0, "digest": packets["adaptive_detail"]["digest"], "version": packets["adaptive_detail"]["version"]} if arm == FULL_ARM else None),
         "final_answer": cut(answer), "first_inspected_path": first_path, "actions": result.get("actions"), "limits": limits, "patch_bytes": len(patch.encode("utf-8")), "oracle": oracle,
         "timing": {"wall_ms": elapsed, "agent_ms": result.get("elapsed_ms")}, "usage": result.get("usage") or {}, "resources": {"peak_memory_mb": None, "note": "unavailable: no per-process sampler in the standard library"},
         "artifact_bytes": sum(p.stat().st_size for p in attempt.iterdir() if p.is_file()), "ledger": totals,
@@ -485,12 +512,19 @@ def cmd_run(args) -> int:
     limits = {"time_s": args.time_s, "max_actions": args.max_actions}
     index = [c["case_id"] for c in manifest["cases"]].index(case["case_id"])
     # Order is fixed by the case's position in the manifest: the pair alternates, and with "all" the three arms rotate.
-    arms = list(ARMS) if args.arm in ("both", "all") else [args.arm]
+    arms = list(ARMS) if args.arm in ("both", "all", "four") else [args.arm]
     if len(arms) == 2 and index % 2:
         arms.reverse()
     if args.arm == "all":
         arms.append(CONTROL_ARM)
         arms = arms[index % 3:] + arms[:index % 3]
+    if args.arm == "four":
+        arms += [CONTROL_ARM, FULL_ARM]
+        arms = arms[index % 4:] + arms[:index % 4]
+    if FULL_ARM in arms:
+        detail = render_adaptive(case, evidence, packets["blind"])
+        packets[FULL_ARM], packets["adaptive_detail"] = detail["text"], detail
+        packets["final_sha256"][FULL_ARM] = sha(detail["text"])
     for order, arm in enumerate(arms, 1):
         summary = run_arm(case, evaluator.get(case["case_id"], {}), arm, order, backend, repo, evidence, packets, gate, runs, limits)
         print(json.dumps({"attempt_id": summary["attempt_id"], "arm": arm, "status": summary["status"], "live": summary["is_live"], "oracle": summary["oracle"]["verdict"]}))
@@ -678,7 +712,7 @@ def main(argv: list[str] | None = None) -> int:
     item.add_argument("--backend", default="fake")
     item = sub.add_parser("run")
     item.add_argument("--case", required=True)
-    item.add_argument("--arm", choices=("blind", "checked", "both", "source_only", "all"), default="both", help="both = the matched pair; source_only = the no-note control; all = the pair plus the control")
+    item.add_argument("--arm", choices=("blind", "checked", "both", "source_only", "all", "adaptive", "four"), default="both", help="both = the matched pair; source_only = the no-note control; all = the pair plus the control; adaptive = verified before the session with a change digest; four = all plus adaptive")
     item.add_argument("--backend-config", required=True)
     item.add_argument("--out", required=True)
     item.add_argument("--manifest", default=str(HERE / "cases.json"))

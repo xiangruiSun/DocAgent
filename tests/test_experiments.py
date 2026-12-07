@@ -215,6 +215,36 @@ class AdaptivePolicyTest(unittest.TestCase):
         self.assertGreater(self.adaptive.utility(weights, rows[0]), self.adaptive.utility(weights, rows[1]))
 
 
+class CaseAdaptiveArmTest(unittest.TestCase):
+    """The adaptive arm of the case studies: one stored claim, verified before the session."""
+
+    def setUp(self) -> None:
+        import importlib.util
+
+        spec = importlib.util.spec_from_file_location("cases_under_test", CASES)
+        self.cases = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.cases)
+        self.case = {"s": "a" * 40, "claim": {"claim_id": "x.claim", "statement": "`f` accepts `b`.", "covered_path": "m.py"}}
+        self.blind = self.cases.render_packets(self.case, {"t": {"status": "supported"}})["blind"]
+
+    def test_a_contradicted_claim_is_repaired_and_leads_the_note(self) -> None:
+        out = self.cases.render_adaptive(self.case, {"t": {"status": "contradicted", "repair": "`f` no longer takes `b`.", "line": 4}}, self.blind)
+        self.assertEqual(out["policy_action"], "repair")
+        self.assertIn("recorded `f` accepts `b`.; now `f` no longer takes `b`.", out["text"])
+        self.assertIn("- [x.claim] `f` no longer takes `b`.  [repaired]", out["text"])
+        self.assertNotIn("- [x.claim] `f` accepts `b`.", out["text"])  # the stale line is not left in the note body
+        self.assertLess(out["text"].index("## Changes since"), out["text"].index("- [x.claim]"))
+
+    def test_an_unresolved_claim_is_withheld_and_a_supported_one_is_kept(self) -> None:
+        out = self.cases.render_adaptive(self.case, {"t": {"status": "unresolved", "repair": None, "line": None}}, self.blind)
+        self.assertEqual(out["policy_action"], "omit")
+        self.assertIn("- [x.claim] [omitted; read `m.py`]", out["text"])
+        kept = self.cases.render_adaptive(self.case, {"t": {"status": "supported", "line": 4}}, self.blind)
+        self.assertEqual((kept["policy_action"], kept["digest"]), ("reuse", None))
+        self.assertIn("- [x.claim] `f` accepts `b`.", kept["text"])
+        self.assertNotIn("## Changes since", kept["text"])
+
+
 class RoutingRepoTest(unittest.TestCase):
     def test_routing_works_through_an_aliased_temp_path(self) -> None:
         """macOS temp directories are symlinks; the released helper needs a resolved project root."""
