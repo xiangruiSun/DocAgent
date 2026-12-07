@@ -1,0 +1,38 @@
+{
+  "changed_claims_corrected_or_withheld": {
+    "adaptive": 1156,
+    "first_k": 8
+  },
+  "claims_verified_per_issue_mean": 8698.6,
+  "context_bytes_mean": {
+    "adaptive": 7734,
+    "stale_packet": 6616
+  },
+  "digest": {
+    "issues_with_digest": 142,
+    "items_in_fix_files": 39,
+    "items_total": 1089
+  },
+  "drifted_claims_total": 8057,
+  "false_claims_shown": {
+    "adaptive": 0,
+    "first_k": 131,
+    "stale_packet": 139
+  },
+  "feature_ms_per_issue_mean": 579.3,
+  "issues": 146,
+  "issues_where_a_change_in_a_fix_file_is_surfaced": {
+    "adaptive": 16,
+    "first_k": 4,
+    "of_issues_with_such_a_change": 19
+  },
+  "issues_with_a_false_claim_shown": {
+    "adaptive": 0,
+    "first_k": 25,
+    "stale_packet": 27
+  },
+  "issues_with_drift_in_fix_files": 19,
+  "k": 3,
+  "packet_claims_dropped_for_digest_total": 1538,
+  "verify_ms_per_issue_mean": 2884.4
+}

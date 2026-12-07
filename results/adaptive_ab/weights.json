@@ -1,0 +1,280 @@
+{
+  "fits": 19,
+  "mean_weights": {
+    "bias": -1.5698,
+    "embedding_cosine": -3.5892,
+    "names_module": 3.1839,
+    "names_path": -1.1827,
+    "names_symbol": 0.1072,
+    "repairable": 1.4035,
+    "router_selected": 5.7844
+  },
+  "per_held_out_issue": {
+    "astropy__astropy-6938": {
+      "positives": 51,
+      "rows": 8086,
+      "weights": {
+        "bias": -1.41875,
+        "embedding_cosine": -3.783676,
+        "names_module": 3.207834,
+        "names_path": -1.222789,
+        "names_symbol": 0.152383,
+        "repairable": 1.38948,
+        "router_selected": 5.776967
+      },
+      "weights_sha256": "39e36490ed3f284f1a2ec13213d10c8e5e30f59e34b691f4c3ee5d93cd3b9594"
+    },
+    "django__django-11422": {
+      "positives": 52,
+      "rows": 8088,
+      "weights": {
+        "bias": -1.432477,
+        "embedding_cosine": -3.786848,
+        "names_module": 3.217092,
+        "names_path": -1.276642,
+        "names_symbol": 0.164371,
+        "repairable": 1.382296,
+        "router_selected": 5.770772
+      },
+      "weights_sha256": "4036d6c22951ee4bf2ce56ac93e5fd72f652bb82dad1abe78243ed17eb63785d"
+    },
+    "django__django-11564": {
+      "positives": 52,
+      "rows": 8065,
+      "weights": {
+        "bias": -1.746648,
+        "embedding_cosine": -5.547514,
+        "names_module": 3.368135,
+        "names_path": -1.201726,
+        "names_symbol": 0.239472,
+        "repairable": 2.47301,
+        "router_selected": 6.84981
+      },
+      "weights_sha256": "feb6adceb120b4eedefb8a8504630266fc7fb2541295ca94254bdd09bcdf1c1f"
+    },
+    "django__django-11742": {
+      "positives": 43,
+      "rows": 8072,
+      "weights": {
+        "bias": -2.124929,
+        "embedding_cosine": -2.176244,
+        "names_module": 3.242116,
+        "names_path": -0.388255,
+        "names_symbol": -0.903014,
+        "repairable": 1.519519,
+        "router_selected": 4.533565
+      },
+      "weights_sha256": "b1e0276f08ae3b4de7d20e7d400a3f7aaf66b753d8062f65d36e36829f086918"
+    },
+    "django__django-12453": {
+      "positives": 52,
+      "rows": 8078,
+      "weights": {
+        "bias": -1.459115,
+        "embedding_cosine": -3.731621,
+        "names_module": 3.246467,
+        "names_path": -1.293621,
+        "names_symbol": 0.160278,
+        "repairable": 1.384467,
+        "router_selected": 5.772674
+      },
+      "weights_sha256": "65909862f644dbede528aae9349027272b9814794f07d4d13936aa7ede0315cd"
+    },
+    "django__django-14667": {
+      "positives": 51,
+      "rows": 8075,
+      "weights": {
+        "bias": -1.425224,
+        "embedding_cosine": -3.763485,
+        "names_module": 3.215488,
+        "names_path": -1.233821,
+        "names_symbol": 0.151145,
+        "repairable": 1.382196,
+        "router_selected": 5.777469
+      },
+      "weights_sha256": "584d521d955cf151c2f0b5f60ec9982b3fce73844c0d9bbfc10fb57ee714e663"
+    },
+    "matplotlib__matplotlib-18869": {
+      "positives": 52,
+      "rows": 7988,
+      "weights": {
+        "bias": -1.33075,
+        "embedding_cosine": -4.075954,
+        "names_module": 3.55927,
+        "names_path": -1.395131,
+        "names_symbol": 0.309627,
+        "repairable": 1.034057,
+        "router_selected": 5.778171
+      },
+      "weights_sha256": "70b0f17e385bfa841fee790f6003217d5e7731fce4dbbcaca3f5310a8330aa1a"
+    },
+    "matplotlib__matplotlib-23314": {
+      "positives": 52,
+      "rows": 8026,
+      "weights": {
+        "bias": -1.444502,
+        "embedding_cosine": -3.85754,
+        "names_module": 3.593955,
+        "names_path": -1.472072,
+        "names_symbol": 0.288458,
+        "repairable": 1.050221,
+        "router_selected": 5.82558
+      },
+      "weights_sha256": "0e36ba70341bded97719c8280c039cf25649af556b470448deba67814192714e"
+    },
+    "matplotlib__matplotlib-23476": {
+      "positives": 51,
+      "rows": 8076,
+      "weights": {
+        "bias": -1.630499,
+        "embedding_cosine": -3.28044,
+        "names_module": 2.094729,
+        "names_path": -0.225892,
+        "names_symbol": 0.147299,
+        "repairable": 1.333326,
+        "router_selected": 5.813024
+      },
+      "weights_sha256": "3bb265a81e1886213d742d73aec9d74368392842979db354f518df153cc37401"
+    },
+    "matplotlib__matplotlib-26011": {
+      "positives": 52,
+      "rows": 8066,
+      "weights": {
+        "bias": -1.368661,
+        "embedding_cosine": -3.941513,
+        "names_module": 2.78266,
+        "names_path": -0.73437,
+        "names_symbol": 0.150963,
+        "repairable": 1.385034,
+        "router_selected": 5.802017
+      },
+      "weights_sha256": "b55b47eef6b0e30f05052994213bc314dbf6b61aa19a6cc3993e44d520d67ced"
+    },
+    "pydata__xarray-3364": {
+      "positives": 52,
+      "rows": 8028,
+      "weights": {
+        "bias": -1.484191,
+        "embedding_cosine": -3.690819,
+        "names_module": 3.224763,
+        "names_path": -1.255733,
+        "names_symbol": 0.150423,
+        "repairable": 1.390513,
+        "router_selected": 5.791193
+      },
+      "weights_sha256": "bc3981c8d0d55b12188bc14851d9f6cfc3ef25408150bfd443799d73f8fb7364"
+    },
+    "pytest-dev__pytest-5495": {
+      "positives": 52,
+      "rows": 8056,
+      "weights": {
+        "bias": -1.461637,
+        "embedding_cosine": -3.758995,
+        "names_module": 3.209164,
+        "names_path": -1.223851,
+        "names_symbol": 0.156975,
+        "repairable": 1.403755,
+        "router_selected": 5.786065
+      },
+      "weights_sha256": "cba690c6fbd983263f8e639ac1f55dc9faaf8e667d35b697a024df38b23c0ac8"
+    },
+    "pytest-dev__pytest-6116": {
+      "positives": 52,
+      "rows": 8005,
+      "weights": {
+        "bias": -2.460785,
+        "embedding_cosine": -1.6346,
+        "names_module": 3.460609,
+        "names_path": -1.552343,
+        "names_symbol": 0.221567,
+        "repairable": 1.049982,
+        "router_selected": 5.815479
+      },
+      "weights_sha256": "9b72c6fda9e6226d6a56208c9e4b65c078ffeffeb8af119d12d4caaf9ad7f7e9"
+    },
+    "pytest-dev__pytest-7432": {
+      "positives": 45,
+      "rows": 7548,
+      "weights": {
+        "bias": -1.972133,
+        "embedding_cosine": -2.537251,
+        "names_module": 2.999337,
+        "names_path": -1.593428,
+        "names_symbol": -0.070223,
+        "repairable": 1.609802,
+        "router_selected": 6.006944
+      },
+      "weights_sha256": "41cf620bb15464fe9753e58981dd6d1473a118f18a63c572c2a238569c2da824"
+    },
+    "scikit-learn__scikit-learn-10949": {
+      "positives": 50,
+      "rows": 7901,
+      "weights": {
+        "bias": -1.425233,
+        "embedding_cosine": -3.687739,
+        "names_module": 3.203375,
+        "names_path": -1.322117,
+        "names_symbol": 0.078366,
+        "repairable": 1.3528,
+        "router_selected": 5.826655
+      },
+      "weights_sha256": "69a2d92a7451c9707fc6fea2be6b799059fd12f9843108894a27bfa9ed9eb091"
+    },
+    "sphinx-doc__sphinx-8435": {
+      "positives": 52,
+      "rows": 8084,
+      "weights": {
+        "bias": -1.389777,
+        "embedding_cosine": -3.84154,
+        "names_module": 3.22922,
+        "names_path": -1.207007,
+        "names_symbol": 0.179649,
+        "repairable": 1.354273,
+        "router_selected": 5.725407
+      },
+      "weights_sha256": "e2614ffe91e82ed141a2a13823d7a113303db7500080ff83e6d887fca029ae79"
+    },
+    "sympy__sympy-12454": {
+      "positives": 43,
+      "rows": 7966,
+      "weights": {
+        "bias": -1.379687,
+        "embedding_cosine": -3.579757,
+        "names_module": 3.211175,
+        "names_path": -1.475847,
+        "names_symbol": 0.104413,
+        "repairable": 1.418769,
+        "router_selected": 5.800984
+      },
+      "weights_sha256": "3a84be87d2eb3493cb3853293b976ce6294a3bf3fe3d2f5e9d96b7f6f2e1eae0"
+    },
+    "sympy__sympy-14308": {
+      "positives": 51,
+      "rows": 7999,
+      "weights": {
+        "bias": -1.447768,
+        "embedding_cosine": -3.708353,
+        "names_module": 3.207821,
+        "names_path": -1.229671,
+        "names_symbol": 0.151573,
+        "repairable": 1.373375,
+        "router_selected": 5.765045
+      },
+      "weights_sha256": "4ed342a39c359f79295b1f5483a2aefcd9383d91c2a9d864e2bf4738cfe2207e"
+    },
+    "sympy__sympy-16988": {
+      "positives": 52,
+      "rows": 8050,
+      "weights": {
+        "bias": -1.423131,
+        "embedding_cosine": -3.811059,
+        "names_module": 3.221832,
+        "names_path": -1.166792,
+        "names_symbol": 0.203599,
+        "repairable": 1.378921,
+        "router_selected": 5.684835
+      },
+      "weights_sha256": "031ab7cadd9c9c81da6e65225dd7adc04814c0bb1a7fdc0902b9ec0ae7852524"
+    }
+  }
+}

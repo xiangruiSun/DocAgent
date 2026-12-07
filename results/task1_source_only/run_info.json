@@ -1,0 +1,71 @@
+{
+  "started_at": "2026-12-02T17:20:11Z",
+  "finished_at": "2026-12-02T17:24:41Z",
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "model": "qwen3:8b",
+  "seeds": [
+    20261119,
+    20261120,
+    20261121
+  ],
+  "driver_commit": "e14d902b91e5bcc87992a205502b27a7c87a7fde",
+  "arm": "source_only",
+  "cases": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "steps": [
+    {
+      "stage": "r1_C01",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_C02",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_C03",
+      "returncode": 0
+    },
+    {
+      "stage": "r1_C04",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C01",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C02",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C03",
+      "returncode": 0
+    },
+    {
+      "stage": "r2_C04",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C01",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C02",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C03",
+      "returncode": 0
+    },
+    {
+      "stage": "r3_C04",
+      "returncode": 0
+    }
+  ]
+}
