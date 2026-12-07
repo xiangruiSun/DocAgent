@@ -7,6 +7,10 @@ digest of the highest-ranked changes is placed at the front of the context. The 
 8,000-byte cap of the stale packet. The code is in `experiments/paired_runs/prlib/adaptive.py` and
 the driver is `experiments/paired_runs/adaptive_ab.py`.
 
+The report names the conditions differently from the data files: the stale packet
+(`static_stale`) is "unverified memory", the fixed check (`selective_stale`) is "DocAgent, fixed
+policy", and the adaptive context (`adaptive_stale`) is "DocAgent, full method".
+
 ## Offline comparison (no model call)
 
 Run on the 146 counted issues of shard 1/2 of the full study (`../full_run/part-1/`).
