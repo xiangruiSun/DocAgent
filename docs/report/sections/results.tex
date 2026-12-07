@@ -1,197 +1,67 @@
-\subsection{Case studies: overview}
+\label{sec:results}
+\subsection{Controlled cases}
+\label{sec:cases}
 
-Table~\ref{tab:results} gives the oracle outcome for every case and condition. Across the 21 matched pairs, blind reuse passed 6 and checked reuse passed 17: 11 pairs improved, 6 passed under both, 4 failed under both, and none regressed. These counts describe seven selected cases and are not an estimate of how often stale memory occurs or how often checking helps. At temperature 0 every case had the same outcome in all three rounds, with one exception (C01, checked), so the rounds are close to one observation per cell. We look at three cases in detail below; each shows a different kind of staleness, a different action by the check, and a different benefit.
-
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{@{}llllccc@{}}
-\toprule
-Case & Kind of change & Verdict & Action & Source only & Blind & Checked \\
-\midrule
-C01 & moved implementation & unresolved & omit & n/a & 0/3 & 2/3 \\
-C02 & changed signature & contradicted & repair & n/a & 3/3 & 3/3 \\
-C03 & moved test file & unresolved & omit & n/a & 0/3 & 3/3 \\
-C04 & harmless edit & supported & reuse & n/a & 3/3 & 3/3 \\
-\midrule
-S01 & changed signature & contradicted & repair & 0/3 & 0/3 & 3/3 \\
-S02 & changed default value & contradicted & repair & 3/3 & 0/3 & 3/3 \\
-S03 & moved implementation & contradicted & repair & 0/3 & 0/3 & 0/3 \\
-\bottomrule
-\end{tabular}
-\caption{Oracle passes over three rounds per condition. The source-only condition was run for S01 to S03 only.}
-\label{tab:results}
-\end{table}
-
-\subsection{S01: a repaired note yields correct code}
-
-urllib3 removed the \texttt{method\_whitelist} keyword of \texttt{Retry} in favour of \texttt{allowed\_methods}. The stored note still names the old keyword. The task is to restrict the module-level object \texttt{Retry.DEFAULT} to GET and HEAD, which requires passing the method set to the constructor. Under blind reuse the agent wrote \texttt{Retry(3, method\_whitelist=...)}, which raises \texttt{TypeError} at this revision (Figure~\ref{fig:s01}). The source-only agent, given no note at all, wrote the same line: it located the assignment and edited it without reading the constructor's signature. Under checked reuse the check marked the claim contradicted and rewrote it with the current signature, and the agent wrote \texttt{Retry(total=3, allowed\_methods=\{'GET', 'HEAD'\})}, which passes. All three conditions used two actions. The repaired note was the only condition that produced code that runs. That the no-memory agent made the same error is consistent with the model carrying the old interface from its training data, although the trace shows what it wrote and not why.
+Figure~\ref{fig:cases}a reports the outcome of every case and condition. Across the 21 matched runs, the stale note passes 6 and the checked note 17; 11 runs improve and none degrades. The agent with no note passes 12, so the stale note performs worse than no note and the checked note better. With the stale note, the agent answers from the note without reading any source file in three cases, and in two of them the agent with no note answers correctly, so the note is the cause of the failure. Reading the source is more reliable but costly (Figure~\ref{fig:cases}b,c). The file-level flag is raised for six of the seven cases, including one whose claim is still true, and misses one whose claim is false. The gain of the checked note arises from repair (the only patch in any condition that runs), from withholding a claim that would misdirect the agent, and from savings when the repaired note answers the question directly. The rounds of a case almost always agree, so we use the cases to identify mechanisms, not to estimate rates.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\linewidth]{images/case_s01_changed_interface.pdf}
-\caption{Case S01. Both baselines wrote the removed keyword and their code fails when run; only the repaired note led to a passing patch.}
-\label{fig:s01}
+\includegraphics[width=0.63\linewidth]{images/rep_cases.pdf}
+\caption{Controlled cases with \texttt{qwen3:8b}. (a) Passes out of three rounds for each case and condition, with the action taken by the check. (b) Input tokens in case S02. (c) Actions used in case C02, where all three conditions pass.}
+\label{fig:cases}
 \end{figure}
 
-\subsection{C03: withholding a stale path keeps the agent from being misled}
+\subsection{Effect of the action budget}
+\label{sec:budget}
 
-itsdangerous moved \texttt{tests/test\_serializer.py} into \texttt{tests/test\_itsdangerous/}. The stored note gives the old pytest selector. The old file no longer exists at $t$, so the check cannot confirm the claim, returns unresolved, and withholds it. Under blind reuse the agent answered with the old selector in all three rounds without a single source search (Figure~\ref{fig:c03}). With the note withheld, the agent searched the source twice and returned the current selector in all three rounds. An independent audit confirmed the ground truth by pytest collection: the old selector collects 36 tests at $s$ and fails with exit code 4 at $t$, and the new selector collects 36 tests at $t$. Here the benefit comes from removing a claim the check could not vouch for, not from supplying a better one. The released file-level signal did not flag this case: the diff reports the renamed file under its new path only, so the covered path does not appear as changed.
+On stronger models with eight actions the gap does not reappear, because a capable model that can afford to do so reads the source before it relies on a note, so $v(B)$ is close to one. Reducing the budget changes this (Appendix~\ref{app:budget}). With one to four actions, pooled over four models, the agent with no note passes 66 of 336 sessions and the agent with the stale note 37 of 337. A check performed outside the budget ($\kappa = 0$) restores 66 of 336, whereas the same check charged as an action ($\kappa = 1$) is the worst condition, 19 of 337. An ablation attributes the recovery to the repair (Table~\ref{tab:ablation}), which motivates verifying before the session.
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/case_c03_moved_test_file.pdf}
-\caption{Case C03. With the stale path the agent answered without searching; with it withheld, the agent searched and found the current path. The source-only condition was not run for this case.}
-\label{fig:c03}
-\end{figure}
-
-\subsection{S02: a repaired note gives the right answer at lower cost}
-
-Werkzeug raised its default PBKDF2 iteration count from 260000 to 600000 in a single commit. The stored note records the old value, and the task asks for the current default. Under blind reuse the agent answered 260000 from the note with no source read (Figure~\ref{fig:s02}). The source-only agent read the source twice and answered 600000, using about 1{,}760 input tokens. Under checked reuse the check repaired the literal, and the agent answered 600000 directly from the note with no source read and about 610 input tokens. Checked reuse was as cheap as blind reuse and as correct as reading the source.
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/case_s02_changed_default.pdf}
-\caption{Case S02. Blind reuse is cheap and wrong, source-only is right and costly, and the repaired note is right at about a third of the input tokens.}
-\label{fig:s02}
-\end{figure}
-
-\subsection{Case studies: remaining cases}
-
-The other four cases round out the picture. In C04, the harmless edit, the covered file changed by two trailing blank lines and the claim stayed true; the check returned supported and kept the note, and both conditions produced byte-identical passing patches, so the check did not discard a note that was still correct. C02 shares its claim with S01 but asks for a change to the class default, which can be made without the stale keyword; both conditions passed with different patches, and the only difference was effort, 2 actions and about 2{,}800 input tokens under checked reuse against 4 actions and about 10{,}200. In C01, with the note withheld, the agent searched and named the new owner in two rounds and in the remaining round spent its whole action budget on searches and returned no answer, while blind reuse repeated the old location in all three rounds with no source read. In S03 the repaired note sent the agent to the real owner of \texttt{host\_is\_trusted}, which it edited in three actions in every round; blind reuse repeated one search confined to the old file eight times and never edited, and the source-only agent found the new file but used its remaining actions re-reading it. The checked patch was logically wrong and failed the oracle, so all three conditions fail: the error is in the model's code and not in the memory it was given.
-
-\subsection{SWE-bench Lite: all 300 issues}
-
-\paragraph{The three conditions are indistinguishable.} Table~\ref{tab:swe} and Figure~\ref{fig:swe_resolve} give the outcome on the 292 graded issues. The agent resolves 79 issues with no memory, 78 with the stale packet and 81 with the checked packet, between 26.7\% and 27.7\%, with confidence intervals that overlap almost completely. In total 101 issues are resolved in at least one condition, 57 of them in all three, and 191 in none (Figure~\ref{fig:swe_agreement}a). The paired comparisons in Table~\ref{tab:swe_pairs} say the same. Static reuse and selective checking agree on 269 issues; of the 23 on which they differ, 13 favour the checked packet and 10 the stale one, a difference of 1.0 percentage point (95\% interval $-2.2$ to $+4.2$; $p = 0.68$). Stored memory as such shows no effect either: against the source-only agent the discordant pairs split 18 to 17 for the stale packet and 14 to 16 for the checked one.
+\subsection{Issue resolution on SWE-bench Lite}
 
 \begin{table}[t]
 \centering
 \small
 \begin{tabular}{@{}lrcrrrr@{}}
 \toprule
-Condition & Resolved & Rate (95\% CI) & Failed patch & No patch & Actions & Tokens \\
+Memory & Resolved & Rate (95\% CI) & Failed patch & No patch & Actions & Tokens \\
 \midrule
-Source only & 79 & 27.1\% (22.3--32.4) & 121 & 92 & 16.2 & 109k \\
-Static stale & 78 & 26.7\% (22.0--32.1) & 131 & 83 & 15.1 & 142k \\
-Selective check & 81 & 27.7\% (22.9--33.1) & 124 & 87 & 17.4 & 145k \\
+None & 79 & 27.1\% (22.3--32.4) & 121 & 92 & 16.2 & 109k \\
+Stale packet & 78 & 26.7\% (22.0--32.1) & 131 & 83 & 15.1 & 142k \\
+Checked packet & 81 & 27.7\% (22.9--33.1) & 124 & 87 & 17.4 & 145k \\
 \bottomrule
 \end{tabular}
-\caption{SWE-bench Lite, 292 graded issues, one session per issue and condition. A failed patch applies but does not pass the tests. Actions and input tokens are means per session; a claim check counts as an action.}
+\caption{SWE-bench Lite, 292 graded issues. Actions and input tokens are means per session; the checked packet uses the fixed policy, and its actions include 2.3 claim checks.}
 \label{tab:swe}
 \end{table}
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/fig_swe_resolve.pdf}
-\caption{Issues resolved in each condition, for all graded issues and for the three strata fixed before solving. Bars carry the number of resolved issues; whiskers are Wilson 95\% intervals.}
-\label{fig:swe_resolve}
-\end{figure}
+With the fixed policy the check is safe but does not improve the resolve rate (Table~\ref{tab:swe}). The stale and checked packets disagree on 23 issues, of which 13 favour the checked packet, a difference of $+1.0$ percentage point (95\% interval $-2.2$ to $+4.2$; $p = 0.68$). The check modified 18 claims in 14 issues, and in each of them the two conditions end identically. The session records indicate why there is no gain. Of the 679 claims checked, 661 were still true; with $k = 3$ the check covered 7\% of the 9{,}300 flagged claims, selected by routing rank rather than by relevance to the fix; and an agent with 30 actions reads the source before relying on a note. That is, $p$ is small and $v(B)$ is large. Memory of either kind required a third more input tokens than no memory, consistent with \citet{gloaguen2026} (Appendix~\ref{app:bench}).
+
+\subsection{The full method: offline comparison and A/B test}
+\label{sec:ab}
 
 \begin{table}[t]
 \centering
 \small
-\begin{tabular}{@{}lrrrrrr@{}}
+\begin{tabular}{@{}lrrr@{}}
 \toprule
-Issues & $n$ & Both & Neither & First only & Second only & $p$ \\
+ & Stale packet & Fixed policy & Full method \\
 \midrule
-\multicolumn{7}{@{}l}{\emph{Static stale (first) vs.\ selective check (second)}} \\
-\quad All & 292 & 68 & 201 & 10 & 13 & 0.68 \\
-\quad Named drift, in the packet & 45 & 10 & 33 & 0 & 2 & 0.50 \\
-\quad Named drift, not in the packet & 68 & 15 & 50 & 2 & 1 & 1.00 \\
-\quad No named drift & 179 & 43 & 118 & 8 & 10 & 0.81 \\
+\multicolumn{4}{@{}l}{\emph{What reaches the agent (146 issues, no model call)}} \\
+\quad False claims shown & 139 & 131 & 0 \\
+\quad Changed claims corrected or withheld & 0 & 8 & 1{,}156 \\
+\quad Issues with a fix-file change surfaced (of 19) & 0 & 4 & 16 \\
 \midrule
-\multicolumn{7}{@{}l}{\emph{Source only (first) vs.\ static stale (second)}} \\
-\quad All & 292 & 61 & 196 & 18 & 17 & 1.00 \\
-\midrule
-\multicolumn{7}{@{}l}{\emph{Source only (first) vs.\ selective check (second)}} \\
-\quad All & 292 & 65 & 197 & 14 & 16 & 0.86 \\
+\multicolumn{4}{@{}l}{\emph{A/B test on the 19 selected issues, official grading}} \\
+\quad Resolved, $B = 30$ (19 pairs) & 3 & -- & 3 \\
+\quad Resolved, $B = 12$ (18 pairs) & 4 & -- & 2 \\
+\quad Patch edits a fix file, $B = 30$ / $B = 12$ & 14 / 8 & -- & 15 / 6 \\
+\quad Stopped at the action limit, $B = 12$ & 7 & -- & 10 \\
 \bottomrule
 \end{tabular}
-\caption{Paired outcomes. ``First only'' counts issues resolved in the first condition and not in the second. $p$ is the exact two-sided sign test on the discordant pairs.}
-\label{tab:swe_pairs}
+\caption{The full method against the stale packet and the fixed policy: contents of the context (top) and the A/B test (bottom). One pair at $B = 12$ is excluded after a repeated server error.}
+\label{tab:ab}
 \end{table}
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/fig_swe_agreement.pdf}
-\caption{Agreement between conditions. (a) Number of issues resolved by each combination of conditions; 191 issues resolved by none are not shown. (b) Discordant pairs for each pair of conditions.}
-\label{fig:swe_agreement}
-\end{figure}
+The full method does what it is designed to do (Table~\ref{tab:ab}, top). The stale packet shows the agent 139 claims that the current source contradicts, and the fixed policy removes 8 of them; the full method removes all of them and corrects or withholds 1{,}156 changed claims in total. Among the 19 issues in which a stale claim lies in a file that the fix edits, it surfaces such a change in 16, against 4. Verifying a memory of 8{,}700 claims takes 2.9 seconds per issue. The fitted utility relies on two features, whether the router selected the claim's file and whether the task names its module; embedding similarity, the lookup signal of \citet{noonan2026kbevo}, receives a negative weight (Appendix~\ref{app:ab}).
 
-\paragraph{Where a stale claim was in the packet.} The check should matter most in the 45 issues whose packet holds a contradicted claim about a symbol the issue names. There the checked packet resolves 12 issues against 10 for each of the other conditions. Both discordant pairs favour selective checking, which is the direction we expected, but two pairs carry no weight ($p = 0.50$), and in both of them the three claims the check examined were all confirmed, so it changed nothing in the packet beyond marking those claims as checked.
-
-\paragraph{What the check did.} Over the 292 issues the check examined 679 claims, 2.3 per issue; 65 packets had no suspect claim and received no check. It confirmed 661 claims and found 18 contradicted, of which it repaired 14 and withheld 4; each of the four named a symbol that its file no longer defines, so there was no current definition to repair from. Eight of the 14 repairs only added type annotations to a signature whose parameters had not changed. The 18 contradicted claims fall in 14 issues, and in every one of them static reuse and selective checking end the same way, four resolved by both and ten by neither. None of the 23 discordant pairs therefore involves a claim the check changed: where the two conditions differ, they were given packets with the same claims. The packets held 9{,}300 suspect claims in total, so an allowance of three checks taken in retrieval order reached 7\% of them.
-
-\paragraph{Cost.} Memory is not free (Figure~\ref{fig:swe_cost}). The packet raises the mean input per session from 109k tokens to 142k under static reuse and 145k under selective checking, about a third more, for the same resolve rate. Selective sessions use 17.4 actions on average against 15.1 for static reuse, and the difference of 2.3 actions is the mean number of checks: the solver itself took as many steps with a checked packet as with an unchecked one. At a 30-action limit this overhead was affordable, with 8 selective sessions stopped by the limit against 5 static and 4 source-only sessions. About 30\% of the sessions in every condition end without a patch, and a further 41\% to 45\% produce a patch that fails the tests.
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/fig_swe_cost.pdf}
-\caption{Cost and outcome of a session in each condition. (a) Input tokens per session on a logarithmic scale and (b) visible actions per session, with the 30-action limit dashed; numbers above the boxes are means. (c) Outcome of the 292 sessions.}
-\label{fig:swe_cost}
-\end{figure}
-
-\paragraph{Repositories.} Differences between repositories are far larger than differences between conditions (Figure~\ref{fig:swe_repos}): the agent resolves about 40\% of Django issues and 11\% to 17\% of sympy issues whatever it is given. In sympy and matplotlib the two memory conditions resolve more issues than source only (13 and 12 against 8, and 6 and 8 against 4); in scikit-learn, pytest, sphinx and the small repositories they resolve the same number or fewer. With 23 or fewer issues in every repository but two, we read these as descriptive and did not test them.
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/fig_swe_repos.pdf}
-\caption{Issues resolved by repository. Bars carry the number of resolved issues; ``other'' groups the six repositories with fewer than 16 graded issues.}
-\label{fig:swe_repos}
-\end{figure}
-
-\subsection{Other models}
-
-\paragraph{The case-study gap does not reappear.} Table~\ref{tab:models} and Figure~\ref{fig:models}a compare blind and checked reuse across models. On the seven original cases, none of the seven other models separates the two conditions by more than two sessions out of 21, and three of them pass nearly every session in every condition. On the cross-file cases the differences go in both directions. \texttt{deepseek-v4-pro} is the only model whose totals favour checked reuse (9 against 16 of 21), but 17 of its 63 sessions were stopped at the 180-second deadline, so that difference is confounded with response latency. \texttt{grok-4.7} moves the other way (10 against 5): in case P06 it passes all three rounds with the stale note and none with the checked note, each time at the action limit, because the check costs one of eight actions and the case needs seven to eight.
-
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{@{}lccc@{}}
-\toprule
-Model & Source only & Blind reuse & Checked reuse \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{Original cases (C01 to C04, S01 to S03)}} \\
-\texttt{qwen3:8b} (original run) & 3/9 & 6/21 & 17/21 \\
-\texttt{llama-3.1-8b} & 0/18 & 3/21 & 3/21 \\
-\texttt{ministral-8b} & 17/21 & 19/21 & 18/21 \\
-\texttt{qwen3.5-9b} & 21/21 & 20/21 & 21/21 \\
-\texttt{qwen3-14b} & 18/21 & 14/21 & 14/21 \\
-\texttt{qwen3-coder-30b} & 7/21 & 7/21 & 9/21 \\
-\texttt{deepseek-v4.1-flash} & 21/21 & 21/21 & 21/21 \\
-\texttt{qwen3.8-max} & 19/21 & 21/21 & 21/21 \\
-\midrule
-\multicolumn{4}{@{}l}{\emph{Cross-file cases (P01 to P07)}} \\
-\texttt{qwen3.5-9b} & 10/21 & 6/20 & 8/20 \\
-\texttt{deepseek-v4.1-flash} & 17/21 & 17/21 & 15/21 \\
-\texttt{qwen3.8-max} & 13/20 & 16/20 & 14/20 \\
-\texttt{deepseek-v4-pro} & 13/21 & 9/21 & 16/21 \\
-\texttt{grok-4.7} & 10/21 & 10/21 & 5/21 \\
-\texttt{qwen4-max} & 20/20 & 21/21 & 21/21 \\
-\bottomrule
-\end{tabular}
-\caption{Oracle passes out of sessions that ran, seven cases and three rounds per cell. The original run has a source-only condition for S01 to S03 only. Cells with fewer than 21 sessions lost sessions to provider failures.}
-\label{tab:models}
-\end{table}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/fig_other_models.pdf}
-\caption{Other models. (a) Pass rate with the checked note against pass rate with the stale note, one point per model and case set; points on the diagonal show no effect of checking, and several models coincide at the top right. (b) Issues resolved out of 13 on the hand-reviewed SWE-bench subset, for \texttt{qwen4-max} and three seeds of \texttt{deepseek-v4.1-flash}.}
-\label{fig:models}
-\end{figure}
-
-The transcripts point to three reasons. Capable models verify the note themselves: the solver prompt states that a note can be outdated and that the source is the authority, and models that follow this search the source before using the claim, so the stale note costs them nothing in correctness. Most failures are budget failures, by running out of actions or time, and few come from code written against the stale interface. And omitting a claim removes a useful search key: in C01 the stale note names \texttt{\_dump\_date}, the agent searches for that name and finds its new owner, while the checked note replaces the whole claim with a pointer, and weaker models then search for guessed names and fail (\texttt{qwen3-14b} passes 3 of 3 rounds blind and 1 of 3 checked, \texttt{ministral-8b} 3 of 3 and 0 of 3).
-
-\paragraph{A reviewed subset with stronger models.} The 13 hand-selected issues were chosen so that the outdated claim concerns the code the fix changes, the setting most favourable to a check. \texttt{qwen4-max} resolves 8 issues in every condition, with two discordant pairs in each direction (Figure~\ref{fig:models}b). The first \texttt{deepseek-v4.1-flash} run looks like the expected effect, 5 issues with the stale packet and 7 with the checked one, but neither discordant issue repeats: \texttt{django-12700} fails static and passes selective in the first run, does the opposite in the second, and passes both in the third, and the second and third runs give 8 against 6 and 7 against 7. In this subset the check does act on relevant claims, for example repairing the \texttt{dummify} default of \texttt{lambdify} for \texttt{sympy-15011}, yet the discordant pairs are not explained by those actions. A difference of two issues in a single run lies inside the run-to-run variation of the solver, even at temperature 0.
-
-\paragraph{Tight budgets and an uncharged check.} At eight actions the cross-file cases show no difference between conditions. Figure~\ref{fig:budget} shows what happens when the agent has too few actions to verify the note itself. With one to four actions, pooled over four models, the source-only agent passes 66 of 336 sessions and the agent given the stale note passes 37 of 337: under a tight budget the stale note does harm, on three models clearly and not at all on \texttt{deepseek-v4.1-flash} (14 against 14). The checked note with the check charged to the budget passes 19 of 337, fewer than the stale note on every model; at a budget of one action the check leaves the agent nothing to act with. The same checked note with the check not charged passes 66 of 336, more than the stale note on every model and equal to the source-only agent in total. It does not exceed the agent that has no note. With six and eight actions the four conditions are close again (114 of 165, 116 of 166, 106 of 167 and 118 of 168), although at eight actions the charged check still trails the free one (55 of 83 against 66 of 84).
-
-Removing the warning that the note may be outdated changes little. Over budgets of 3, 4 and 8 actions the stale-note condition passes 101 of 251 sessions with the warning and 94 of 252 without it, and \texttt{qwen4-max} gives identical counts in all three budgets. The warning is therefore not what protects these models from a stale note when they have eight actions; the budget is. These runs use seven cases written for the study, three rounds at temperature 0 that are not independent samples, and no significance test, and budgets of one to four actions are below the four to seven actions the cases need, so absolute pass rates there are low in every condition.
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{images/fig_budget_sweep.pdf}
-\caption{Action-budget sweep on the seven cross-file cases with four models. (a) Share of sessions passing the oracle against the action budget, pooled over models; the dashed line with open markers is the checked note when the check is not charged to the budget. (b) Sessions passing with budgets of one to four actions, by model, out of 84 per bar (85 for two bars of \texttt{qwen3.8-max}). \texttt{deepseek-flash} stands for \texttt{deepseek-v4.1-flash}.}
-\label{fig:budget}
-\end{figure}
+These gains do not translate into resolved issues (Table~\ref{tab:ab}, bottom). At the benchmark budget the two conditions resolve 3 of 19 issues each, with one discordant issue in each direction. At the tight budget the stale packet resolves 4 of 18 and the full method 2, both discordant issues favouring the stale packet ($p = 0.50$); the full method also stops at the action limit more often and less often produces a patch in a fix file. Nineteen issues cannot establish a difference, but they offer no support for the expected benefit, and at $B = 12$ the direction is against it. The session records suggest why. The digest is correct but imprecise: of its 1{,}089 lines on the 146 issues, 39 concern a file the fix edits, and to keep the context size fixed it displaces 1{,}538 routed claims. An agent with few actions spends some of them following digest lines that do not bear on the fix.
