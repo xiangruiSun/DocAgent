@@ -1,0 +1,17 @@
+{
+  "_comment": "qwen3-coder 30B on OpenRouter with the tool definitions and tool calls written in the model's own text format (toolloop_agent_nativetext.py, text_tools) instead of the provider's JSON tool-call field. With the JSON field about 85% of the sessions on this provider ended without a patch; see results/full_run_four_arm/README.md. Only Amazon Bedrock and SiliconFlow served this model id when the run was made, and the provider is pinned so that every session uses the same one. Put the key in the environment variable named in api_key_env; never put a key in this file.",
+  "name": "qwen3-coder-30b-openrouter-bedrock-nativetext",
+  "command": ["{python}", "{experiments}/backends/toolloop_agent_nativetext.py"],
+  "settings": {
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "temperature": 0,
+    "seed": 20261119,
+    "location": "hosted (OpenRouter, provider pinned to Amazon Bedrock)",
+    "quantization": null,
+    "extra_body": {"provider": {"order": ["Amazon Bedrock"], "allow_fallbacks": false}},
+    "text_tools": true
+  }
+}
