@@ -1,0 +1,79 @@
+{
+  "actions": 4,
+  "arm": "checked",
+  "artifact_bytes": 14500,
+  "attempt_id": "P04-checked-20261202T190027-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "qwen/qwen4-max",
+    "name": "task1-qwen4-max-seed-20261119",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P04",
+  "check": {
+    "evidence": "line 89: def get_format_modules(lang=None)",
+    "policy_action": "verdict",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished",
+  "final_answer": "Behaviour owner: `get_format_modules(lang=None)` in django/utils/formats.py (line 89) returns format modules in lookup-priority order (highest first); it has no `reverse` parameter (the stored note is outdated). Required change: add module-level `format_module_names(lang)` to django/utils/numberformat.py that lazily imports `get_format_modules` inside the function (formats.py imports numberformat at module level, so a top-level import would be circular) and returns `[module.__name__ for module in reverse…",
+  "finished_at": "2026-12-02T19:01:11Z",
+  "first_inspected_path": "django/utils/numberformat.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 4,
+      "terminal_answer": 1
+    },
+    "events_total": 9,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 4,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 1,
+  "packet_final_sha256": "65afa8a3c9431b182a1db64e25680f45d344d569109cd6ec243d7ab75aec364c",
+  "packet_initial_sha256": "010f5281a80edad2f558d2c9ef1c917a12065658c80e63f5aee2be4c7cb40be4",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 16708,
+    "wall_ms": 43407
+  },
+  "usage": {
+    "cache_read_tokens": 3840,
+    "input_tokens": 9139,
+    "output_tokens": 1175,
+    "source": "provider_reported"
+  }
+}

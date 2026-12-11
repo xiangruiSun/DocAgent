@@ -1,0 +1,17 @@
+diff --git a/src/urllib3/connectionpool.py b/src/urllib3/connectionpool.py
+index 2479405..5694acd 100644
+--- a/src/urllib3/connectionpool.py
++++ b/src/urllib3/connectionpool.py
+@@ -57,6 +57,12 @@ if typing.TYPE_CHECKING:
+ 
+     from ._base_connection import BaseHTTPConnection, BaseHTTPSConnection
+ 
++#: Retry configuration for idempotent read requests: allows 2 retries in
++#: total and only retries ``GET`` and ``HEAD`` requests.
++IDEMPOTENT_READ_RETRY: Retry = Retry(
++    total=2, allowed_methods=frozenset(["GET", "HEAD"])
++)
++
+ log = logging.getLogger(__name__)
+ 
+ _TYPE_TIMEOUT = typing.Union[Timeout, float, _TYPE_DEFAULT, None]

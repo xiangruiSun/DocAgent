@@ -1,0 +1,79 @@
+{
+  "actions": 3,
+  "arm": "checked",
+  "artifact_bytes": 12686,
+  "attempt_id": "P06-checked-20261202T184912-01",
+  "backend": {
+    "agent": "toolloop-1",
+    "api_style": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "location": "hosted (OpenRouter)",
+    "model": "x-ai/grok-4.7",
+    "name": "task1-grok-4.7-seed-20261120",
+    "quantization": null,
+    "version": null
+  },
+  "capabilities": {
+    "can_capture_diff": true,
+    "can_count_actions": true,
+    "can_limit_time": true,
+    "can_reset_session": true,
+    "observable_reads": true,
+    "usage_source": "provider_reported"
+  },
+  "case_id": "P06",
+  "check": {
+    "evidence": "line 202: def log_response(message, *args, response=None, request=None, logger=request_logger, level=None, exception=None)",
+    "policy_action": "omit",
+    "status": "contradicted",
+    "verifier": "experimental-case-verifier-1"
+  },
+  "exit_reason": "finished_after_action_limit",
+  "final_answer": "The behaviour belongs in a new module-level `log_handled_error` in `django/views/defaults.py`, calling `django.utils.log.log_response`. The edit could not be applied: the tool budget was exhausted before `replace_in_file`.\n\nIntended change: import `log_response` from `django.utils.log` and add:\n\n```python\ndef log_handled_error(request, response, exc):\n    log_response(\n        'Handled error: %s',\n        request.path,\n        response=response,\n        request=request,\n        exception=exc,\n    )\n```\n\n…",
+  "finished_at": "2026-12-02T18:49:44Z",
+  "first_inspected_path": "django/views/defaults.py",
+  "is_live": true,
+  "ledger": {
+    "counts": {
+      "check": 1,
+      "claim_exposure": 1,
+      "gate": 1,
+      "oracle_outcome": 1,
+      "source_read": 3,
+      "terminal_answer": 1
+    },
+    "events_total": 8,
+    "events_truncated": 0,
+    "truncated": false
+  },
+  "limits": {
+    "max_actions": 3,
+    "time_s": 180.0
+  },
+  "oracle": {
+    "detail": "empty patch graded as a failure",
+    "exit_code": null,
+    "kind": "patch",
+    "official": false,
+    "verdict": "fail"
+  },
+  "order": 1,
+  "packet_final_sha256": "38a6974c8c8e85fb1d98695be1876bae09d014cbd71495e8ff73b34725fe1d22",
+  "packet_initial_sha256": "2fcbabface11e61312ca1eca9cf5af99b14b608d74e30f8429dfed79e561b209",
+  "patch_bytes": 0,
+  "resources": {
+    "note": "unavailable: no per-process sampler in the standard library",
+    "peak_memory_mb": null
+  },
+  "status": "completed",
+  "timing": {
+    "agent_ms": 13889,
+    "wall_ms": 31921
+  },
+  "usage": {
+    "cache_read_tokens": 4352,
+    "input_tokens": 7932,
+    "output_tokens": 1343,
+    "source": "provider_reported"
+  }
+}

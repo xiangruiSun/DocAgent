@@ -1,0 +1,28 @@
+--- experiments/case_studies/cases.py
++++ experiments/case_studies/cases_ablate.py
+@@ -302,7 +302,15 @@
+         action, line = "repair", f"- [{claim['claim_id']}] {check['repair']}  [repaired from the current source]"
+     else:
+         action, line = "omit", f"- [{claim['claim_id']}] [omitted: the stored claim could not be confirmed against the current source]"
+-    checked = blind.replace(f"- [{claim['claim_id']}] {claim['statement']}", line)
++    variant = os.environ.get("ABLATE", "")  # ablation of the checked note; empty = full policy
++    stale = f"- [{claim['claim_id']}] {claim['statement']}"
++    if variant == "flag":  # file-level signal only: the claim is not checked
++        action, line = "flag", stale + "  [the source file of this claim has changed since it was recorded; the claim was not checked]"
++    elif variant == "verdict" and check["status"] != "supported":  # verdict shown, statement kept, no repair
++        action, line = "verdict", stale + f"  [checked against the current source: {check['status']}]"
++    elif variant == "omit" and check["status"] != "supported":  # withhold instead of repairing
++        action, line = "omit", f"- [{claim['claim_id']}] [omitted: the stored claim could not be confirmed against the current source]"
++    checked = blind.replace(stale, line)
+     return {"blind": blind, "checked": checked, "policy_action": action, "initial_sha256": sha(blind), "final_sha256": {"blind": sha(blind), "checked": sha(checked)}}
+ 
+ 
+@@ -404,7 +412,7 @@
+     if arm == "checked":
+         ledger.event("gate", role="released_helper", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="file-level change signal s..t", evidence=json.dumps({k: gate.get(k) for k in ("covered_file_changed", "changed_covered_files")}))
+         ledger.event("check", role="experimental_verifier", stage="verify", claim_id=claim["claim_id"], path=claim["covered_path"], action="check predicate against current source", evidence=evidence["t"]["evidence"], check_status=evidence["t"]["status"], policy_action=packets["policy_action"], old_text=claim["statement"], new_text=evidence["t"].get("repair"))
+-        actions_left -= 1
++        pass  # variant: the check is not charged to the solver action budget
+     work = Path(tempfile.mkdtemp(prefix="case-ws-"))
+     started = time.monotonic()
+     try:
