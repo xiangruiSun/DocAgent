@@ -1,0 +1,282 @@
+{
+ "api": {
+  "backend": {
+   "agent": "toolloop-1+nativetext",
+   "api_style": "openai",
+   "base_url": "https://openrouter.ai/api/v1",
+   "location": "hosted (OpenRouter, provider pinned to Amazon Bedrock)",
+   "model": "qwen/qwen3-coder-30b-a3b-instruct",
+   "name": "qwen3-coder-30b-openrouter-bedrock-nativetext",
+   "quantization": null,
+   "version": null
+  },
+  "arms": {
+   "source_only": {
+    "issues": 293,
+    "resolved": 81,
+    "rate_pct": 27.6,
+    "wilson95_pct": [
+     22.8,
+     33.0
+    ],
+    "patch_unresolved": 149,
+    "no_patch": 63,
+    "mean_actions": 15.0,
+    "mean_checks": 0.0,
+    "input_tokens": 29896819,
+    "output_tokens": 711451
+   },
+   "static_stale": {
+    "issues": 293,
+    "resolved": 84,
+    "rate_pct": 28.7,
+    "wilson95_pct": [
+     23.8,
+     34.1
+    ],
+    "patch_unresolved": 159,
+    "no_patch": 50,
+    "mean_actions": 14.1,
+    "mean_checks": 0.0,
+    "input_tokens": 37086112,
+    "output_tokens": 744676
+   },
+   "selective_stale": {
+    "issues": 293,
+    "resolved": 81,
+    "rate_pct": 27.6,
+    "wilson95_pct": [
+     22.8,
+     33.0
+    ],
+    "patch_unresolved": 156,
+    "no_patch": 56,
+    "mean_actions": 16.4,
+    "mean_checks": 2.32,
+    "input_tokens": 37735181,
+    "output_tokens": 703381
+   },
+   "adaptive_stale": {
+    "issues": 293,
+    "resolved": 85,
+    "rate_pct": 29.0,
+    "wilson95_pct": [
+     24.1,
+     34.5
+    ],
+    "patch_unresolved": 140,
+    "no_patch": 68,
+    "mean_actions": 14.4,
+    "mean_checks": 0.0,
+    "input_tokens": 39008326,
+    "output_tokens": 740952
+   }
+  },
+  "paired": {
+   "adaptive_stale__vs__static_stale": {
+    "issues": 293,
+    "both": 66,
+    "first_only": 19,
+    "second_only": 18,
+    "neither": 190,
+    "diff_points": 0.3,
+    "wald95_points": [
+     -3.7,
+     4.4
+    ],
+    "sign_test_p": 1
+   },
+   "selective_stale__vs__static_stale": {
+    "issues": 293,
+    "both": 66,
+    "first_only": 15,
+    "second_only": 18,
+    "neither": 194,
+    "diff_points": -1.0,
+    "wald95_points": [
+     -4.9,
+     2.8
+    ],
+    "sign_test_p": 0.728
+   },
+   "adaptive_stale__vs__selective_stale": {
+    "issues": 293,
+    "both": 66,
+    "first_only": 19,
+    "second_only": 15,
+    "neither": 193,
+    "diff_points": 1.4,
+    "wald95_points": [
+     -2.5,
+     5.3
+    ],
+    "sign_test_p": 0.608
+   },
+   "adaptive_stale__vs__source_only": {
+    "issues": 293,
+    "both": 65,
+    "first_only": 20,
+    "second_only": 16,
+    "neither": 192,
+    "diff_points": 1.4,
+    "wald95_points": [
+     -2.6,
+     5.4
+    ],
+    "sign_test_p": 0.618
+   },
+   "static_stale__vs__source_only": {
+    "issues": 293,
+    "both": 64,
+    "first_only": 20,
+    "second_only": 17,
+    "neither": 192,
+    "diff_points": 1.0,
+    "wald95_points": [
+     -3.0,
+     5.1
+    ],
+    "sign_test_p": 0.743
+   },
+   "selective_stale__vs__source_only": {
+    "issues": 293,
+    "both": 69,
+    "first_only": 12,
+    "second_only": 12,
+    "neither": 200,
+    "diff_points": 0.0,
+    "wald95_points": [
+     -3.3,
+     3.3
+    ],
+    "sign_test_p": 1
+   }
+  }
+ },
+ "ollama_adaptive": {
+  "backend": {
+   "agent": "toolloop-1",
+   "api_style": "ollama",
+   "base_url": "http://REMOTE_HOST:11434",
+   "location": "remote",
+   "model": "qwen3-coder:30b",
+   "name": "qwen3-coder-30b",
+   "parameter_size": "30.5B",
+   "quantization": "Q4_K_M",
+   "version": "ollama 0.40.21"
+  },
+  "arms": {
+   "adaptive_stale": {
+    "issues": 293,
+    "resolved": 81,
+    "rate_pct": 27.6,
+    "wilson95_pct": [
+     22.8,
+     33.0
+    ],
+    "patch_unresolved": 135,
+    "no_patch": 77,
+    "mean_actions": 15.0,
+    "mean_checks": 0.0,
+    "input_tokens": 42733217,
+    "output_tokens": 685435
+   }
+  },
+  "resolved_on_292_graded_in_full_run": 80,
+  "paired_against_full_run_combined_292": {
+   "adaptive_stale__vs__static_stale": {
+    "issues": 292,
+    "both": 66,
+    "first_only": 14,
+    "second_only": 12,
+    "neither": 200,
+    "diff_points": 0.7,
+    "wald95_points": [
+     -2.7,
+     4.1
+    ],
+    "sign_test_p": 0.845
+   },
+   "adaptive_stale__vs__selective_stale": {
+    "issues": 292,
+    "both": 68,
+    "first_only": 12,
+    "second_only": 13,
+    "neither": 199,
+    "diff_points": -0.3,
+    "wald95_points": [
+     -3.7,
+     3.0
+    ],
+    "sign_test_p": 1
+   },
+   "adaptive_stale__vs__source_only": {
+    "issues": 292,
+    "both": 60,
+    "first_only": 20,
+    "second_only": 19,
+    "neither": 193,
+    "diff_points": 0.3,
+    "wald95_points": [
+     -3.8,
+     4.5
+    ],
+    "sign_test_p": 1
+   }
+  }
+ },
+ "ollama_vs_api_same_arm_293": {
+  "source_only": {
+   "issues": 293,
+   "both": 56,
+   "first_only": 23,
+   "second_only": 25,
+   "neither": 189,
+   "diff_points": -0.7,
+   "wald95_points": [
+    -5.3,
+    4.0
+   ],
+   "sign_test_p": 0.885
+  },
+  "static_stale": {
+   "issues": 293,
+   "both": 62,
+   "first_only": 16,
+   "second_only": 22,
+   "neither": 193,
+   "diff_points": -2.0,
+   "wald95_points": [
+    -6.2,
+    2.1
+   ],
+   "sign_test_p": 0.418
+  },
+  "selective_stale": {
+   "issues": 293,
+   "both": 70,
+   "first_only": 11,
+   "second_only": 11,
+   "neither": 201,
+   "diff_points": 0.0,
+   "wald95_points": [
+    -3.1,
+    3.1
+   ],
+   "sign_test_p": 1
+  },
+  "adaptive_stale": {
+   "issues": 293,
+   "both": 61,
+   "first_only": 20,
+   "second_only": 24,
+   "neither": 188,
+   "diff_points": -1.4,
+   "wald95_points": [
+    -5.8,
+    3.1
+   ],
+   "sign_test_p": 0.652
+  }
+ }
+}
