@@ -1,0 +1,45 @@
+2026-12-12 04:37:23,190 - INFO - Creating container for scikit-learn__scikit-learn-10949...
+2026-12-12 04:37:29,248 - INFO - Container for scikit-learn__scikit-learn-10949 created: e4ff5286f1369f068e0059f6c6097856752868616025d3af1ae3d96275b32857
+2026-12-12 04:37:29,341 - INFO - Container for scikit-learn__scikit-learn-10949 started: e4ff5286f1369f068e0059f6c6097856752868616025d3af1ae3d96275b32857
+2026-12-12 04:37:29,342 - INFO - Intermediate patch for scikit-learn__scikit-learn-10949 written to logs/run_evaluation/scikit-learn__scikit-learn-10949__unranked__seed20261119__a01/qwen3-coder-30b__unranked/scikit-learn__scikit-learn-10949/patch.diff, now applying to container...
+2026-12-12 04:37:29,428 - INFO - >>>>> Applied Patch:
+Checking patch sklearn/utils/validation.py...
+warning: sklearn/utils/validation.py has type 100755, expected 100644
+Applied patch sklearn/utils/validation.py cleanly.
+
+2026-12-12 04:37:29,603 - INFO - Git diff before:
+diff --git a/sklearn/utils/validation.py b/sklearn/utils/validation.py
+index fe1f7236e..7d931377a 100755
+--- a/sklearn/utils/validation.py
++++ b/sklearn/utils/validation.py
+@@ -464,6 +464,7 @@ def check_array(array, accept_sparse=False, accept_large_sparse=True,
+     dtype_orig = getattr(array, "dtype", None)
+     if not hasattr(dtype_orig, 'kind'):
+         # not a data type (e.g. a column named dtype in a pandas DataFrame)
++        # but we still want to check for dtype conversion warnings
+         dtype_orig = None
+ 
+     if dtype_numeric:
+2026-12-12 04:37:29,604 - INFO - Eval script for scikit-learn__scikit-learn-10949 written to logs/run_evaluation/scikit-learn__scikit-learn-10949__unranked__seed20261119__a01/qwen3-coder-30b__unranked/scikit-learn__scikit-learn-10949/eval.sh; copying to container...
+2026-12-12 04:37:33,188 - INFO - Test runtime: 3.55 seconds
+2026-12-12 04:37:33,189 - INFO - Test output for scikit-learn__scikit-learn-10949 written to logs/run_evaluation/scikit-learn__scikit-learn-10949__unranked__seed20261119__a01/qwen3-coder-30b__unranked/scikit-learn__scikit-learn-10949/test_output.txt
+2026-12-12 04:37:33,231 - INFO - Git diff after:
+diff --git a/sklearn/utils/validation.py b/sklearn/utils/validation.py
+index fe1f7236e..7d931377a 100755
+--- a/sklearn/utils/validation.py
++++ b/sklearn/utils/validation.py
+@@ -464,6 +464,7 @@ def check_array(array, accept_sparse=False, accept_large_sparse=True,
+     dtype_orig = getattr(array, "dtype", None)
+     if not hasattr(dtype_orig, 'kind'):
+         # not a data type (e.g. a column named dtype in a pandas DataFrame)
++        # but we still want to check for dtype conversion warnings
+         dtype_orig = None
+ 
+     if dtype_numeric:
+2026-12-12 04:37:33,231 - INFO - Grading answer for scikit-learn__scikit-learn-10949...
+2026-12-12 04:37:33,234 - INFO - report: {'scikit-learn__scikit-learn-10949': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['sklearn/utils/tests/test_validation.py::test_check_dataframe_warns_on_dtype']}, 'PASS_TO_PASS': {'success': ['sklearn/utils/tests/test_validation.py::test_as_float_array', 'sklearn/utils/tests/test_validation.py::test_as_float_array_nan[X0]', 'sklearn/utils/tests/test_validation.py::test_as_float_array_nan[X1]', 'sklearn/utils/tests/test_validation.py::test_np_matrix', 'sklearn/utils/tests/test_validation.py::test_memmap', 'sklearn/utils/tests/test_validation.py::test_ordering', 'sklearn/utils/tests/test_validation.py::test_check_array_force_all_finite_valid[asarray-inf-False]', 'sklearn/utils/tests/test_validation.py::test_check_array_force_all_finite_valid[asarray-nan-allow-nan]', 'sklearn/utils/tests/test_validation.py::test_check_array_force_all_finite_valid[asarray-nan-False]', 'sklearn/utils/tests/test_validation.py::test_check_array_force_all_finite_valid[csr_matrix-inf-False]', 'sklearn/utils/tests/test_validation.py::test_check_array_force_all_finite_valid[csr_matrix-nan-allow-nan]', 'sklearn/utils/tests/test_validation.py::test_check_array_force_all_finite_valid[csr_matrix-nan-False]', 'sklearn/utils/tests/test_validation.py::test_check_array', 'sklearn/utils/tests/test_validation.py::test_check_array_pandas_dtype_object_conversion', 'sklearn/utils/tests/test_validation.py::test_check_array_on_mock_dataframe', 'sklearn/utils/tests/test_validation.py::test_check_array_dtype_stability', 'sklearn/utils/tests/test_validation.py::test_check_array_dtype_warning', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_sparse_type_exception', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_sparse_no_exception', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_no_exception[csr]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_no_exception[csc]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_no_exception[coo]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_no_exception[bsr]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_raise_exception[csr]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_raise_exception[csc]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_raise_exception[coo]', 'sklearn/utils/tests/test_validation.py::test_check_array_accept_large_sparse_raise_exception[bsr]', 'sklearn/utils/tests/test_validation.py::test_check_array_large_indices_non_supported_scipy_version[csr]', 'sklearn/utils/tests/test_validation.py::test_check_array_large_indices_non_supported_scipy_version[csc]', 'sklearn/utils/tests/test_validation.py::test_check_array_large_indices_non_supported_scipy_version[coo]', 'sklearn/utils/tests/test_validation.py::test_check_array_large_indices_non_supported_scipy_version[bsr]', 'sklearn/utils/tests/test_validation.py::test_check_array_min_samples_and_features_messages', 'sklearn/utils/tests/test_validation.py::test_check_array_complex_data_error', 'sklearn/utils/tests/test_validation.py::test_has_fit_parameter', 'sklearn/utils/tests/test_validation.py::test_check_symmetric', 'sklearn/utils/tests/test_validation.py::test_check_is_fitted', 'sklearn/utils/tests/test_validation.py::test_check_consistent_length', 'sklearn/utils/tests/test_validation.py::test_check_dataframe_fit_attribute', 'sklearn/utils/tests/test_validation.py::test_suppress_validation', 'sklearn/utils/tests/test_validation.py::test_check_memory', 'sklearn/utils/tests/test_validation.py::test_check_array_memmap[True]', 'sklearn/utils/tests/test_validation.py::test_check_array_memmap[False]'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for scikit-learn__scikit-learn-10949: resolved: False
+2026-12-12 04:37:33,235 - INFO - Attempting to stop container sweb.eval.scikit-learn__scikit-learn-10949.scikit-learn__scikit-learn-10949__unranked__seed20261119__a01...
+2026-12-12 04:37:48,365 - INFO - Container sweb.eval.scikit-learn__scikit-learn-10949.scikit-learn__scikit-learn-10949__unranked__seed20261119__a01 stopped successfully.
+2026-12-12 04:37:48,365 - INFO - Attempting to remove container sweb.eval.scikit-learn__scikit-learn-10949.scikit-learn__scikit-learn-10949__unranked__seed20261119__a01...
+2026-12-12 04:37:48,412 - INFO - Container sweb.eval.scikit-learn__scikit-learn-10949.scikit-learn__scikit-learn-10949__unranked__seed20261119__a01 removed successfully.
