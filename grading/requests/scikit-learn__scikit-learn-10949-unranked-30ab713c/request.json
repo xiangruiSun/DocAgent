@@ -1,0 +1,25 @@
+{
+  "controls": [],
+  "created_at": "2026-12-12T03:41:24Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "scikit-learn__scikit-learn-10949",
+  "manifest_hash": "30ab713cb799c9b0080e837ba9cb0477065efa2c55bec5d7f2f9d318de5e3cc9",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "unranked",
+      "attempt_id": "scikit-learn__scikit-learn-10949__unranked__seed20261119__a01",
+      "empty": false,
+      "file": "../../predictions/scikit-learn__scikit-learn-10949.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__unranked",
+      "patch_sha256": "fef34db82b6bda5c26795a5df3f117e7491f2996d1bdaf7be02ecc6ddb760eb8",
+      "run_id": "scikit-learn__scikit-learn-10949__unranked__seed20261119__a01"
+    }
+  ],
+  "request_id": "scikit-learn__scikit-learn-10949-unranked-30ab713c",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
