@@ -1,0 +1,25 @@
+{
+  "controls": [],
+  "created_at": "2026-12-12T03:45:03Z",
+  "dataset_name": "SWE-bench/SWE-bench_Lite",
+  "dataset_revision": "b0dde1093fe417d83b7184254edf8199c1f0dff5",
+  "instance_id": "matplotlib__matplotlib-18869",
+  "manifest_hash": "30ab713cb799c9b0080e837ba9cb0477065efa2c55bec5d7f2f9d318de5e3cc9",
+  "max_workers": 1,
+  "predictions": [
+    {
+      "arm": "unranked",
+      "attempt_id": "matplotlib__matplotlib-18869__unranked__seed20261119__a02",
+      "empty": false,
+      "file": "../../predictions/matplotlib__matplotlib-18869.jsonl",
+      "model_name_or_path": "qwen3-coder-30b__unranked",
+      "patch_sha256": "25f97c57b6095f7b166a5efd65acdddf70d3087dab3010f3fe1655454fa38dc2",
+      "run_id": "matplotlib__matplotlib-18869__unranked__seed20261119__a02"
+    }
+  ],
+  "request_id": "matplotlib__matplotlib-18869-unranked-30ab713c",
+  "schema_version": 1,
+  "split": "test",
+  "swebench_revision": "87ab1f6ced28f75ba73ca899dc759b019310944a",
+  "timeout_s": 1800
+}
