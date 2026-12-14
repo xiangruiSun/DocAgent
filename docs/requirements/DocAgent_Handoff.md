@@ -1,4 +1,4 @@
-# Claude Code handoff · Build DocAgent and validate one real issue
+# Handoff · Build DocAgent and validate one real issue
 
 Implement this in the DocAgent repository. Inspect the checkout and its existing tests first, report its SHA and preserve user changes. Use cfd5224 as the documented reference. The two full team requirements follow this directive. They define the pipeline the teams will later use. **For this assignment build the pipeline and prove one vertical slice works. Stop after that validation.** The execution limits here take precedence over the appendices' collection and study quotas.
 
@@ -28,13 +28,13 @@ Return a short run summary with instance ID, s/t SHAs, model/backend, actual hos
 
 # Task 1 · Collect and replay four DocAgent staleness cases
 
-## Assignment for Claude Code
+## Assignment
 
 Implement an independent case-collection and replay package under `experiments/case_studies/`. Two people must be able to run it from a fresh checkout using this brief alone. Deliver four evidence-backed case reports showing when a stored repository claim misdirects an agent, when source inspection recovers it, and when the original claim remains useful. The case set is selected for explanation; its frequencies cannot estimate field prevalence. Use small Git snapshots, a targeted local oracle and a compact event log. No SWE-bench installation or output from another team is needed.
 
 **Starting point.** Work from [DocAgent v0.14.2 at cfd5224](https://github.com/xiangruiSun/DocAgent/tree/cfd5224729c8b2eb7502e51934aa2a2a38501357). Record the actual source SHA and your driver revision. Inspect `skills/docagent/scripts/docagent.py`, especially `context_bundle`, and `scripts/demo.py`. The released router produces ranked metadata and file-level freshness findings. Read the selected bodies to assemble the packet. A changed file is a reason to inspect a claim. A receipt or a Git anchor records review history; it cannot establish what an API currently does.
 
-**Backend contract.** The developer can use Claude Code or any coding assistant to implement this brief. The *experimental agent* is separately configurable. Support one real backend chosen by the pair, plus a deterministic fake for smoke tests. Expose a neutral adapter callable or an external command that consumes a request JSON path and emits event JSONL, a result JSON and any patch. A CLI such as Claude Code, an agent using a GPT API, or a local coding model driven by a small tool loop can all satisfy this boundary. A text-completion endpoint needs a tool loop or equivalent file-edit interface. Avoid implementing multiple vendor SDKs just to demonstrate portability. Launch commands as argument arrays. Receive provider credentials through the environment and store only a redacted configuration. A fake or replay can test the recorder and the adapter but contributes zero agent observations.
+**Backend contract.** The developer can use any coding assistant to implement this brief. The *experimental agent* is separately configurable. Support one real backend chosen by the pair, plus a deterministic fake for smoke tests. Expose a neutral adapter callable or an external command that consumes a request JSON path and emits event JSONL, a result JSON and any patch. A CLI such as Claude Code, an agent using a GPT API, or a local coding model driven by a small tool loop can all satisfy this boundary. A text-completion endpoint needs a tool loop or equivalent file-edit interface. Avoid implementing multiple vendor SDKs just to demonstrate portability. Launch commands as argument arrays. Receive provider credentials through the environment and store only a redacted configuration. A fake or replay can test the recorder and the adapter but contributes zero agent observations.
 
 | Request fields | Response and capability fields |
 |---|---|
@@ -102,13 +102,13 @@ Offline replay rebuilds a report from saved observations without an API call. Ke
 
 # Task 2 · Run the paired DocAgent issue-resolution experiment
 
-## Assignment for Claude Code
+## Assignment
 
 Implement a small reproducible benchmark under `experiments/paired_runs/`. Your two-person team owns its issues, memory construction, checker, backend, isolated workspaces, grading and analysis. A clean checkout of DocAgent and public benchmark data must suffice. Do not wait for another pair’s cases, traces, labels or code. The primary question is whether selective checks on stale, task-relevant memory improve test-based patch resolution within a fixed budget. Secondary questions concern duplicated exploration, harmful use of outdated claims and the cost of maintenance.
 
 **Starting point.** Work from [DocAgent v0.14.2 at cfd5224](https://github.com/xiangruiSun/DocAgent/tree/cfd5224729c8b2eb7502e51934aa2a2a38501357). Record the actual source SHA and your driver revision. Inspect `skills/docagent/scripts/docagent.py`, especially `context_bundle`, and `scripts/demo.py`. The released router produces ranked metadata and file-level freshness findings. Read the selected bodies to assemble the packet. A changed file is a reason to inspect a claim. A receipt or a Git anchor records review history; it cannot establish what an API currently does.
 
-**Backend contract.** The developer can use Claude Code or any coding assistant to implement this brief. The *experimental agent* is separately configurable. Support one real backend chosen by the pair, plus a deterministic fake for smoke tests. Expose a neutral adapter callable or an external command that consumes a request JSON path and emits event JSONL, a result JSON and any patch. A CLI such as Claude Code, an agent using a GPT API, or a local coding model driven by a small tool loop can all satisfy this boundary. A text-completion endpoint needs a tool loop or equivalent file-edit interface. Avoid implementing multiple vendor SDKs just to demonstrate portability. Launch commands as argument arrays. Receive provider credentials through the environment and store only a redacted configuration. A fake or replay can test the recorder and the adapter but contributes zero agent observations.
+**Backend contract.** The developer can use any coding assistant to implement this brief. The *experimental agent* is separately configurable. Support one real backend chosen by the pair, plus a deterministic fake for smoke tests. Expose a neutral adapter callable or an external command that consumes a request JSON path and emits event JSONL, a result JSON and any patch. A CLI such as Claude Code, an agent using a GPT API, or a local coding model driven by a small tool loop can all satisfy this boundary. A text-completion endpoint needs a tool loop or equivalent file-edit interface. Avoid implementing multiple vendor SDKs just to demonstrate portability. Launch commands as argument arrays. Receive provider credentials through the environment and store only a redacted configuration. A fake or replay can test the recorder and the adapter but contributes zero agent observations.
 
 | Request fields | Response and capability fields |
 |---|---|

@@ -52,7 +52,7 @@
       "claim_ids": [
         "K00254"
       ],
-      "annotator": "pipeline operator (Claude Code), from the issue text and the pre-fix source only; the fix was not consulted",
+      "annotator": "pipeline operator (AI coding assistant), from the issue text and the pre-fix source only; the fix was not consulted",
       "rationale": "The issue's traceback is in assertion rewriting (src/_pytest/assertion/rewrite.py). K00254 records a method signature of AssertionRewriter in that module whose annotation changed between s and t. It is in the task's module but is not the code path the traceback names, so its relevance is module-level only."
     }
   }

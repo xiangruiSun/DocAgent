@@ -1,6 +1,6 @@
 {
   "_annotation": {
-    "annotator": "AI assistant (Claude), one pass, not yet reviewed by a human",
+    "annotator": "AI assistant, one pass, not yet reviewed by a human",
     "date": "2026-11-30",
     "sources_used": "the issue text in prepared/<instance>/issue.md, the pre-fix source at revision t, and prepared/<instance>/drift.json",
     "sources_not_used": "the reference patch, the test patch and the official test output were not opened for this annotation",
